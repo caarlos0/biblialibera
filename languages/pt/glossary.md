@@ -51,7 +51,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | δοῦλος | doulos | escravo | escravo | Não suavizar para "servo" |
 | ἅγιοι | hagioi | os santos | o povo de Deus | Plural: a comunidade dos que pertencem a Deus |
 | συνεργός | synergos | cooperador | companheiro de trabalho | |
-| ἀγαπητός | agapetos | amado | querido | |
+| ἀγαπητός | agapetos | amado | querido | Exceção: na voz divina sobre o Filho e em alusões cristológicas (Mc 1.11; 9.7; 12.6 e paralelos), "amado" nos dois registros |
 | γραμματεῖς | grammateis | escribas | mestres da Lei | |
 | ἀρχιερεῖς | archiereis | chefes dos sacerdotes | chefes dos sacerdotes | Singular: "sumo sacerdote" (formal) / "Grande Sacerdote" (simple) |
 | πρεσβύτεροι | presbyteroi | anciãos / presbíteros | líderes do povo / presbíteros | "Anciãos" no contexto judaico; "presbíteros" no contexto da igreja (Tt 1.5) |

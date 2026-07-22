@@ -26,7 +26,7 @@ status: checked
 
 **10** Logo que saiu da água, Jesus viu o céu se rasgando e o Espírito descendo sobre ele como uma pomba.
 
-**11** E do céu veio uma voz: "Você é o meu Filho querido. Em você está a minha alegria."
+**11** E do céu veio uma voz: "Você é o meu Filho amado. Em você está a minha alegria."
 
 **12** Logo depois, o Espírito levou Jesus para o deserto.
 
@@ -678,7 +678,7 @@ status: checked
 
 **6** Pedro não sabia o que dizer, pois eles estavam com muito medo.
 
-**7** Então veio uma nuvem e os cobriu com a sua sombra. E da nuvem saiu uma voz: "Este é o meu Filho querido. Escutem o que ele diz!"
+**7** Então veio uma nuvem e os cobriu com a sua sombra. E da nuvem saiu uma voz: "Este é o meu Filho amado. Escutem o que ele diz!"
 
 **8** De repente, eles olharam ao redor e não viram mais ninguém. Só Jesus estava com eles.
 
@@ -946,7 +946,7 @@ status: checked
 
 **5** O dono mandou ainda outro, e esse eles mataram. Mandou muitos outros: em uns bateram, e a outros mataram.
 
-**6** O dono ainda tinha uma pessoa para mandar: o seu filho querido. Por último, mandou o filho, pensando: 'Eles vão respeitar o meu filho.'
+**6** O dono ainda tinha uma pessoa para mandar: o seu filho amado. Por último, mandou o filho, pensando: 'Eles vão respeitar o meu filho.'
 
 **7** Mas os lavradores disseram uns aos outros: 'Este é o herdeiro. Vamos matá-lo, e a herança vai ser nossa!'
 
