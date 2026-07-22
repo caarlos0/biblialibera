@@ -1,0 +1,82 @@
+# Guia de estilo: português brasileiro
+
+Este documento fixa as decisões de linguagem que valem para os dois registros
+(`formal` e `simple`). Toda tradução gerada pelo pipeline deve segui-lo. Mudanças
+aqui exigem regerar ou revisar os livros já traduzidos, então altere com critério.
+
+## Princípios
+
+1. **Mesma exegese, registros diferentes.** As duas versões partem da mesma
+   interpretação do original. Elas diferem em vocabulário e sintaxe, nunca em sentido.
+2. **Português brasileiro real de hoje.** Nada de arcaísmos ("vós", "outrossim",
+   mesóclise). Se uma construção não aparece em texto jornalístico ou fala culta
+   atual, não entra.
+3. **Fidelidade transparente.** Ambiguidade do original vira nota de rodapé,
+   nunca é resolvida em silêncio.
+
+## Decisões globais (valem para os dois registros)
+
+### Nome divino
+- YHWH (o tetragrama): **SENHOR**, todo em maiúsculas (renderizado em versalete
+  na publicação).
+- *Adonai YHWH*: "Senhor DEUS".
+- Primeira ocorrência em cada livro recebe nota explicando o hebraico.
+
+### Tratamento pronominal
+- **Você/vocês** nos dois registros, inclusive quando alguém se dirige a Deus.
+- Nunca "tu"/"vós". Imperativos na forma correspondente ("vá", "façam").
+
+### Nomes próprios
+- Grafia consolidada no uso brasileiro (tradição Almeida): Jerusalém, Isaque,
+  Ezequias. Não retransliterar nomes já estabelecidos.
+
+### Diálogo e citações
+- Diálogo com aspas duplas ("..."), citação dentro de citação com aspas simples ('...').
+- Não usar travessão de diálogo.
+
+### Linguagem de gênero
+- Onde o original é gramaticalmente masculino mas claramente inclusivo
+  (ex.: *adelphoi* dirigido à comunidade inteira):
+  - `formal`: mantém "irmãos"; nota opcional na primeira ocorrência do livro.
+  - `simple`: pode explicitar "irmãos e irmãs".
+- Onde o original é especificamente masculino, os dois registros mantêm masculino.
+
+## Registro formal
+
+Tom: português culto contemporâneo.
+
+- Períodos mais longos são aceitáveis quando espelham a estrutura do original.
+- Vocabulário teológico consolidado é permitido ("justificação", "santificação",
+  "propiciação"), com nota explicativa na primeira ocorrência quando o termo for opaco.
+- Pesos, medidas e moedas: **termos originais** (côvado, efa, siclo, denário),
+  com nota de conversão aproximada na primeira ocorrência de cada livro.
+
+## Registro simple
+
+Tom: linguagem do dia a dia. Prioridade absoluta: compreensão na primeira leitura.
+
+- Frases curtas, ordem direta (sujeito, verbo, complemento). Uma ideia por frase.
+- Vocabulário do cotidiano. Termos técnicos são parafraseados:
+  "propiciação" vira "sacrifício que tira os pecados", "justificados" vira
+  "aceitos por Deus como justos".
+- Pesos, medidas e moedas: **convertidos para o sistema métrico** e valores
+  compreensíveis ("cerca de 45 centímetros", "o salário de um dia").
+- Pode desdobrar uma frase longa do original em várias, desde que sem perda de sentido.
+
+## Notas de rodapé
+
+Usar nota (`^[...]`, ver `docs/format.md`) quando:
+1. O original permite mais de uma tradução defensável.
+2. Há variante textual relevante entre manuscritos.
+3. Há jogo de palavras intraduzível.
+4. Termo original de medida/moeda (formal) ou conversão aproximada (simple, se a
+   conversão for incerta).
+
+Formato da nota: começa com a alternativa ou explicação, sem fórmulas longas.
+Ex.: `^[Ou: "expansão". Hebraico: raqia.]`
+
+## Consistência terminológica
+
+Termos-chave seguem o glossário (`glossary.md`). O glossário vence qualquer
+preferência local do tradutor ou do modelo. Termo novo recorrente descoberto
+durante a tradução deve ser adicionado ao glossário antes de prosseguir.

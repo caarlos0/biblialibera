@@ -1,0 +1,47 @@
+# Glossário: termos-chave
+
+Traduções fixas para termos recorrentes. O pipeline injeta este glossário no
+prompt de tradução; o revisor humano o usa como critério. A coluna `simple` traz
+a paráfrase padrão, que pode flexionar conforme o contexto, mas não trocar de base.
+
+Regra: este glossário vence qualquer preferência local. Termo recorrente ainda
+não listado deve ser adicionado aqui antes de a tradução prosseguir.
+
+## Antigo Testamento (hebraico)
+
+| Lema | Translit. | formal | simple | Observações |
+|------|-----------|--------|--------|-------------|
+| יהוה | YHWH | SENHOR (versalete) | SENHOR (versalete) | Ver guia de estilo |
+| חֶסֶד | hesed | bondade leal | amor fiel | Não usar só "misericórdia" |
+| בְּרִית | berit | aliança | acordo/aliança | "Aliança" quando entre Deus e o povo |
+| תּוֹרָה | torah | lei | ensinamento/lei | "Lei" quando refere ao Pentateuco |
+| צְדָקָה | tsedaqah | justiça | o que é justo | |
+| שָׁלוֹם | shalom | paz | paz | Nota quando o sentido for "bem-estar pleno" |
+| קָדוֹשׁ | qadosh | santo | santo/separado para Deus | |
+| שְׁאוֹל | sheol | Sheol | mundo dos mortos | formal mantém com nota na 1ª ocorrência |
+| רוּחַ | ruach | espírito/Espírito | espírito/Espírito | Nota quando "vento/sopro" for possível |
+| גֹּאֵל | goel | resgatador | aquele que resgata | |
+
+## Novo Testamento (grego)
+
+| Lema | Translit. | formal | simple | Observações |
+|------|-----------|--------|--------|-------------|
+| ἀγάπη | agape | amor | amor | |
+| χάρις | charis | graça | favor/bondade de Deus | |
+| εὐαγγέλιον | euangelion | evangelho | boa notícia | |
+| ἐκκλησία | ekklesia | igreja | igreja/comunidade | "Igreja" para a comunidade cristã |
+| μετάνοια | metanoia | arrependimento | mudança de vida | |
+| δικαιοσύνη | dikaiosyne | justiça | o que é justo diante de Deus | |
+| δικαιόω | dikaioo | justificar | aceitar como justo | |
+| ἱλαστήριον | hilasterion | propiciação | sacrifício que tira os pecados | formal com nota |
+| σάρξ | sarx | carne | natureza humana/corpo | Nota quando sentido teológico (Paulo) |
+| ψυχή | psyche | alma/vida | vida | Contexto decide; divergência vira nota |
+| κύριος | kyrios | Senhor | Senhor | Minúscula quando "senhor" comum |
+| Χριστός | Christos | Cristo | Cristo | "Messias" quando o contexto enfatiza o título |
+| ᾅδης | hades | Hades | mundo dos mortos | Como sheol |
+| γέεννα | gehenna | inferno | inferno | Nota: "Geena" na 1ª ocorrência |
+| διαθήκη | diatheke | aliança | aliança/acordo | Espelha berit |
+| λόγος | logos | Palavra (João 1) / palavra | Palavra (João 1) / mensagem | |
+
+Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
+indicar o lema original, os dois registros e a justificativa em Observações.

@@ -1,0 +1,63 @@
+# Open Bible
+
+An open, transparent, AI-assisted Bible translation from the original languages into modern language.
+
+## What this is
+
+Open Bible translates the Scriptures directly from the public domain source texts in Hebrew and Greek into contemporary language, using large language models as the translation engine and an open, verifiable pipeline as the methodology.
+
+Everything is published in this repository: the source texts, the translation prompts, the consistency glossary, the automated cross-checks against reference translations, and the review status of every book. The goal is that anyone can inspect how every verse was produced, flag problems, and reproduce the process.
+
+The first target language is Brazilian Portuguese, in two registers:
+
+- **formal**: contemporary formal Portuguese, balancing fidelity to the original form with fluid reading
+- **simple**: accessible vocabulary and short sentences, prioritizing immediate comprehension
+
+Both registers are generated from the same source texts and the same exegetical base, so they differ in register, not in interpretation.
+
+## Source texts
+
+| Testament | Text | Language | License |
+|-----------|------|----------|---------|
+| Old Testament | Westminster Leningrad Codex (WLC) | Hebrew | Public domain |
+| New Testament | Nestle 1904 (Eberhard Nestle, Novum Testamentum Graece) | Greek | Public domain |
+
+## Repository layout
+
+```
+sources/        Normalized source texts, one file per book, verse per line
+  wlc/          Hebrew Old Testament
+  n4/           Greek New Testament
+languages/      Per-language guidelines the AI translator follows
+  pt/           Style guide, glossary, book names, review status
+translations/   Translated books, strict Markdown, one file per book
+  pt/
+    formal/     Portuguese, contemporary formal register
+    simple/     Portuguese, accessible register
+pipeline/       Scripts: normalization, parsing, validation, cross-checks
+docs/
+  format.md             Translation file format (Markdown grammar, conversion)
+  adding-a-language.md  Checklist to add a new target language
+```
+
+Translations are stored as strict, pandoc-compatible Markdown: reviewers read
+and correct them as plain text or rendered PDF, and the pipeline parses them
+into JSON/USFM/XML. See `docs/format.md`.
+
+## Methodology
+
+1. **Normalization**: the source texts are converted to a verse-per-line format with stable book/chapter/verse identifiers.
+2. **Style guide and glossary**: per-language decisions are fixed in `languages/<lang>/style-guide.md` and key recurring terms in `languages/<lang>/glossary.md`, keeping voice and terminology consistent across all 31,000+ verses.
+3. **Translation**: each passage is translated from the original language with a documented prompt, producing every register of the language plus translator notes where the original is ambiguous. Output follows `docs/format.md`.
+4. **Cross-check**: every generated verse is compared semantically against public domain literal reference translations, and validated structurally against the source (`pipeline/validate-translation.js`). Relevant divergences are flagged for human review.
+5. **Review**: flagged verses and whole books go through human review, tracked in `languages/<lang>/review-status.md`.
+
+Ambiguities and textual variants are surfaced as footnotes, never silently resolved.
+
+## Status
+
+Early stage. Current focus: normalizing the source texts and running a pilot book to calibrate the pipeline.
+
+## License
+
+The translated texts and all pipeline code are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), unless noted otherwise.

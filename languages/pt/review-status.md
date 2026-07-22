@@ -1,0 +1,27 @@
+# Status de revisão: português
+
+Estágios por livro e registro:
+
+1. **rascunho**: traduzido pelo pipeline, sem verificação
+2. **verificado**: passou no cross-check automático contra traduções de referência
+3. **revisado**: revisão humana concluída
+
+Um livro só é considerado publicável em **revisado**.
+
+## Piloto
+
+| Livro | formal | simple | Observações |
+|-------|--------|--------|-------------|
+| Jonas | não iniciado | não iniciado | Piloto AT (narrativa, 48 vv.) |
+| Filemom | não iniciado | não iniciado | Piloto NT (epistolar, 25 vv.) |
+
+## Antigo Testamento
+
+Não iniciado.
+
+## Novo Testamento
+
+Não iniciado.
+
+Atualize esta tabela a cada mudança de estágio, indicando a data (AAAA-MM-DD) na
+coluna de observações.
