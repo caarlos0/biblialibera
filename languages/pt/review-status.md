@@ -2,11 +2,17 @@
 
 Estágios por livro e registro:
 
-1. **rascunho**: traduzido pelo pipeline, sem verificação
-2. **verificado**: passou no cross-check automático contra traduções de referência
-3. **revisado**: revisão humana concluída
+1. **rascunho** (`draft`): traduzido pelo pipeline, sem verificação
+2. **verificado** (`checked`): passou no cross-check automático contra traduções de referência
+3. **revisado** (`reviewed`): revisão humana concluída
 
 Um livro só é considerado publicável em **revisado**.
+
+A fonte da verdade do estágio de cada arquivo é o bloco de metadados no topo
+do próprio arquivo Markdown (`status`, e para revisados `reviewed-by` e
+`last-review`; ver `docs/format.md`). Esta tabela é a visão agregada por
+idioma: ao mudar o estágio de um arquivo, atualize o bloco de metadados e a
+linha correspondente aqui, com a data (AAAA-MM-DD) nas observações.
 
 ## Piloto
 
@@ -21,7 +27,8 @@ Não iniciado.
 
 ## Novo Testamento
 
-Não iniciado.
-
-Atualize esta tabela a cada mudança de estágio, indicando a data (AAAA-MM-DD) na
-coluna de observações.
+| Livro | formal | simple | Observações |
+|-------|--------|--------|-------------|
+| Marcos | verificado | verificado | Lote 1 (workflow). Traduzido em 4 blocos do Nestle 1904, montado e validado (674 vv.), cross-check 0 flags, 3 correções de consistência entre blocos em 2026-07-22 |
+| Tito | verificado | verificado | Lote 1. Cross-check 0 altos/médios, 1 baixo corrigido (3.10) em 2026-07-22 |
+| Judas | verificado | verificado | Lote 1. Cross-check 1 médio e 2 baixos corrigidos (vv. 7, 12, 16) em 2026-07-22 |

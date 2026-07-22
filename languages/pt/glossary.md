@@ -52,6 +52,29 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | ἅγιοι | hagioi | os santos | o povo de Deus | Plural: a comunidade dos que pertencem a Deus |
 | συνεργός | synergos | cooperador | companheiro de trabalho | |
 | ἀγαπητός | agapetos | amado | querido | |
+| γραμματεῖς | grammateis | escribas | mestres da Lei | |
+| ἀρχιερεῖς | archiereis | chefes dos sacerdotes | chefes dos sacerdotes | Singular: "sumo sacerdote" (formal) / "Grande Sacerdote" (simple) |
+| πρεσβύτεροι | presbyteroi | anciãos / presbíteros | líderes do povo / presbíteros | "Anciãos" no contexto judaico; "presbíteros" no contexto da igreja (Tt 1.5) |
+| ἐπίσκοπος | episkopos | bispo | bispo | Nota ligando ao presbítero na 1ª ocorrência |
+| συνέδριον | synedrion | Sinédrio | Conselho Superior | Nota na 1ª ocorrência (formal) |
+| ἀρχισυνάγωγος | archisynagogos | dirigente da sinagoga | chefe da sinagoga | |
+| τελώνης | telones | cobrador de impostos | cobrador de impostos | |
+| παραβολή | parabole | parábola | parábola | Mantida nos dois registros |
+| σπλαγχνίζομαι | splanchnizomai | ter compaixão | ficar com pena | Verbo de splanchna |
+| σκανδαλίζω | skandalizo | fazer tropeçar | fazer cair no pecado | Contexto de apostasia (Mc 14.27): "abandonar" com nota |
+| ἱερόν | hieron | templo | templo | Minúscula nos dois |
+| ἔθνη | ethne | gentios / nações | não judeus / nações | Contexto decide |
+| Καῖσαρ | Kaisar | César | o imperador | |
+| δηνάριον | denarion | denário | moeda de prata | Formal com nota de valor; simple com conversão |
+| δεσπότης | despotes | Soberano | dono e Senhor | Aplicado a Deus/Cristo (Jd 4) |
+| ἀσέβεια | asebeia | impiedade | falta de respeito a Deus | Adjetivo: "ímpio" / "quem não respeita a Deus" |
+| ἔλεος | eleos | misericórdia | misericórdia | |
+| εὐσέβεια | eusebeia | piedade | vida que agrada a Deus | Frequente nas Pastorais |
+| ὑγιαίνουσα διδασκαλία | hygiainousa didaskalia | sã doutrina | ensino correto | Pastorais |
+| σώφρων | sophron | sensato | equilibrado | Família sophron- (Tito) |
+| καλὰ ἔργα | kala erga | boas obras | boas ações / fazer o bem | |
+| ἐπιφάνεια | epiphaneia | manifestação | o dia em que (Cristo) vai aparecer | |
+| μυστήριον | mysterion | mistério | segredo | |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
