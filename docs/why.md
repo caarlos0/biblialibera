@@ -47,6 +47,28 @@ These documents produced the wave of translations from the originals that
 Brazilian readers know today (Bíblia de Jerusalém, TEB, and others). Open
 Bible stands in that same stream.
 
+## Ecumenical by design
+
+This project is deliberately ecumenical: one translation, usable by all
+Christians. Dei Verbum 22 itself asks for translations "produced in
+cooperation with the separated brethren" so that "all Christians will be able
+to use them"; on the Protestant side, translating from the originals into the
+vernacular is the founding gesture of the Reformation (Luther's Bible,
+Almeida). The two traditions converge on exactly what this project does.
+
+In practice, being ecumenical means two commitments:
+
+- **Notes are philological, never doctrinal.** Ambiguities and variants are
+  surfaced and explained; they are never resolved in favor of one tradition's
+  reading.
+- **The canon is an edition setting, not a doctrinal statement.** Every book
+  is translated with the same method and classified in `sources/canon.json`
+  (protocanonical, deuterocanonical, New Testament). Editions are built from
+  that classification: a Catholic edition (73 books, deuterocanon interleaved,
+  Greek additions to Esther and Daniel), a Protestant/Lutheran edition (66
+  books), and a New Testament-only edition for pocket and outreach use. Same
+  text, same footnotes, different assembly.
+
 ## How the principles map to project decisions
 
 | Principle | Project decision |
@@ -69,12 +91,13 @@ this repository so they can be judged on their results.
 
 Two honest caveats for readers coming from the Catholic tradition:
 
-- **Canon**: the Old Testament source is the Hebrew Masoretic text (WLC),
-  which contains the 39 protocanonical books. The deuterocanonical books
-  (Tobit, Judith, Wisdom, Sirach, Baruch, 1-2 Maccabees, and the Greek
-  portions of Daniel and Esther) are preserved mainly in Greek and are not
-  part of the current sources. They are out of scope for now, not excluded
-  as a doctrinal statement.
+- **Canon**: the deuterocanonical books (Tobit, Judith, Wisdom, Sirach,
+  Baruch, 1-2 Maccabees, and the Greek additions to Daniel and Esther) are
+  preserved in Greek in the Septuagint. Their source texts are in the
+  repository (`sources/lxx/`, from Swete's edition) and they are declared in
+  `sources/canon.json`; they will be translated with the same method as every
+  other book, so the Catholic edition can be built complete. Translation
+  order is a sequencing decision, not a doctrinal one.
 - **Approval**: Dei Verbum assumes translations made with the approval of
   Church authority, and canon law requires approbation for a Bible published
   as a Catholic edition. This project makes no such claim. Translation notes

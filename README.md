@@ -33,11 +33,29 @@ project does and does not claim.
 |-----------|------|----------|---------|
 | Old Testament | Westminster Leningrad Codex (WLC) | Hebrew | Public domain |
 | New Testament | Nestle 1904 (Eberhard Nestle, Novum Testamentum Graece) | Greek | Public domain |
+| Deuterocanon | Septuagint (Swete 1891-1912) | Greek | Public domain (transcription data: GPLv3) |
+
+## Canon and editions
+
+The project is ecumenical: one translation, usable by all Christians. Every
+book is classified in `sources/canon.json` (protocanonical, deuterocanonical,
+New Testament), and editions are assembled from that classification rather
+than hardcoded:
+
+- **catholic**: 73 books, deuterocanon interleaved in the traditional order,
+  Greek additions to Esther and Daniel
+- **protestant**: 66 books (also the Lutheran order)
+- **new-testament**: the 27 New Testament books, for pocket editions
+
+Same translated text, same footnotes, different assembly. The deuterocanonical
+books are declared in the canon file with a planned Septuagint source corpus;
+see `sources/README.md`.
 
 ## Repository layout
 
 ```
 sources/        Normalized source texts, one file per book, verse per line
+  canon.json    Book classification and edition definitions (catholic, protestant, NT)
   wlc/          Hebrew Old Testament
   n4/           Greek New Testament
 languages/      Per-language guidelines the AI translator follows
