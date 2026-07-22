@@ -65,6 +65,11 @@ cross-chunk consistency scan — it catches real drift (e.g. Mark 1:11 vs 9:7).
   `16.99` — translate both, footnote both.
 - Measured cost: ~1,040 subagent tokens per verse (both registers, incl.
   checks) at batch scale. NT remaining ≈ 7.5M; full Bible ≈ 32M unoptimized.
+  Batch 2 (Genesis alone, 9 chunks, 12 agents) came in at ~870 tokens/verse;
+  one big chunked book amortizes better than several small books.
+- The Workflow harness may deliver `args` to the script as a JSON string; the
+  batch script normalizes (`const ARGS = typeof args === 'string' ?
+  JSON.parse(args) : args`). Keep that guard when editing the script.
 - Agreed optimizations for future batches: derive the simple register by
   rewriting the formal (cheaper than double translation, verify against
   source), sampling cross-check for low-risk narrative, Haiku for mechanical

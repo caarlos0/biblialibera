@@ -23,8 +23,25 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | גֹּאֵל | goel | resgatador | aquele que resgata | |
 | מָנָה | manah | designar | mandar | Providência divina; em Jonas, Deus "designa" peixe, planta, verme e vento |
 | חוּס | chus | ter pena | ter pena | Compaixão que poupa (Jonas 4.10-11) |
-| נִחַם | nacham | arrepender-se | mudar de ideia | Aplicado a Deus é "desistir do que anunciara"; nota quando necessário |
+| נִחַם | nacham | arrepender-se | mudar de ideia | Aplicado a Deus é "desistir do que anunciara"; quando é pesar por algo já feito (Gn 6.6), "arrepender-se" nos dois registros, com nota; nota quando necessário |
 | שַׂק | saq | pano de saco | roupa de luto | Veste de penitência e luto |
+| תּוֹלְדוֹת | toledot | Esta é a história de | Esta é a história de | Fórmula fixa (Gn 2.4 etc.); em Gn 5.1, "Este é o livro da história de" (sefer toledot) |
+| רָקִיעַ | raqia | firmamento | cúpula | Nota "expansão" na 1ª ocorrência (Gn 1.6) |
+| נְפִלִים | nefilim | os nefilins | os nefilins | Transliterado, com nota (Gn 6.4; Nm 13.33) |
+| תֵּבָה | tevah | arca | arca | A embarcação do dilúvio; em Êx 2, o cesto de Moisés |
+| מַבּוּל | mabbul | dilúvio | dilúvio | |
+| עֹלָה | olah | holocausto | oferta totalmente queimada | Formal com nota na 1ª ocorrência do livro; simple pode flexionar ("queimando-os por completo") |
+| אֵל שַׁדַּי | El Shaddai | Deus Todo-Poderoso | Deus Todo-Poderoso | Nota de transliteração na 1ª ocorrência do livro (Gn 17.1) |
+| מַלְאַךְ יהוה | malakh YHWH | o Anjo do SENHOR | o Anjo do SENHOR | |
+| שִׁפְחָה | shifchah | serva | escrava | Formal "serva"; simple "escrava" (ou "serva" quando subordinada a outra serva) |
+| פִּילֶגֶשׁ | pilegesh | concubina | concubina | |
+| בְּכֹרָה | bekhorah | direito de primogenitura | direitos de filho mais velho | Gn 25.31-34; 27.36 |
+| מַצֵּבָה | matsevah | coluna | pedra em pé, como uma coluna | Pedra memorial ou cultual (Gn 28.18) |
+| תְּרָפִים | terafim | ídolos do lar | ídolos que guardava em casa | Nota "terafins" no formal (Gn 31.19) |
+| חַרְטֻמִּים | chartummim | magos | magos | Adivinhos do Egito e da Babilônia (Gn 41; Êx 7-9; Dn) |
+| פָּקַד | paqad | vir em auxílio | vir em auxílio | Visitação divina favorável; nota "visitará" (Gn 50.24-25) |
+| יָדַע | yada | teve relações com | teve relações com | No eufemismo sexual (Gn 4.1); fora dele, "conhecer/saber" normal |
+| אַלּוּף | aluf | chefe | chefe | Clãs de Edom (Gn 36; Êx 15.15; 1Cr 1) |
 
 ## Novo Testamento (grego)
 

@@ -31,8 +31,11 @@ export const meta = {
   ],
 }
 
-const DIR = args.dir
-const SCRATCH = args.scratch
+// The harness may deliver args as a JSON string; normalize before use.
+const ARGS = typeof args === 'string' ? JSON.parse(args) : args
+
+const DIR = ARGS.dir
+const SCRATCH = ARGS.scratch
 
 const FLAGS_SCHEMA = {
   type: 'object',
@@ -145,6 +148,6 @@ const runBook = (b) => async () => {
   return { book: b.osis, translateReports: translateReports.filter(Boolean), assembly, checks: checks.filter(Boolean) }
 }
 
-log(`Batch: ${args.books.map(b => b.osis).join(', ')} — both registers`)
-const results = await parallel(args.books.map(runBook))
+log(`Batch: ${ARGS.books.map(b => b.osis).join(', ')} - both registers`)
+const results = await parallel(ARGS.books.map(runBook))
 return { results: results.filter(Boolean) }

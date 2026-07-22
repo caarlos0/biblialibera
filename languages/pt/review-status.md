@@ -23,7 +23,9 @@ linha correspondente aqui, com a data (AAAA-MM-DD) nas observações.
 
 ## Antigo Testamento
 
-Não iniciado.
+| Livro | formal | simple | Observações |
+|-------|--------|--------|-------------|
+| Gênesis | verificado | verificado | Lote 2 (workflow). Traduzido em 9 blocos do WLC, montado e validado (1533 vv.), cross-check 0 flags, 5 correções de consistência entre blocos (aliança eterna, fecundos, fórmula genealógica Gn 11, hesed no simple, nota duplicada de holocausto) em 2026-07-22 |
 
 ## Novo Testamento
 
