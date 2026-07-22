@@ -1,0 +1,72 @@
+---
+name: translate-batch
+description: Run a translation batch (N books, both registers) through the full pipeline - Opus translators, structural validation, Sonnet cross-check, flag consolidation, commit. Use when the user asks to translate the next batch of books, e.g. "roda o lote 2" or "traduz Mateus e as epistolas".
+---
+
+# Translate a batch of books
+
+Full runbook for one batch cycle. Proven on batch 1 (Mark + Titus + Jude,
+~773k subagent tokens, ~1,040 tokens/verse both registers incl. checks).
+
+## 1. Prepare the batch spec
+
+For each book, from the repo root:
+
+```bash
+wc -l < sources/<n4|wlc>/<Book>.txt                      # total verses
+cut -f1 sources/n4/<Book>.txt | cut -d. -f2 | uniq -c    # verses per chapter
+# versification gaps (critical text omissions) — footnote at preceding verse:
+awk -F'\t' '{split($1,a,"."); if(a[2]==prev_c && a[3]!=prev_v+1) print "gap: " prev_c":"prev_v" -> " a[2]":"a[3]; prev_c=a[2]; prev_v=a[3]}' sources/n4/<Book>.txt
+```
+
+- Books ≤ ~200 verses: single translator agent (no `chunks`).
+- Bigger books: split into chunks of ~4 chapters / ~150-200 verses. Each chunk
+  entry needs `label`, `chapters`, `verses` (sum of chapter counts) and `gaps`
+  (one bullet per omitted verse, wording per batch 1: footnote at the
+  preceding verse in both registers).
+- Write book-specific `care` points (known ambiguities, textual variants,
+  recurring terms). Check `languages/pt/glossary.md` first: terms already
+  listed need no care point.
+
+## 2. Launch
+
+Invoke the Workflow tool with
+`scriptPath: pipeline/workflows/translate-batch.js` and args:
+
+```json
+{
+  "dir": "<absolute repo root>",
+  "scratch": "<session scratchpad dir>",
+  "books": [ { "osis": "...", "name": "...", "source": "n4", "verses": 0,
+               "care": "...", "chunks": [ ... ] } ]
+}
+```
+
+Batch size guidance: 5-8 small/medium books, or 1 big book + 2-3 small ones.
+Run from a fresh session (long contexts dominate cost).
+
+## 3. Consolidate (orchestrator, after the workflow returns)
+
+1. Read every check's `flags` and the assembly consistency report. If the
+   result was truncated, read the run's `journal.jsonl`.
+2. Inspect each flagged verse yourself against the source before editing;
+   checkers are strict but not infallible.
+3. Apply fixes with Edit; also fix consistency-scan drift (glossary wins).
+4. Promote frontmatter `status: draft` → `status: checked` on all batch files.
+5. Re-validate every file: must print OK with the exact verse count.
+6. Update `languages/pt/glossary.md` with recurring candidates from the
+   translator reports (dedupe against existing entries) and
+   `languages/pt/review-status.md` (stage, flags, corrections, date).
+7. Commit (English, imperative, no attribution): one commit for the batch.
+8. Offer the user review HTMLs:
+   `node pipeline/render-review.js <md> review/<Nome>-<reg>.html --register "<label>"`.
+
+## Pitfalls learned in batch 1
+
+- Chunked books drift across chunk boundaries (same Greek, two renderings).
+  Never skip the consistency scan; fix drift toward the glossary.
+- zsh: don't use bare `===` as echo separators or `set -- $pair` loops; awk
+  variables persist across files (`FNR==1{c=0}`).
+- Mark 16: longer ending (9-20) + shorter ending as osisID `Mark.16.99`.
+- Translator agents must never set status above `draft`; only the
+  orchestrator promotes to `checked`, only a human to `reviewed`.

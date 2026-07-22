@@ -1,0 +1,70 @@
+# Open Bible — project instructions
+
+AI-assisted Bible translation from the original languages (Hebrew WLC, Greek
+Nestle 1904) into Brazilian Portuguese, two registers (formal,
+simple). Everything about methodology, format and language decisions
+lives in versioned docs — read them before acting, do not improvise:
+
+- `docs/format.md` — strict Markdown grammar + per-file review status metadata
+- `docs/adding-a-language.md` — what a new target language needs
+- `docs/why.md` — rationale; what the project does and does not claim
+- `languages/pt/style-guide.md` — binding language decisions (você/vocês, SENHOR,
+  footnote policy per register)
+- `languages/pt/glossary.md` — binding term renderings; glossary wins over local
+  preference; grows with every batch
+- `languages/pt/review-status.md` — aggregate per-book status
+- `pipeline/prompts/translate-book.md` — canonical translation prompt
+
+## Key commands
+
+```
+node pipeline/validate-translation.js translations/pt/<reg>/<Book>.md sources/<n4|wlc>/<Book>.txt
+node pipeline/parse-translation.js translations/pt/<reg>/<Book>.md   # -> JSON
+node pipeline/render-review.js <translation.md> review/<name>.html --register "<label>"
+```
+
+`review/` is git-ignored (generated artifacts). Book files are named by OSIS
+code; Portuguese names live in `languages/pt/book-names.json`.
+
+## Translation process (proven in pilots + batch 1)
+
+1. Translate with an **Opus** subagent per book (or per 4-chapter chunk for big
+   books), both registers, following the canonical prompt. Files start at
+   `status: draft`.
+2. Validate structurally (script above; must print OK).
+3. Cross-check with **Sonnet** subagents against literal references (ASV, YLT,
+   ARC, RV), structured flags by severity.
+4. Orchestrator consolidates flags, applies fixes, revalidates, promotes
+   frontmatter to `status: checked`, updates `review-status.md` and glossary,
+   commits.
+5. Human review promotes to `status: reviewed` (+ `reviewed-by`, `last-review`).
+
+Batches run via the Workflow tool; generalized script at
+`pipeline/workflows/translate-batch.js` (see the `translate-batch` skill for
+the runbook). For books > ~200 verses, translate in chapter chunks with the
+shared consistency table, assemble with a Sonnet agent, and always run the
+cross-chunk consistency scan — it catches real drift (e.g. Mark 1:11 vs 9:7).
+
+## Known facts that save rework
+
+- Critical text omits some traditional verses (e.g. Mark 7:16, 9:44, 9:46,
+  11:26, 15:28); follow the source osisIDs exactly, footnote at the preceding
+  verse. Mark 16 has the longer ending (9-20) plus shorter ending as verse
+  `16.99` — translate both, footnote both.
+- Measured cost: ~1,040 subagent tokens per verse (both registers, incl.
+  checks) at batch scale. NT remaining ≈ 7.5M; full Bible ≈ 32M unoptimized.
+- Agreed optimizations for future batches: derive the simple register by
+  rewriting the formal (cheaper than double translation, verify against
+  source), sampling cross-check for low-risk narrative, Haiku for mechanical
+  stages. Not yet implemented in the workflow script.
+- Run batches from a fresh session (long contexts dominate cost); this file +
+  the repo docs are the full context a fresh session needs.
+
+## Conventions
+
+- Commits in English, imperative, no attribution trailers of any kind.
+- Never use the em dash anywhere (translations, docs, commits).
+- Cross-language docs in English; `languages/<lang>/` docs in the target
+  language.
+- Translations always from the source text, never from memory of existing
+  Portuguese Bibles; ambiguity is footnoted, never silently resolved.
