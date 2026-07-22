@@ -15,6 +15,18 @@ The first target language is Brazilian Portuguese, in two registers:
 
 Both registers are generated from the same source texts and the same exegetical base, so they differ in register, not in interpretation.
 
+## Why
+
+The principles behind this project are not new: translation from the original
+Hebrew and Greek, contemporary language, honest footnotes where the original
+is ambiguous, and free access for everyone. They are the common ground of five
+centuries of Bible translation, and the Second Vatican Council stated them
+explicitly in *Dei Verbum* (22, 25): translations "especially from the
+original texts", made accessible to all, "provided with suitable footnotes".
+What is new here is the engine and the transparency of the process. See
+[docs/why.md](docs/why.md) for the full rationale, including what this
+project does and does not claim.
+
 ## Source texts
 
 | Testament | Text | Language | License |
@@ -36,6 +48,7 @@ translations/   Translated books, strict Markdown, one file per book
     simple/     Portuguese, accessible register
 pipeline/       Scripts: normalization, parsing, validation, cross-checks
 docs/
+  why.md                Rationale and the tradition this project stands in
   format.md             Translation file format (Markdown grammar, conversion)
   adding-a-language.md  Checklist to add a new target language
 ```
