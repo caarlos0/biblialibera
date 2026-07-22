@@ -54,6 +54,9 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | חָסִיד | chasid | fiéis | povo fiel | "os seus fiéis" (Sl 116.15; 145.10; 149.1); flexiona conforme o contexto |
 | יהוה מָלָךְ | YHWH malakh | O SENHOR reina! | O SENHOR é rei! | Salmos de entronização (93.1; 96.10; 97.1; 99.1) |
 | מָשִׁיחַ | mashiach | ungido | o rei que ele escolheu | O rei davídico (Sl 18.51; 20.7; 28.8); recorre em Sm-Rs; "Messias" só onde o contexto o exigir, com nota |
+| יוֹם יהוה | yom YHWH | o Dia do SENHOR | o Dia do SENHOR | D maiúsculo; tema central dos profetas (Sf 1.7; Jl; Am 5.18); compostos: "o Dia da ira do SENHOR" |
+| שְׁאֵרִית | sheerit | o remanescente | os que sobrarem | Tema profético (Sf 2.7, 9; 3.13); simple flexiona ("os que restarem") |
+| כְּמָרִים | kemarim | sacerdotes idólatras | sacerdotes que serviam a ídolos | Sf 1.4; 2Rs 23.5; Os 10.5; nota na 1ª ocorrência do livro distinguindo de kohanim |
 
 ## Novo Testamento (grego)
 

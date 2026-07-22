@@ -29,18 +29,23 @@ code; Portuguese names live in `languages/pt/book-names.json`.
 ## Translation process (proven in pilots + batch 1)
 
 1. Translate with an **Opus** subagent per book (or per 4-chapter chunk for big
-   books), both registers, following the canonical prompt. Files start at
+   books), FORMAL register only, following the canonical prompt. Files start at
    `status: draft`.
-2. Validate structurally (script above; must print OK).
-3. Cross-check with **Sonnet** subagents against literal references (ASV, YLT,
-   ARC, RV), structured flags by severity.
-4. Orchestrator consolidates flags, applies fixes, revalidates, promotes
+2. Derive the simple register with a **Sonnet** subagent per book/chunk:
+   register transform of the formal (same exegesis), glossary simple column,
+   per-register note policy, verse-by-verse verification against the source;
+   divergences in the formal are reported, never fixed by the deriver.
+3. Validate structurally (script above; must print OK).
+4. Cross-check with **Sonnet** subagents against literal references (ASV, YLT,
+   ARC, RV), structured flags by severity; covers BOTH registers, so the
+   derived simple keeps the same quality gate.
+5. Orchestrator consolidates flags, applies fixes, revalidates, promotes
    frontmatter to `status: checked`, updates `review-status.md` and glossary,
    writes the per-book decision log `languages/pt/decisions/<Book>.md`
    (orchestrator choices with their basis + translators' key exegetical
    calls; the workflow reports are ephemeral, this log is the durable
    record; template: `decisions/Gen.md`), commits.
-5. Human review promotes to `status: reviewed` (+ `reviewed-by`, `last-review`).
+6. Human review promotes to `status: reviewed` (+ `reviewed-by`, `last-review`).
 
 Batches run via the Workflow tool; generalized script at
 `pipeline/workflows/translate-batch.js` (see the `translate` skill for
@@ -50,8 +55,9 @@ cross-chunk consistency scan — it catches real drift (e.g. Mark 1:11 vs 9:7).
 
 ## Model recommendations
 
-- Subagent models are hardcoded in the workflow script: **Opus** translates,
-  **Sonnet** assembles and cross-checks. Do not downgrade the translator.
+- Subagent models are hardcoded in the workflow script: **Opus** translates
+  the formal, **Sonnet** derives the simple, assembles and cross-checks. Do
+  not downgrade the formal translator.
 - Orchestrator (the interactive session): **Fable** when available — it counts
   against a separate weekly limit, and its role (judgment on flags, reviews
   against the source) suits it; Opus otherwise.
@@ -73,10 +79,14 @@ cross-chunk consistency scan — it catches real drift (e.g. Mark 1:11 vs 9:7).
 - The Workflow harness may deliver `args` to the script as a JSON string; the
   batch script normalizes (`const ARGS = typeof args === 'string' ?
   JSON.parse(args) : args`). Keep that guard when editing the script.
-- Agreed optimizations for future batches: derive the simple register by
-  rewriting the formal (cheaper than double translation, verify against
-  source), sampling cross-check for low-risk narrative, Haiku for mechanical
-  stages. Not yet implemented in the workflow script.
+- Simple-register derivation is IMPLEMENTED in the workflow script (batch 4,
+  Zephaniah pilot): quality held (2 minor flags, both caught by the regular
+  cross-check), but on a tiny book raw tokens rose (227k for 53 vv.: three
+  agents each pay the fixed cost of reading the binding docs) while the Opus
+  share fell ~26%. The saving materializes on chunked books, where the
+  deriver amortizes over ~190-verse chunks; measure again on the next big
+  batch. Still pending: sampling cross-check for low-risk narrative, Haiku
+  for mechanical stages.
 - Run batches from a fresh session (long contexts dominate cost); this file +
   the repo docs are the full context a fresh session needs.
 

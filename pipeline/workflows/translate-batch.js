@@ -21,12 +21,20 @@
 // scanned; books without go through a single translator agent.
 // Chunk verse counts and versification gaps MUST be computed from the source
 // file beforehand (see the translate skill for the recipe).
+//
+// Register strategy (cost optimization, batch 4+): the Opus translator
+// produces ONLY the formal register; a Sonnet stage derives the simple
+// register by rewriting the formal (same exegesis, register transform),
+// verifying every verse against the source. The cross-check stage still
+// checks BOTH registers against the source, so the derived simple keeps the
+// same quality gate it always had.
 
 export const meta = {
   name: 'translate-batch',
   description: 'Translate a batch of Bible books with validation and cross-check',
   phases: [
-    { title: 'Translate', detail: 'Opus translators, both registers' },
+    { title: 'Translate', detail: 'Opus translators, formal register' },
+    { title: 'Derive', detail: 'Sonnet derives the simple register from the formal' },
     { title: 'Assemble', detail: 'Merge chunked books, validate, consistency scan' },
     { title: 'Cross-check', detail: 'Sonnet checkers vs literal reference translations' },
   ],
@@ -74,7 +82,7 @@ Translate from the source text itself, verse by verse; never reproduce an existi
 `
 
 const chunkPrompt = (b, c) => `${COMMON}
-You are translating ONE CHUNK of ${b.name} (${b.osis}): chapters ${c.chapters.join(', ')} only.
+You are translating ONE CHUNK of ${b.name} (${b.osis}): chapters ${c.chapters.join(', ')} only, FORMAL register only (the simple register is derived from your formal text by a later stage, so your formal text and its footnotes are the exegetical record).
 
 Source: sources/${b.source}/${b.osis}.txt. Extract your verses with: grep -E '^${b.osis}\\.(${c.chapters.join('|')})\\.' sources/${b.source}/${b.osis}.txt — that gives exactly ${c.verses} verses. Translate every one of them and no others.
 
@@ -82,29 +90,76 @@ Versification facts for this chunk (follow the source osisIDs EXACTLY):
 ${c.gaps || '- No omitted verses in this range.'}
 ${b.care ? '\nBook-level care points:\n' + b.care : ''}
 
-Write TWO FRAGMENT files (both registers):
+Write ONE FRAGMENT file (formal register):
 - ${SCRATCH}/${b.osis}-formal-${c.label}.md
-- ${SCRATCH}/${b.osis}-simple-${c.label}.md
 
 Fragment format: NO metadata block, NO H1 title. Just "## <n>" chapter headings and "**<v>** text..." verse paragraphs separated by blank lines, per docs/format.md. Fragments are concatenated later, so start directly with "## ${c.chapters[0]}" and end with the last verse paragraph (single trailing newline).
+
+Because the simple register is derived from your text: mark every translator-supplied word with italics, and footnote every genuine ambiguity or textual variant (the deriver may not see what you silently resolved).
 
 Self-check: per chapter, your "**" paragraph count must equal the source line count (grep -c "^${b.osis}\\.<ch>\\." ...). Verify before reporting.
 
 Return a COMPACT report (max 15 lines): verse counts per chapter, glossary candidates, and your 3-5 most significant exegetical calls with one-line rationale.`
 
+const deriveChunkPrompt = (b, c) => `${COMMON}
+You are the SIMPLE-REGISTER stage for ONE CHUNK of ${b.name} (${b.osis}): chapters ${c.chapters.join(', ')}.
+
+The formal register was already translated from the source. Your job is to derive the simple register from it: a register transform (everyday vocabulary, short sentences, first-read comprehension), NOT a fresh translation and NOT a loose paraphrase. Same exegesis as the formal, always.
+
+Inputs:
+- Formal fragment: ${SCRATCH}/${b.osis}-formal-${c.label}.md (the exegetical baseline)
+- Source of truth: sources/${b.source}/${b.osis}.txt (grep -E '^${b.osis}\\.(${c.chapters.join('|')})\\.' — exactly ${c.verses} verses)
+${b.care ? '\nBook-level care points (register-specific rules included):\n' + b.care : ''}
+
+Output: ${SCRATCH}/${b.osis}-simple-${c.label}.md — same fragment format as the formal (NO metadata block, NO H1; "## <n>" headings, "**<v>**" paragraphs, blank line between verses, single trailing newline).
+
+Rules:
+- Glossary simple column is binding; apply it wherever the formal used the formal column.
+- Footnotes follow the style guide's per-register policy: ambiguity and textual-variant notes stay in the simple register, rephrased plainly; erudite/transliteration notes are formal-only unless the care points say otherwise.
+- Keep italics marking translator-supplied words; the simple register may supply more words for first-read clarity, all italicized.
+- Verse-by-verse, verify against the SOURCE line that no clause was lost or added relative to the original; if the formal itself seems to diverge from the source, do NOT fix the formal — copy the best simple rendering you can and REPORT the verse.
+- Never use the em dash. Do not modify the formal fragment or any other file.
+
+Self-check: your "**" paragraph count per chapter must equal the formal fragment's. Verify before reporting.
+
+Return a COMPACT report (max 12 lines): verse counts per chapter, any verses where the formal seems to diverge from the source, and register decisions worth recording.`
+
 const smallPrompt = (b) => `${COMMON}
-You are translating the complete book of ${b.name} (${b.osis}).
+You are translating the complete book of ${b.name} (${b.osis}), FORMAL register only (the simple register is derived from your formal text by a later stage, so your formal text and its footnotes are the exegetical record).
 
 Source: sources/${b.source}/${b.osis}.txt (${b.verses} verses).
-Output: translations/pt/formal/${b.osis}.md and translations/pt/simple/${b.osis}.md, per docs/format.md, metadata block with status: draft, H1 title from languages/pt/book-names.json.
+Output: translations/pt/formal/${b.osis}.md, per docs/format.md, metadata block with status: draft, H1 title from languages/pt/book-names.json.
 ${b.care ? '\nCare points:\n' + b.care : ''}
 
-After writing both files, run:
+Because the simple register is derived from your text: mark every translator-supplied word with italics, and footnote every genuine ambiguity or textual variant (the deriver may not see what you silently resolved).
+
+After writing the file, run:
   node pipeline/validate-translation.js translations/pt/formal/${b.osis}.md sources/${b.source}/${b.osis}.txt
-  node pipeline/validate-translation.js translations/pt/simple/${b.osis}.md sources/${b.source}/${b.osis}.txt
-Both must print "OK: ${b.verses} verses". Fix and re-run until clean. Do not modify any other file.
+It must print "OK: ${b.verses} verses". Fix and re-run until clean. Do not modify any other file.
 
 Return a COMPACT report (max 15 lines): validation output, glossary candidates, and significant exegetical calls with one-line rationale.`
+
+const deriveSmallPrompt = (b) => `${COMMON}
+You are the SIMPLE-REGISTER stage for the complete book of ${b.name} (${b.osis}).
+
+The formal register was already translated from the source: translations/pt/formal/${b.osis}.md (the exegetical baseline). Derive the simple register from it: a register transform (everyday vocabulary, short sentences, first-read comprehension), NOT a fresh translation and NOT a loose paraphrase. Same exegesis as the formal, always.
+
+Source of truth: sources/${b.source}/${b.osis}.txt (${b.verses} verses).
+Output: translations/pt/simple/${b.osis}.md, per docs/format.md, metadata block with status: draft, H1 title from languages/pt/book-names.json.
+${b.care ? '\nCare points (register-specific rules included):\n' + b.care : ''}
+
+Rules:
+- Glossary simple column is binding; apply it wherever the formal used the formal column.
+- Footnotes follow the style guide's per-register policy: ambiguity and textual-variant notes stay in the simple register, rephrased plainly; erudite/transliteration notes are formal-only unless the care points say otherwise.
+- Keep italics marking translator-supplied words; the simple register may supply more words for first-read clarity, all italicized.
+- Verse-by-verse, verify against the SOURCE line that no clause was lost or added relative to the original; if the formal itself seems to diverge from the source, do NOT fix the formal — copy the best simple rendering you can and REPORT the verse.
+- Never use the em dash. Do not modify the formal file or any other file.
+
+After writing the file, run:
+  node pipeline/validate-translation.js translations/pt/simple/${b.osis}.md sources/${b.source}/${b.osis}.txt
+It must print "OK: ${b.verses} verses". Fix and re-run until clean.
+
+Return a COMPACT report (max 12 lines): validation output, any verses where the formal seems to diverge from the source, and register decisions worth recording.`
 
 const assemblePrompt = (b) => `Work in ${DIR}. You are the assembly stage for ${b.name} (${b.osis}), just translated in ${b.chunks.length} chunks.
 
@@ -139,17 +194,25 @@ function checkScopes(b) {
 }
 
 const runBook = (b) => async () => {
-  let translateReports, assembly = null
+  let translateReports, deriveReports, assembly = null
   if (b.chunks) {
-    translateReports = await parallel(b.chunks.map(c => () =>
-      agent(chunkPrompt(b, c), { label: `translate:${b.osis}-${c.label}`, phase: 'Translate', model: 'opus' })))
+    // No barrier between translate and derive: each chunk's simple register
+    // is derived as soon as its formal translation lands.
+    const pairs = await pipeline(
+      b.chunks,
+      c => agent(chunkPrompt(b, c), { label: `translate:${b.osis}-${c.label}`, phase: 'Translate', model: 'opus' }),
+      (tr, c) => agent(deriveChunkPrompt(b, c), { label: `derive:${b.osis}-${c.label}`, phase: 'Derive', model: 'sonnet' })
+        .then(dr => ({ translate: tr, derive: dr })))
+    translateReports = pairs.filter(Boolean).map(p => p.translate)
+    deriveReports = pairs.filter(Boolean).map(p => p.derive)
     assembly = await agent(assemblePrompt(b), { label: `assemble:${b.osis}`, phase: 'Assemble', model: 'sonnet' })
   } else {
     translateReports = [await agent(smallPrompt(b), { label: `translate:${b.osis}`, phase: 'Translate', model: 'opus' })]
+    deriveReports = [await agent(deriveSmallPrompt(b), { label: `derive:${b.osis}`, phase: 'Derive', model: 'sonnet' })]
   }
   const checks = await parallel(checkScopes(b).map(scope => () =>
     agent(checkPrompt(b, scope, b.checkExtra), { label: `check:${b.osis}${scope ? ':' + scope : ''}`, phase: 'Cross-check', model: 'sonnet', schema: FLAGS_SCHEMA })))
-  return { book: b.osis, translateReports: translateReports.filter(Boolean), assembly, checks: checks.filter(Boolean) }
+  return { book: b.osis, translateReports: translateReports.filter(Boolean), deriveReports: deriveReports.filter(Boolean), assembly, checks: checks.filter(Boolean) }
 }
 
 log(`Batch: ${ARGS.books.map(b => b.osis).join(', ')} - both registers`)

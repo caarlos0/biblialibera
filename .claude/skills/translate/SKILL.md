@@ -1,12 +1,16 @@
 ---
 name: translate
-description: Run a translation batch (N books, both registers) through the full pipeline - Opus translators, structural validation, Sonnet cross-check, flag consolidation, commit. Use when the user asks to translate the next batch of books, e.g. "roda o lote 2" or "traduz Mateus e as epistolas".
+description: Run a translation batch (N books, both registers) through the full pipeline - Opus formal translators, Sonnet simple-register derivation, structural validation, Sonnet cross-check, flag consolidation, commit. Use when the user asks to translate the next batch of books, e.g. "roda o lote 2" or "traduz Mateus e as epistolas".
 ---
 
 # Translate a batch of books
 
 Full runbook for one batch cycle. Proven on batch 1 (Mark + Titus + Jude,
-~773k subagent tokens, ~1,040 tokens/verse both registers incl. checks).
+~773k subagent tokens, ~1,040 tokens/verse both registers incl. checks) and
+batch 3 (Psalms, 14 chunks, ~789 tokens/verse). Since batch 4 the Opus
+translator produces only the FORMAL register; a Sonnet stage derives the
+simple register from it (same exegesis, register transform, verified against
+the source) and the cross-check still covers both registers.
 
 ## 1. Prepare the batch spec
 
@@ -47,8 +51,10 @@ Run from a fresh session (long contexts dominate cost).
 
 ## 3. Consolidate (orchestrator, after the workflow returns)
 
-1. Read every check's `flags` and the assembly consistency report. If the
-   result was truncated, read the run's `journal.jsonl`.
+1. Read every check's `flags`, the `deriveReports` (verses where the deriver
+   thinks the formal diverges from the source, plus register decisions) and
+   the assembly consistency report. If the result was truncated, read the
+   run's `journal.jsonl`.
 2. Inspect each flagged verse yourself against the source before editing;
    checkers are strict but not infallible.
 3. Apply fixes with Edit; also fix consistency-scan drift (glossary wins).
