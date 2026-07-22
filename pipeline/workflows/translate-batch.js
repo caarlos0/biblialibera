@@ -19,7 +19,7 @@
 // Books with "chunks" are translated per chunk, assembled and consistency-
 // scanned; books without go through a single translator agent.
 // Chunk verse counts and versification gaps MUST be computed from the source
-// file beforehand (see the translate-batch skill for the recipe).
+// file beforehand (see the translate skill for the recipe).
 
 export const meta = {
   name: 'translate-batch',

@@ -40,7 +40,7 @@ code; Portuguese names live in `languages/pt/book-names.json`.
 5. Human review promotes to `status: reviewed` (+ `reviewed-by`, `last-review`).
 
 Batches run via the Workflow tool; generalized script at
-`pipeline/workflows/translate-batch.js` (see the `translate-batch` skill for
+`pipeline/workflows/translate-batch.js` (see the `translate` skill for
 the runbook). For books > ~200 verses, translate in chapter chunks with the
 shared consistency table, assemble with a Sonnet agent, and always run the
 cross-chunk consistency scan — it catches real drift (e.g. Mark 1:11 vs 9:7).

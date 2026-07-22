@@ -1,5 +1,5 @@
 ---
-name: translate-batch
+name: translate
 description: Run a translation batch (N books, both registers) through the full pipeline - Opus translators, structural validation, Sonnet cross-check, flag consolidation, commit. Use when the user asks to translate the next batch of books, e.g. "roda o lote 2" or "traduz Mateus e as epistolas".
 ---
 
