@@ -45,6 +45,18 @@ the runbook). For books > ~200 verses, translate in chapter chunks with the
 shared consistency table, assemble with a Sonnet agent, and always run the
 cross-chunk consistency scan — it catches real drift (e.g. Mark 1:11 vs 9:7).
 
+## Model recommendations
+
+- Subagent models are hardcoded in the workflow script: **Opus** translates,
+  **Sonnet** assembles and cross-checks. Do not downgrade the translator.
+- Orchestrator (the interactive session): **Fable** when available — it counts
+  against a separate weekly limit, and its role (judgment on flags, reviews
+  against the source) suits it; Opus otherwise.
+- Effort: **high** for translation batches and reviews; medium is fine for
+  infra/docs work.
+- Planned but not implemented: Haiku for mechanical stages once the
+  cost-optimized pipeline lands.
+
 ## Known facts that save rework
 
 - Critical text omits some traditional verses (e.g. Mark 7:16, 9:44, 9:46,
