@@ -56,7 +56,7 @@ to use them"; on the Protestant side, translating from the originals into the
 vernacular is the founding gesture of the Reformation (Luther's Bible,
 Almeida). The two traditions converge on exactly what this project does.
 
-In practice, being ecumenical means two commitments:
+In practice, being ecumenical means three commitments:
 
 - **Notes are philological, never doctrinal.** Ambiguities and variants are
   surfaced and explained; they are never resolved in favor of one tradition's
@@ -68,6 +68,20 @@ In practice, being ecumenical means two commitments:
   Greek additions to Esther and Daniel), a Protestant/Lutheran edition (66
   books), and a New Testament-only edition for pocket and outreach use. Same
   text, same footnotes, different assembly.
+- **Numbering follows each tradition's convention, per edition.** Translated
+  files store the Hebrew (Masoretic) psalm and verse numbers of the source,
+  where psalm titles count as verse 1 (verses 1-2 in Ps 51, 52, 54, 60). That
+  storage choice already matches what modern Catholic and Lutheran Bibles
+  print: the Nova Vulgata, the CNBB translation and the Lutherbibel 2017 all
+  number the titles. At build time, the Catholic edition prints the dual
+  psalm numbering of the Nova Vulgata and the CNBB, "Salmo 23 (22)", Hebrew
+  number first and the Greek (Septuagint/Vulgate) number that liturgical
+  books cite in parentheses; the Protestant/Lutheran edition prints the
+  Hebrew number alone, as the Lutherbibel does. The verse-exact mapping
+  between the two numberings lives in `sources/canon.json`
+  (`psalmNumbering`). Renderings that leave titles unnumbered (the Almeida
+  convention) are a display option of the build layer, never a change to the
+  stored files.
 
 ## How the principles map to project decisions
 

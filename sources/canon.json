@@ -40,7 +40,7 @@
     { "osis": "Hag", "testament": "ot", "class": "protocanonical", "corpus": "wlc", "sourceStatus": "available" },
     { "osis": "Zech", "testament": "ot", "class": "protocanonical", "corpus": "wlc", "sourceStatus": "available" },
     { "osis": "Mal", "testament": "ot", "class": "protocanonical", "corpus": "wlc", "sourceStatus": "available" },
-    { "osis": "Tob", "testament": "ot", "class": "deuterocanonical", "corpus": "lxx", "sourceStatus": "available", "note": "Two recensions in sources/lxx: Tob.txt (GI, Codex Vaticanus) and TobS.txt (GII, Codex Sinaiticus). Modern Catholic editions translate GII; GII has a manuscript lacuna at 4:7-18 where GI must supply the text." },
+    { "osis": "Tob", "testament": "ot", "class": "deuterocanonical", "corpus": "lxx", "sourceStatus": "available", "translationBase": "TobS", "note": "Two recensions in sources/lxx: Tob.txt (GI, Codex Vaticanus) and TobS.txt (GII, Codex Sinaiticus). DECIDED: translate from GII (TobS), the recension modern Catholic editions use, with GI (Tob) supplying the GII manuscript lacunae (4:7-18, 11:12, 13:7-9), each switch marked with a footnote." },
     { "osis": "Jdt", "testament": "ot", "class": "deuterocanonical", "corpus": "lxx", "sourceStatus": "available" },
     { "osis": "Wis", "testament": "ot", "class": "deuterocanonical", "corpus": "lxx", "sourceStatus": "available" },
     { "osis": "Sir", "testament": "ot", "class": "deuterocanonical", "corpus": "lxx", "sourceStatus": "available", "note": "The translator's prologue is chapter praef in sources/lxx/Sir.txt. Verses attested only in the GII recension (e.g. 1:5, 7; 26:19-27) are absent from Swete's GI text." },
@@ -86,6 +86,7 @@
       "name": "Catholic",
       "description": "73 books. Deuterocanonical books interleaved in the traditional Catholic order; Esther and Daniel carry the Greek additions from the Septuagint.",
       "includeAdditions": true,
+      "psalmNumbering": "dual-hebrew-greek",
       "books": [
         "Gen", "Exod", "Lev", "Num", "Deut",
         "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs",
@@ -106,6 +107,7 @@
       "name": "Protestant / Lutheran",
       "description": "66 books, protocanonical Old Testament plus New Testament, in the traditional Protestant order. A Luther-style build with the deuterocanon as an appendix between the testaments can be derived from this file if there is demand.",
       "includeAdditions": false,
+      "psalmNumbering": "hebrew",
       "books": [
         "Gen", "Exod", "Lev", "Num", "Deut",
         "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs",
@@ -133,5 +135,22 @@
         "Jude", "Rev"
       ]
     }
+  },
+  "psalmNumbering": {
+    "_comment": "Mapping between the Hebrew (Masoretic) psalm numbers, which the stored files use, and the Greek (Septuagint/Vulgate) numbers that Catholic liturgical books cite. Modeled on the Nova Vulgata and the CNBB translation, which print the Hebrew number first and the Greek in parentheses, e.g. 'Salmo 23 (22)'. Editions declare 'psalmNumbering': 'dual-hebrew-greek' (print both) or 'hebrew' (Hebrew only, as the Lutherbibel). Verse numbers are always the Hebrew ones, where psalm titles count as verse 1 (verses 1-2 in Ps 51, 52, 54, 60); the Nova Vulgata, the CNBB and the Lutherbibel 2017 all number the titles the same way, so no verse mapping is needed. Splits and merges below are verse-exact; ranges use Hebrew verse numbers, which the Vulgate keeps inside its merged psalms (e.g. Vulgate Ps 9:22-39 = Hebrew Ps 10, per the Nova Vulgata apparatus).",
+    "hebrewToGreek": [
+      { "hebrew": "1-8", "greek": "1-8" },
+      { "hebrew": "9", "greek": "9.1-21" },
+      { "hebrew": "10", "greek": "9.22-39" },
+      { "hebrew": "11-113", "greek": "10-112" },
+      { "hebrew": "114", "greek": "113.1-8" },
+      { "hebrew": "115", "greek": "113.9-26" },
+      { "hebrew": "116.1-9", "greek": "114" },
+      { "hebrew": "116.10-19", "greek": "115" },
+      { "hebrew": "117-146", "greek": "116-145" },
+      { "hebrew": "147.1-11", "greek": "146" },
+      { "hebrew": "147.12-20", "greek": "147" },
+      { "hebrew": "148-150", "greek": "148-150" }
+    ]
   }
 }
