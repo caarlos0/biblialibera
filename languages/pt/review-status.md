@@ -13,7 +13,7 @@ Um livro só é considerado publicável em **revisado**.
 | Livro | formal | simple | Observações |
 |-------|--------|--------|-------------|
 | Jonas | verificado | verificado | Piloto AT. Traduzido do WLC, cross-checked (0 flags altos/médios) e calibrado (notas de ambiguidade nos dois registros, glossário +4 termos) em 2026-07-22 |
-| Filemom | não iniciado | não iniciado | Piloto NT (epistolar, 25 vv.) |
+| Filemom | verificado | verificado | Piloto NT. Traduzido do Nestle 1904, cross-checked (0 flags altos, 2 médios e 2 baixos corrigidos) e revisado contra o grego em 2026-07-22 |
 
 ## Antigo Testamento
 

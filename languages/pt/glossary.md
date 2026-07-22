@@ -46,6 +46,12 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | γέεννα | gehenna | inferno | inferno | Nota: "Geena" na 1ª ocorrência |
 | διαθήκη | diatheke | aliança | aliança/acordo | Espelha berit |
 | λόγος | logos | Palavra (João 1) / palavra | Palavra (João 1) / mensagem | |
+| κοινωνία | koinonia | comunhão | comunhão | Nota quando o genitivo for ambíguo (ex.: Fm 6) |
+| σπλάγχνα | splanchna | coração | coração | Afeto profundo; nunca o literal "entranhas" |
+| δοῦλος | doulos | escravo | escravo | Não suavizar para "servo" |
+| ἅγιοι | hagioi | os santos | o povo de Deus | Plural: a comunidade dos que pertencem a Deus |
+| συνεργός | synergos | cooperador | companheiro de trabalho | |
+| ἀγαπητός | agapetos | amado | querido | |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
