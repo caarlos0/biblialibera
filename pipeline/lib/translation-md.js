@@ -2,7 +2,11 @@
 // translations/<lang>/<register>/<OsisBook>.md.
 //
 // Grammar (strict, see project README/spec):
-//   Line 1:      `# <book display name>`        (single H1)
+//   Metadata:    YAML block delimited by `---` lines, first thing in the
+//                file. Allowed keys: `status` (draft | checked | reviewed,
+//                required), `reviewed-by` and `last-review` (YYYY-MM-DD),
+//                both required when status is reviewed.
+//   Title:       `# <book display name>`        (single H1, after metadata)
 //   Chapters:    `## <chapter number>`           (H2, number only)
 //   Verses:      one paragraph per verse, blank-line separated, starting with
 //                `**<verse number>** ` followed by the text. A verse
@@ -12,7 +16,8 @@
 //   Divine name in caps: SENHOR or DEUS (no special markup).
 //   Nothing else is allowed (no other headings, no lists, no HTML).
 //
-// Exposes parseTranslationMd(content, book) -> { book, title, chapters }
+// Exposes parseTranslationMd(content, book) ->
+//   { book, title, status, reviewedBy?, lastReview?, chapters }
 // where chapters is [{ chapter, verses: [{ id, text }] }] and id is the
 // osisID built as `<book>.<chapter>.<verse>`.
 //
@@ -23,11 +28,79 @@ const H1_RE = /^# (.+)$/;
 const H2_RE = /^## (.+)$/;
 const CHAPTER_NUM_RE = /^\d+$/;
 const VERSE_START_RE = /^\*\*(\d+)\*\* (.*)$/;
+const META_KEY_RE = /^([a-z-]+):\s*(.*)$/;
+const META_KEYS = ['status', 'reviewed-by', 'last-review'];
+const STATUSES = ['draft', 'checked', 'reviewed'];
+const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 function fail(lineNo, message) {
   const err = new Error(`line ${lineNo}: ${message}`);
   err.isGrammarError = true;
   throw err;
+}
+
+// Parses the YAML metadata block at the top of the file. Strict: only the
+// keys in META_KEYS, `status` required with a value from STATUSES, dates in
+// YYYY-MM-DD, and reviewed-by + last-review mandatory once status is
+// `reviewed`. Returns { meta, next } where `next` is the index of the first
+// line after the closing `---`.
+function parseMetadata(lines) {
+  if (lines.length === 0 || lines[0].trim() !== '---') {
+    fail(1, 'expected a metadata block (`---` on line 1) with at least `status: draft | checked | reviewed`');
+  }
+  let close = -1;
+  for (let j = 1; j < lines.length; j++) {
+    if (lines[j].trim() === '---') {
+      close = j;
+      break;
+    }
+  }
+  if (close === -1) {
+    fail(1, 'metadata block is never closed (missing second `---` line)');
+  }
+
+  const meta = {};
+  for (let j = 1; j < close; j++) {
+    const lineNo = j + 1;
+    const line = lines[j];
+    if (line.trim() === '') continue;
+    const m = line.match(META_KEY_RE);
+    if (!m) {
+      fail(lineNo, `expected \`key: value\` inside the metadata block, got: ${JSON.stringify(line)}`);
+    }
+    const [, key, rawValue] = m;
+    const value = rawValue.trim();
+    if (!META_KEYS.includes(key)) {
+      fail(lineNo, `unknown metadata key ${JSON.stringify(key)}, allowed keys: ${META_KEYS.join(', ')}`);
+    }
+    if (key in meta) {
+      fail(lineNo, `duplicate metadata key ${JSON.stringify(key)}`);
+    }
+    if (value === '') {
+      fail(lineNo, `metadata key ${JSON.stringify(key)} has an empty value`);
+    }
+    meta[key] = value;
+  }
+
+  if (!meta.status) {
+    fail(close + 1, 'metadata block must declare `status: draft | checked | reviewed`');
+  }
+  if (!STATUSES.includes(meta.status)) {
+    fail(1, `invalid status ${JSON.stringify(meta.status)}, allowed: ${STATUSES.join(', ')}`);
+  }
+  if (meta['last-review'] && !DATE_RE.test(meta['last-review'])) {
+    fail(1, `last-review must be a YYYY-MM-DD date, got: ${JSON.stringify(meta['last-review'])}`);
+  }
+  if (meta.status === 'reviewed') {
+    if (!meta['reviewed-by']) {
+      fail(1, 'status `reviewed` requires `reviewed-by: <name>`');
+    }
+    if (!meta['last-review']) {
+      fail(1, 'status `reviewed` requires `last-review: <YYYY-MM-DD>`');
+    }
+  }
+
+  return { meta, next: close + 1 };
 }
 
 function parseTranslationMd(content, book) {
@@ -40,23 +113,33 @@ function parseTranslationMd(content, book) {
   const lines = rawLines;
 
   if (lines.length === 0) {
-    fail(1, 'file is empty, expected `# <book display name>` on line 1');
+    fail(1, 'file is empty, expected a metadata block and a `# <book display name>` title');
   }
 
-  const h1Match = lines[0].match(H1_RE);
+  const { meta, next } = parseMetadata(lines);
+
+  // Title: first non-blank line after the metadata block must be the H1.
+  let h1Index = next;
+  while (h1Index < lines.length && lines[h1Index].trim() === '') {
+    h1Index++;
+  }
+  if (h1Index >= lines.length) {
+    fail(next + 1, 'expected a `# <book display name>` title after the metadata block');
+  }
+  const h1Match = lines[h1Index].match(H1_RE);
   if (!h1Match) {
-    fail(1, `expected a single H1 title line \`# <book display name>\`, got: ${JSON.stringify(lines[0])}`);
+    fail(h1Index + 1, `expected a single H1 title line \`# <book display name>\`, got: ${JSON.stringify(lines[h1Index])}`);
   }
   const title = h1Match[1].trim();
   if (title === '') {
-    fail(1, 'H1 title text is empty');
+    fail(h1Index + 1, 'H1 title text is empty');
   }
 
   const chapters = [];
   let currentChapter = null; // { chapter, verses: [], verseNumbers: Set }
   const chapterNumbers = new Set();
 
-  let i = 1;
+  let i = h1Index + 1;
   while (i < lines.length) {
     const lineNo = i + 1;
     const line = lines[i];
@@ -119,11 +202,11 @@ function parseTranslationMd(content, book) {
     fail(lineNo, `unrecognized line, expected a chapter heading or a verse paragraph: ${JSON.stringify(line)}`);
   }
 
-  return {
-    book,
-    title,
-    chapters: chapters.map(({ chapter, verses }) => ({ chapter, verses })),
-  };
+  const result = { book, title, status: meta.status };
+  if (meta['reviewed-by']) result.reviewedBy = meta['reviewed-by'];
+  if (meta['last-review']) result.lastReview = meta['last-review'];
+  result.chapters = chapters.map(({ chapter, verses }) => ({ chapter, verses }));
+  return result;
 }
 
 module.exports = { parseTranslationMd };

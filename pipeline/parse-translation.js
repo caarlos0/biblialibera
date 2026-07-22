@@ -4,9 +4,11 @@
 // Usage: node parse-translation.js <translation.md> [--json <out.json>]
 //
 // Output shape:
-//   { book, title, chapters: [ { chapter, verses: [ { id, text } ] } ] }
-// where `book` is the file's basename (without extension) and `id` is the
-// osisID built as `<book>.<chapter>.<verse>`.
+//   { book, title, status, reviewedBy?, lastReview?,
+//     chapters: [ { chapter, verses: [ { id, text } ] } ] }
+// where `book` is the file's basename (without extension), `id` is the
+// osisID built as `<book>.<chapter>.<verse>`, and the status fields come
+// from the file's metadata block.
 //
 // Exits 1 with a message on stderr if the file violates the grammar
 // (unknown line shape, verse outside a chapter, duplicate verse number, etc).

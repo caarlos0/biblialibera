@@ -22,6 +22,10 @@ The format is Markdown, but strict: only the constructions below are allowed.
 `pipeline/parse-translation.js` enforces this.
 
 ```markdown
+---
+status: checked
+---
+
 # Jonas
 
 ## 1
@@ -33,7 +37,8 @@ The format is Markdown, but strict: only the constructions below are allowed.
 
 | Construction | Meaning |
 |--------------|---------|
-| `# Título` | Book display name, first line, exactly one |
+| `--- ... ---` | Metadata block, first thing in the file (see below) |
+| `# Título` | Book display name, right after the metadata, exactly one |
 | `## 3` | Chapter start, number only |
 | `**7** texto...` | Verse: one paragraph per verse, blank line between verses |
 | `^[texto da nota]` | Footnote (pandoc inline syntax), right after what it annotates |
@@ -43,6 +48,33 @@ The format is Markdown, but strict: only the constructions below are allowed.
 Anything else (other headings, lists, HTML, bold besides verse numbers) is a
 format error. A verse paragraph may wrap across multiple lines; the blank line
 ends the verse.
+
+## Review status metadata
+
+Every file carries its own review status, so no text can circulate without
+declaring whether a human has reviewed it. The metadata block is a pandoc YAML
+block with exactly these keys:
+
+| Key | Value |
+|-----|-------|
+| `status` | `draft` (pipeline output, unchecked), `checked` (passed the automated cross-check), or `reviewed` (human review complete). Required. |
+| `reviewed-by` | Name of the human reviewer. Required when status is `reviewed`. |
+| `last-review` | Date of the last human review, `YYYY-MM-DD`. Required when status is `reviewed`. |
+
+```markdown
+---
+status: reviewed
+reviewed-by: Lucas Merencia
+last-review: 2026-07-22
+---
+```
+
+Any other key, an unknown status, or a `reviewed` status missing the reviewer
+or the date is a format error. Pandoc treats the block as document metadata,
+so it never leaks into rendered text; `pipeline/render-review.js` surfaces it
+as a status banner on the review page. A book is publishable only in
+`reviewed`; the aggregate view per language lives in
+`languages/<lang>/review-status.md`.
 
 The verse ID is derived, never written: file `Jonah.md`, chapter `## 1`, verse
 `**3**` → `Jonah.1.3`. Every osisID present in the source file must be present,
@@ -68,11 +100,15 @@ traditional convention of printed Bibles.
 {
   "book": "Jonah",
   "title": "Jonas",
+  "status": "checked",
   "chapters": [
     { "chapter": 1, "verses": [ { "id": "Jonah.1.1", "text": "..." } ] }
   ]
 }
 ```
+
+When present, `reviewed-by` and `last-review` appear as `reviewedBy` and
+`lastReview` between `status` and `chapters`.
 
 From that JSON, converters can emit USFM (`^[...]` → `\f ... \f*`, `*...*` →
 `\add ... \add*`, `SENHOR`/`DEUS` → `\nd ... \nd*`), XML, or any distribution

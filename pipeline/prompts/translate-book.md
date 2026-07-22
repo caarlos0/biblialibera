@@ -43,7 +43,10 @@ Rules:
    metaphors into abstractions. In the simple register, clarity wins, but keep
    the image when it is understandable.
 7. Proper nouns: spelling per the style guide convention.
-8. Validate your output: `node pipeline/validate-translation.js <file> <source>`
+8. Start every file with the metadata block `status: draft` (see
+   `docs/format.md`). Never claim a higher status: `checked` is set by the
+   cross-check step and `reviewed` only by a human reviewer.
+9. Validate your output: `node pipeline/validate-translation.js <file> <source>`
    must print OK for every file before you finish.
 
 ## Report back
