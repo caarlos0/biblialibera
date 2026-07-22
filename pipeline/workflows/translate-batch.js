@@ -13,6 +13,7 @@
 //     { "osis": "Mark", "name": "Marcos", "source": "n4", "verses": 674,
 //       "chunks": [ { "label": "ch1-4", "chapters": [1,2,3,4], "verses": 149,
 //                     "gaps": "- versification notes for this chunk" } ],
+//       "checkScopes": ["chapters 1-8", "chapters 9-16"],   // optional cross-check split override
 //       "care": "..." }
 //   ]
 // }
@@ -127,7 +128,10 @@ ${extra || ''}
 Be strict about real divergence but do not manufacture flags; a clean result is valid. Report totals by severity in the summary.`
 
 // Split a chunked book's chapters into halves for cross-checking.
+// A book may override with an explicit "checkScopes" array of scope strings
+// (e.g. very large books that need more than two checkers).
 function checkScopes(b) {
+  if (b.checkScopes) return b.checkScopes
   if (!b.chunks) return [null]
   const all = b.chunks.flatMap(c => c.chapters)
   const mid = Math.ceil(all.length / 2)

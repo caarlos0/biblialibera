@@ -42,6 +42,18 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | פָּקַד | paqad | vir em auxílio | vir em auxílio | Visitação divina favorável; nota "visitará" (Gn 50.24-25) |
 | יָדַע | yada | teve relações com | teve relações com | No eufemismo sexual (Gn 4.1); fora dele, "conhecer/saber" normal |
 | אַלּוּף | aluf | chefe | chefe | Clãs de Edom (Gn 36; Êx 15.15; 1Cr 1) |
+| אַשְׁרֵי | ashrei | Feliz | Feliz | Fórmula de bem-aventurança (Sl 1.1); decisão de lote: nunca "Bem-aventurado" |
+| סֶלָה | selah | Selá | (omitido) | Termo musical de sentido incerto; formal translitera, com nota na 1ª ocorrência do livro (Sl 3.3); simple omite por decisão de registro |
+| לַמְנַצֵּחַ | lamnatseach | Ao regente do coro | Ao regente do coro | Títulos dos Salmos (~55x); nota de transliteração só em Sl 4.1 |
+| שִׁיר הַמַּעֲלוֹת | shir hamaalot | Cântico de peregrinação | Cântico de peregrinação | Sl 120-134; nota "hebraico: cântico das subidas" só em Sl 120.1 |
+| הַלְלוּ־יָהּ | halelu-yah | Aleluia! | Aleluia! | Nota só na 1ª ocorrência do livro (Sl 104.35) |
+| חָסָה | chasah | refugiar-se em | abrigar-se em | Muito frequente em Salmos (2.12; 11.1; 16.1); machseh = "refúgio" / "abrigo" |
+| מִשְׂגָּב | misgav | refúgio seguro | abrigo seguro | Sl 9.10; 46.8,12; 59.10,17; 62.3,7; flexão contextual permitida |
+| יהוה צְבָאוֹת | YHWH tsevaot | SENHOR dos Exércitos | SENHOR dos Exércitos | Elohim tsevaot = "Deus dos Exércitos" (Sl 80.8,15) |
+| קֶרֶן | qeren | força / poder | força | Como símbolo: abstrair com nota "Hebraico: chifre"; manter "chifre" quando a imagem é desenvolvida (Sl 75; 92.11) ou é chifre literal de animal |
+| חָסִיד | chasid | fiéis | povo fiel | "os seus fiéis" (Sl 116.15; 145.10; 149.1); flexiona conforme o contexto |
+| יהוה מָלָךְ | YHWH malakh | O SENHOR reina! | O SENHOR é rei! | Salmos de entronização (93.1; 96.10; 97.1; 99.1) |
+| מָשִׁיחַ | mashiach | ungido | o rei que ele escolheu | O rei davídico (Sl 18.51; 20.7; 28.8); recorre em Sm-Rs; "Messias" só onde o contexto o exigir, com nota |
 
 ## Novo Testamento (grego)
 

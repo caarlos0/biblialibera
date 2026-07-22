@@ -26,6 +26,7 @@ linha correspondente aqui, com a data (AAAA-MM-DD) nas observações.
 | Livro | formal | simple | Observações |
 |-------|--------|--------|-------------|
 | Gênesis | verificado | verificado | Lote 2 (workflow). Traduzido em 9 blocos do WLC, montado e validado (1533 vv.), cross-check 0 flags, 5 correções de consistência entre blocos (aliança eterna, fecundos, fórmula genealógica unificada em "tinha N anos quando gerou" (Gn 5 e 11, ajustada em revisão), hesed no simple, nota duplicada de holocausto) em 2026-07-22 |
+| Salmos | verificado | verificado | Lote 3 (workflow). Traduzido em 14 blocos do WLC, montado e validado (2527 vv., numeração hebraica: títulos = v. 1), cross-check em 4 escopos: 0 flags altos/médios, 3 baixos corrigidos (72.8, 110.6, 132.17), 2 correções de consistência entre blocos (sosanim em 69.1, misgav em 9.10) em 2026-07-22 |
 
 ## Novo Testamento
 
