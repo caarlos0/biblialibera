@@ -21,6 +21,10 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | שְׁאוֹל | sheol | Sheol | mundo dos mortos | formal mantém com nota na 1ª ocorrência |
 | רוּחַ | ruach | espírito/Espírito | espírito/Espírito | Nota quando "vento/sopro" for possível |
 | גֹּאֵל | goel | resgatador | aquele que resgata | |
+| מָנָה | manah | designar | mandar | Providência divina; em Jonas, Deus "designa" peixe, planta, verme e vento |
+| חוּס | chus | ter pena | ter pena | Compaixão que poupa (Jonas 4.10-11) |
+| נִחַם | nacham | arrepender-se | mudar de ideia | Aplicado a Deus é "desistir do que anunciara"; nota quando necessário |
+| שַׂק | saq | pano de saco | roupa de luto | Veste de penitência e luto |
 
 ## Novo Testamento (grego)
 

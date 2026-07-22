@@ -75,6 +75,13 @@ Usar nota (`^[...]`, ver `docs/format.md`) quando:
 Formato da nota: começa com a alternativa ou explicação, sem fórmulas longas.
 Ex.: `^[Ou: "expansão". Hebraico: raqia.]`
 
+Política por registro:
+- Notas de **ambiguidade** (casos 1, 2 e 4): nos **dois** registros, sempre.
+  No simple, a redação da nota é simples como o texto ("Outra tradução
+  possível: ...").
+- Notas **eruditas** (jogo de palavras, comentário de motivo literário,
+  detalhe do hebraico/grego que não muda o sentido): só no formal.
+
 ## Consistência terminológica
 
 Termos-chave seguem o glossário (`glossary.md`). O glossário vence qualquer
