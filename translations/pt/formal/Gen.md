@@ -230,43 +230,43 @@ status: checked
 
 **2** Homem e mulher os criou; ele os abençoou e lhes deu o nome de "ser humano"^[Hebraico: adam, o mesmo nome de Adão.] no dia em que foram criados.
 
-**3** Adão viveu cento e trinta anos e gerou um filho à sua semelhança, conforme a sua imagem, e lhe deu o nome de Sete.
+**3** Adão tinha cento e trinta anos quando gerou um filho à sua semelhança, conforme a sua imagem, e lhe deu o nome de Sete.
 
 **4** Depois que gerou Sete, Adão viveu oitocentos anos e gerou filhos e filhas.
 
 **5** Todos os dias que Adão viveu foram novecentos e trinta anos, e ele morreu.
 
-**6** Sete viveu cento e cinco anos e gerou Enos.
+**6** Sete tinha cento e cinco anos quando gerou Enos.
 
 **7** Depois que gerou Enos, Sete viveu oitocentos e sete anos e gerou filhos e filhas.
 
 **8** Todos os dias de Sete foram novecentos e doze anos, e ele morreu.
 
-**9** Enos viveu noventa anos e gerou Cainã.
+**9** Enos tinha noventa anos quando gerou Cainã.
 
 **10** Depois que gerou Cainã, Enos viveu oitocentos e quinze anos e gerou filhos e filhas.
 
 **11** Todos os dias de Enos foram novecentos e cinco anos, e ele morreu.
 
-**12** Cainã viveu setenta anos e gerou Maalalel.
+**12** Cainã tinha setenta anos quando gerou Maalalel.
 
 **13** Depois que gerou Maalalel, Cainã viveu oitocentos e quarenta anos e gerou filhos e filhas.
 
 **14** Todos os dias de Cainã foram novecentos e dez anos, e ele morreu.
 
-**15** Maalalel viveu sessenta e cinco anos e gerou Jarede.
+**15** Maalalel tinha sessenta e cinco anos quando gerou Jarede.
 
 **16** Depois que gerou Jarede, Maalalel viveu oitocentos e trinta anos e gerou filhos e filhas.
 
 **17** Todos os dias de Maalalel foram oitocentos e noventa e cinco anos, e ele morreu.
 
-**18** Jarede viveu cento e sessenta e dois anos e gerou Enoque.
+**18** Jarede tinha cento e sessenta e dois anos quando gerou Enoque.
 
 **19** Depois que gerou Enoque, Jarede viveu oitocentos anos e gerou filhos e filhas.
 
 **20** Todos os dias de Jarede foram novecentos e sessenta e dois anos, e ele morreu.
 
-**21** Enoque viveu sessenta e cinco anos e gerou Metusalém.
+**21** Enoque tinha sessenta e cinco anos quando gerou Metusalém.
 
 **22** Depois que gerou Metusalém, Enoque andou com Deus trezentos anos e gerou filhos e filhas.
 
@@ -274,13 +274,13 @@ status: checked
 
 **24** Enoque andou com Deus, e já não estava, porque Deus o levou.
 
-**25** Metusalém viveu cento e oitenta e sete anos e gerou Lameque.
+**25** Metusalém tinha cento e oitenta e sete anos quando gerou Lameque.
 
 **26** Depois que gerou Lameque, Metusalém viveu setecentos e oitenta e dois anos e gerou filhos e filhas.
 
 **27** Todos os dias de Metusalém foram novecentos e sessenta e nove anos, e ele morreu.
 
-**28** Lameque viveu cento e oitenta e dois anos e gerou um filho.
+**28** Lameque tinha cento e oitenta e dois anos quando gerou um filho.
 
 **29** Ele lhe deu o nome de Noé, dizendo: "Este nos consolará^[Em hebraico, Noé (Noach) soa como "consolar" (nicham).] do nosso trabalho e do sofrimento das nossas mãos, causados pelo solo que o SENHOR amaldiçoou".
 
@@ -288,7 +288,7 @@ status: checked
 
 **31** Todos os dias de Lameque foram setecentos e setenta e sete anos, e ele morreu.
 
-**32** Aos quinhentos anos, Noé gerou Sem, Cam e Jafé.
+**32** Noé tinha quinhentos anos quando gerou Sem, Cam e Jafé.
 
 ## 6
 
@@ -578,39 +578,39 @@ status: checked
 
 **9** Por isso ela foi chamada Babel^[Jogo de palavras: Babel soa como o hebraico balal, "confundir".], porque ali o SENHOR confundiu a língua de toda a terra, e dali o SENHOR os espalhou sobre a face de toda a terra.
 
-**10** Esta é a história de Sem. Aos cem anos, Sem gerou Arfaxade, dois anos depois do dilúvio.
+**10** Esta é a história de Sem. Sem tinha cem anos quando gerou Arfaxade, dois anos depois do dilúvio.
 
 **11** Depois que gerou Arfaxade, Sem viveu quinhentos anos e gerou filhos e filhas.
 
-**12** Arfaxade viveu trinta e cinco anos e gerou Salá.
+**12** Arfaxade tinha trinta e cinco anos quando gerou Salá.
 
 **13** Depois que gerou Salá, Arfaxade viveu quatrocentos e três anos e gerou filhos e filhas.
 
-**14** Salá viveu trinta anos e gerou Éber.
+**14** Salá tinha trinta anos quando gerou Éber.
 
 **15** Depois que gerou Éber, Salá viveu quatrocentos e três anos e gerou filhos e filhas.
 
-**16** Éber viveu trinta e quatro anos e gerou Pelegue.
+**16** Éber tinha trinta e quatro anos quando gerou Pelegue.
 
 **17** Depois que gerou Pelegue, Éber viveu quatrocentos e trinta anos e gerou filhos e filhas.
 
-**18** Pelegue viveu trinta anos e gerou Reú.
+**18** Pelegue tinha trinta anos quando gerou Reú.
 
 **19** Depois que gerou Reú, Pelegue viveu duzentos e nove anos e gerou filhos e filhas.
 
-**20** Reú viveu trinta e dois anos e gerou Serugue.
+**20** Reú tinha trinta e dois anos quando gerou Serugue.
 
 **21** Depois que gerou Serugue, Reú viveu duzentos e sete anos e gerou filhos e filhas.
 
-**22** Serugue viveu trinta anos e gerou Naor.
+**22** Serugue tinha trinta anos quando gerou Naor.
 
 **23** Depois que gerou Naor, Serugue viveu duzentos anos e gerou filhos e filhas.
 
-**24** Naor viveu vinte e nove anos e gerou Terá.
+**24** Naor tinha vinte e nove anos quando gerou Terá.
 
 **25** Depois que gerou Terá, Naor viveu cento e dezenove anos e gerou filhos e filhas.
 
-**26** Terá viveu setenta anos e gerou Abrão, Naor e Harã.
+**26** Terá tinha setenta anos quando gerou Abrão, Naor e Harã.
 
 **27** Esta é a história de Terá. Terá gerou Abrão, Naor e Harã; e Harã gerou Ló.
 

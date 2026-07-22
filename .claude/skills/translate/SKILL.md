@@ -70,3 +70,18 @@ Run from a fresh session (long contexts dominate cost).
 - Mark 16: longer ending (9-20) + shorter ending as osisID `Mark.16.99`.
 - Translator agents must never set status above `draft`; only the
   orchestrator promotes to `checked`, only a human to `reviewed`.
+
+## Pitfalls learned in batch 2 (Genesis)
+
+- When the consistency scan reports drift between chunks, the scan only
+  detects; the ORCHESTRATOR chooses the direction. Choose the rendering
+  that is natural in the target register, not the more literal calque.
+  Confirmed case: age-at-fatherhood formula must be "tinha N anos quando
+  gerou" (natural), NOT "viveu N anos e gerou" (calque of vayechi that
+  reads as total lifespan). The follow-up "Depois que gerou X, viveu M
+  anos" keeps "viveu" (there it really means years lived after).
+- If a fix touches many verses (a whole-chapter formula), state the chosen
+  direction to the user in the summary so a wrong call surfaces early.
+- The consistency scan can miss cross-chunk duplicates of first-occurrence
+  footnotes (e.g. holocausto noted at both 8:20 and 22:2); grep for
+  repeated `^[` notes on glossary terms during consolidation.
