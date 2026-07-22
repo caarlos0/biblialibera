@@ -57,6 +57,11 @@ Run from a fresh session (long contexts dominate cost).
 6. Update `languages/pt/glossary.md` with recurring candidates from the
    translator reports (dedupe against existing entries) and
    `languages/pt/review-status.md` (stage, flags, corrections, date).
+6b. Write `languages/pt/decisions/<Book>.md` (in Portuguese) BEFORE the
+   session ends: every orchestrator consolidation choice (what, direction,
+   basis) and the translators' key exegetical calls per chunk. The workflow
+   reports live only in ephemeral session files; this log is the durable
+   record. Template: `languages/pt/decisions/Gen.md`.
 7. Commit (English, imperative, no attribution): one commit for the batch.
 8. Offer the user review HTMLs:
    `node pipeline/render-review.js <md> review/<Nome>-<reg>.html --register "<label>"`.
