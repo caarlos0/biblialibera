@@ -36,7 +36,10 @@ code; Portuguese names live in `languages/pt/book-names.json`.
    ARC, RV), structured flags by severity.
 4. Orchestrator consolidates flags, applies fixes, revalidates, promotes
    frontmatter to `status: checked`, updates `review-status.md` and glossary,
-   commits.
+   writes the per-book decision log `languages/pt/decisions/<Book>.md`
+   (orchestrator choices with their basis + translators' key exegetical
+   calls; the workflow reports are ephemeral, this log is the durable
+   record; template: `decisions/Gen.md`), commits.
 5. Human review promotes to `status: reviewed` (+ `reviewed-by`, `last-review`).
 
 Batches run via the Workflow tool; generalized script at
