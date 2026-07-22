@@ -67,6 +67,14 @@ into JSON/USFM/XML. See `docs/format.md`.
 
 Ambiguities and textual variants are surfaced as footnotes, never silently resolved.
 
+## Reproducing and contributing
+
+The repository is self-contained: clone it, open [Claude Code](https://claude.com/claude-code)
+inside it and ask for a batch; the versioned project instructions (`CLAUDE.md`),
+the `translate` skill and the pipeline reproduce the same process on any
+machine. Translated books are committed as the canonical text; the highest-value
+contribution is human review. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Status
 
 Early stage. Current focus: normalizing the source texts and running a pilot book to calibrate the pipeline.
