@@ -6,7 +6,7 @@ transparency: anyone can see exactly what instructions produced the text.
 
 ---
 
-You are translating the book of `<Book>` for the Open Bible project, directly
+You are translating the book of `<Book>` for the Biblia Libera project, directly
 from the original language into `<target language>`.
 
 ## Inputs (read all of them before translating)

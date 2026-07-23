@@ -15,7 +15,7 @@ requirements below can run the same process and extend the translation.
 ## Running a translation batch
 
 ```bash
-git clone <this repo> && cd open-bible
+git clone <this repo> && cd biblialibera
 claude
 ```
 

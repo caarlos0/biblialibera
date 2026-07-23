@@ -1,4 +1,4 @@
-# Open Bible — project instructions
+# Biblia Libera: project instructions
 
 AI-assisted Bible translation from the original languages (Hebrew WLC, Greek
 Nestle 1904) into Brazilian Portuguese, two registers (formal,

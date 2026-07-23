@@ -27,7 +27,7 @@ continuation of it.
 
 ## The shared principles
 
-Open Bible is not a reaction against existing translations. It is an attempt to
+Biblia Libera is not a reaction against existing translations. It is an attempt to
 apply, with modern tools and radical transparency, principles that the major
 Christian traditions already agree on: Scripture should be translated from the
 original languages, into the language people actually speak, with honest notes
@@ -71,8 +71,8 @@ more lavishly" (51), and the use of the mother tongue "frequently may be of
 great advantage to the people" (36).
 
 These documents produced the wave of translations from the originals that
-Brazilian readers know today (Bíblia de Jerusalém, TEB, and others). Open
-Bible stands in that same stream.
+Brazilian readers know today (Bíblia de Jerusalém, TEB, and others). Biblia
+Libera stands in that same stream.
 
 ## Ecumenical by design
 
@@ -122,7 +122,7 @@ In practice, being ecumenical means three commitments:
 
 ## What this project is not
 
-Open Bible is not an official translation of any church, and does not seek
+Biblia Libera is not an official translation of any church, and does not seek
 ecclesiastical approval. Citing Dei Verbum is not a claim of endorsement; it
 shows that the goals of this project (originals as source, vernacular
 registers, mandatory notes, universal access) are the same goals the broader

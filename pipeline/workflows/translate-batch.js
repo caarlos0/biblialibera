@@ -1,11 +1,11 @@
-// Generalized batch translation workflow for the Open Bible project.
+// Generalized batch translation workflow for the Biblia Libera project.
 // Run with the Claude Code Workflow tool:
 //
 //   Workflow({ scriptPath: "pipeline/workflows/translate-batch.js", args: {...} })
 //
 // args shape:
 // {
-//   "dir": "/absolute/path/to/open-bible",
+//   "dir": "/absolute/path/to/the/repo",
 //   "scratch": "/absolute/path/to/session/scratchpad",   // for chunk fragments
 //   "books": [
 //     { "osis": "Titus", "name": "Tito", "source": "n4", "verses": 46,
@@ -69,7 +69,7 @@ const FLAGS_SCHEMA = {
 }
 
 const COMMON = `
-Work in ${DIR}. This is the Open Bible project: AI translation of Scripture from the original languages into Brazilian Portuguese, two registers (formal = contemporary educated prose; simple = everyday language, short sentences, first-read comprehension).
+Work in ${DIR}. This is the Biblia Libera project: AI translation of Scripture from the original languages into Brazilian Portuguese, two registers (formal = contemporary educated prose; simple = everyday language, short sentences, first-read comprehension).
 
 Before doing anything, read ALL of:
 - pipeline/prompts/translate-book.md (canonical translation prompt; binding)

@@ -1,0 +1,17 @@
+Biblia Libera
+Copyright (c) 2026 Lucas Merencia
+
+The translated texts and all pipeline code in this repository are licensed
+under the Creative Commons Attribution 4.0 International license (CC BY 4.0),
+unless noted otherwise in the file or directory (the Septuagint transcription
+data under sources/lxx/ is GPLv3; see sources/README.md).
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit.
+
+Suggested attribution:
+
+  "Biblia Libera" by Lucas Merencia and contributors,
+  https://biblialibera.org, licensed under CC BY 4.0.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode

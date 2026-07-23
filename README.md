@@ -1,10 +1,12 @@
-# Open Bible
+# Biblia Libera
 
 An open, transparent, AI-assisted Bible translation from the original languages into modern language.
 
+[biblialibera.org](https://biblialibera.org)
+
 ## What this is
 
-Open Bible translates the Scriptures directly from the public domain source texts in Hebrew and Greek into contemporary language, using large language models as the translation engine and an open, verifiable pipeline as the methodology.
+Biblia Libera translates the Scriptures directly from the public domain source texts in Hebrew and Greek into contemporary language, using large language models as the translation engine and an open, verifiable pipeline as the methodology.
 
 Everything is published in this repository: the source texts, the translation prompts, the consistency glossary, the automated cross-checks against reference translations, and the review status of every book. The goal is that anyone can inspect how every verse was produced, flag problems, and reproduce the process.
 
@@ -95,8 +97,18 @@ contribution is human review. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Status
 
-Early stage. Current focus: normalizing the source texts and running a pilot book to calibrate the pipeline.
+In progress. Nine books translated in both registers and automatically
+cross-checked (Genesis, Psalms, Isaiah, Jonah, Zephaniah, Mark, Titus,
+Philemon, Jude); human review pending. The live per-book status is in
+[languages/pt/review-status.md](languages/pt/review-status.md), and the
+planned order for the remaining books in
+[languages/pt/roadmap.md](languages/pt/roadmap.md).
 
-## License
+## Author and license
 
-The translated texts and all pipeline code are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), unless noted otherwise.
+Created and maintained by [Lucas Merencia](https://github.com/merencia).
+
+The translated texts and all pipeline code are released under the Creative
+Commons Attribution 4.0 International license (CC BY 4.0), unless noted
+otherwise. When sharing or adapting, attribute to "Biblia Libera, Lucas Merencia
+and contributors" with a link to this repository; see [LICENSE](LICENSE).

@@ -8,7 +8,7 @@ rests on a **text-critical edition**: a scholarly reconstruction that weighs
 those manuscripts and prints one continuous text, with the alternatives in an
 apparatus.
 
-This document states which editions Open Bible translates, why, and what that
+This document states which editions Biblia Libera translates, why, and what that
 choice implies, especially for readers coming from the Almeida tradition.
 
 ## The editions
@@ -52,7 +52,7 @@ critical editions weigh them accordingly.
 
 This is not a novelty of this project. The modern translations most Brazilian
 churches read (NVI, NAA, NTLH, Almeida Século 21, Bíblia de Jerusalém) are
-all made from the critical text. Open Bible stands on the same textual basis
+all made from the critical text. Biblia Libera stands on the same textual basis
 as the Bibles already in the pews.
 
 ### Some traditionally numbered verses are absent, and that is documented
@@ -83,7 +83,7 @@ Deus", 1:41, 9:29 "e pelo jejum", 10:24, and others).
 
 ## What this project does not do
 
-Open Bible does **no textual criticism of its own**. It does not collate
+Biblia Libera does **no textual criticism of its own**. It does not collate
 manuscripts, does not choose between manuscript families verse by verse, and
 the translation pipeline never overrides the source edition. The text-critical
 work was done by the editors of the WLC, Nestle 1904 and Swete; the pipeline's
