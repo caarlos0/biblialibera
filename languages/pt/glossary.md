@@ -113,6 +113,21 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | καλὰ ἔργα | kala erga | boas obras | boas ações / fazer o bem | |
 | ἐπιφάνεια | epiphaneia | manifestação | o dia em que (Cristo) vai aparecer | |
 | μυστήριον | mysterion | mistério | segredo | |
+| μακάριος | makarios | Feliz | Feliz | Espelha ashrei (Sl 1.1): nunca "Bem-aventurado" |
+| βασιλεία τῶν οὐρανῶν | basileia ton ouranon | Reino dos céus | Reino dos céus | Distintivo de Mateus; não harmonizar com "Reino de Deus" (que aparece em Mt 12.28; 19.24; 21.31, 43 e deve ser mantido onde o grego o traz) |
+| ὑποκριτής | hypokrites | hipócrita | hipócrita | Frequente em Mateus (6.2; 23.13-29) |
+| πληρόω (fórmula de cumprimento) | pleroo | para que se cumprisse o que foi dito | para acontecer o que (o profeta) tinha dito | Fórmula recorrente de Mateus (1.22; 2.15 etc.); manter idêntica entre capítulos. Quando o grego traz tote eplerothe (2.17; 27.9), "Então se cumpriu" / "Então aconteceu", sem finalidade |
+| ὀλιγόπιστος | oligopistos | de pouca fé | de pouca fé | Mt 6.30; 8.26; 14.31; 16.8; substantivo em 17.20; nunca "pequena fé" (calque) |
+| σκότος τὸ ἐξώτερον | skotos to exoteron | trevas de fora | escuridão (lá fora) | Com a fórmula fixa "Ali haverá choro e ranger de dentes" / "Ali vai haver choro e ranger de dentes" (Mt 8.12; 13.42, 50; 22.13; 24.51; 25.30), idêntica em cada registro |
+| συντέλεια τοῦ αἰῶνος | synteleia tou aionos | o fim dos tempos | o fim dos tempos | Mt 13.39, 40, 49; 24.3; 28.20; nota do literal "consumação da era" na 1ª ocorrência (formal) |
+| παρουσία | parousia | vinda | a volta (de Jesus) | Nota de transliteração na 1ª ocorrência (Mt 24.3) |
+| Βεελζεβούλ | Beelzeboul | Belzebu | Belzebu | Grafia consolidada; nota na 1ª ocorrência do livro |
+| σύνδουλος | syndoulos | companheiro de escravidão | outro escravo | Segue a regra de doulos (Mt 18.28-33; 24.49) |
+| μεταμέλομαι | metamelomai | arrepender-se / mudar de ideia | mudar de ideia | Distinto de metanoia; remorso sem conversão em Mt 27.3 |
+| σεληνιάζομαι | seleniazomai | epiléptico | ter epilepsia / ter ataques | Nota do literal "lunático" (Mt 4.24; 17.15) |
+| τάλαντον | talanton | talento | (converter: uma quantia enorme) | Nota de valor na 1ª ocorrência; padrão "seis mil denários" (Mt 18.24; 25.15-28) |
+| μάγοι | magoi | magos | magos | Nota "sábios do oriente" na 1ª ocorrência (Mt 2.1) |
+| οἰκοδεσπότης | oikodespotes | dono da casa / dono de uma propriedade | dono da casa / dono das terras | Contexto decide (casa vs propriedade rural); frequente nas parábolas de Mateus |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.

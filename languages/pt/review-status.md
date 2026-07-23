@@ -29,6 +29,7 @@ linha correspondente aqui, com a data (AAAA-MM-DD) nas observações.
 | Livro | formal | simple | Observações |
 |-------|--------|--------|-------------|
 | Filemom | verificado | verificado | Piloto NT. Traduzido do Nestle 1904, cross-checked (0 flags altos, 2 médios e 2 baixos corrigidos) e revisado contra o grego em 2026-07-22 |
+| Mateus | verificado | verificado | Lote 6 (workflow, fluxo derivado). Traduzido em 8 blocos do Nestle 1904, montado e validado (1068 vv., omissões do texto crítico em 17.21, 18.11, 23.14 com notas), cross-check em 2 escopos: 1 flag alto corrigido (Arã em 1.3-4, ambos os registros), 4 correções da fórmula de cumprimento no simple (2.15, 17, 23; 4.14), 3 correções de consistência entre blocos ("pouca fé" no formal, fórmula do choro e ranger no simple, epiléptico) e 1 nota duplicada de Sinédrio removida, em 2026-07-23 |
 | Marcos | verificado | verificado | Lote 1 (workflow). Traduzido em 4 blocos do Nestle 1904, montado e validado (674 vv.), cross-check 0 flags, 3 correções de consistência entre blocos em 2026-07-22 |
 | Tito | verificado | verificado | Lote 1. Cross-check 0 altos/médios, 1 baixo corrigido (3.10) em 2026-07-22 |
 | Judas | verificado | verificado | Lote 1. Cross-check 1 médio e 2 baixos corrigidos (vv. 7, 12, 16) em 2026-07-22 |
