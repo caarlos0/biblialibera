@@ -149,6 +149,8 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | μνᾶ | mna | mina | mina | Lc 19.13-25; nota de valor na 1ª ocorrência (cem denários); não converter para talento |
 | κατάλυμα | katalyma | hospedaria / aposento | hospedaria / quarto | Lc 2.7 "hospedaria" com nota "cômodo de hóspedes"; na sala da Páscoa (Mc 14.14; Lc 22.11), "aposento" / "quarto". Distinto de pandocheion (Lc 10.34): "estalagem" (formal) / "hospedaria" (simple) |
 | στρατηγοί (τοῦ ἱεροῦ) | strategoi | oficiais da guarda do templo | oficiais da guarda do templo | Lc 22.4, 52; distinto de archiereis |
+| מַשָּׂא | massa | Oráculo | Mensagem | Título de oráculo profético de juízo; literalmente "carga, peso". Nota na 1ª ocorrência do livro (Na 1.1; Hc 1.1) |
+| חַיִל | chayil / chel | conforme o contexto | conforme o contexto | Polissêmico: "força, exército", "riquezas, bens" ou "valor, valentia". Escolher um sentido pelo contexto; quando ambíguo, footnote com a alternativa e o MESMO sentido nos dois registros (Ob 1.11 *chel* = "riquezas") |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
