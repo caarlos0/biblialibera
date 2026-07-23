@@ -1,5 +1,32 @@
 # Why this project exists
 
+## The practical gap
+
+The immediate motivation is simple to verify:
+
+- **Every public-domain Bible in Portuguese is old.** The freely usable
+  translations (Almeida 1911, Tradução Brasileira 1917) carry the language of
+  more than a century ago. They served their generations well; they are not
+  the language people speak today.
+- **Every good modern translation is copyrighted.** NVI, NAA, NTLH and their
+  peers cannot be freely quoted at length, redistributed, embedded in
+  software, or built upon.
+- **There is no library or API that offers easy, structured access to the
+  Bible in contemporary Portuguese.** Anyone building an app, a website, or a
+  study tool hits either a licensing wall or archaic text.
+
+This project exists to close that gap: a translation in today's language,
+freely licensed (CC BY 4.0), stored in a strictly parseable format with
+structured output, so that the text can go wherever people want to take it.
+At its root it is one person's way of helping, even minimally, to distribute
+and bring the word of God to more places.
+
+The rest of this document explains why doing this with AI, in the open, is
+not a departure from how Bible translation has been understood, but a
+continuation of it.
+
+## The shared principles
+
 Open Bible is not a reaction against existing translations. It is an attempt to
 apply, with modern tools and radical transparency, principles that the major
 Christian traditions already agree on: Scripture should be translated from the
