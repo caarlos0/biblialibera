@@ -11,7 +11,9 @@ To add language `<lang>` (BCP 47 code: `pt`, `es`, `en`...):
 1. **`languages/<lang>/style-guide.md`** (required)
    The language-wide decisions that make the translation consistent and modern.
    It must cover, at minimum:
-   - the registers to produce (e.g. `formal`, `simple`) and the tone definition for each
+   - the registers to produce and how each applies the canonical definitions
+     in `docs/registers.md` (tone is defined by description there, never by
+     pointing at an existing copyrighted translation)
    - rendering of the divine name (YHWH)
    - pronoun/address treatment (formality system of the language)
    - weights, measures and currency policy per register

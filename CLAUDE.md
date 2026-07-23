@@ -1,10 +1,12 @@
 # Biblia Libera: project instructions
 
 AI-assisted Bible translation from the original languages (Hebrew WLC, Greek
-Nestle 1904) into Brazilian Portuguese, two registers (formal,
-simple). Everything about methodology, format and language decisions
-lives in versioned docs — read them before acting, do not improvise:
+Nestle 1904) into Brazilian Portuguese, two registers (formal and simple,
+canonical tone definitions in `docs/registers.md`). Everything about
+methodology, format and language decisions lives in versioned docs — read
+them before acting, do not improvise:
 
+- `docs/registers.md` — canonical register definitions (tone, target reader)
 - `docs/format.md` — strict Markdown grammar + per-file review status metadata
 - `docs/adding-a-language.md` — what a new target language needs
 - `docs/why.md` — rationale; what the project does and does not claim

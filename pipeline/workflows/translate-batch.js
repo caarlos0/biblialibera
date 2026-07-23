@@ -69,9 +69,10 @@ const FLAGS_SCHEMA = {
 }
 
 const COMMON = `
-Work in ${DIR}. This is the Biblia Libera project: AI translation of Scripture from the original languages into Brazilian Portuguese, two registers (formal = contemporary educated prose; simple = everyday language, short sentences, first-read comprehension).
+Work in ${DIR}. This is the Biblia Libera project: AI translation of Scripture from the original languages into Brazilian Portuguese, two registers (formal = contemporary educated prose that follows the source's form; simple = everyday language, short sentences, first-read comprehension). Tone is defined by description only, never by imitating an existing translation.
 
 Before doing anything, read ALL of:
+- docs/registers.md (canonical register definitions; binding)
 - pipeline/prompts/translate-book.md (canonical translation prompt; binding)
 - languages/pt/style-guide.md (binding)
 - languages/pt/glossary.md (binding; overrides local preference; includes documented exceptions)
@@ -104,7 +105,7 @@ Return a COMPACT report (max 15 lines): verse counts per chapter, glossary candi
 const deriveChunkPrompt = (b, c) => `${COMMON}
 You are the SIMPLE-REGISTER stage for ONE CHUNK of ${b.name} (${b.osis}): chapters ${c.chapters.join(', ')}.
 
-The formal register was already translated from the source. Your job is to derive the simple register from it: a register transform (everyday vocabulary, short sentences, first-read comprehension), NOT a fresh translation and NOT a loose paraphrase. Same exegesis as the formal, always.
+The formal register was already translated from the source. Your job is to derive the simple register from it: a register transform (simple register per docs/registers.md: everyday vocabulary, short sentences, direct order, first-read comprehension), NOT a fresh translation and NOT a loose paraphrase. Same exegesis as the formal, always.
 
 Inputs:
 - Formal fragment: ${SCRATCH}/${b.osis}-formal-${c.label}.md (the exegetical baseline)
@@ -142,7 +143,7 @@ Return a COMPACT report (max 15 lines): validation output, glossary candidates, 
 const deriveSmallPrompt = (b) => `${COMMON}
 You are the SIMPLE-REGISTER stage for the complete book of ${b.name} (${b.osis}).
 
-The formal register was already translated from the source: translations/pt/formal/${b.osis}.md (the exegetical baseline). Derive the simple register from it: a register transform (everyday vocabulary, short sentences, first-read comprehension), NOT a fresh translation and NOT a loose paraphrase. Same exegesis as the formal, always.
+The formal register was already translated from the source: translations/pt/formal/${b.osis}.md (the exegetical baseline). Derive the simple register from it: a register transform (simple register per docs/registers.md: everyday vocabulary, short sentences, direct order, first-read comprehension), NOT a fresh translation and NOT a loose paraphrase. Same exegesis as the formal, always.
 
 Source of truth: sources/${b.source}/${b.osis}.txt (${b.verses} verses).
 Output: translations/pt/simple/${b.osis}.md, per docs/format.md, metadata block with status: draft, H1 title from languages/pt/book-names.json.

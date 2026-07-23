@@ -43,7 +43,11 @@ aqui exigem regerar ou revisar os livros já traduzidos, então altere com crit�
 
 ## Registro formal
 
-Tom: português culto contemporâneo.
+Tom (definição canônica em `docs/registers.md`): português culto
+contemporâneo, o registro do bom jornalismo e da não-ficção séria. Natural
+para um leitor adulto escolarizado; sem arcaísmos, sem burocratês, sem
+solenidade inventada. Acompanha a forma e o ritmo do original sempre que a
+fluência permitir.
 
 - Períodos mais longos são aceitáveis quando espelham a estrutura do original.
 - Vocabulário teológico consolidado é permitido ("justificação", "santificação",
@@ -53,7 +57,11 @@ Tom: português culto contemporâneo.
 
 ## Registro simple
 
-Tom: linguagem do dia a dia. Prioridade absoluta: compreensão na primeira leitura.
+Tom (definição canônica em `docs/registers.md`): linguagem do dia a dia,
+compreendida na primeira leitura, no nível de quem terminou o ensino
+fundamental: as frases da fala clara, não as do texto argumentativo.
+Prioridade absoluta: compreensão na primeira leitura, inclusive para quem
+nunca teve contato com a Bíblia.
 
 - Frases curtas, ordem direta (sujeito, verbo, complemento). Uma ideia por frase.
 - Vocabulário do cotidiano. Termos técnicos são parafraseados:
