@@ -1,6 +1,9 @@
 # Generated review artifacts (rebuild with pipeline/render-review.js)
 review/
 
+# Generated npm data bundle (rebuild with pipeline/build-package.js)
+data/
+
 # Node
 node_modules/
 npm-debug.log*

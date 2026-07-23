@@ -1,7 +1,15 @@
 {
-  "name": "biblialibera",
+  "name": "@biblialibera/pt",
   "version": "0.1.0",
-  "description": "Open, transparent, AI-assisted Bible translation from the original languages into modern Brazilian Portuguese",
+  "description": "Structured Brazilian Portuguese Bible text (formal and simple registers) from the Biblia Libera open translation",
+  "keywords": [
+    "bible",
+    "biblia",
+    "portuguese",
+    "portugues",
+    "scripture",
+    "biblialibera"
+  ],
   "homepage": "https://biblialibera.org",
   "repository": {
     "type": "git",
@@ -9,10 +17,33 @@
   },
   "author": "Lucas Merencia <lucas.merencia@gmail.com> (https://github.com/merencia)",
   "license": "CC-BY-4.0",
-  "private": true,
+  "type": "commonjs",
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js"
+    },
+    "./data/*": "./data/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.mjs",
+    "index.d.ts",
+    "data/"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
+    "build": "node pipeline/build-package.js",
     "preview": "node pipeline/preview.js",
-    "validate": "node pipeline/validate.js"
+    "validate": "node pipeline/validate.js",
+    "prepublishOnly": "node pipeline/build-package.js"
   },
   "engines": {
     "node": ">=18"

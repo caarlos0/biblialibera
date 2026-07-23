@@ -17,6 +17,48 @@ The first target language is Brazilian Portuguese, in two registers:
 
 Both registers are generated from the same source texts and the same exegetical base, so they differ in register, not in interpretation.
 
+## Using the text in code (`@biblialibera/pt`)
+
+> **Pre-release (0.x): incomplete and not fully verified.** Only some books
+> are bundled (not the whole Bible yet), and every book is at `status: checked`
+> (passed the automated cross-check) but has **not** completed human review.
+> Expect gaps and corrections; the public API may still change before 1.0.
+> Each book carries its `status` so you can filter. Do not treat 0.x as a
+> final, authoritative text.
+
+The Portuguese text is published to npm as structured JSON with a small,
+dependency-free API. Verse text comes clean (footnote markers and italic
+markup removed), with footnotes in a separate array.
+
+```
+npm install @biblialibera/pt
+```
+
+```js
+const { books, getBook, getChapter, getVerse } = require('@biblialibera/pt');
+// or: import { getVerse } from '@biblialibera/pt';
+
+getVerse('Jonah.1.1', { register: 'formal' });
+// {
+//   id: 'Jonah.1.1', chapter: 1, verse: 1,
+//   text: 'A palavra do SENHOR veio a Jonas, filho de Amitai:',
+//   footnotes: ['Hebraico: YHWH, o nome pessoal de Deus. ...']
+// }
+
+getChapter('Jonah', 1, { register: 'simple' }); // { chapter, verses: [...] }
+getBook('Jonah', { register: 'formal' });        // full book with chapters
+books();                                          // per-book summary + status
+```
+
+API: `books()`, `getBook(book, opts?)`, `getChapter(book, chapter, opts?)`,
+`getVerse('Book.chapter.verse', opts?)`, `registers()`, `language()`. Books
+are identified by OSIS code (`Gen`, `Jonah`, `Matt`, ...); `opts.register` is
+`"formal"` (default) or `"simple"`. Lookups return `null` when a book,
+chapter, or verse is not bundled. Only books that have cleared the automated
+cross-check are shipped; each carries its `status` so consumers can filter.
+The bundle is built from the translation sources by
+`pipeline/build-package.js`.
+
 ## Why
 
 The principles behind this project are not new: translation from the original
