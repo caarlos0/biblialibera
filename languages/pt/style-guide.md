@@ -25,6 +25,14 @@ aqui exigem regerar ou revisar os livros já traduzidos, então altere com crit�
 ### Tratamento pronominal
 - **Você/vocês** nos dois registros, inclusive quando alguém se dirige a Deus.
 - Nunca "tu"/"vós". Imperativos na forma correspondente ("vá", "façam").
+- **Exceção (só no registro formal)**: quando é Deus falando, o Decálogo
+  (Êx 20.2-17; Dt 5.6-21) e as fórmulas solenes de autoapresentação divina
+  dirigidas a um indivíduo mantêm a 2ª pessoa do singular do hebraico
+  ("Eu sou o SENHOR, teu Deus, que te tirei da terra do Egito"; "Não matarás").
+  A exceção cobre a sentença da fórmula e os elementos sintaticamente presos a
+  ela (oração relativa, aposto), não o discurso ao redor, que segue com "você".
+  Com destinatário plural, sempre "vocês", nunca "vós". O simple usa "você"
+  também nesses trechos. Decisão do usuário, 2026-07-23.
 
 ### Nomes próprios
 - Grafia consolidada no uso brasileiro (tradição Almeida): Jerusalém, Isaque,

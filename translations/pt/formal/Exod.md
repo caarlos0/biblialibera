@@ -114,7 +114,7 @@ status: checked
 
 **5** Deus disse: "Não se aproxime daqui. Tire as sandálias dos pés, porque o lugar em que você está é terra santa."
 
-**6** E acrescentou: "Eu sou o Deus do seu pai, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó." Moisés cobriu o rosto, porque teve medo de olhar para Deus.
+**6** E acrescentou: "Eu sou o Deus do teu pai, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó." Moisés cobriu o rosto, porque teve medo de olhar para Deus.
 
 **7** O SENHOR disse: "Vi claramente a aflição do meu povo que está no Egito e ouvi o seu clamor por causa dos seus feitores; sim, conheço as suas dores.
 
@@ -734,7 +734,7 @@ status: checked
 
 **17** Quando o Faraó deixou o povo ir, Deus não os guiou pelo caminho da terra dos filisteus, embora fosse o mais curto, pois Deus disse: "Para que o povo não se arrependa ao ver a guerra e volte para o Egito".
 
-**18** Deus fez o povo dar a volta pelo caminho do deserto, rumo ao mar Vermelho. Os filhos de Israel subiram da terra do Egito em formação de combate.^[Ou: "armados". Hebraico: chamushim, de sentido discutido.]
+**18** Deus fez o povo dar a volta pelo caminho do deserto, rumo ao mar Vermelho.^[Hebraico: yam suf, "mar de Juncos".] Os filhos de Israel subiram da terra do Egito em formação de combate.^[Ou: "armados". Hebraico: chamushim, de sentido discutido.]
 
 **19** Moisés levou consigo os ossos de José, pois este havia feito os filhos de Israel jurarem solenemente: "Certamente Deus virá em auxílio de vocês;^[Hebraico: "visitará vocês".] então levem os meus ossos daqui com vocês".
 
@@ -860,7 +860,7 @@ status: checked
 
 **25** Moisés clamou ao SENHOR, e o SENHOR lhe mostrou uma árvore.^[Ou: "um pedaço de madeira". Hebraico: ets.] Ele a lançou na água, e a água se tornou doce. Ali o SENHOR deu ao povo um estatuto e uma norma, e ali o pôs à prova.
 
-**26** E disse: "Se você ouvir atentamente a voz do SENHOR, seu Deus, fizer o que é reto aos seus olhos, der ouvidos aos seus mandamentos e guardar todos os seus estatutos, não porei sobre você nenhuma das doenças que pus sobre o Egito; pois eu sou o SENHOR, que cura você".
+**26** E disse: "Se você ouvir atentamente a voz do SENHOR, seu Deus, fizer o que é reto aos seus olhos, der ouvidos aos seus mandamentos e guardar todos os seus estatutos, não porei sobre você nenhuma das doenças que pus sobre o Egito; pois eu sou o SENHOR, que te cura".
 
 **27** Então chegaram a Elim, onde havia doze fontes de água e setenta palmeiras; e acamparam ali, junto às águas.
 
@@ -1084,13 +1084,13 @@ status: checked
 
 **1** Então Deus falou todas estas palavras:
 
-**2** "Eu sou o SENHOR, seu Deus, que tirei você da terra do Egito, da casa da escravidão.^[Literalmente: "casa de escravos".]
+**2** "Eu sou o SENHOR, teu Deus, que te tirei da terra do Egito, da casa da escravidão.^[Literalmente: "casa de escravos". Nos vv. 2-17 (as dez palavras) e nas fórmulas solenes de autoapresentação divina, mantém-se a segunda pessoa do singular do hebraico; ver o guia de estilo.]
 
-**3** Não tenha outros deuses além de mim.^[Hebraico: "diante da minha face"; ou: "contra mim".]
+**3** Não terás outros deuses além de mim.^[Hebraico: "diante da minha face"; ou: "contra mim".]
 
-**4** Não faça para si imagem esculpida, nem forma alguma do que há em cima nos céus, embaixo na terra ou nas águas debaixo da terra.
+**4** Não farás para ti imagem esculpida, nem forma alguma do que há em cima nos céus, embaixo na terra ou nas águas debaixo da terra.
 
-**5** Não se prostre diante delas nem as sirva, porque eu, o SENHOR, seu Deus, sou Deus zeloso,^[Ou: "ciumento". Hebraico: El qanna.] que castigo a culpa dos pais nos filhos até a terceira e a quarta geração dos que me odeiam,
+**5** Não te prostrarás diante delas nem as servirás, porque eu, o SENHOR, teu Deus, sou Deus zeloso,^[Ou: "ciumento". Hebraico: El qanna.] que castigo a culpa dos pais nos filhos até a terceira e a quarta geração dos que me odeiam,
 
 **6** mas mostro bondade leal a milhares^[Ou: "até a milésima geração".] dos que me amam e guardam os meus mandamentos.
 
@@ -1350,7 +1350,7 @@ status: checked
 
 **4** Moisés escreveu todas as palavras do SENHOR. De madrugada, levantou-se, construiu um altar ao pé do monte e ergueu doze colunas, pelas doze tribos de Israel.
 
-**5** Depois enviou jovens dos israelitas, e eles ofereceram holocaustos e sacrificaram novilhos como sacrifícios de comunhão ao SENHOR.
+**5** Depois enviou jovens dos israelitas, e eles ofereceram holocaustos e sacrificaram novilhos como sacrifícios de comunhão^[Ou: "ofertas de paz". Hebraico: shelamim.] ao SENHOR.
 
 **6** Moisés tomou metade do sangue e a pôs em bacias; a outra metade aspergiu sobre o altar.
 
@@ -1464,7 +1464,7 @@ status: checked
 
 **1** Faça o tabernáculo com dez cortinas de linho fino trançado e de *fios de* azul, púrpura e carmesim; você as fará com querubins, trabalho de artífice hábil.
 
-**2** Cada cortina terá vinte e oito côvados de comprimento e quatro côvados de largura; todas as cortinas terão a mesma medida.
+**2** Cada cortina terá vinte e oito côvados^[O côvado media cerca de 45 centímetros.] de comprimento e quatro côvados de largura; todas as cortinas terão a mesma medida.
 
 **3** Cinco cortinas serão unidas uma à outra, e as outras cinco cortinas também serão unidas uma à outra.
 
@@ -1724,7 +1724,7 @@ status: checked
 
 **27** Consagre o peito da oferta movida e a coxa da contribuição,^[Hebraico: terumah, porção separada e oferecida a Deus.] que foram movidos e apresentados, do carneiro da investidura, daquilo que pertence a Arão e do que pertence aos seus filhos.
 
-**28** Isso pertencerá a Arão e aos seus filhos, por estatuto perpétuo, da parte dos filhos de Israel, porque é contribuição; e será a contribuição dos filhos de Israel, tirada dos seus sacrifícios de comunhão, a sua contribuição ao SENHOR.
+**28** Isso pertencerá a Arão e aos seus filhos, por estatuto perpétuo, da parte dos filhos de Israel, porque é contribuição; e será a contribuição dos filhos de Israel, tirada dos seus sacrifícios de comunhão,^[Ou: "ofertas de paz". Hebraico: shelamim.] a sua contribuição ao SENHOR.
 
 **29** As vestes sagradas de Arão passarão aos seus filhos depois dele, para que neles sejam ungidos e investidos.
 
@@ -1890,7 +1890,7 @@ status: checked
 
 **5** Vendo isso, Arão construiu um altar diante do bezerro e proclamou: "Amanhã haverá festa ao SENHOR."
 
-**6** No dia seguinte, levantaram-se cedo, ofereceram holocaustos e trouxeram ofertas de comunhão. O povo sentou-se para comer e beber, e levantou-se para se divertir.^[Hebraico: letsachek, rir, brincar; o verbo pode ter conotação de folia desenfreada.]
+**6** No dia seguinte, levantaram-se cedo, ofereceram holocaustos e trouxeram ofertas de comunhão.^[Hebraico: shelamim, sacrifícios em que parte da carne era comida pelos ofertantes.] O povo sentou-se para comer e beber, e levantou-se para se divertir.^[Hebraico: letsachek, rir, brincar; o verbo pode ter conotação de folia desenfreada.]
 
 **7** Então o SENHOR disse a Moisés: "Vá, desça, porque o seu povo, que você fez subir da terra do Egito, se corrompeu.
 
@@ -2160,7 +2160,7 @@ status: checked
 
 **8** Todos os homens hábeis entre os que executavam a obra fizeram o tabernáculo com dez cortinas de linho fino trançado, fio azul, púrpura e carmesim; fizeram-nas com querubins, obra de desenhista.^[Hebraico: maaseh choshev, tecelagem artística que forma figuras no próprio tecido.]
 
-**9** Cada cortina tinha vinte e oito côvados de comprimento e quatro côvados de largura; todas as cortinas tinham a mesma medida.
+**9** Cada cortina tinha vinte e oito côvados^[O côvado media cerca de 45 centímetros.] de comprimento e quatro côvados de largura; todas as cortinas tinham a mesma medida.
 
 **10** *Bezalel* uniu cinco cortinas uma à outra, e as outras cinco também uniu uma à outra.
 
@@ -2268,7 +2268,7 @@ status: checked
 
 **23** Fez de ouro puro as suas sete lâmpadas, as suas pinças e os seus recipientes para as cinzas.
 
-**24** De um talento de ouro puro fez o candelabro e todos os seus utensílios.
+**24** De um talento^[O talento pesava cerca de 34 quilos.] de ouro puro fez o candelabro e todos os seus utensílios.
 
 **25** Fez o altar do incenso de madeira de acácia: um côvado de comprimento e um côvado de largura, quadrado, e dois côvados de altura; as suas pontas^[Hebraico: qarnot, "chifres": saliências em forma de chifre nos cantos do altar.] formavam com ele uma só peça.
 
@@ -2328,7 +2328,7 @@ status: checked
 
 **23** Com ele estava Aoliabe, filho de Aisamaque, da tribo de Dã, artífice, desenhista e bordador em fio azul, púrpura, carmesim e linho fino.
 
-**24** Todo o ouro empregado na obra, em toda a obra do santuário, o ouro apresentado como oferta,^[Hebraico: tenufah, oferta movida, apresentada com um gesto ritual diante do SENHOR.] foi de vinte e nove talentos e setecentos e trinta siclos, segundo o siclo do santuário.
+**24** Todo o ouro empregado na obra, em toda a obra do santuário, o ouro apresentado como oferta,^[Hebraico: tenufah, oferta movida, apresentada com um gesto ritual diante do SENHOR.] foi de vinte e nove talentos e setecentos e trinta siclos,^[O talento pesava cerca de 34 quilos; o siclo, cerca de 11,5 gramas.] segundo o siclo do santuário.
 
 **25** A prata dos recenseados da comunidade foi de cem talentos e mil setecentos e setenta e cinco siclos, segundo o siclo do santuário:
 

@@ -1630,7 +1630,7 @@ status: checked
 
 **6** E os céus proclamam a sua justiça, porque o próprio Deus é juiz. Selá
 
-**7** "Ouça, povo meu, e eu falarei; *ouça*, Israel, e eu testemunharei contra você: eu sou Deus, o seu Deus.
+**7** "Ouça, povo meu, e eu falarei; *ouça*, Israel, e eu testemunharei contra você: eu sou Deus, o teu Deus.
 
 **8** Não é pelos seus sacrifícios que eu o repreendo; os seus holocaustos estão sempre diante de mim.
 
@@ -2852,7 +2852,7 @@ status: checked
 
 **10** Não haja no meio de você deus estranho; não se prostre diante de deus estrangeiro.
 
-**11** Eu sou o SENHOR, o seu Deus, que o fiz subir da terra do Egito. Abra bem a boca, e eu a encherei.
+**11** Eu sou o SENHOR, o teu Deus, que te fiz subir da terra do Egito. Abra bem a boca, e eu a encherei.
 
 **12** Mas o meu povo não escutou a minha voz; Israel não me quis.
 

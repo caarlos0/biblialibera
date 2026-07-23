@@ -1698,13 +1698,13 @@ status: checked
 
 **9** você, a quem tomei desde os confins da terra e chamei desde os seus lugares mais distantes, a quem eu disse: "Você é o meu servo, eu o escolhi e não o rejeitei";
 
-**10** não tenha medo, pois estou com você; não fique atemorizado, pois eu sou o seu Deus. Eu o fortalecerei e o ajudarei; eu o sustentarei com a minha mão direita vitoriosa.^[Hebraico: "a destra da minha justiça".]
+**10** não tenha medo, pois estou com você; não fique atemorizado, pois eu sou o teu Deus. Eu o fortalecerei e o ajudarei; eu o sustentarei com a minha mão direita vitoriosa.^[Hebraico: "a destra da minha justiça".]
 
 **11** Certamente serão envergonhados e humilhados todos os que se iram contra você; os que o acusam serão reduzidos a nada e perecerão.
 
 **12** Você procurará os seus inimigos, mas não os encontrará. Os que guerreiam contra você serão reduzidos a nada, a coisa nenhuma.
 
-**13** Pois eu, o SENHOR, o seu Deus, seguro a sua mão direita e lhe digo: Não tenha medo; eu o ajudarei.
+**13** Pois eu, o SENHOR, o teu Deus, seguro a tua mão direita e te digo: Não temas; eu te ajudarei.
 
 **14** Não tenha medo, ó verme de Jacó, ó povo de Israel,^[Hebraico *metei Yisrael*, "os homens de Israel"; em paralelo com "verme", muitos entendem "ó pequeno Israel".] pois eu mesmo o ajudarei, declara o SENHOR, o seu Resgatador, o Santo de Israel.
 
@@ -1796,7 +1796,7 @@ status: checked
 
 **2** Quando você atravessar as águas, eu estarei com você; quando cruzar os rios, eles não o submergirão. Quando você andar pelo fogo, não se queimará; as chamas não o consumirão.
 
-**3** Pois eu sou o SENHOR, o seu Deus, o Santo de Israel, o seu Salvador. Dei o Egito como resgate por você, Cuxe^[Cuxe: a região ao sul do Egito, a antiga Núbia; frequentemente traduzida por "Etiópia".] e Sebá em seu lugar.
+**3** Pois eu sou o SENHOR, o teu Deus, o Santo de Israel, o teu Salvador. Dei o Egito como resgate por você, Cuxe^[Cuxe: a região ao sul do Egito, a antiga Núbia; frequentemente traduzida por "Etiópia".] e Sebá em seu lugar.
 
 **4** Visto que você é precioso e honrado aos meus olhos, e porque eu o amo, darei homens em seu lugar e povos em troca da sua vida.
 
@@ -2052,7 +2052,7 @@ status: checked
 
 **16** Aproximem-se de mim e ouçam isto: desde o princípio não falei em segredo; desde o tempo em que essas coisas aconteceram, ali eu estava. E agora o Senhor DEUS me enviou, com o seu Espírito.^[A frase é ambígua: "o Senhor DEUS me enviou, e o seu Espírito" ou "o Senhor DEUS e o seu Espírito me enviaram".]
 
-**17** Assim diz o SENHOR, o seu Resgatador, o Santo de Israel: "Eu sou o SENHOR, o seu Deus, que o ensina para o seu proveito, que o conduz pelo caminho em que deve andar.
+**17** Assim diz o SENHOR, o seu Resgatador, o Santo de Israel: "Eu sou o SENHOR, o teu Deus, que te ensina para o teu proveito, que te conduz pelo caminho em que deves andar.
 
 **18** Se você tivesse prestado atenção aos meus mandamentos, a sua paz teria sido como um rio, e a sua justiça, como as ondas do mar.
 
@@ -2172,7 +2172,7 @@ status: checked
 
 **14** O prisioneiro acorrentado logo será solto; não morrerá na cova, nem lhe faltará o pão.
 
-**15** Pois eu sou o SENHOR, o seu Deus, que agita o mar de modo que as suas ondas rugem^[Ou: "que aquieta o mar"; o verbo hebraico admite os dois sentidos.]: SENHOR dos Exércitos é o seu nome.
+**15** Pois eu sou o SENHOR, o teu Deus, que agita o mar de modo que as suas ondas rugem^[Ou: "que aquieta o mar"; o verbo hebraico admite os dois sentidos.]: SENHOR dos Exércitos é o seu nome.
 
 **16** Pus as minhas palavras na sua boca e o cobri com a sombra da minha mão, para plantar os céus e fundar a terra, e para dizer a Sião: "Você é o meu povo."
 

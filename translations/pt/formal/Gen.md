@@ -768,7 +768,7 @@ status: checked
 
 **6** Abrão creu no SENHOR, e o SENHOR lhe atribuiu isso como justiça.
 
-**7** Disse-lhe mais: "Eu sou o SENHOR, que o tirei de Ur dos caldeus para dar a você esta terra como herança."
+**7** Disse-lhe mais: "Eu sou o SENHOR, que te tirei de Ur dos caldeus para te dar esta terra como herança."
 
 **8** Ele perguntou: "Senhor DEUS, como saberei que vou herdá-la?"
 
@@ -1488,7 +1488,7 @@ status: checked
 
 **23** Dali subiu para Berseba.
 
-**24** Naquela noite o SENHOR lhe apareceu e disse: "Eu sou o Deus de Abraão, seu pai. Não tenha medo, porque eu estou com você; eu o abençoarei e multiplicarei a sua descendência por causa de Abraão, meu servo."
+**24** Naquela noite o SENHOR lhe apareceu e disse: "Eu sou o Deus de Abraão, teu pai. Não tenha medo, porque eu estou com você; eu o abençoarei e multiplicarei a sua descendência por causa de Abraão, meu servo."
 
 **25** Isaque construiu ali um altar e invocou o nome do SENHOR. Armou ali a sua tenda, e os seus servos abriram ali um poço.
 
@@ -1632,7 +1632,7 @@ status: checked
 
 **12** E sonhou: viu uma escada^[Ou: "escadaria". Hebraico: sullam.] apoiada na terra, cujo topo alcançava o céu; e os anjos de Deus subiam e desciam por ela.
 
-**13** E o SENHOR estava de pé junto dele^[Ou: "no alto dela".] e disse: "Eu sou o SENHOR, o Deus de Abraão, seu pai, e o Deus de Isaque. A terra em que você está deitado eu darei a você e à sua descendência.
+**13** E o SENHOR estava de pé junto dele^[Ou: "no alto dela".] e disse: "Eu sou o SENHOR, o Deus de Abraão, teu pai, e o Deus de Isaque. A terra em que você está deitado eu darei a você e à sua descendência.
 
 **14** A sua descendência será como o pó da terra; você se espalhará para o oeste e para o leste, para o norte e para o sul. Por meio de você e da sua descendência serão abençoadas todas as famílias da terra.
 
@@ -1838,7 +1838,7 @@ status: checked
 
 **12** Ele disse: 'Levante os olhos e veja: todos os bodes que cobrem o rebanho são listrados, salpicados e mosqueados, porque eu tenho visto tudo o que Labão faz com você.
 
-**13** Eu sou o Deus de Betel, onde você ungiu uma coluna e onde me fez um voto. Agora levante-se, saia desta terra e volte para a sua terra natal.'"
+**13** Eu sou o Deus de Betel, onde ungiste uma coluna e onde me fizeste um voto. Agora levante-se, saia desta terra e volte para a sua terra natal.'"
 
 **14** Raquel e Lia responderam: "Por acaso ainda temos parte ou herança na casa do nosso pai?
 
@@ -2874,7 +2874,7 @@ status: checked
 
 **2** Deus falou a Israel em visões durante a noite e disse: "Jacó! Jacó!" Ele respondeu: "Aqui estou".
 
-**3** E Deus disse: "Eu sou Deus, o Deus de seu pai. Não tenha medo de descer ao Egito, pois ali farei de você uma grande nação.
+**3** E Deus disse: "Eu sou Deus, o Deus do teu pai. Não tenha medo de descer ao Egito, pois ali farei de você uma grande nação.
 
 **4** Eu mesmo descerei com você ao Egito e eu mesmo certamente o farei subir de novo. E José porá a mão sobre os seus olhos".
 

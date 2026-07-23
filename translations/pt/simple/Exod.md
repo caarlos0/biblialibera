@@ -734,7 +734,7 @@ status: checked
 
 **17** Quando o Faraó deixou o povo ir, Deus não os levou pelo caminho da terra dos filisteus, embora fosse o caminho mais curto. Deus pensou: "Se o povo vir a guerra, pode desistir e voltar para o Egito".
 
-**18** Por isso Deus fez o povo dar a volta pelo caminho do deserto, na direção do mar Vermelho. O povo de Israel subiu do Egito pronto para lutar, como um exército.^[Ou: "armado". Palavra hebraica de sentido discutido.]
+**18** Por isso Deus fez o povo dar a volta pelo caminho do deserto, na direção do mar Vermelho.^[Em hebraico, "mar de Juncos".] O povo de Israel subiu do Egito pronto para lutar, como um exército.^[Ou: "armado". Palavra hebraica de sentido discutido.]
 
 **19** Moisés levou consigo os ossos de José, porque José tinha feito o povo de Israel jurar: "Certamente Deus virá ajudar vocês. Quando isso acontecer, levem os meus ossos daqui junto com vocês".
 
@@ -1724,7 +1724,7 @@ status: checked
 
 **27** Separe para o SENHOR o peito que foi balançado e a coxa que foi separada como contribuição, aquilo que foi balançado e apresentado do carneiro usado para dar o cargo, tanto a parte de Arão quanto a dos filhos dele.
 
-**28** Isso vai pertencer sempre a Arão e aos filhos dele, entregue pelos filhos de Israel. É uma contribuição: a parte que os filhos de Israel vão tirar das suas ofertas de paz e dar ao SENHOR.
+**28** Isso vai pertencer sempre a Arão e aos filhos dele, entregue pelos filhos de Israel. É uma contribuição: a parte que os filhos de Israel vão tirar das suas ofertas de paz^[Outra tradução possível: "sacrifícios de comunhão".] e dar ao SENHOR.
 
 **29** As roupas sagradas de Arão vão passar para os filhos dele depois que ele morrer. Assim, eles poderão ser ungidos e receber o cargo de sacerdotes usando essas roupas.
 
@@ -2094,7 +2094,7 @@ status: checked
 
 **11** o tabernáculo, a sua tenda e a sua coberta, os seus ganchos, as suas armações, as suas travessas, as suas colunas e as suas bases;
 
-**12** a arca e as suas varas, a tampa e a cortina que separa;
+**12** a arca e as suas varas, a tampa^[O lugar onde o sangue era colocado, uma vez por ano, para pedir perdão pelos pecados do povo.] e a cortina que separa;
 
 **13** a mesa e as suas varas, todos os seus utensílios e os pães da presença de Deus;
 
