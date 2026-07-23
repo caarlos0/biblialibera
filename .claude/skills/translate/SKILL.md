@@ -58,8 +58,15 @@ Run from a fresh session (long contexts dominate cost).
 2. Inspect each flagged verse yourself against the source before editing;
    checkers are strict but not infallible.
 3. Apply fixes with Edit; also fix consistency-scan drift (glossary wins).
+   NEVER delete a footnote during consolidation: repeated explanatory notes
+   stay (user decision, 2026-07-23); fixes may reword a note, never drop it.
 4. Promote frontmatter `status: draft` → `status: checked` on all batch files.
 5. Re-validate every file: must print OK with the exact verse count.
+5b. Footnote audit: count `^[` per chapter in the scratchpad fragments vs the
+   assembled file, both registers (`grep -o '\^\[' | wc -l`). The final count
+   must be >= the fragment count in every chapter; investigate any decrease
+   and treat exact-count matches that hide a swap (one removed, one added)
+   with a per-note diff. Assembly and consolidation may add notes, never lose.
 6. Update `languages/pt/glossary.md` with recurring candidates from the
    translator reports (dedupe against existing entries) and
    `languages/pt/review-status.md` (stage, flags, corrections, date).
