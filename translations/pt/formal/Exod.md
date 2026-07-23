@@ -1094,27 +1094,27 @@ status: checked
 
 **6** mas mostro bondade leal a milhares^[Ou: "até a milésima geração".] dos que me amam e guardam os meus mandamentos.
 
-**7** Não tome o nome do SENHOR, seu Deus, em vão, porque o SENHOR não deixará sem punição quem tomar o seu nome em vão.
+**7** Não tomarás o nome do SENHOR, teu Deus, em vão, porque o SENHOR não deixará sem punição quem tomar o seu nome em vão.
 
-**8** Lembre-se do dia de sábado, para santificá-lo.
+**8** Lembra-te do dia de sábado, para santificá-lo.
 
-**9** Seis dias você trabalhará e fará todo o seu trabalho,
+**9** Seis dias trabalharás e farás todo o teu trabalho,
 
-**10** mas o sétimo dia é sábado dedicado ao SENHOR, seu Deus. Não faça trabalho algum, nem você, nem seu filho, nem sua filha, nem seu escravo, nem sua escrava, nem seu animal, nem o estrangeiro que mora nas suas cidades.^[Hebraico: "dentro das suas portas".]
+**10** mas o sétimo dia é sábado dedicado ao SENHOR, teu Deus. Não farás trabalho algum, nem tu, nem teu filho, nem tua filha, nem teu escravo, nem tua escrava, nem teu animal, nem o estrangeiro que mora nas tuas cidades.^[Hebraico: "dentro das tuas portas".]
 
 **11** Porque em seis dias o SENHOR fez os céus, a terra, o mar e tudo o que neles há, e no sétimo dia descansou. Por isso o SENHOR abençoou o dia de sábado e o santificou.
 
-**12** Honre seu pai e sua mãe, para que os seus dias se prolonguem na terra que o SENHOR, seu Deus, lhe dá.
+**12** Honra teu pai e tua mãe, para que os teus dias se prolonguem na terra que o SENHOR, teu Deus, te dá.
 
-**13** Não mate.^[O verbo hebraico (ratsach) designa o homicídio ilegítimo, o assassinato; não abrange a guerra, a execução judicial ou a morte acidental, tratadas por outras leis.]
+**13** Não matarás.^[O verbo hebraico (ratsach) designa o homicídio ilegítimo, o assassinato; não abrange a guerra, a execução judicial ou a morte acidental, tratadas por outras leis.]
 
-**14** Não cometa adultério.
+**14** Não cometerás adultério.
 
-**15** Não furte.
+**15** Não furtarás.
 
-**16** Não dê falso testemunho contra o seu próximo.
+**16** Não darás falso testemunho contra o teu próximo.
 
-**17** Não cobice a casa do seu próximo. Não cobice a mulher do seu próximo, nem o seu escravo, nem a sua escrava, nem o seu boi, nem o seu jumento, nem coisa alguma que pertença ao seu próximo."
+**17** Não cobiçarás a casa do teu próximo. Não cobiçarás a mulher do teu próximo, nem o seu escravo, nem a sua escrava, nem o seu boi, nem o seu jumento, nem coisa alguma que pertença ao teu próximo."
 
 **18** Todo o povo percebia os trovões e os relâmpagos,^[Hebraico: "via as vozes e as tochas".] o som da trombeta e o monte fumegante. Ao ver isso, o povo estremeceu e ficou de longe.
 
