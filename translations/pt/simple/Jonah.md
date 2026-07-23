@@ -22,7 +22,7 @@ status: checked
 
 **8** Então perguntaram a ele: "Diga: quem é o culpado desta desgraça? Qual é o seu trabalho? De onde você vem? Qual é a sua terra? De que povo você é?"
 
-**9** Ele respondeu: "Eu sou hebreu e adoro o SENHOR, o Deus do céu, que fez o mar e a terra seca."
+**9** Ele respondeu: "Eu sou hebreu e adoro^[Outra tradução possível: "temo" ou "respeito". No hebraico é o mesmo verbo usado para o medo dos marinheiros nos versículos 10 e 16.] o SENHOR, o Deus do céu, que fez o mar e a terra seca."
 
 **10** Aí os homens ficaram com muito medo e perguntaram: "Por que você fez isso?" Eles já sabiam que Jonas estava fugindo do SENHOR, porque ele mesmo tinha contado.
 

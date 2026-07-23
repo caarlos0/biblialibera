@@ -22,7 +22,7 @@ status: checked
 
 **8** Então lhe perguntaram: "Diga-nos, por causa de quem nos aconteceu esta desgraça? Qual é a sua ocupação? De onde você vem? Qual é a sua terra? E de que povo você é?"
 
-**9** Ele lhes respondeu: "Sou hebreu e adoro o SENHOR, o Deus dos céus, que fez o mar e a terra seca."
+**9** Ele lhes respondeu: "Sou hebreu e adoro^[Ou: "temo/reverencio". Hebraico: yare, o mesmo verbo usado para o temor dos marinheiros nos vv. 10 e 16; aqui designa a devoção de quem pertence ao SENHOR.] o SENHOR, o Deus dos céus, que fez o mar e a terra seca."
 
 **10** Então os homens ficaram tomados de grande temor e lhe perguntaram: "Por que fez isso?" Pois sabiam que ele fugia da presença do SENHOR, já que ele mesmo lhes havia contado.
 
