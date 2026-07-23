@@ -46,7 +46,15 @@ code; Portuguese names live in `languages/pt/book-names.json`.
 3. Validate structurally (script above; must print OK).
 4. Cross-check with **Sonnet** subagents against literal references (ASV, YLT,
    ARC, RV), structured flags by severity; covers BOTH registers, so the
-   derived simple keeps the same quality gate.
+   derived simple keeps the same quality gate. **In transition:** an Audit
+   stage runs in parallel, doing the same job against VERSIONED public-domain
+   references (`references/bsb`, `references/riv1927`,
+   `languages/pt/references/tb1917`) with alignment computed in code
+   (`pipeline/audit-align.js`, `pipeline/prompts/audit-meaning.md`), so it is
+   reproducible and versification-safe. Consolidate flags from BOTH stages and
+   compare them; once the audit is proven to catch everything the cross-check
+   does, drop the cross-check. Never treat a reference as a correction source:
+   the original text is the only arbiter, references only flag.
 5. Orchestrator consolidates flags, applies fixes, revalidates, promotes
    frontmatter to `status: checked`, updates `review-status.md` and glossary,
    writes the per-book decision log `languages/pt/decisions/<Book>.md`

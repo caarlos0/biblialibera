@@ -7,17 +7,21 @@ you never rewrite, retranslate, or propose wording. You only flag.
 
 ## Input
 
-A JSON bundle (path given at run time) with, per verse:
+A JSON bundle (path given at run time). `bundle.register` is either a single
+register (`formal` or `simple`) or `both`.
+
+Per verse, always:
 - `id`: our osisID (follows the original-language numbering).
 - `source`: the original text (Hebrew WLC or Greek Nestle 1904). This is the
   ONLY arbiter of correctness.
-- `ours`: our translation (footnote markup already stripped).
-- `ours_has_note`: whether our verse carries a footnote.
 - `refs.<key>`: for each reference, `{ exact, candidates: [{id, text}] }`.
   `exact` is the same-numbered verse (often the WRONG one under a versification
   shift); `candidates` is a small window in the reference's own order.
   Reference keys: `bsb` (English, critical), `riv1927` (Italian, critical) are
   project-level; `tb1917` (Portuguese) is language-level. All are public domain.
+
+Single-register bundle adds `ours` and `ours_has_note`.
+`both` bundle adds `formal`, `simple`, `formal_has_note`, `simple_has_note`.
 
 ## Method (per verse)
 
@@ -42,6 +46,22 @@ A JSON bundle (path given at run time) with, per verse:
      Portuguese-specific wording issues, but it does not by itself outvote the
      source.
 
+## Both-registers mode (`bundle.register === "both"`)
+
+Run the method above TWICE per verse: once judging `formal` against `source`,
+once judging `simple` against `source` (use `formal_has_note` / `simple_has_note`
+for the ambiguity rule). Then add one cross-register check:
+
+- **Registers contradict in meaning/exegesis.** The two registers must differ
+  only in vocabulary and syntax, never in what the verse means (project rule:
+  same exegesis, different register). If `formal` and `simple` commit to
+  different readings of the same source clause, flag it with register `both`.
+  A simpler word, a measure converted to modern units in `simple`, or a clause
+  split across sentences is NOT a contradiction; a changed subject/object,
+  opposite polarity, or a different referent IS.
+
+Set each flag's `register` to `formal`, `simple`, or `both` accordingly.
+
 ## Never flag (out of scope)
 
 - Divine-name rendering (our SENHOR vs LORD / l'Eterno / Jeová).
@@ -54,15 +74,20 @@ A JSON bundle (path given at run time) with, per verse:
 
 ## Output
 
-A single fenced ```json block: an array of flags, most severe first. Each flag:
+A single fenced ```json block: an array of flags, most severe first. Each flag
+(the first four fields match the pipeline cross-check schema so the two gates
+can be compared directly; the rest is audit-specific evidence):
 ```
-{ "id": "<osisID>",
+{ "verse": "<osisID>",
+  "register": "formal" | "simple" | "both",
   "severity": "high" | "medium" | "low",
+  "issue": "<what meaning diverges, and from what the source says>",
+  "references": "<the relevant source clause + how the aligned refs render it>",
   "aligned": { "bsb": "<id|null>", "riv1927": "<id|null>", "tb1917": "<id|null>" },
-  "issue": "<what meaning in `ours` diverges, and from what the source says>",
-  "evidence": "<the relevant source clause + how the aligned refs render it>",
-  "vote": "refs-agree-ours-diverges" | "refs-disagree-ambiguity-unnoted" }
+  "vote": "refs-agree-ours-diverges" | "refs-disagree-ambiguity-unnoted" | "register-contradiction" }
 ```
+A single-register bundle uses that register's name; never emit `both` unless
+the bundle is `both` mode and the two registers genuinely contradict.
 Verses that are fine produce no entry. After the array, add one line:
 `SUMMARY: <n> flags (high <h>, medium <m>, low <l>) over <total> verses.`
 Report faithfully: if you found nothing, return `[]` and say so. Do not invent

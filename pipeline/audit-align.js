@@ -114,22 +114,45 @@ function stripNotes(text) {
   return [clean.replace(/\s+/g, ' ').trim(), had];
 }
 
+// Read one register's translation into Map<osisID, {text, hadNote}>.
+function readRegister(lang, register, book) {
+  const mdPath = path.join(REPO, 'translations', lang, register, `${book}.md`);
+  const parsed = parseTranslationMd(fs.readFileSync(mdPath, 'utf8'), book);
+  const map = new Map();
+  const order = [];
+  for (const ch of parsed.chapters) {
+    for (const v of ch.verses) {
+      const [clean, hadNote] = stripNotes(v.text);
+      map.set(v.id, { text: clean, hadNote });
+      order.push(v.id);
+    }
+  }
+  return { map, order };
+}
+
 function main() {
   const args = process.argv.slice(2);
   const book = args[0];
   if (!book) {
-    console.error('Usage: node audit-align.js <OsisBook> [--register formal] [--lang pt] [--json out.json]');
+    console.error('Usage: node audit-align.js <OsisBook> [--register formal | --both] [--lang pt] [--window 2] [--json out.json]');
     process.exit(1);
   }
   let register = 'formal';
+  let both = false;
   let lang = 'pt';
   let jsonOut = null;
   let window = 2;
+  let chFrom = null;
+  let chTo = null;
   for (let i = 1; i < args.length; i++) {
     if (args[i] === '--register') register = args[++i];
+    else if (args[i] === '--both') both = true;
     else if (args[i] === '--lang') lang = args[++i];
     else if (args[i] === '--window') window = +args[++i];
-    else if (args[i] === '--json') jsonOut = args[++i];
+    else if (args[i] === '--chapters') {
+      const m = String(args[++i]).match(/(\d+)\s*-\s*(\d+)/) || String(args[i]).match(/^(\d+)$/);
+      if (m) { chFrom = +m[1]; chTo = +(m[2] || m[1]); }
+    } else if (args[i] === '--json') jsonOut = args[++i];
   }
 
   const corpus = sourceCorpus(book);
@@ -139,30 +162,50 @@ function main() {
   const refDefs = [...PROJECT_REFS, ...(LANG_REFS[lang] || [])];
   const refs = refDefs.map((r) => ({ key: r.key, ref: readVpl(path.join(r.dir, `${book}.txt`)) }));
 
-  const mdPath = path.join(REPO, 'translations', lang, register, `${book}.md`);
-  const parsed = parseTranslationMd(fs.readFileSync(mdPath, 'utf8'), book);
+  // Verse order comes from the formal register; the simple register is aligned
+  // by osisID (both are keyed the same way per docs/format.md).
+  const formal = readRegister(lang, both ? 'formal' : register, book);
+  const simple = both ? readRegister(lang, 'simple', book) : null;
+
+  const inScope = (id) => {
+    if (chFrom === null) return true;
+    const p = parseOsis(id);
+    return p && p.ch >= chFrom && p.ch <= chTo;
+  };
 
   const verses = [];
-  for (const ch of parsed.chapters) {
-    for (const v of ch.verses) {
-      const [clean, hadNote] = stripNotes(v.text);
-      const refOut = {};
-      for (const r of refs) refOut[r.key] = candidateWindow(r.ref, v.id, window);
+  for (const id of formal.order) {
+    if (!inScope(id)) continue;
+    const refOut = {};
+    for (const r of refs) refOut[r.key] = candidateWindow(r.ref, id, window);
+    const base = { id, source: sourceText(id), refs: refOut };
+    if (both) {
+      const f = formal.map.get(id);
+      const s = simple.map.get(id) || { text: null, hadNote: false };
       verses.push({
-        id: v.id,
-        source: sourceText(v.id),
-        ours: clean,
-        ours_has_note: hadNote,
-        refs: refOut,
+        ...base,
+        formal: f.text,
+        simple: s.text,
+        formal_has_note: f.hadNote,
+        simple_has_note: s.hadNote,
       });
+    } else {
+      const f = formal.map.get(id);
+      verses.push({ ...base, ours: f.text, ours_has_note: f.hadNote });
     }
   }
 
-  const bundle = { book, register, lang, refKeys: refs.map((r) => r.key), verses };
+  const bundle = {
+    book,
+    register: both ? 'both' : register,
+    lang,
+    refKeys: refs.map((r) => r.key),
+    verses,
+  };
   const out = JSON.stringify(bundle, null, 2);
   if (jsonOut) {
     fs.writeFileSync(jsonOut, out);
-    console.error(`Wrote ${verses.length} verses to ${jsonOut}`);
+    console.error(`Wrote ${verses.length} verses (${bundle.register}) to ${jsonOut}`);
   } else {
     process.stdout.write(out);
   }
