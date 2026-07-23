@@ -236,7 +236,7 @@ status: checked
 
 **21** Vocês ouviram que foi dito aos antigos: 'Não mate; e quem matar responderá em juízo.'
 
-**22** Eu, porém, digo a vocês: todo aquele que se irar contra o seu irmão responderá em juízo; quem disser ao seu irmão 'Raca'^[Raca: termo aramaico de desprezo, algo como "cabeça oca".] responderá ao Sinédrio;^[Sinédrio: o conselho supremo dos judeus.] e quem disser 'Tolo' estará sujeito ao inferno^[Grego: Geena, vale ao sul de Jerusalém que se tornou imagem do castigo final.] de fogo.
+**22** Eu, porém, digo a vocês: todo aquele que se irar contra o seu irmão responderá em juízo; quem disser ao seu irmão 'Raca'^[Raca: termo aramaico de desprezo, algo como "cabeça oca".] responderá ao Sinédrio;^[Sinédrio: o tribunal supremo dos judeus.] e quem disser 'Tolo' estará sujeito ao inferno^[Grego: Geena, vale ao sul de Jerusalém que se tornou imagem do castigo final.] de fogo.
 
 **23** Portanto, se você estiver levando a sua oferta ao altar e ali se lembrar de que o seu irmão tem algo contra você,
 
@@ -1986,7 +1986,7 @@ status: checked
 
 **58** Pedro o seguia de longe, até o pátio do sumo sacerdote; entrou e sentou-se entre os guardas, para ver o fim.
 
-**59** Os chefes dos sacerdotes e todo o Sinédrio^[Sinédrio: o conselho supremo dos judeus.] procuravam um falso testemunho contra Jesus para o matarem,
+**59** Os chefes dos sacerdotes e todo o Sinédrio^[Sinédrio: o tribunal supremo dos judeus.] procuravam um falso testemunho contra Jesus para o matarem,
 
 **60** mas não encontraram, embora se apresentassem muitas falsas testemunhas. Por fim, apresentaram-se duas
 

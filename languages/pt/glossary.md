@@ -109,7 +109,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | ἀρχιερεῖς | archiereis | chefes dos sacerdotes | chefes dos sacerdotes | Singular: "sumo sacerdote" (formal) / "Grande Sacerdote" (simple) |
 | πρεσβύτεροι | presbyteroi | anciãos / presbíteros | líderes do povo / presbíteros | "Anciãos" no contexto judaico; "presbíteros" no contexto da igreja (Tt 1.5) |
 | ἐπίσκοπος | episkopos | bispo | bispo | Nota ligando ao presbítero na 1ª ocorrência |
-| συνέδριον | synedrion | Sinédrio | Conselho Superior | Nota na 1ª ocorrência (formal) |
+| συνέδριον | synedrion | Sinédrio | Conselho Superior | Nota "o tribunal supremo dos judeus" repetida em cada ocorrência que a pede (notas explicativas repetidas ficam, decisão do usuário 2026-07-23); plural synedria = tribunais locais, com nota |
 | ἀρχισυνάγωγος | archisynagogos | dirigente da sinagoga | chefe da sinagoga | |
 | τελώνης | telones | cobrador de impostos | cobrador de impostos | |
 | παραβολή | parabole | parábola | parábola | Mantida nos dois registros |
