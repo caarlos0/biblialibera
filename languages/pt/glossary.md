@@ -63,6 +63,21 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | צֶמַח | tsemach | Renovo | Renovo | Termo messiânico técnico (Is 4.2; Jr 23.5; 33.15; Zc 3.8; 6.12), com nota |
 | רְפָאִים | refaim | as sombras | os mortos | Os mortos no Sheol (Is 14.9; 26.14,19; Sl 88.11); formal com nota na 1ª ocorrência do livro |
 | שֵׁכָר | shekhar | bebida forte | bebida forte | Is 5.11; 24.9; 28.7; Lv 10.9; nunca "cerveja" |
+| מִשְׁכָּן | mishkan | tabernáculo | tabernáculo | Nota na 1ª ocorrência do livro (Êx 25.9); nunca confundir com ohel moed |
+| אֹהֶל מוֹעֵד | ohel moed | tenda do encontro | tenda do encontro | Sempre distinto de mishkan; recorre Êx-Nm |
+| כַּפֹּרֶת | kapporet | propiciatório | tampa (da arca) | Formal com nota na 1ª ocorrência do livro (Êx 25.17); simple descreve |
+| עֵדוּת | edut | testemunho (minúscula) | a lei / as tábuas da lei | Formal: "arca do testemunho", "tábuas do testemunho"; simple: "arca da lei", "tábuas da lei"; nota na 1ª ocorrência |
+| בַּדִּים | baddim | varas | varas | As varas de transporte da arca, mesa e altares; decisão de lote: nunca "varais" |
+| פֶּסַח | pesach | Páscoa | Páscoa | Nota etimológica na 1ª ocorrência (Êx 12.11); verbo pasach = "passar por cima", nota "Ou: poupar" |
+| מַצּוֹת | matsot | pães sem fermento | pães sem fermento | Também "festa dos Pães sem Fermento" (Êx 23.15; 34.18) |
+| שְׁלָמִים | shelamim | ofertas de comunhão | ofertas de paz | Com zevach: "sacrifícios de comunhão"; nota na 1ª ocorrência do livro (Êx 20.24) |
+| יַם־סוּף | yam suf | mar Vermelho | mar Vermelho | Nota "Hebraico: mar de Juncos" na 1ª ocorrência do livro (Êx 10.19) |
+| חָזַק / כָּבֵד / קָשָׁה | chazaq/kaved/qashah | endurecer / obstinar(-se) / tornar inflexível | ficar duro / teimoso | Endurecimento do coração de Faraó (Êx 4-14): manter o verbo e o sujeito exatos do hebraico; nota-esquema em Êx 7.3 |
+| עֵדָה | edah | comunidade | comunidade/povo | Distinto de qahal = "assembleia" (Êx 16.3); frequente Êx-Nm |
+| סְגֻלָּה | segullah | tesouro pessoal | tesouro especial | Êx 19.5; Dt 7.6; 14.2; 26.18; Sl 135.4; Ml 3.17 |
+| תְּרוּמָה | terumah | contribuição | contribuição | Ofertas para o santuário (Êx 25.2; 30.13-15; 35-36) |
+| תְּנוּפָה | tenufah | oferta movida | (parafrasear: apresentar/balançar diante do SENHOR) | Nota na 1ª ocorrência do livro (Êx 29.24) |
+| תְּכֵלֶת / אַרְגָּמָן / תוֹלַעַת שָׁנִי | tekhelet/argaman/tolaat shani | fio azul, púrpura e carmesim | fio azul, roxo e vermelho | Ordem sempre a da fonte (Êx 25-39) |
 
 ## Novo Testamento (grego)
 
