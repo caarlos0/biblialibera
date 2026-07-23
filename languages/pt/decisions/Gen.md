@@ -14,7 +14,7 @@ não carregam. Fonte: relatórios dos 9 blocos de tradução + consolidação.
 | Fórmula de idade na paternidade (Gn 5 e 11, formal) | "tinha N anos quando gerou" | Corrigida em revisão humana; a primeira unificação ("viveu N anos e gerou") era decalque e foi vetada. A segunda metade mantém "Depois que gerou X, viveu M anos" |
 | hesed no simple (20.13; 21.23; 40.14) | base "amor fiel" | Glossário vence a paráfrase local |
 | 47.18 simple | "Meu senhor" | Paralelo ao formal; maiúscula isolada lia-se como título divino |
-| Nota de "holocausto" | Só na 1ª ocorrência (8.20); removida a duplicata de 22.2 | Política de nota na 1ª ocorrência |
+| Nota de "holocausto" | Mantida em 8.20 e restaurada em 22.2 (tinha sido removida como duplicata no lote 2) | Feedback do usuário (lote 8): notas explicativas nunca são removidas na consolidação |
 | 41.52 "frutificar" (Efraim) e 26.22 "frutificaremos" | Mantidos fora da unificação "fecundos" | 41.52 sustenta o trocadilho parah/Efraim; 26.22 não é a fórmula peru urevu |
 | olah no simple em 8.20 | "queimando-os por completo" mantido | Flexão contextual permitida pelo glossário (base: "oferta totalmente queimada") |
 

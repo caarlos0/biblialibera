@@ -1012,7 +1012,7 @@ status: checked
 
 **24** Pois eu digo a vocês que muitos profetas e reis quiseram ver o que vocês veem e não viram, e ouvir o que vocês ouvem e não ouviram."
 
-**25** E um perito na Lei^[Alguém que conhecia muito bem a Lei de Moisés.] se levantou para testar Jesus, dizendo: "Mestre, o que eu preciso fazer para ter a vida eterna?"
+**25** E um perito na Lei^[Grego: nomikos, um especialista que conhecia bem a Lei de Moisés.] se levantou para testar Jesus, dizendo: "Mestre, o que eu preciso fazer para ter a vida eterna?"
 
 **26** Jesus disse a ele: "O que está escrito na Lei? O que você lê ali?"
 

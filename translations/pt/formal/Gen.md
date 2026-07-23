@@ -1146,7 +1146,7 @@ status: checked
 
 **1** Depois dessas coisas, Deus pôs Abraão à prova. Ele lhe disse: "Abraão!" E ele respondeu: "Aqui estou."
 
-**2** Então Deus disse: "Tome seu filho, seu único filho, Isaque, a quem você ama, e vá à terra de Moriá. Ali ofereça-o em holocausto sobre um dos montes que eu lhe indicarei."
+**2** Então Deus disse: "Tome seu filho, seu único filho, Isaque, a quem você ama, e vá à terra de Moriá. Ali ofereça-o em holocausto^[Sacrifício queimado por completo sobre o altar.] sobre um dos montes que eu lhe indicarei."
 
 **3** Abraão levantou-se de madrugada, arreou o seu jumento, tomou consigo dois de seus servos e Isaque, seu filho, cortou lenha para o holocausto e se pôs a caminho do lugar que Deus lhe havia indicado.
 
