@@ -78,7 +78,7 @@ status: checked
 
 **36** E veja: Isabel, sua parente, também está grávida de um filho, mesmo já sendo idosa. Ela, que diziam não poder ter filhos, já está no sexto mês,
 
-**37** porque para Deus nenhuma palavra é impossível."^[Outra tradução possível: "nada é impossível para Deus".]
+**37** porque nada é impossível para Deus."^[No grego, literalmente: "nenhuma palavra será impossível para Deus".]
 
 **38** Maria disse: "Eu sou *serva* do Senhor. Que aconteça comigo conforme você disse." E o anjo foi embora.
 
@@ -680,7 +680,7 @@ status: checked
 
 **29** Todo o povo que ouviu isso, até os cobradores de impostos, reconheceu que Deus é justo, porque tinham sido batizados com o batismo de João.
 
-**30** Mas os fariseus e os especialistas na Lei rejeitaram o que Deus queria para eles, porque não tinham sido batizados por João.
+**30** Mas os fariseus e os peritos na Lei^[No grego, nomikoi: especialistas na Lei de Moisés; são diferentes dos mestres da Lei.] rejeitaram o que Deus queria para eles, porque não tinham sido batizados por João.
 
 **31** "Com que eu vou comparar as pessoas desta geração? Com quem elas se parecem?
 
@@ -1012,7 +1012,7 @@ status: checked
 
 **24** Pois eu digo a vocês que muitos profetas e reis quiseram ver o que vocês veem e não viram, e ouvir o que vocês ouvem e não ouviram."
 
-**25** E um especialista na Lei^[Alguém que conhecia muito bem a Lei de Moisés.] se levantou para testar Jesus, dizendo: "Mestre, o que eu preciso fazer para ter a vida eterna?"
+**25** E um perito na Lei^[Alguém que conhecia muito bem a Lei de Moisés.] se levantou para testar Jesus, dizendo: "Mestre, o que eu preciso fazer para ter a vida eterna?"
 
 **26** Jesus disse a ele: "O que está escrito na Lei? O que você lê ali?"
 
@@ -1032,7 +1032,7 @@ status: checked
 
 **34** Ele se aproximou, colocou remédio nos ferimentos do homem, derramando azeite e vinho, depois colocou o homem sobre o seu próprio animal, levou ele até uma hospedaria e cuidou dele.
 
-**35** No dia seguinte, tirou duas moedas de prata, deu para o dono da hospedaria e disse: 'Cuide dele, e o que você gastar a mais, eu pago quando eu voltar.'
+**35** No dia seguinte, tirou duas moedas de prata,^[No grego, denários. Um denário era o pagamento de um dia de trabalho.] deu para o dono da hospedaria e disse: 'Cuide dele, e o que você gastar a mais, eu pago quando eu voltar.'
 
 **36** Qual desses três você acha que agiu como próximo do homem que caiu nas mãos dos assaltantes?"
 
@@ -1138,9 +1138,9 @@ status: checked
 
 **44** Ai de vocês, porque vocês são como túmulos que não se veem, e as pessoas andam por cima deles sem saber!"
 
-**45** Então um dos especialistas na Lei disse a ele: "Mestre, quando você diz essas coisas, você insulta a gente também."
+**45** Então um dos peritos na Lei^[No grego, especialista na Lei de Moisés; é diferente dos mestres da Lei do versículo 53.] disse a ele: "Mestre, quando você diz essas coisas, você insulta a gente também."
 
-**46** Ele respondeu: "Ai de vocês também, especialistas na Lei, porque vocês colocam sobre as pessoas cargas difíceis de carregar, mas vocês mesmos nem com um dedo tocam nessas cargas!
+**46** Ele respondeu: "Ai de vocês também, peritos na Lei, porque vocês colocam sobre as pessoas cargas difíceis de carregar, mas vocês mesmos nem com um dedo tocam nessas cargas!
 
 **47** Ai de vocês, porque vocês constroem os túmulos dos profetas, e foram os pais de vocês que mataram esses profetas!
 
@@ -1152,7 +1152,7 @@ status: checked
 
 **51** desde o sangue de Abel até o sangue de Zacarias, que morreu entre o altar e o santuário.^[Literalmente: "a casa", isto é, o templo.] Sim, eu digo a vocês: esta geração vai pagar por isso.
 
-**52** Ai de vocês, especialistas na Lei, porque vocês tomaram a chave do conhecimento! Vocês mesmos não entraram, e ainda impediram os que estavam entrando."
+**52** Ai de vocês, peritos na Lei, porque vocês tomaram a chave do conhecimento! Vocês mesmos não entraram, e ainda impediram os que estavam entrando."
 
 **53** Quando Jesus saiu dali, os mestres da Lei e os fariseus começaram a pressionar ele com força e a fazer ele falar sobre muitas coisas,
 
@@ -1356,7 +1356,7 @@ status: checked
 
 **2** E ali, diante dele, estava um homem com o corpo inchado por causa de líquido acumulado.^[Hidropisia: acúmulo de líquido no corpo, que causa inchaço.]
 
-**3** Jesus perguntou aos especialistas na Lei e aos fariseus: "É permitido curar no sábado ou não?"
+**3** Jesus perguntou aos peritos na Lei e aos fariseus: "É permitido curar no sábado ou não?"
 
 **4** Eles ficaram calados. Então ele pegou o homem *pela mão*, curou ele e mandou ele embora.
 
@@ -1438,7 +1438,7 @@ status: checked
 
 **7** Eu digo a vocês: assim também vai haver mais alegria no céu por um pecador que se arrepende do que por noventa e nove pessoas boas que não precisam se arrepender.
 
-**8** "Ou pensem numa mulher que tem dez moedas de prata e perde uma delas. O que ela faz? Ela acende uma lamparina, varre a casa e procura com cuidado até encontrar a moeda.
+**8** "Ou pensem numa mulher que tem dez moedas de prata^[Moeda que valia mais ou menos o salário de um dia de trabalho.] e perde uma delas. O que ela faz? Ela acende uma lamparina, varre a casa e procura com cuidado até encontrar a moeda.
 
 **9** Quando encontra, ela chama as amigas e as vizinhas e diz: 'Fiquem alegres comigo, porque encontrei a moeda que eu tinha perdido.'
 
@@ -1860,7 +1860,7 @@ status: checked
 
 **23** Jesus percebeu a esperteza maldosa deles e disse:
 
-**24** "Mostrem para mim uma moeda de prata. De quem é a imagem e o nome que estão escritos nela?" Eles responderam: "De César."
+**24** "Mostrem para mim uma moeda de prata.^[No original, um denário: moeda romana que valia o salário de um dia de trabalho.] De quem é a imagem e o nome que estão escritos nela?" Eles responderam: "De César."
 
 **25** Ele disse a eles: "Pois deem a César o que é de César, e a Deus o que é de Deus."
 
@@ -2228,7 +2228,7 @@ status: checked
 
 **49** Todos os que conheciam Jesus, e as mulheres que o tinham seguido desde a Galileia, ficaram olhando de longe, vendo essas coisas.
 
-**50** Havia um homem chamado José, que fazia parte do conselho.^[Isto é, o Conselho Superior.] Ele era um homem bom e justo,
+**50** Havia um homem chamado José, que fazia parte do conselho.^[O Conselho Superior, o tribunal mais importante dos judeus.] Ele era um homem bom e justo,
 
 **51** e não tinha concordado com a decisão nem com o que os outros fizeram. Ele era da cidade de Arimateia, na Judeia, e esperava o Reino de Deus.
 

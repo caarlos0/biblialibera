@@ -96,3 +96,15 @@ Run from a fresh session (long contexts dominate cost).
 - The consistency scan can miss cross-chunk duplicates of first-occurrence
   footnotes (e.g. holocausto noted at both 8:20 and 22:2); grep for
   repeated `^[` notes on glossary terms during consolidation.
+
+## Pitfall learned in batch 8 (Luke): never remove footnotes
+
+- Do NOT remove footnotes during consolidation, even repeated ones.
+  Explanatory and value notes (e.g. `^[No grego, denários. Um denário era o
+  pagamento de um dia de trabalho.]`) must always be kept: readers land on
+  any chapter without having read the first occurrence. User decision,
+  2026-07-23; it supersedes the earlier dedupe-keeping-the-first practice.
+  The "note at 1st occurrence" glossary policy says where a note MUST exist,
+  not that later ones may be stripped. Fix drift in the main text only.
+- One glossary term = one rendering across BOTH registers unless context
+  changes the sense (e.g. nomikos = "perito na Lei" in formal and simple).

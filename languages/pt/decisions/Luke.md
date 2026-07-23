@@ -11,14 +11,13 @@ escopos (1-8, 9-16, 17-24).
 
 | Ponto | Escolha | Base |
 |-------|---------|------|
-| 1.37 simple | "porque para Deus nenhuma palavra é impossível" | Flag do cross-check: o derivado ("nenhuma palavra... fique sem se cumprir") trocava capacidade divina por certeza de cumprimento; alinhado ao formal e ao grego (ouk adynatesei) |
+| 1.37 simple | "porque nada é impossível para Deus", literal em nota | Flag do cross-check: o derivado ("nenhuma palavra... fique sem se cumprir") trocava capacidade divina por certeza de cumprimento; redação final escolhida pelo usuário |
 | 12.58 simple | Primeiro oficial = "autoridade" (archon), depois "juiz" (krites) | Flag do cross-check: o derivado usava "juiz" para os dois, gerando contradição interna; formal distingue "magistrado"/"juiz" |
 | 17.10 simple | "escravos inúteis" com nota explicando o sem-merecimento | Flag do cross-check: "escravos comuns" perdia o ponto doutrinário de achreioi (dever cumprido não gera mérito) |
-| nomikos (7.30; 10.25; 11.45-52; 14.3) | Formal "perito(s) na Lei"; simple "especialista(s) na Lei" | Drift entre blocos (especialistas/doutor/peritos) que a varredura de montagem não pegou; formal alinha com Mt 22.35, simple fica distinto de grammateis = "mestres da Lei" |
+| nomikos (7.30; 10.25; 11.45-52; 14.3) | "perito(s) na Lei" nos DOIS registros | Drift entre blocos (especialistas/doutor/peritos) que a varredura de montagem não pegou; um único termo por decisão do usuário (2026-07-23), alinhado a Mt 22.35 e distinto de grammateis = "escribas"/"mestres da Lei" |
 | pandocheion (10.34-35) | "estalagem" no formal (simple mantém "hospedaria") | Colisão com katalyma 2.7 "hospedaria"; a distinção importa (Jesus não nasceu numa estalagem comercial) e o bloco 1 já a planejara |
 | 10.37 simple | eleos = "teve misericórdia dele" | Glossário (eleos = misericórdia); "compaixão" colidia com o campo de splanchnizomai (10.33); formal já distinguia corretamente |
-| Notas duplicadas de valor de moeda | Mantida só a 1ª (7.41); removidas em 10.35 e 20.24 (ambos os registros) e 15.8 (simple); mantidas dracma 15.8 (formal, moeda nova) e mina 19.13 (ambos, moeda nova) | Política de nota na 1ª ocorrência |
-| Nota de Sinédrio duplicada (22.66 e 23.50) | 23.50 reduzida a "Isto é, o Sinédrio." / "Isto é, o Conselho Superior." | Definição só na 1ª ocorrência; em 23.50 a nota só identifica o "conselho" |
+| Notas explicativas repetidas (denário 10.35 e 20.24, moeda 15.8, Sinédrio 23.50) | TODAS mantidas | Decisão do usuário (2026-07-23): notas explicativas e de valor devem sempre ser mantidas, mesmo repetidas; a política de "só na 1ª ocorrência" não se aplica a elas |
 | Glossário | +7 termos: nomikos, epistates, mamonas, mna, katalyma/pandocheion, strategoi | Recorrentes; candidatos dos relatórios dos blocos, deduplicados |
 
 ## Decisões exegéticas dos tradutores (por bloco)

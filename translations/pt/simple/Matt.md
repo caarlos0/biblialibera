@@ -1986,7 +1986,7 @@ status: checked
 
 **58** Pedro seguia Jesus de longe, até o pátio do Grande Sacerdote. Ele entrou e sentou entre os guardas, para ver como aquilo ia terminar.
 
-**59** Os chefes dos sacerdotes e todo o Conselho Superior procuravam uma acusação falsa contra Jesus, para poder matá-lo,
+**59** Os chefes dos sacerdotes e todo o Conselho Superior^[O Conselho Superior, ou Sinédrio, era o conselho máximo dos judeus.] procuravam uma acusação falsa contra Jesus, para poder matá-lo,
 
 **60** mas não encontraram nenhuma, mesmo com muitas pessoas mentindo. No fim, dois homens se apresentaram
 

@@ -1032,7 +1032,7 @@ status: checked
 
 **34** Aproximou-se, enfaixou os ferimentos dele, derramando azeite e vinho; depois o colocou sobre o seu próprio animal, levou-o a uma estalagem e cuidou dele.
 
-**35** No dia seguinte, tirou dois denários, deu-os ao dono da estalagem e disse: 'Cuide dele, e o que você gastar a mais eu pagarei na minha volta.'
+**35** No dia seguinte, tirou dois denários,^[O denário era uma moeda de prata que correspondia à diária de um trabalhador.] deu-os ao dono da estalagem e disse: 'Cuide dele, e o que você gastar a mais eu pagarei na minha volta.'
 
 **36** Qual destes três parece a você ter se tornado o próximo daquele que caiu nas mãos dos assaltantes?"
 
@@ -1860,7 +1860,7 @@ status: checked
 
 **23** Percebendo a astúcia deles, Jesus lhes disse:
 
-**24** "Mostrem-me um denário. De quem são a imagem e a inscrição que ele traz?" Responderam: "De César."
+**24** "Mostrem-me um denário.^[Moeda romana de prata que correspondia ao salário de um dia de trabalho.] De quem são a imagem e a inscrição que ele traz?" Responderam: "De César."
 
 **25** Ele lhes disse: "Pois deem a César o que é de César, e a Deus o que é de Deus."
 
@@ -2228,7 +2228,7 @@ status: checked
 
 **49** Todos os seus conhecidos, e as mulheres que o haviam acompanhado desde a Galileia, permaneciam à distância, vendo essas coisas.
 
-**50** Havia um homem chamado José, membro do conselho^[Isto é, o Sinédrio.], homem bom e justo,
+**50** Havia um homem chamado José, membro do conselho^[O Sinédrio, o tribunal supremo dos judeus.], homem bom e justo,
 
 **51** que não havia consentido com a decisão e a ação deles. Era de Arimateia, cidade dos judeus, e esperava o Reino de Deus.
 

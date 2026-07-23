@@ -143,7 +143,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | τάλαντον | talanton | talento | (converter: uma quantia enorme) | Nota de valor na 1ª ocorrência; padrão "seis mil denários" (Mt 18.24; 25.15-28) |
 | μάγοι | magoi | magos | magos | Nota "sábios do oriente" na 1ª ocorrência (Mt 2.1) |
 | οἰκοδεσπότης | oikodespotes | dono da casa / dono de uma propriedade | dono da casa / dono das terras | Contexto decide (casa vs propriedade rural); frequente nas parábolas de Mateus |
-| νομικός | nomikos | perito na Lei | especialista na Lei | Distinto de grammateis/escribas (Mt 22.35; Lc 7.30; 10.25; 11.45-52; 14.3); nota de distinção na 1ª ocorrência (formal) |
+| νομικός | nomikos | perito na Lei | perito na Lei | Um único termo nos dois registros (decisão do usuário, 2026-07-23); distinto de grammateis/escribas (Mt 22.35; Lc 7.30; 10.25; 11.45-52; 14.3); nota de distinção na 1ª ocorrência |
 | ἐπιστάτης | epistates | Mestre | Mestre | Vocativo exclusivo de Lucas (5.5; 8.24, 45; 9.33, 49; 17.13); nota na 1ª ocorrência (formal) |
 | μαμωνᾶς | mamonas | riquezas | dinheiro | Termo aramaico, nota na 1ª ocorrência do livro (Mt 6.24; Lc 16.13); em Lc 16.9, 11 com o qualificador do grego: "riquezas injustas" / "dinheiro deste mundo" |
 | μνᾶ | mna | mina | mina | Lc 19.13-25; nota de valor na 1ª ocorrência (cem denários); não converter para talento |
