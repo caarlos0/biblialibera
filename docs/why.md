@@ -114,7 +114,7 @@ In practice, being ecumenical means three commitments:
 
 | Principle | Project decision |
 |-----------|------------------|
-| Translate from the original texts | Sources are the Westminster Leningrad Codex (Hebrew) and Nestle 1904 (Greek), never another translation |
+| Translate from the original texts | Sources are the Westminster Leningrad Codex (Hebrew) and Nestle 1904 (Greek), never another translation; the choice of editions and its implications are explained in `docs/textual-basis.md` |
 | Easy access for all | Free, public domain-friendly licensing (CC BY 4.0); the **simple** register prioritizes immediate comprehension |
 | Adequate explanations and footnotes | Ambiguities and textual variants are always surfaced as footnotes, never silently resolved |
 | Cooperation across traditions | Open repository, open review: anyone can inspect, flag, and correct any verse, regardless of confession |
