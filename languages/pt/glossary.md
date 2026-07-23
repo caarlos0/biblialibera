@@ -20,7 +20,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | קָדוֹשׁ | qadosh | santo | santo/separado para Deus | |
 | שְׁאוֹל | sheol | Sheol | mundo dos mortos | formal mantém com nota na 1ª ocorrência |
 | רוּחַ | ruach | espírito/Espírito | espírito/Espírito | Nota quando "vento/sopro" for possível |
-| גֹּאֵל | goel | resgatador | aquele que resgata | |
+| גֹּאֵל | goel | resgatador | aquele que resgata | Como título divino (Is 41.14; 43.14; 44.6, 24; 47.4; 49.7, 26; 54.5, 8; 59.20; 60.16; 63.16): "Resgatador" maiúsculo nos dois registros |
 | מָנָה | manah | designar | mandar | Providência divina; em Jonas, Deus "designa" peixe, planta, verme e vento |
 | חוּס | chus | ter pena | ter pena | Compaixão que poupa (Jonas 4.10-11) |
 | נִחַם | nacham | arrepender-se | mudar de ideia | Aplicado a Deus é "desistir do que anunciara"; quando é pesar por algo já feito (Gn 6.6), "arrepender-se" nos dois registros, com nota; nota quando necessário |
@@ -57,6 +57,12 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | יוֹם יהוה | yom YHWH | o Dia do SENHOR | o Dia do SENHOR | D maiúsculo; tema central dos profetas (Sf 1.7; Jl; Am 5.18); compostos: "o Dia da ira do SENHOR" |
 | שְׁאֵרִית | sheerit | o remanescente | os que sobrarem | Tema profético (Sf 2.7, 9; 3.13); simple flexiona ("os que restarem") |
 | כְּמָרִים | kemarim | sacerdotes idólatras | sacerdotes que serviam a ídolos | Sf 1.4; 2Rs 23.5; Os 10.5; nota na 1ª ocorrência do livro distinguindo de kohanim |
+| קְדוֹשׁ יִשְׂרָאֵל | qedosh Yisrael | o Santo de Israel | o Santo de Israel | Título característico de Isaías (~28x; tb. Sl 71.22; Jr 50.29) |
+| מַשָּׂא | massa | oráculo (contra) | mensagem (contra) | Títulos proféticos (Is 13-23; Na 1.1; Hc 1.1; Zc 9.1; Ml 1.1); nota "carga" na 1ª ocorrência do livro |
+| אֲדֹנָי יהוה | Adonai YHWH | Senhor DEUS | Senhor DEUS | DEUS em versalete; variante haAdon YHWH tsevaot = "o Soberano, o SENHOR dos Exércitos" (Is 1.24; 3.1; 10.16) |
+| צֶמַח | tsemach | Renovo | Renovo | Termo messiânico técnico (Is 4.2; Jr 23.5; 33.15; Zc 3.8; 6.12), com nota |
+| רְפָאִים | refaim | as sombras | os mortos | Os mortos no Sheol (Is 14.9; 26.14,19; Sl 88.11); formal com nota na 1ª ocorrência do livro |
+| שֵׁכָר | shekhar | bebida forte | bebida forte | Is 5.11; 24.9; 28.7; Lv 10.9; nunca "cerveja" |
 
 ## Novo Testamento (grego)
 

@@ -79,14 +79,18 @@ cross-chunk consistency scan — it catches real drift (e.g. Mark 1:11 vs 9:7).
 - The Workflow harness may deliver `args` to the script as a JSON string; the
   batch script normalizes (`const ARGS = typeof args === 'string' ?
   JSON.parse(args) : args`). Keep that guard when editing the script.
-- Simple-register derivation is IMPLEMENTED in the workflow script (batch 4,
-  Zephaniah pilot): quality held (2 minor flags, both caught by the regular
-  cross-check), but on a tiny book raw tokens rose (227k for 53 vv.: three
-  agents each pay the fixed cost of reading the binding docs) while the Opus
-  share fell ~26%. The saving materializes on chunked books, where the
-  deriver amortizes over ~190-verse chunks; measure again on the next big
-  batch. Still pending: sampling cross-check for low-risk narrative, Haiku
-  for mechanical stages.
+- Simple-register derivation is IMPLEMENTED in the workflow script (batches
+  4-5). Measured at scale on Isaiah (1,291 vv., 7 chunks, 18 agents, 2.03M
+  tokens = ~1,570/verse): translate 900k Opus (44%), derive 735k Sonnet
+  (36%), check 320k, assemble 71k. Verdict: raw tokens rise ~20% vs double
+  translation, but Opus tokens drop ~30% (the derive spend is all Sonnet).
+  Worth it when the Opus limit is the constraint; Isaiah verses are also
+  denser than Psalms (789/verse, old flow), so cross-book comparisons
+  mislead. Derive quality risk is real but caught by the existing gates:
+  Isaiah's only high flag was the deriver flattening divine causatives
+  (63.17); Zephaniah's medium was similar (3.8). Watch for register-drift
+  in derived output during consolidation. Still pending: sampling
+  cross-check, Haiku for mechanical stages.
 - Run batches from a fresh session (long contexts dominate cost); this file +
   the repo docs are the full context a fresh session needs.
 
