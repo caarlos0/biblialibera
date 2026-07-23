@@ -1,11 +1,14 @@
 # Generated review artifacts (rebuild with pipeline/render-review.js)
 review/
 
-# Generated npm data bundle (rebuild with pipeline/build-package.js)
+# Generated npm data bundle + per-language entrypoints (rebuild with
+# pipeline/build-package.js)
 data/
+langs/
 
 # Node
 node_modules/
+*.tgz
 npm-debug.log*
 yarn-error.log*
 *.tsbuildinfo

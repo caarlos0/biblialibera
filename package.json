@@ -1,7 +1,7 @@
 {
-  "name": "@biblialibera/pt",
+  "name": "biblialibera",
   "version": "0.1.0",
-  "description": "Structured Brazilian Portuguese Bible text (formal and simple registers) from the Biblia Libera open translation",
+  "description": "Structured Bible text (formal and simple registers) from the Biblia Libera open translation, one entrypoint per language (biblialibera/pt).",
   "keywords": [
     "bible",
     "biblia",
@@ -28,12 +28,20 @@
       "require": "./index.js"
     },
     "./data/*": "./data/*",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./*": {
+      "types": "./langs/*.d.ts",
+      "import": "./langs/*.mjs",
+      "require": "./langs/*.js"
+    }
   },
   "files": [
     "index.js",
     "index.mjs",
     "index.d.ts",
+    "core.js",
+    "api.d.ts",
+    "langs/",
     "data/"
   ],
   "publishConfig": {
@@ -43,7 +51,7 @@
     "build": "node pipeline/build-package.js",
     "preview": "node pipeline/preview.js",
     "validate": "node pipeline/validate.js",
-    "prepublishOnly": "node pipeline/build-package.js"
+    "prepack": "node pipeline/build-package.js"
   },
   "engines": {
     "node": ">=18"

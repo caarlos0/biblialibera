@@ -17,7 +17,7 @@ The first target language is Brazilian Portuguese, in two registers:
 
 Both registers are generated from the same source texts and the same exegetical base, so they differ in register, not in interpretation.
 
-## Using the text in code (`@biblialibera/pt`)
+## Using the text in code (`biblialibera`)
 
 > **Pre-release (0.x): incomplete and not fully verified.** Only some books
 > are bundled (not the whole Bible yet), and every book is at `status: checked`
@@ -26,38 +26,47 @@ Both registers are generated from the same source texts and the same exegetical 
 > Each book carries its `status` so you can filter. Do not treat 0.x as a
 > final, authoritative text.
 
-The Portuguese text is published to npm as structured JSON with a small,
-dependency-free API. Verse text comes clean (footnote markers and italic
+The text is published to npm as structured JSON with a small, dependency-free
+API. One package, one entrypoint per language: import `biblialibera/<lang>`
+(`biblialibera/pt` today). Verse text comes clean (footnote markers and italic
 markup removed), with footnotes in a separate array.
 
 ```
-npm install @biblialibera/pt
+npm install biblialibera
 ```
 
 ```js
-const { books, getBook, getChapter, getVerse } = require('@biblialibera/pt');
-// or: import { getVerse } from '@biblialibera/pt';
+const pt = require('biblialibera/pt');
+// or: import pt, { getVerse } from 'biblialibera/pt';
 
-getVerse('Jonah.1.1', { register: 'formal' });
+pt.getVerse('Jonah.1.1', { register: 'formal' });
 // {
 //   id: 'Jonah.1.1', chapter: 1, verse: 1,
 //   text: 'A palavra do SENHOR veio a Jonas, filho de Amitai:',
 //   footnotes: ['Hebraico: YHWH, o nome pessoal de Deus. ...']
 // }
 
-getChapter('Jonah', 1, { register: 'simple' }); // { chapter, verses: [...] }
-getBook('Jonah', { register: 'formal' });        // full book with chapters
-books();                                          // per-book summary + status
+pt.getChapter('Jonah', 1, { register: 'simple' }); // { chapter, verses: [...] }
+pt.getBook('Jonah', { register: 'formal' });        // full book with chapters
+pt.books();                                          // per-book summary + status
 ```
 
-API: `books()`, `getBook(book, opts?)`, `getChapter(book, chapter, opts?)`,
-`getVerse('Book.chapter.verse', opts?)`, `registers()`, `language()`. Books
-are identified by OSIS code (`Gen`, `Jonah`, `Matt`, ...); `opts.register` is
-`"formal"` (default) or `"simple"`. Lookups return `null` when a book,
-chapter, or verse is not bundled. Only books that have cleared the automated
-cross-check are shipped; each carries its `status` so consumers can filter.
-The bundle is built from the translation sources by
-`pipeline/build-package.js`.
+The root `biblialibera` is a registry over what is bundled:
+
+```js
+const bl = require('biblialibera');
+bl.languages();        // -> ['pt']
+bl.lang('pt').books(); // same API object as require('biblialibera/pt')
+```
+
+Per-language API: `books()`, `getBook(book, opts?)`,
+`getChapter(book, chapter, opts?)`, `getVerse('Book.chapter.verse', opts?)`,
+`registers()`, `language()`. Books are identified by OSIS code (`Gen`,
+`Jonah`, `Matt`, ...); `opts.register` is `"formal"` (default) or `"simple"`.
+Lookups return `null` when a book, chapter, or verse is not bundled. Only books
+that have cleared the automated cross-check are shipped; each carries its
+`status` so consumers can filter. The bundle is built from the translation
+sources by `pipeline/build-package.js`.
 
 ## Why
 

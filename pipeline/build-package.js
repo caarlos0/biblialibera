@@ -1,14 +1,18 @@
-// Builds the publishable data bundle for the npm package (@biblialibera/pt):
-// parses every translation Markdown file into structured JSON with clean
-// reading text + separated footnotes, and writes them under `data/` alongside
-// a manifest. Run before publishing (wired to `npm run build` /
-// `prepublishOnly`). Output is deterministic (no timestamps) and git-ignored.
+// Builds the publishable bundle for the biblialibera npm package. The source
+// and pipeline are the same for every language; this parses each translation
+// Markdown file into structured JSON (clean reading text + separated footnotes)
+// and emits, per language, a data bundle plus a thin entrypoint so consumers can
+// `require('biblialibera/pt')`. Run before publishing (wired to `npm run build`
+// / `prepack`). Output is deterministic (no timestamps) and git-ignored.
 //
 // Layout produced:
-//   data/manifest.json              language, registers, per-book summary
-//   data/<register>/<Book>.json     one book, one register, cleaned verses
+//   data/<lang>/manifest.json              language, registers, per-book summary
+//   data/<lang>/<register>/<Book>.json     one book, one register, cleaned verses
+//   langs/<lang>.js  .mjs  .d.ts           entrypoint bound to data/<lang> (subpath)
 //
-// Usage: node pipeline/build-package.js
+// A language is bundled when translations/<lang>/ exists and
+// languages/<lang>/book-names.json is present. By default every such language is
+// built; pass codes to restrict, e.g. `node pipeline/build-package.js pt`.
 
 const fs = require('fs');
 const path = require('path');
@@ -16,25 +20,40 @@ const { parseTranslationMd } = require('./lib/translation-md');
 const { cleanVerse } = require('./lib/clean-verse');
 
 const ROOT = path.join(__dirname, '..');
-const LANG = 'pt';
 const REGISTERS = ['formal', 'simple'];
-const SRC = path.join(ROOT, 'translations', LANG);
-const OUT = path.join(ROOT, 'data');
-const BOOK_NAMES = JSON.parse(
-  fs.readFileSync(path.join(ROOT, 'languages', LANG, 'book-names.json'), 'utf8'),
-);
-const CANONICAL_ORDER = Object.keys(BOOK_NAMES);
+const DATA_DIR = path.join(ROOT, 'data');
+const LANGS_DIR = path.join(ROOT, 'langs');
 
-function build() {
-  fs.rmSync(OUT, { recursive: true, force: true });
-  fs.mkdirSync(OUT, { recursive: true });
+// Languages that have both a translations/ tree and a book-names map.
+function discoverLanguages() {
+  const base = path.join(ROOT, 'translations');
+  if (!fs.existsSync(base)) return [];
+  return fs
+    .readdirSync(base, { withFileTypes: true })
+    .filter((e) => e.isDirectory())
+    .map((e) => e.name)
+    .filter((lang) =>
+      fs.existsSync(path.join(ROOT, 'languages', lang, 'book-names.json')),
+    )
+    .sort();
+}
 
+// Build data/<lang>/ from translations/<lang>/. Returns { books, verses }.
+function buildLanguage(lang) {
+  const src = path.join(ROOT, 'translations', lang);
+  const out = path.join(DATA_DIR, lang);
+  const bookNames = JSON.parse(
+    fs.readFileSync(path.join(ROOT, 'languages', lang, 'book-names.json'), 'utf8'),
+  );
+  const canonicalOrder = Object.keys(bookNames);
+
+  fs.mkdirSync(out, { recursive: true });
   const summaries = new Map(); // book -> summary object
 
   for (const register of REGISTERS) {
-    const dir = path.join(SRC, register);
+    const dir = path.join(src, register);
     if (!fs.existsSync(dir)) continue;
-    fs.mkdirSync(path.join(OUT, register), { recursive: true });
+    fs.mkdirSync(path.join(out, register), { recursive: true });
 
     const files = fs
       .readdirSync(dir)
@@ -49,10 +68,10 @@ function build() {
       try {
         parsed = parseTranslationMd(content, book);
       } catch (e) {
-        throw new Error(`${register}/${file}: ${e.message}`);
+        throw new Error(`${lang}/${register}/${file}: ${e.message}`);
       }
 
-      const meta = BOOK_NAMES[book] || { name: parsed.title, abbrev: book };
+      const meta = bookNames[book] || { name: parsed.title, abbrev: book };
       let verseCount = 0;
       const chapters = parsed.chapters.map((c) => ({
         chapter: c.chapter,
@@ -73,7 +92,7 @@ function build() {
         chapters,
       };
       fs.writeFileSync(
-        path.join(OUT, register, `${book}.json`),
+        path.join(out, register, `${book}.json`),
         JSON.stringify(bookData) + '\n',
       );
 
@@ -96,23 +115,88 @@ function build() {
   }
 
   const books = [...summaries.values()].sort(
-    (a, b) => CANONICAL_ORDER.indexOf(a.book) - CANONICAL_ORDER.indexOf(b.book),
+    (a, b) => canonicalOrder.indexOf(a.book) - canonicalOrder.indexOf(b.book),
   );
   for (const b of books) {
     for (const r of REGISTERS) if (!(r in b.status)) b.status[r] = null;
   }
 
-  const manifest = { language: LANG, registers: REGISTERS, books };
+  const manifest = { language: lang, registers: REGISTERS, books };
   fs.writeFileSync(
-    path.join(OUT, 'manifest.json'),
+    path.join(out, 'manifest.json'),
     JSON.stringify(manifest, null, 2) + '\n',
   );
 
-  const totalVerses = books.reduce((n, b) => n + b.verses, 0);
+  const verses = books.reduce((n, b) => n + b.verses, 0);
+  return { books: books.length, verses };
+}
+
+// Write langs/<lang>.{js,mjs,d.ts}: a thin entrypoint binding core.js to
+// data/<lang>, so `require('biblialibera/<lang>')` resolves here.
+function writeEntrypoint(lang) {
+  fs.mkdirSync(LANGS_DIR, { recursive: true });
+  const banner = '// Generated by pipeline/build-package.js. Do not edit.\n';
+
+  fs.writeFileSync(
+    path.join(LANGS_DIR, `${lang}.js`),
+    banner +
+      "const path = require('path');\n" +
+      "const createApi = require('../core.js');\n" +
+      `module.exports = createApi(path.join(__dirname, '..', 'data', '${lang}'));\n`,
+  );
+
+  fs.writeFileSync(
+    path.join(LANGS_DIR, `${lang}.mjs`),
+    banner +
+      "import { createRequire } from 'module';\n" +
+      'const require = createRequire(import.meta.url);\n' +
+      `const api = require('./${lang}.js');\n` +
+      'export const language = api.language;\n' +
+      'export const registers = api.registers;\n' +
+      'export const books = api.books;\n' +
+      'export const getBook = api.getBook;\n' +
+      'export const getChapter = api.getChapter;\n' +
+      'export const getVerse = api.getVerse;\n' +
+      'export default api;\n',
+  );
+
+  fs.writeFileSync(
+    path.join(LANGS_DIR, `${lang}.d.ts`),
+    banner +
+      "export * from '../api';\n" +
+      "import _default from '../api';\n" +
+      'export default _default;\n',
+  );
+}
+
+function build() {
+  const requested = process.argv.slice(2);
+  const available = discoverLanguages();
+  const langs = requested.length ? requested : available;
+
+  if (!langs.length) {
+    throw new Error('no languages to build (none discovered under translations/)');
+  }
+  for (const lang of langs) {
+    if (!available.includes(lang)) {
+      throw new Error(
+        `language "${lang}" not available; discovered: ${available.join(', ') || '(none)'}`,
+      );
+    }
+  }
+
+  fs.rmSync(DATA_DIR, { recursive: true, force: true });
+  fs.rmSync(LANGS_DIR, { recursive: true, force: true });
+
+  for (const lang of langs) {
+    const { books, verses } = buildLanguage(lang);
+    writeEntrypoint(lang);
+    console.log(
+      `Built ${lang}: ${books} books, ${verses} verses (${REGISTERS.join(' + ')})`,
+    );
+  }
   console.log(
-    `Built ${books.length} books, ${totalVerses} verses (${REGISTERS.join(
-      ' + ',
-    )}) -> ${path.relative(ROOT, OUT)}/`,
+    `-> data/<lang>/ + langs/<lang>.{js,mjs,d.ts} for: ${langs.join(', ')}`,
   );
 }
 
