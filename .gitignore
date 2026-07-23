@@ -1,1 +1,26 @@
+# Generated review artifacts (rebuild with pipeline/render-review.js)
 review/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Env / local secrets
+.env
+.env.*
+!.env.example
+
+# Misc
+*.log
+tmp/
