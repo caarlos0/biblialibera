@@ -17,7 +17,7 @@ derivações do registro simples (Sonnet), montagem e cross-check em 2 escopos.
 | Fórmula do choro no simple (8.12; 22.13) | "Ali vai haver choro e ranger de dentes", idêntica nas 6 ocorrências | Glossário: fórmula fixa; dois blocos tinham variações ("um ranger de dentes de dor", "as pessoas vão chorar e ranger os dentes") |
 | synteleia em 24.3 no simple | "o fim dos tempos" | Unificação com 13.39, 40, 49 e 28.20; o bloco 23-25 tinha parafraseado "o mundo vai terminar" |
 | seleniazomai (4.24; 17.15, formal) | Grafia "epiléptico" | Drift ortográfico entre blocos (epiléptico/epilético); forma com p é a padrão no registro formal |
-| Nota de Sinédrio | Só na 1ª ocorrência (5.22); removida a duplicata de 26.59 | Política de nota na 1ª ocorrência (mesma correção do lote 2 com "holocausto") |
+| Nota de Sinédrio | Mantida em 5.22 e também em 26.59 | Decisão do usuário (2026-07-23): a 2ª ocorrência está a 21 capítulos da 1ª, na narrativa da paixão; a nota repetida ajuda o leitor, exceção à política de nota só na 1ª ocorrência |
 | oikodespotes | "dono da casa" (10.25; 13.27, 52; 24.43) vs "dono de uma propriedade" (20.1, 11; 21.33) | Contexto decide (casa vs propriedade rural); não é drift, registrado no glossário |
 | Glossário +12 termos | makarios, Reino dos céus, hypokrites, fórmula pleroo (antes do lote); oligopistos, trevas de fora, synteleia, parousia, Belzebu, syndoulos, metamelomai, seleniazomai, talanton, magoi, oikodespotes (na consolidação) | Termos recorrentes de Mateus; regra do glossário exige registro antes de prosseguir |
 

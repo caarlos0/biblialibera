@@ -1986,7 +1986,7 @@ status: checked
 
 **58** Pedro o seguia de longe, até o pátio do sumo sacerdote; entrou e sentou-se entre os guardas, para ver o fim.
 
-**59** Os chefes dos sacerdotes e todo o Sinédrio procuravam um falso testemunho contra Jesus para o matarem,
+**59** Os chefes dos sacerdotes e todo o Sinédrio^[Sinédrio: o conselho supremo dos judeus.] procuravam um falso testemunho contra Jesus para o matarem,
 
 **60** mas não encontraram, embora se apresentassem muitas falsas testemunhas. Por fim, apresentaram-se duas
 
