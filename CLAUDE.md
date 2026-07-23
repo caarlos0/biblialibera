@@ -18,6 +18,8 @@ lives in versioned docs — read them before acting, do not improvise:
 ## Key commands
 
 ```
+npm run validate                  # every translated file, or: npm run validate -- <Book> ...
+npm run preview -- <Book>         # render + open review HTML, both registers (--no-open to skip)
 node pipeline/validate-translation.js translations/pt/<reg>/<Book>.md sources/<n4|wlc>/<Book>.txt
 node pipeline/parse-translation.js translations/pt/<reg>/<Book>.md   # -> JSON
 node pipeline/render-review.js <translation.md> review/<name>.html --register "<label>"

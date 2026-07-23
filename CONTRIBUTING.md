@@ -47,7 +47,7 @@ existing text via review.
 ## Contributing without running agents
 
 The most valuable contribution is **human review**: read a book (as Markdown,
-or as HTML via `node pipeline/render-review.js`), propose corrections via PR,
+or as HTML via `npm run preview -- <Book>`), propose corrections via PR,
 and when a native-speaker review of a whole book is complete, its metadata
 block moves to `status: reviewed` with `reviewed-by` and `last-review`. See
 `docs/format.md` for the file grammar and `languages/pt/review-status.md` for
@@ -57,7 +57,7 @@ Translation corrections must keep the verse structure intact; run the
 validator before submitting:
 
 ```bash
-node pipeline/validate-translation.js translations/pt/<reg>/<Book>.md sources/<n4|wlc>/<Book>.txt
+npm run validate -- <Book>    # or plain: npm run validate (all books)
 ```
 
 ## Ground rules

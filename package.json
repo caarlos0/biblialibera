@@ -1,0 +1,20 @@
+{
+  "name": "biblialibera",
+  "version": "0.1.0",
+  "description": "Open, transparent, AI-assisted Bible translation from the original languages into modern Brazilian Portuguese",
+  "homepage": "https://biblialibera.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/biblialibera/biblialibera.git"
+  },
+  "author": "Lucas Merencia <lucas.merencia@gmail.com> (https://github.com/merencia)",
+  "license": "CC-BY-4.0",
+  "private": true,
+  "scripts": {
+    "preview": "node pipeline/preview.js",
+    "validate": "node pipeline/validate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
