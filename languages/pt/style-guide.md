@@ -23,16 +23,30 @@ aqui exigem regerar ou revisar os livros já traduzidos, então altere com crit�
 - Primeira ocorrência em cada livro recebe nota explicando o hebraico.
 
 ### Tratamento pronominal
-- **Você/vocês** nos dois registros, inclusive quando alguém se dirige a Deus.
-- Nunca "tu"/"vós". Imperativos na forma correspondente ("vá", "façam").
-- **Exceção (só no registro formal)**: quando é Deus falando, o Decálogo
-  (Êx 20.2-17; Dt 5.6-21) e as fórmulas solenes de autoapresentação divina
-  dirigidas a um indivíduo mantêm a 2ª pessoa do singular do hebraico
-  ("Eu sou o SENHOR, teu Deus, que te tirei da terra do Egito"; "Não matarás").
-  A exceção cobre a sentença da fórmula e os elementos sintaticamente presos a
-  ela (oração relativa, aposto), não o discurso ao redor, que segue com "você".
-  Com destinatário plural, sempre "vocês", nunca "vós". O simple usa "você"
-  também nesses trechos. Decisão do usuário, 2026-07-23.
+- Regra geral: **você/vocês** nos dois registros. Nunca "vós"; destinatário
+  plural é sempre "vocês", inclusive quando Deus fala a um grupo.
+- **2ª pessoa do singular envolvendo Deus = "tu" integral** (tu, te, ti,
+  contigo, teu/tua, verbos na 2ª pessoa), nos DOIS registros:
+  - alguém falando **com** Deus: oração, salmo, súplica, voto, lamento
+    ("SENHOR, tu me sondas e me conheces"; "Pois o Sheol não pode louvar-te");
+  - **Deus falando** a um destinatário singular, diretamente, pelo Anjo do
+    SENHOR falando como Deus, pela voz do céu ("Tu és o meu Filho amado") ou
+    em oráculo profético em que o "eu" é Deus. Inclui coletivo personificado
+    no singular do original ("Não temas, ó Jacó, meu servo").
+  - O Decálogo (Êx 20.2-17; Dt 5.6-21) e as fórmulas de autoapresentação
+    divina seguem esta regra ("Eu sou o SENHOR, teu Deus"; "Não matarás").
+- **Jesus nos Evangelhos**: diálogo narrativo com Jesus ou de Jesus usa
+  "você", como conversa real; o tu fica para a oração ao Pai (Pai Nosso,
+  Getsêmani) e para o AT citado ("Deus meu, Deus meu, por que me
+  abandonaste?").
+- Humanos entre si: sempre você/vocês.
+- Imperativos de tu: usar as formas naturais no PT-BR atual (vai, vem, toma,
+  ouve, olha, sobe, lembra-te, sê). Formas arcaicas (faze, dize, traze)
+  devem ser evitadas: preferir o futuro ("farás", "dirás"), frequente no
+  próprio hebraico, ou reformular.
+- Decisão do usuário, 2026-07-23; substitui a regra anterior (você também
+  com Deus) e a exceção restrita ao Decálogo. Correção retroativa aplicada
+  a todos os livros traduzidos.
 
 ### Nomes próprios
 - Grafia consolidada no uso brasileiro (tradição Almeida): Jerusalém, Isaque,
