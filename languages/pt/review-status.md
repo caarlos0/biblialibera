@@ -14,17 +14,11 @@ do próprio arquivo Markdown (`status`, e para revisados `reviewed-by` e
 idioma: ao mudar o estágio de um arquivo, atualize o bloco de metadados e a
 linha correspondente aqui, com a data (AAAA-MM-DD) nas observações.
 
-## Piloto
-
-| Livro | formal | simple | Observações |
-|-------|--------|--------|-------------|
-| Jonas | verificado | verificado | Piloto AT. Traduzido do WLC, cross-checked (0 flags altos/médios) e calibrado (notas de ambiguidade nos dois registros, glossário +4 termos) em 2026-07-22 |
-| Filemom | verificado | verificado | Piloto NT. Traduzido do Nestle 1904, cross-checked (0 flags altos, 2 médios e 2 baixos corrigidos) e revisado contra o grego em 2026-07-22 |
-
 ## Antigo Testamento
 
 | Livro | formal | simple | Observações |
 |-------|--------|--------|-------------|
+| Jonas | verificado | verificado | Piloto AT. Traduzido do WLC, cross-checked (0 flags altos/médios) e calibrado (notas de ambiguidade nos dois registros, glossário +4 termos) em 2026-07-22 |
 | Gênesis | verificado | verificado | Lote 2 (workflow). Traduzido em 9 blocos do WLC, montado e validado (1533 vv.), cross-check 0 flags, 5 correções de consistência entre blocos (aliança eterna, fecundos, fórmula genealógica unificada em "tinha N anos quando gerou" (Gn 5 e 11, ajustada em revisão), hesed no simple, nota duplicada de holocausto) em 2026-07-22 |
 | Salmos | verificado | verificado | Lote 3 (workflow). Traduzido em 14 blocos do WLC, montado e validado (2527 vv., numeração hebraica: títulos = v. 1), cross-check em 4 escopos: 0 flags altos/médios, 3 baixos corrigidos (72.8, 110.6, 132.17), 2 correções de consistência entre blocos (sosanim em 69.1, misgav em 9.10) em 2026-07-22 |
 | Sofonias | verificado | verificado | Lote 4 (workflow, fluxo novo: formal Opus, simple derivado por Sonnet e verificado contra a fonte). 53 vv. validados, cross-check 1 flag médio e 1 baixo corrigidos (3.8 e 2.5 no simple) em 2026-07-22 |
@@ -34,6 +28,7 @@ linha correspondente aqui, com a data (AAAA-MM-DD) nas observações.
 
 | Livro | formal | simple | Observações |
 |-------|--------|--------|-------------|
+| Filemom | verificado | verificado | Piloto NT. Traduzido do Nestle 1904, cross-checked (0 flags altos, 2 médios e 2 baixos corrigidos) e revisado contra o grego em 2026-07-22 |
 | Marcos | verificado | verificado | Lote 1 (workflow). Traduzido em 4 blocos do Nestle 1904, montado e validado (674 vv.), cross-check 0 flags, 3 correções de consistência entre blocos em 2026-07-22 |
 | Tito | verificado | verificado | Lote 1. Cross-check 0 altos/médios, 1 baixo corrigido (3.10) em 2026-07-22 |
 | Judas | verificado | verificado | Lote 1. Cross-check 1 médio e 2 baixos corrigidos (vv. 7, 12, 16) em 2026-07-22 |
