@@ -13,6 +13,7 @@ Sonnet), preservados na íntegra; nenhuma base foi inferida.
 | v.7 simple | Nota adicionada: "No grego, literalmente: 'foram atrás de outra carne'" | Flag do cross-check (baixo): a paráfrase "relações fora da ordem natural" é defensável, mas explicitava exegese sem nota; formal permanece literal ("outra carne") |
 | Glossário +3: despotes ("Soberano"/"dono e Senhor"), asebeia ("impiedade"/"falta de respeito a Deus"), eleos ("misericórdia") | Adicionados | Candidatos do tradutor; despotes reaparece em 2Pe 2.1 |
 | agapai (v.12, "festas de amor fraterno"/"refeições de amor") | Candidato não incorporado ao glossário | Escolha editorial: ocorrência única até aqui; reavaliar quando aparecer de novo |
+| v.1 doulos Iesou Christou: "servo de Jesus Cristo" (antes "escravo"), nota com o literal nos dois registros | Alterado pós-lote em 2026-07-22 | Decisão do usuário: na autodesignação diante de Deus/Cristo, doulos vira "servo". Regra atualizada no glossário |
 
 ## Decisões exegéticas do tradutor
 

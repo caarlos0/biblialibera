@@ -10,6 +10,7 @@ Sonnet), preservados na íntegra; nenhuma base foi inferida.
 |-------|---------|------|
 | 3.10 simple | "avise uma primeira e uma segunda vez. Depois disso, afaste-se dela" (antes: "Se a pessoa não mudar, afaste-se") | Flag do cross-check (baixo): o grego não tem a condicional explícita; inferência sem nota removida |
 | Glossário +Pastorais: eusebeia ("piedade"/"vida que agrada a Deus"), hygiainousa didaskalia ("sã doutrina"/"ensino correto"), sophron ("sensato"/"equilibrado"), kala erga ("boas obras"/"boas ações"), epiphaneia ("manifestação"/"o dia em que vai aparecer"), episkopos ("bispo") | Adicionados | Candidatos do tradutor; termos-chave recorrentes nas Pastorais, fixados antes de 1-2 Timóteo |
+| 1.1 doulos theou: "servo de Deus" (antes "escravo de Deus"), nota com o literal nos dois registros | Alterado pós-lote em 2026-07-22 | Decisão do usuário: na autodesignação diante de Deus/Cristo, doulos vira "servo"; escravidão literal (2.9) segue "escravo". Regra atualizada no glossário |
 
 ## Decisões exegéticas do tradutor
 

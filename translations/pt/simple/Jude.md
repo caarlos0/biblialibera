@@ -6,7 +6,7 @@ status: checked
 
 ## 1
 
-**1** Eu, Judas, escravo de Jesus Cristo e irmão de Tiago, *escrevo* a vocês que foram chamados. Deus, o Pai, ama vocês, e vocês estão guardados para Jesus Cristo^[Outra tradução possível: "guardados por Jesus Cristo".].
+**1** Eu, Judas, servo^[No original grego, a palavra é "doulos", que quer dizer "escravo".] de Jesus Cristo e irmão de Tiago, *escrevo* a vocês que foram chamados. Deus, o Pai, ama vocês, e vocês estão guardados para Jesus Cristo^[Outra tradução possível: "guardados por Jesus Cristo".].
 
 **2** Que a misericórdia, a paz e o amor aumentem cada vez mais para vocês.
 

@@ -6,7 +6,7 @@ status: checked
 
 ## 1
 
-**1** Paulo, escravo de Deus e apóstolo de Jesus Cristo, para levar os escolhidos de Deus à fé e ao pleno conhecimento da verdade que conduz à piedade,^[Ou: "segundo a fé dos escolhidos de Deus e o conhecimento da verdade". A preposição grega katá pode indicar propósito ou conformidade.]
+**1** Paulo, servo^[Grego: "doulos", literalmente "escravo".] de Deus e apóstolo de Jesus Cristo, para levar os escolhidos de Deus à fé e ao pleno conhecimento da verdade que conduz à piedade,^[Ou: "segundo a fé dos escolhidos de Deus e o conhecimento da verdade". A preposição grega katá pode indicar propósito ou conformidade.]
 
 **2** na esperança da vida eterna, que Deus, que não mente, prometeu antes dos tempos eternos.
 

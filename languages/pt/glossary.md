@@ -86,7 +86,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | λόγος | logos | Palavra (João 1) / palavra | Palavra (João 1) / mensagem | |
 | κοινωνία | koinonia | comunhão | comunhão | Nota quando o genitivo for ambíguo (ex.: Fm 6) |
 | σπλάγχνα | splanchna | coração | coração | Afeto profundo; nunca o literal "entranhas" |
-| δοῦλος | doulos | escravo | escravo | Não suavizar para "servo" |
+| δοῦλος | doulos | escravo / servo | escravo / servo | Escravidão literal e social (parábolas, códigos domésticos, Filemom): "escravo", não suavizar. Autodesignação do crente diante de Deus/Cristo ("doulos de Deus/de Jesus Cristo", aberturas de cartas): "servo", com nota registrando o literal "escravo" na primeira ocorrência do livro. Decisão do usuário, 2026-07-22 |
 | ἅγιοι | hagioi | os santos | o povo de Deus | Plural: a comunidade dos que pertencem a Deus |
 | συνεργός | synergos | cooperador | companheiro de trabalho | |
 | ἀγαπητός | agapetos | amado | querido | Exceção: na voz divina sobre o Filho e em alusões cristológicas (Mc 1.11; 9.7; 12.6 e paralelos), "amado" nos dois registros |

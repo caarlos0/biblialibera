@@ -6,7 +6,7 @@ status: checked
 
 ## 1
 
-**1** Judas, escravo de Jesus Cristo e irmão de Tiago, aos que foram chamados, amados em Deus Pai e guardados para Jesus Cristo^[Ou: "guardados por Jesus Cristo".]:
+**1** Judas, servo^[Grego: "doulos", literalmente "escravo".] de Jesus Cristo e irmão de Tiago, aos que foram chamados, amados em Deus Pai e guardados para Jesus Cristo^[Ou: "guardados por Jesus Cristo".]:
 
 **2** Que a misericórdia, a paz e o amor sejam multiplicados a vocês.
 

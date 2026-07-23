@@ -6,7 +6,7 @@ status: checked
 
 ## 1
 
-**1** Eu, Paulo, sou escravo de Deus e apóstolo de Jesus Cristo. Fui enviado para levar os escolhidos de Deus a crer e a conhecer plenamente a verdade. Essa verdade ensina a viver de um jeito que agrada a Deus.^[Outra tradução possível: "de acordo com a fé dos escolhidos de Deus e o conhecimento da verdade".]
+**1** Eu, Paulo, sou servo^[No original grego, a palavra é "doulos", que quer dizer "escravo".] de Deus e apóstolo de Jesus Cristo. Fui enviado para levar os escolhidos de Deus a crer e a conhecer plenamente a verdade. Essa verdade ensina a viver de um jeito que agrada a Deus.^[Outra tradução possível: "de acordo com a fé dos escolhidos de Deus e o conhecimento da verdade".]
 
 **2** A nossa esperança é a vida eterna. Deus, que nunca mente, prometeu essa vida antes do começo dos tempos.
 
