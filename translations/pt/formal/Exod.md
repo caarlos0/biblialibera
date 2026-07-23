@@ -1464,7 +1464,7 @@ status: checked
 
 **1** Faça o tabernáculo com dez cortinas de linho fino trançado e de *fios de* azul, púrpura e carmesim; você as fará com querubins, trabalho de artífice hábil.
 
-**2** Cada cortina terá vinte e oito côvados^[O côvado media cerca de 45 centímetros.] de comprimento e quatro côvados de largura; todas as cortinas terão a mesma medida.
+**2** Cada cortina terá vinte e oito côvados de comprimento e quatro côvados de largura; todas as cortinas terão a mesma medida.
 
 **3** Cinco cortinas serão unidas uma à outra, e as outras cinco cortinas também serão unidas uma à outra.
 
