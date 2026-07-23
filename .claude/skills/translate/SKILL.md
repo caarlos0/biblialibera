@@ -51,12 +51,22 @@ Run from a fresh session (long contexts dominate cost).
 
 ## 3. Consolidate (orchestrator, after the workflow returns)
 
-1. Read every check's `flags`, the `deriveReports` (verses where the deriver
-   thinks the formal diverges from the source, plus register decisions) and
-   the assembly consistency report. If the result was truncated, read the
-   run's `journal.jsonl`.
+1. Read every check's `flags` AND every audit's `flags` (the audit stage runs
+   in parallel against versioned public-domain references, same schema), the
+   `deriveReports` (verses where the deriver thinks the formal diverges from
+   the source, plus register decisions) and the assembly consistency report.
+   If the result was truncated, read the run's `journal.jsonl`.
+1b. Gate comparison (trial period, while both stages run): per book, diff the
+   cross-check flags against the audit flags. Note verses only the cross-check
+   caught, only the audit caught, and both. This is the evidence for deciding
+   whether the audit can replace the cross-check; record the tally in the
+   decision log. Consolidate the UNION of both flag sets (a real flag from
+   either gate is a real flag). Low-severity flags vary run to run: treat
+   high/medium as firm signal, low as "worth a look".
 2. Inspect each flagged verse yourself against the source before editing;
-   checkers are strict but not infallible.
+   checkers and auditors are strict but not infallible. For an audit flag,
+   the original-language `source` is the sole arbiter; a reference is a
+   witness, never a correction to copy.
 3. Apply fixes with Edit; also fix consistency-scan drift (glossary wins).
    NEVER delete a footnote during consolidation: repeated explanatory notes
    stay (user decision, 2026-07-23); fixes may reword a note, never drop it.
