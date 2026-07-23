@@ -61,7 +61,8 @@ fluência permitir.
 - Vocabulário teológico consolidado é permitido ("justificação", "santificação",
   "propiciação"), com nota explicativa na primeira ocorrência quando o termo for opaco.
 - Pesos, medidas e moedas: **termos originais** (côvado, efa, siclo, denário),
-  com nota de conversão aproximada na primeira ocorrência de cada livro.
+  com nota de conversão aproximada na primeira ocorrência de cada livro;
+  repetir a nota quando o termo reaparece longe da primeira (outro capítulo).
 
 ## Registro simple
 
@@ -91,12 +92,17 @@ Usar nota (`^[...]`, ver `docs/format.md`) quando:
 Formato da nota: começa com a alternativa ou explicação, sem fórmulas longas.
 Ex.: `^[Ou: "expansão". Hebraico: raqia.]`
 
-Política por registro:
-- Notas de **ambiguidade** (casos 1, 2 e 4): nos **dois** registros, sempre.
-  No simple, a redação da nota é simples como o texto ("Outra tradução
-  possível: ...").
+Política por registro (decisão do usuário, 2026-07-23):
+- **Toda nota acompanha o texto nos dois registros.** No simple, a redação
+  da nota é simples como o texto ("Outra tradução possível: ...",
+  "No grego, ...").
 - Notas **eruditas** (jogo de palavras, comentário de motivo literário,
-  detalhe do hebraico/grego que não muda o sentido): só no formal.
+  detalhe do hebraico/grego) também entram no simple, reformuladas em
+  linguagem simples; a derivação nunca as descarta.
+- **Nota nunca é removida** em derivação, consolidação ou revisão; uma
+  correção pode reformular a nota, nunca apagá-la. Notas repetidas são
+  bem-vindas: quem lê um trecho curto no meio do livro não viu a primeira
+  ocorrência, e sem a repetição a informação se perde.
 
 ## Consistência terminológica
 

@@ -34,6 +34,11 @@ Rules:
 3. Where the original allows more than one defensible reading, choose the most
    contextually supported one and add a footnote `^[Ou: "..."]` with the
    alternative. Never resolve ambiguity silently.
+   Every footnote appears in EVERY register: the simple register rephrases it
+   plainly, never drops it. Footnotes are never removed at any later stage.
+   Repeat explanatory notes (term, measure, coin) when the term reappears far
+   from its first occurrence: a reader of a short passage mid-book must not
+   lose the information.
 4. Words required by the target language but absent in the original go in
    italics `*...*`. Use sparingly; natural syntax is not "added words".
 5. Follow the glossary for every listed term. If you meet a recurring term the

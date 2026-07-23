@@ -116,7 +116,7 @@ Output: ${SCRATCH}/${b.osis}-simple-${c.label}.md — same fragment format as th
 
 Rules:
 - Glossary simple column is binding; apply it wherever the formal used the formal column.
-- Footnotes follow the style guide's per-register policy: ambiguity and textual-variant notes stay in the simple register, rephrased plainly; erudite/transliteration notes are formal-only unless the care points say otherwise.
+- Footnotes: EVERY footnote in the formal carries over to the simple register, rephrased plainly ("Outra tradução possível: ...", "No grego, ..."). This includes erudite/transliteration/wordplay notes. Never drop a note; a reader opening a short passage mid-book must not lose the information. (User decision, 2026-07-23.)
 - Keep italics marking translator-supplied words; the simple register may supply more words for first-read clarity, all italicized.
 - Verse-by-verse, verify against the SOURCE line that no clause was lost or added relative to the original; if the formal itself seems to diverge from the source, do NOT fix the formal — copy the best simple rendering you can and REPORT the verse.
 - Never use the em dash. Do not modify the formal fragment or any other file.
@@ -151,7 +151,7 @@ ${b.care ? '\nCare points (register-specific rules included):\n' + b.care : ''}
 
 Rules:
 - Glossary simple column is binding; apply it wherever the formal used the formal column.
-- Footnotes follow the style guide's per-register policy: ambiguity and textual-variant notes stay in the simple register, rephrased plainly; erudite/transliteration notes are formal-only unless the care points say otherwise.
+- Footnotes: EVERY footnote in the formal carries over to the simple register, rephrased plainly ("Outra tradução possível: ...", "No grego, ..."). This includes erudite/transliteration/wordplay notes. Never drop a note; a reader opening a short passage mid-book must not lose the information. (User decision, 2026-07-23.)
 - Keep italics marking translator-supplied words; the simple register may supply more words for first-read clarity, all italicized.
 - Verse-by-verse, verify against the SOURCE line that no clause was lost or added relative to the original; if the formal itself seems to diverge from the source, do NOT fix the formal — copy the best simple rendering you can and REPORT the verse.
 - Never use the em dash. Do not modify the formal file or any other file.

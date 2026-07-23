@@ -113,5 +113,10 @@ Run from a fresh session (long contexts dominate cost).
   2026-07-23; it supersedes the earlier dedupe-keeping-the-first practice.
   The "note at 1st occurrence" glossary policy says where a note MUST exist,
   not that later ones may be stripped. Fix drift in the main text only.
+- The simple register carries EVERY formal note, rephrased plainly; the old
+  "erudite notes are formal-only" policy is dead (user decision, 2026-07-23;
+  style guide and workflow prompts updated). Books derived before batch 9
+  had erudite notes dropped from the simple; a retroactive sync restores
+  them.
 - One glossary term = one rendering across BOTH registers unless context
   changes the sense (e.g. nomikos = "perito na Lei" in formal and simple).
