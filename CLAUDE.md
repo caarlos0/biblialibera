@@ -16,6 +16,10 @@ them before acting, do not improvise:
   preference; grows with every batch
 - `languages/pt/review-status.md` — aggregate per-book status
 - `pipeline/prompts/translate-book.md` — canonical translation prompt
+- `references/README.md` — project-level audit references (BSB, Riveduta 1927)
+  and the hard rule: audit references only flag divergences, they are NEVER a
+  translation source; language-level ones live in `languages/<lang>/references/`
+  (pt: TB 1917)
 
 ## Key commands
 

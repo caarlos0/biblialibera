@@ -39,6 +39,14 @@ To add language `<lang>` (BCP 47 code: `pt`, `es`, `en`...):
    One Markdown file per book, named by OSIS code (`Jonah.md`), following
    `docs/format.md`.
 
+6. **`languages/<lang>/references/`** (optional, recommended)
+   Public-domain translations in the target language used only to audit
+   meaning, complementing the project-level references in `references/`
+   (BSB, Riveduta 1927). Any number per language, same repo format
+   (`<osisID>\t<text>`, one file per book), with a README recording
+   provenance, license and alignment caveats. Audit references are never
+   a translation source; see `references/README.md` for the rule.
+
 ## Ground rules
 
 - The style guide and glossary are written in the target language (reviewers are
