@@ -14,7 +14,7 @@ status: checked
 
 **4** Dã e Naftali, Gade e Aser.
 
-**5** Ao todo, os descendentes diretos de Jacó eram setenta pessoas; José já estava no Egito.
+**5** Ao todo, os descendentes diretos de Jacó^[No hebraico, a frase é: "todas as pessoas que saíram do corpo de Jacó".] eram setenta pessoas; José já estava no Egito.
 
 **6** Depois, José morreu. Morreram também todos os seus irmãos e toda aquela geração.
 
@@ -36,7 +36,7 @@ status: checked
 
 **15** O rei do Egito falou com as parteiras hebreias. Uma se chamava Sifrá, e a outra, Puá,
 
-**16** e disse: "Quando vocês ajudarem as mulheres hebreias a ter filhos, prestem atenção no momento do parto: se for menino, matem-no; se for menina, deixem viver."
+**16** e disse: "Quando vocês ajudarem as mulheres hebreias a ter filhos, prestem atenção no momento do parto^[No hebraico, o texto diz que elas deveriam observar as mulheres "sobre as duas pedras", provavelmente um banco de pedra usado na hora de dar à luz.]: se for menino, matem-no; se for menina, deixem viver."
 
 **17** Mas as parteiras tinham temor a Deus. Elas não fizeram o que o rei do Egito tinha ordenado; deixaram os meninos viverem.
 
@@ -46,17 +46,17 @@ status: checked
 
 **20** Deus abençoou as parteiras; e o povo cresceu em número e ficou muito forte.
 
-**21** E, porque as parteiras temeram a Deus, ele lhes deu *suas próprias* famílias.
+**21** E, porque as parteiras temeram a Deus, ele lhes deu *suas próprias* famílias.^[No hebraico, a frase é: "fez casas para elas".]
 
-**22** Então o faraó deu esta ordem a todo o seu povo: "Todo menino que nascer, joguem no rio Nilo; mas toda menina, deixem viver."
+**22** Então o faraó deu esta ordem a todo o seu povo: "Todo menino que nascer, joguem no rio Nilo^[No hebraico, o texto diz apenas "o rio" (em hebraico, yeor), que é o Nilo.]; mas toda menina, deixem viver."
 
 ## 2
 
 **1** Um homem da família de Levi casou-se com uma mulher da família de Levi.
 
-**2** A mulher engravidou e teve um filho; vendo que ele era bonito, ela o escondeu por três meses.
+**2** A mulher engravidou e teve um filho; vendo que ele era bonito^[No hebraico, o texto diz que ele "era bom".], ela o escondeu por três meses.
 
-**3** Quando já não podia mais escondê-lo, ela pegou um cesto de papiro, passou piche e betume para vedar a água, colocou o menino dentro e deixou o cesto entre os juncos, na margem do rio Nilo.
+**3** Quando já não podia mais escondê-lo, ela pegou um cesto^[No hebraico, a palavra para "cesto" é tevah, a mesma palavra usada para a arca de Noé (Gn 6.14).] de papiro, passou piche e betume para vedar a água, colocou o menino dentro e deixou o cesto entre os juncos, na margem do rio Nilo.
 
 **4** A irmã do menino ficou olhando de longe, para ver o que aconteceria com ele.
 
@@ -70,7 +70,7 @@ status: checked
 
 **9** A filha do faraó disse a ela: "Leve este menino e amamente-o para mim, e eu pagarei o seu salário." A mulher pegou o menino e o amamentou.
 
-**10** Quando o menino cresceu, ela o levou à filha do faraó, e ele se tornou filho dela. A filha do faraó deu a ele o nome de Moisés, e disse: "Porque eu o tirei das águas."
+**10** Quando o menino cresceu, ela o levou à filha do faraó, e ele se tornou filho dela. A filha do faraó deu a ele o nome de Moisés^[No hebraico, o nome Moisés (Moshe) soa como a palavra "tirar" (mashah).], e disse: "Porque eu o tirei das águas."
 
 **11** Muito tempo depois, quando Moisés já era adulto, ele saiu para ver os seus irmãos e viu o trabalho pesado que eles faziam. E viu um egípcio batendo em um hebreu, um dos seus irmãos.
 
@@ -90,11 +90,11 @@ status: checked
 
 **19** Elas responderam: "Um egípcio nos protegeu dos pastores. Ele até tirou água para nós e deu de beber ao rebanho."
 
-**20** Ele disse às filhas: "E onde está ele? Por que vocês deixaram esse homem lá? Chamem-no para comer com a gente."
+**20** Ele disse às filhas: "E onde está ele? Por que vocês deixaram esse homem lá? Chamem-no para comer com a gente."^[No hebraico, a frase é: "para que coma pão".]
 
 **21** Moisés concordou em morar com o homem, e este deu a Moisés a sua filha Zípora.
 
-**22** Ela deu à luz um filho, e Moisés deu a ele o nome de Gérson, porque disse: "Eu me tornei estrangeiro em terra estrangeira."
+**22** Ela deu à luz um filho, e Moisés deu a ele o nome de Gérson^[No hebraico, o nome Gérson (Gershom) soa como a frase "estrangeiro ali" (ger sham).], porque disse: "Eu me tornei estrangeiro em terra estrangeira."
 
 **23** Muito tempo depois, o rei do Egito morreu. Os filhos de Israel gemiam por causa da escravidão e clamavam a Deus; e o grito de socorro deles chegou até Deus.
 
@@ -112,9 +112,9 @@ status: checked
 
 **4** Quando o SENHOR viu que ele se aproximava para olhar, Deus o chamou do meio da sarça: "Moisés! Moisés!" Ele respondeu: "Aqui estou."
 
-**5** Deus disse: "Não se aproxime daqui. Tire as sandálias dos pés, porque o lugar em que você está é terra santa."
+**5** Deus disse: "Não te aproximes daqui. Tira as sandálias dos pés, porque o lugar em que tu estás é terra santa."
 
-**6** E acrescentou: "Eu sou o Deus do seu pai, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó." Moisés cobriu o rosto, porque teve medo de olhar para Deus.
+**6** E acrescentou: "Eu sou o Deus do teu pai, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó." Moisés cobriu o rosto, porque teve medo de olhar para Deus.
 
 **7** O SENHOR disse: "Eu vi bem o sofrimento do meu povo no Egito. Ouvi o grito deles por causa dos que os fazem trabalhar; sim, conheço a dor deles.
 
@@ -122,23 +122,23 @@ status: checked
 
 **9** Agora o grito dos filhos de Israel chegou até mim. Eu também vi como os egípcios os oprimem.
 
-**10** Por isso, venha. Eu vou enviar você ao faraó, para que você tire do Egito o meu povo, os filhos de Israel."
+**10** Por isso, vem. Eu vou te enviar ao faraó, para que tu tires do Egito o meu povo, os filhos de Israel."
 
 **11** Moisés disse a Deus: "Quem sou eu para ir ao faraó e tirar do Egito os filhos de Israel?"
 
-**12** Deus respondeu: "Eu estarei com você. E este será para você o sinal de que fui eu que o enviei: quando você tirar o povo do Egito, vocês servirão a Deus neste monte."
+**12** Deus respondeu: "Eu estarei contigo. E este será para ti o sinal de que fui eu que te enviei: quando tu tirares o povo do Egito, vocês servirão a Deus neste monte."
 
 **13** Moisés disse a Deus: "Quando eu for aos filhos de Israel e disser a eles: 'O Deus dos seus pais me enviou a vocês', eles vão me perguntar: 'Qual é o nome dele?' O que devo responder?"
 
-**14** Deus disse a Moisés: "EU SOU O QUE SOU."^[Outra tradução possível: "Serei o que serei". Esse nome, em hebraico, tem o mesmo som do verbo "ser" e está ligado ao nome SENHOR (v. 15).] E acrescentou: "Assim você dirá aos filhos de Israel: EU SOU me enviou a vocês."
+**14** Deus disse a Moisés: "EU SOU O QUE SOU."^[Outra tradução possível: "Serei o que serei". Esse nome, em hebraico, tem o mesmo som do verbo "ser" e está ligado ao nome SENHOR (v. 15).] E acrescentou: "Assim tu dirás aos filhos de Israel: EU SOU me enviou a vocês."
 
-**15** Deus disse ainda a Moisés: "Assim você dirá aos filhos de Israel: 'O SENHOR,^[Em hebraico, YHWH, o nome próprio de Deus. Esse nome tem o mesmo som do verbo "ser", do v. 14; nesta tradução, ele aparece sempre como "SENHOR", em letras maiúsculas.] o Deus dos seus pais, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó, me enviou a vocês.' Este é o meu nome para sempre; é assim que vocês vão se lembrar de mim, de geração em geração.
+**15** Deus disse ainda a Moisés: "Assim tu dirás aos filhos de Israel: 'O SENHOR,^[Em hebraico, YHWH, o nome próprio de Deus. Esse nome tem o mesmo som do verbo "ser", do v. 14; nesta tradução, ele aparece sempre como "SENHOR", em letras maiúsculas.] o Deus dos seus pais, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó, me enviou a vocês.' Este é o meu nome para sempre; é assim que vocês vão se lembrar de mim, de geração em geração.
 
-**16** Vá, reúna os líderes de Israel e diga a eles: 'O SENHOR, o Deus dos seus pais, o Deus de Abraão, de Isaque e de Jacó, apareceu a mim e disse: Eu vim ajudar vocês^[Hebraico: "eu visitei vocês".] e vi o que estão fazendo com vocês no Egito;
+**16** Vai, reúne os líderes de Israel e diz a eles: 'O SENHOR, o Deus dos seus pais, o Deus de Abraão, de Isaque e de Jacó, apareceu a mim e disse: Eu vim ajudar vocês^[Hebraico: "eu visitei vocês".] e vi o que estão fazendo com vocês no Egito;
 
 **17** e prometi: eu vou tirar vocês do sofrimento do Egito e levar vocês para a terra dos cananeus, dos heteus, dos amorreus, dos ferezeus, dos heveus e dos jebuseus, uma terra onde há fartura de leite e mel.'
 
-**18** Eles vão ouvir você; e você vai com os líderes de Israel ao rei do Egito, e vocês vão dizer a ele: 'O SENHOR, o Deus dos hebreus, veio ao nosso encontro. Agora deixe-nos viajar três dias pelo deserto, para oferecermos sacrifícios ao SENHOR, nosso Deus.'
+**18** Eles vão te ouvir; e tu vais com os líderes de Israel ao rei do Egito, e vocês vão dizer a ele: 'O SENHOR, o Deus dos hebreus, veio ao nosso encontro. Agora deixe-nos viajar três dias pelo deserto, para oferecermos sacrifícios ao SENHOR, nosso Deus.'
 
 **19** Eu sei que o rei do Egito não vai deixar vocês irem, nem mesmo diante de um grande poder.^[Outra tradução possível: "a não ser diante de um grande poder".]
 
@@ -152,57 +152,57 @@ status: checked
 
 **1** Moisés respondeu: "Mas eles não vão acreditar em mim nem ouvir a minha voz, pois vão dizer: 'O SENHOR não apareceu a você.'"
 
-**2** O SENHOR lhe perguntou: "O que é isso na sua mão?" Ele respondeu: "Um cajado."
+**2** O SENHOR lhe perguntou: "O que é isso na tua mão?" Ele respondeu: "Um cajado."
 
-**3** Ele disse: "Jogue-o no chão." Moisés jogou o cajado no chão, e *ele* virou uma cobra; e Moisés fugiu dela.
+**3** Ele disse: "Joga-o no chão." Moisés jogou o cajado no chão, e *ele* virou uma cobra; e Moisés fugiu dela.
 
-**4** O SENHOR disse a Moisés: "Estenda a mão e pegue-a pela cauda." Ele estendeu a mão e a segurou, e ela voltou a ser um cajado na sua mão.
+**4** O SENHOR disse a Moisés: "Estende a mão e pega-a pela cauda." Ele estendeu a mão e a segurou, e ela voltou a ser um cajado na sua mão.
 
-**5** "*Isto é* para que acreditem que apareceu a você o SENHOR, o Deus dos seus pais, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó."
+**5** "*Isto é* para que acreditem que apareceu a ti o SENHOR, o Deus dos seus pais, o Deus de Abraão, o Deus de Isaque e o Deus de Jacó."
 
-**6** O SENHOR disse a ele ainda: "Ponha a mão dentro da sua roupa, no peito." Ele pôs a mão lá; e, quando a tirou, viu que ela estava branca como a neve, com uma doença de pele grave.
+**6** O SENHOR disse a ele ainda: "Põe a mão dentro da tua roupa, no peito."^[No hebraico, o texto diz "no seio", ou seja, na dobra da roupa sobre o peito.] Ele pôs a mão lá; e, quando a tirou, viu que ela estava branca como a neve, com uma doença de pele grave.^[No hebraico, tsaraat, palavra que inclui várias doenças de pele.]
 
-**7** E disse: "Ponha a mão de novo no peito." Ele pôs a mão de novo; e, quando a tirou, ela estava normal outra vez, igual ao resto do seu corpo.
+**7** E disse: "Põe a mão de novo no peito." Ele pôs a mão de novo; e, quando a tirou, ela estava normal outra vez, igual ao resto do seu corpo.^[No hebraico, o texto diz "como a sua carne".]
 
-**8** "Se eles não acreditarem em você nem atenderem à voz do primeiro sinal, vão acreditar na voz do segundo.
+**8** "Se eles não acreditarem em ti nem atenderem à voz do primeiro sinal, vão acreditar na voz do segundo.
 
-**9** E, se não acreditarem nem mesmo nesses dois sinais, nem ouvirem você, pegue água do rio Nilo e derrame na terra seca; e a água que você tirar do rio vai virar sangue na terra seca."
+**9** E, se não acreditarem nem mesmo nesses dois sinais, nem te ouvirem, pega água do rio Nilo e derrama na terra seca; e a água que tu tirares do rio vai virar sangue na terra seca."
 
-**10** Moisés disse ao SENHOR: "Ah, Senhor! Eu nunca fui bom de falar. Não era antes, e não sou agora, mesmo depois que você começou a falar com o seu servo; eu não falo bem, tenho dificuldade para falar."
+**10** Moisés disse ao SENHOR: "Ah, Senhor!^[No hebraico, Adonai, "meu Senhor", um título para Deus diferente do nome SENHOR (YHWH).] Eu nunca fui bom de falar. Não era antes, e não sou agora, mesmo depois que tu começaste a falar com o teu servo; eu não falo bem, tenho dificuldade para falar."
 
 **11** O SENHOR lhe respondeu: "Quem deu boca ao ser humano? Quem faz o mudo ou o surdo, o que vê ou o cego? Não sou eu, o SENHOR?
 
-**12** Agora vá; eu estarei com a sua boca e ensinarei a você o que dizer."
+**12** Agora vai; eu estarei com a tua boca e vou te ensinar o que dizer."
 
-**13** Mas Moisés disse: "Ah, Senhor! Por favor, envie outra pessoa."
+**13** Mas Moisés disse: "Ah, Senhor! Por favor, envia outra pessoa."^[No hebraico, a frase é: "envia pela mão daquele que vais enviar".]
 
-**14** Então o SENHOR ficou irado com Moisés e disse: "Você tem o seu irmão Arão, o levita. Eu sei que ele fala bem. Aliás, ele já está saindo para encontrar você, e vai ficar muito feliz quando ver você.
+**14** Então o SENHOR ficou irado com Moisés e disse: "Tu tens o teu irmão Arão, o levita. Eu sei que ele fala bem. Aliás, ele já está saindo para te encontrar, e vai ficar muito feliz quando te ver.
 
-**15** Você vai falar com ele e vai pôr as palavras na boca dele; eu estarei com a sua boca e com a boca dele e ensinarei a vocês o que devem fazer.
+**15** Tu vais falar com ele e vais pôr as palavras na boca dele; eu estarei com a tua boca e com a boca dele e ensinarei a vocês o que devem fazer.
 
-**16** Ele vai falar por você ao povo: ele será a sua boca, e você será para ele como Deus.
+**16** Ele vai falar por ti ao povo: ele será a tua boca, e tu serás para ele como Deus.
 
-**17** Leve na mão este cajado, com o qual você vai fazer os sinais."
+**17** Leva na mão este cajado, com o qual tu vais fazer os sinais."
 
-**18** Moisés foi e voltou para Jetro, seu sogro, e disse: "Deixe-me voltar aos meus irmãos que estão no Egito, para ver se ainda estão vivos." Jetro respondeu a Moisés: "Vá em paz."
+**18** Moisés foi e voltou para Jetro^[No hebraico, aqui o nome aparece como Jeter, uma variante de Jetro.], seu sogro, e disse: "Deixe-me voltar aos meus irmãos que estão no Egito, para ver se ainda estão vivos." Jetro respondeu a Moisés: "Vá em paz."
 
-**19** O SENHOR disse a Moisés, em Midiã: "Vá, volte ao Egito, porque já morreram todos os que procuravam tirar a sua vida."
+**19** O SENHOR disse a Moisés, em Midiã: "Vai, volta ao Egito, porque já morreram todos os que procuravam tirar a tua vida."
 
 **20** Moisés tomou a sua mulher e os seus filhos, montou-os num jumento e voltou à terra do Egito. E Moisés levava na mão o cajado de Deus.
 
-**21** O SENHOR disse a Moisés: "Quando você voltar ao Egito, cuide de fazer diante do faraó todas as maravilhas que eu pus no seu poder. Mas eu vou endurecer o coração dele, e ele não vai deixar o povo ir.
+**21** O SENHOR disse a Moisés: "Quando tu voltares ao Egito, cuida de fazer diante do faraó todas as maravilhas que eu pus no teu poder. Mas eu vou endurecer^[No hebraico, "endurecer" aqui é chazaq, que significa "tornar firme, fortalecer". Em Êxodo, três palavras diferentes são usadas para o coração do faraó: chazaq ("endurecer"), kaved ("ficar insensível", ao pé da letra "pesado") e qashah ("ficar teimoso", ao pé da letra "duro").] o coração dele, e ele não vai deixar o povo ir.
 
-**22** Então você dirá ao faraó: 'Assim diz o SENHOR: Israel é o meu filho, o meu primogênito.
+**22** Então tu dirás ao faraó: 'Assim diz o SENHOR: Israel é o meu filho, o meu primogênito.
 
-**23** Eu ordenei a você: Deixe o meu filho ir, para que me sirva; mas você se recusou a deixá-lo ir. Por isso eu vou matar o seu filho, o seu primogênito.'"
+**23** Eu te ordenei: Deixa o meu filho ir, para que me sirva; mas tu te recusaste a deixá-lo ir. Por isso eu vou matar o teu filho, o teu primogênito.'"
 
 **24** No caminho, no lugar onde passavam a noite, o SENHOR encontrou Moisés^[O texto hebraico não diz o nome; pode ser Moisés ou o filho dele.] e quis matá-lo.
 
-**25** Então Zípora pegou uma pedra afiada, cortou a pele do prepúcio do seu filho e tocou com ela os pés dele,^[O texto não diz de quem são os pés: de Moisés ou do menino.] dizendo: "Você é para mim um esposo de sangue."
+**25** Então Zípora pegou uma pedra afiada^[No hebraico, tsor: uma pedra de sílex, bem cortante.], cortou a pele do prepúcio do seu filho e tocou com ela os pés dele,^[O texto não diz de quem são os pés: de Moisés ou do menino.] dizendo: "Você é para mim um esposo de sangue."
 
 **26** E *o SENHOR* deixou Moisés em paz. Foi por causa da circuncisão que ela disse "esposo de sangue".
 
-**27** O SENHOR disse a Arão: "Vá ao deserto, ao encontro de Moisés." Ele foi, encontrou-o no monte de Deus e o beijou.
+**27** O SENHOR disse a Arão: "Vai ao deserto, ao encontro de Moisés." Ele foi, encontrou-o no monte de Deus e o beijou.
 
 **28** Moisés contou a Arão tudo o que o SENHOR tinha dito quando o enviou, e todos os sinais que ele tinha ordenado que fizesse.
 
@@ -210,11 +210,11 @@ status: checked
 
 **30** Arão falou todas as palavras que o SENHOR tinha dito a Moisés, e fez os sinais diante dos olhos do povo.
 
-**31** E o povo acreditou. Quando ouviram que o SENHOR tinha vindo ajudar os filhos de Israel e tinha visto o sofrimento deles, eles se inclinaram e adoraram a Deus.
+**31** E o povo acreditou. Quando ouviram que o SENHOR tinha vindo ajudar os filhos de Israel^[No hebraico, a frase é: "visitou os filhos de Israel".] e tinha visto o sofrimento deles, eles se inclinaram e adoraram a Deus.
 
 ## 5
 
-**1** Depois disso, Moisés e Arão foram e disseram ao faraó: "Assim diz o SENHOR, o Deus de Israel: Deixe o meu povo ir, para que me celebre uma festa no deserto."
+**1** Depois disso, Moisés e Arão foram e disseram ao faraó: "Assim diz o SENHOR, o Deus de Israel: Deixa o meu povo ir, para que me celebre uma festa no deserto."
 
 **2** O faraó respondeu: "Quem é o SENHOR, para que eu ouça a sua voz e deixe Israel ir? Não conheço o SENHOR, e também não deixarei Israel ir."
 
@@ -254,41 +254,41 @@ status: checked
 
 **20** Ao saírem da presença do faraó, encontraram Moisés e Arão, que estavam à espera deles,
 
-**21** e disseram a eles: "Que o SENHOR veja isso e julgue vocês! Por causa de vocês, ficamos odiados pelo faraó e pelos seus servos; foi como se vocês tivessem dado a eles uma espada para nos matar."
+**21** e disseram a eles: "Que o SENHOR veja isso e julgue vocês! Por causa de vocês, ficamos odiados^[No hebraico, a frase é: "vocês fizeram o nosso cheiro feder".] pelo faraó e pelos seus servos; foi como se vocês tivessem dado a eles uma espada para nos matar."
 
-**22** Moisés voltou-se ao SENHOR e disse: "Senhor, por que você fez mal a este povo? Para que me enviou?
+**22** Moisés voltou-se ao SENHOR e disse: "Senhor, por que tu fizeste mal a este povo? Para que me enviaste?
 
-**23** Desde que fui falar com o faraó em seu nome, ele tem maltratado ainda mais este povo. E você não livrou o seu povo, de jeito nenhum."
+**23** Desde que fui falar com o faraó em teu nome, ele tem maltratado ainda mais este povo. E tu não livraste o teu povo, de jeito nenhum."
 
 ## 6
 
-**1** O SENHOR disse a Moisés: "Agora você vai ver o que farei ao faraó: com mão forte ele vai deixar o povo ir; com mão forte ele vai expulsar o povo da sua terra."
+**1** O SENHOR disse a Moisés: "Agora tu vais ver o que farei ao faraó: com mão forte ele vai deixar o povo ir; com mão forte ele vai expulsar o povo da sua terra."
 
 **2** Deus falou a Moisés e disse: "Eu sou o SENHOR.
 
-**3** Eu apareci a Abraão, a Isaque e a Jacó como Deus Todo-Poderoso, mas, pelo meu nome SENHOR, eu não me dei a conhecer a eles.^[Outra tradução possível: "não fui conhecido por eles". Em Gênesis, o nome SENHOR já aparece para os antepassados de Israel (Gn 15.7; 28.13). O texto afirma essa novidade sem explicar essa diferença.]
+**3** Eu apareci a Abraão, a Isaque e a Jacó como Deus Todo-Poderoso^[No hebraico, El Shaddai.], mas, pelo meu nome SENHOR, eu não me dei a conhecer a eles.^[Outra tradução possível: "não fui conhecido por eles". Em Gênesis, o nome SENHOR já aparece para os antepassados de Israel (Gn 15.7; 28.13). O texto afirma essa novidade sem explicar essa diferença.]
 
 **4** Também estabeleci com eles a minha aliança, para lhes dar a terra de Canaã, a terra em que viveram como estrangeiros.
 
 **5** Eu também ouvi o gemido dos filhos de Israel, que os egípcios mantêm escravizados, e me lembrei da minha aliança.
 
-**6** Por isso, diga aos filhos de Israel: Eu sou o SENHOR. Eu vou tirar vocês do trabalho pesado do Egito, vou livrar vocês da escravidão e vou resgatar vocês com grande poder e com grandes castigos.
+**6** Por isso, diz aos filhos de Israel: Eu sou o SENHOR. Eu vou tirar vocês do trabalho pesado do Egito, vou livrar vocês da escravidão e vou resgatar vocês com grande poder e com grandes castigos.
 
 **7** Eu vou tomar vocês como meu povo e serei o seu Deus; e vocês vão saber que eu sou o SENHOR, o seu Deus, que tira vocês do trabalho pesado do Egito.
 
-**8** Eu vou levar vocês à terra que jurei dar a Abraão, a Isaque e a Jacó, e vou dar essa terra a vocês, como herança. Eu sou o SENHOR."
+**8** Eu vou levar vocês à terra que jurei^[No hebraico, a frase é: "levantei a minha mão", um gesto que significava fazer um juramento.] dar a Abraão, a Isaque e a Jacó, e vou dar essa terra a vocês, como herança. Eu sou o SENHOR."
 
-**9** Moisés falou assim aos filhos de Israel, mas eles não o ouviram, porque estavam sem ânimo e sofrendo com a dura escravidão.
+**9** Moisés falou assim aos filhos de Israel, mas eles não o ouviram, porque estavam sem ânimo^[No hebraico, a expressão é "falta de fôlego" (qotser ruach).] e sofrendo com a dura escravidão.
 
 **10** O SENHOR falou a Moisés:
 
-**11** "Vá dizer ao faraó, rei do Egito, que deixe os filhos de Israel saírem da sua terra."
+**11** "Vai dizer ao faraó, rei do Egito, que deixe os filhos de Israel saírem da sua terra."
 
-**12** Mas Moisés respondeu diante do SENHOR: "Os filhos de Israel não me ouviram; como o faraó vai me ouvir, se eu nem sei falar bem?"
+**12** Mas Moisés respondeu diante do SENHOR: "Os filhos de Israel não me ouviram; como o faraó vai me ouvir, se eu nem sei falar bem?"^[No hebraico, Moisés diz que é "incircunciso de lábios", ou seja, sem habilidade para falar; a mesma imagem de "pesado de boca" que ele usou em 4.10.]
 
 **13** O SENHOR falou a Moisés e a Arão e deu ordens a eles para os filhos de Israel e para o faraó, rei do Egito, a fim de tirarem os filhos de Israel da terra do Egito.
 
-**14** Estes são os chefes das famílias: os filhos de Rúben, o filho mais velho de Israel, foram Enoque, Palu, Hezrom e Carmi; estes são os clãs de Rúben.
+**14** Estes são os chefes das famílias:^[No hebraico, a expressão é "das casas de seus pais".] os filhos de Rúben, o filho mais velho de Israel, foram Enoque, Palu, Hezrom e Carmi; estes são os clãs de Rúben.
 
 **15** Os filhos de Simeão foram Jemuel, Jamim, Oade, Jaquim, Zoar e Saul, filho de uma mulher cananeia; estes são os clãs de Simeão.
 
@@ -318,15 +318,15 @@ status: checked
 
 **28** No dia em que o SENHOR falou a Moisés na terra do Egito,
 
-**29** o SENHOR disse a ele: "Eu sou o SENHOR. Diga ao faraó, rei do Egito, tudo o que eu digo a você."
+**29** o SENHOR disse a ele: "Eu sou o SENHOR. Fala ao faraó, rei do Egito, tudo o que eu te digo."
 
 **30** Mas Moisés respondeu diante do SENHOR: "Eu nem sei falar bem; como o faraó vai me ouvir?"
 
 ## 7
 
-**1** O SENHOR disse a Moisés: "Veja, eu vou fazer com que você seja *como* um deus^[Hebraico: elohim. Moisés vai fazer diante de Faraó o papel de Deus, e Arão vai falar por ele.] para Faraó. E Arão, seu irmão, vai ser o seu profeta.
+**1** O SENHOR disse a Moisés: "Olha, eu vou fazer com que tu sejas *como* um deus^[Hebraico: elohim. Moisés vai fazer diante de Faraó o papel de Deus, e Arão vai falar por ele.] para Faraó. E Arão, teu irmão, vai ser o teu profeta.
 
-**2** Você vai dizer tudo o que eu mandar. Arão, seu irmão, vai falar com Faraó, para que ele deixe os israelitas saírem da terra dele.
+**2** Tu vais dizer tudo o que eu mandar. Arão, teu irmão, vai falar com Faraó, para que ele deixe os israelitas saírem da terra dele.
 
 **3** Mas eu vou deixar o coração de Faraó ainda mais duro,^[Hebraico: qashah. Na história das pragas o hebraico usa três palavras diferentes para o coração de Faraó: qashah, "ficar duro", kaved, "ficar teimoso", e chazaq, "endurecer". Esta tradução mantém a diferença e diz sempre quem faz a ação.] e vou fazer muitos sinais e coisas espantosas na terra do Egito.
 
@@ -340,7 +340,7 @@ status: checked
 
 **8** O SENHOR disse a Moisés e a Arão:
 
-**9** "Quando Faraó falar com vocês e disser: 'Façam um milagre para provar quem vocês são', você vai dizer a Arão: 'Pegue o seu cajado e jogue-o na frente de Faraó, e ele vai virar uma serpente^[Hebraico: tannin, palavra diferente de nachash, a "serpente" de 4.3. Pode ser uma cobra grande.]'."
+**9** "Quando Faraó falar com vocês e disser: 'Façam um milagre para provar quem vocês são', tu vais dizer a Arão: 'Pegue o seu cajado e jogue-o na frente de Faraó, e ele vai virar uma serpente^[Hebraico: tannin, palavra diferente de nachash, a "serpente" de 4.3. Pode ser uma cobra grande.]'."
 
 **10** Moisés e Arão foram até Faraó e fizeram como o SENHOR tinha mandado: Arão jogou o cajado dele na frente de Faraó e dos seus servos, e o cajado virou uma serpente.
 
@@ -352,15 +352,15 @@ status: checked
 
 **14** O SENHOR disse a Moisés: "O coração de Faraó está pesado *demais para ceder*; ele não quer deixar o povo ir.
 
-**15** Vá até Faraó de manhã; ele vai estar saindo para ir até a água. Espere por ele na margem do Nilo e leve na mão o cajado que virou serpente.
+**15** Vai até Faraó de manhã; ele vai estar saindo para ir até a água. Espera por ele na margem do Nilo e leva na mão o cajado que virou serpente.
 
-**16** E diga a ele: 'O SENHOR, o Deus dos hebreus, me mandou até você para dizer: Deixe o meu povo ir, para que ele me sirva no deserto. Mas até agora você não escutou.
+**16** E diz a ele: 'O SENHOR, o Deus dos hebreus, me mandou até ti para dizer: Deixa o meu povo ir, para que ele me sirva no deserto. Mas até agora tu não escutaste.
 
-**17** Assim diz o SENHOR: Por isto você vai saber que eu sou o SENHOR: com o cajado que tenho na mão vou bater nas águas do Nilo, e elas vão virar sangue.
+**17** Assim diz o SENHOR: Por isto tu vais saber que eu sou o SENHOR: com o cajado que tenho na mão vou bater nas águas do Nilo, e elas vão virar sangue.
 
 **18** Os peixes do Nilo vão morrer, o rio vai ficar fedendo, e os egípcios não vão mais conseguir beber a água do Nilo.'"
 
-**19** O SENHOR disse a Moisés: "Diga a Arão: 'Pegue o seu cajado e estenda a mão sobre as águas do Egito: sobre os rios, os canais, os açudes e todos os lugares onde eles guardam água, para que virem sangue.' Vai haver sangue em toda a terra do Egito, até nas vasilhas de madeira e de pedra."
+**19** O SENHOR disse a Moisés: "Diz a Arão: 'Pegue o seu cajado e estenda a mão sobre as águas do Egito: sobre os rios, os canais, os açudes e todos os lugares onde eles guardam água, para que virem sangue.' Vai haver sangue em toda a terra do Egito, até nas vasilhas de madeira e de pedra."
 
 **20** Moisés e Arão fizeram como o SENHOR tinha mandado: ele^[O hebraico não diz quem levantou o cajado; pela ordem do v. 19, entende-se que foi Arão.] levantou o cajado e bateu nas águas do Nilo diante de Faraó e dos seus servos, e toda a água do Nilo virou sangue.
 
@@ -374,17 +374,17 @@ status: checked
 
 **25** Passaram-se sete dias depois que o SENHOR castigou o Nilo.
 
-**26** O SENHOR disse a Moisés: "Vá até Faraó e diga a ele: 'Assim diz o SENHOR: Deixe o meu povo ir, para que ele me sirva.
+**26** O SENHOR disse a Moisés: "Vai até Faraó e diz a ele: 'Assim diz o SENHOR: Deixa o meu povo ir, para que ele me sirva.
 
-**27** Se você não quiser deixá-lo ir, eu vou castigar todo o seu território com rãs.
+**27** Se tu não quiseres deixá-lo ir, eu vou castigar todo o teu território com rãs.
 
-**28** O Nilo vai ficar cheio de rãs; elas vão subir e entrar na sua casa, no seu quarto, na sua cama, nas casas dos seus servos, no meio do seu povo, nos seus fornos e nas vasilhas onde vocês fazem pão.
+**28** O Nilo vai ficar cheio de rãs; elas vão subir e entrar na tua casa, no teu quarto, na tua cama, nas casas dos teus servos, no meio do teu povo, nos teus fornos e nas tuas vasilhas de fazer pão.
 
-**29** As rãs vão subir sobre você, sobre o seu povo e sobre todos os seus servos.'"
+**29** As rãs vão subir sobre ti, sobre o teu povo e sobre todos os teus servos.'"
 
 ## 8
 
-**1** O SENHOR disse a Moisés: "Diga a Arão: 'Estenda a mão com o seu cajado sobre os rios, os canais e os açudes, e faça as rãs subirem sobre a terra do Egito'".
+**1** O SENHOR disse a Moisés: "Diz a Arão: 'Estenda a mão com o seu cajado sobre os rios, os canais e os açudes, e faça as rãs subirem sobre a terra do Egito'".
 
 **2** Arão estendeu a mão sobre as águas do Egito, e as rãs subiram e cobriram a terra do Egito.
 
@@ -406,7 +406,7 @@ status: checked
 
 **11** Mas Faraó, quando viu que ficou mais fácil, deixou o coração dele ficar teimoso outra vez e não escutou Moisés e Arão, assim como o SENHOR tinha dito.
 
-**12** O SENHOR disse a Moisés: "Diga a Arão: 'Estenda o seu cajado e bata no pó da terra, para que ele vire piolhos^[Ou: "mosquitos". Hebraico: kinnim, um inseto que não se sabe bem qual é.] em toda a terra do Egito'".
+**12** O SENHOR disse a Moisés: "Diz a Arão: 'Estenda o seu cajado e bata no pó da terra, para que ele vire piolhos^[Ou: "mosquitos". Hebraico: kinnim, um inseto que não se sabe bem qual é.] em toda a terra do Egito'".
 
 **13** Assim fizeram: Arão estendeu a mão com o seu cajado e bateu no pó da terra, e apareceram piolhos nas pessoas e nos animais; todo o pó da terra virou piolhos em toda a terra do Egito.
 
@@ -414,13 +414,13 @@ status: checked
 
 **15** Então os magos disseram a Faraó: "Isto é obra de Deus". Mas o coração de Faraó ficou duro, e ele não escutou Moisés e Arão, assim como o SENHOR tinha dito.
 
-**16** O SENHOR disse a Moisés: "Levante-se bem cedo e vá até Faraó quando ele estiver saindo para ir até a água. Diga a ele: 'Assim diz o SENHOR: Deixe o meu povo ir, para que ele me sirva.
+**16** O SENHOR disse a Moisés: "Levanta-te bem cedo e vai até Faraó quando ele estiver saindo para ir até a água. Diz a ele: 'Assim diz o SENHOR: Deixa o meu povo ir, para que ele me sirva.
 
-**17** Se você não deixar o meu povo ir, eu vou mandar enxames *de moscas*^[Hebraico: arov, "enxame". O texto não diz qual é o inseto. A tradição entende que eram moscas ou uma mistura de insetos.] sobre você, sobre os seus servos, sobre o seu povo e sobre as suas casas. As casas dos egípcios vão ficar cheias de enxames, e até o chão onde eles pisam.
+**17** Se tu não deixares o meu povo ir, eu vou mandar enxames *de moscas*^[Hebraico: arov, "enxame". O texto não diz qual é o inseto. A tradição entende que eram moscas ou uma mistura de insetos.] sobre ti, sobre os teus servos, sobre o teu povo e sobre as tuas casas. As casas dos egípcios vão ficar cheias de enxames, e até o chão onde eles pisam.
 
-**18** Mas naquele dia vou tratar a terra de Gósen de um jeito diferente, porque é ali que o meu povo mora: lá não vai haver enxames, para que você saiba que eu, o SENHOR, estou no meio desta terra.
+**18** Mas naquele dia vou tratar a terra de Gósen de um jeito diferente, porque é ali que o meu povo mora: lá não vai haver enxames, para que tu saibas que eu, o SENHOR, estou no meio desta terra.
 
-**19** Vou fazer diferença^[Hebraico: pedut, "resgate", "salvamento". A tradução "fazer diferença" segue o sentido pedido pelo contexto e por versões antigas.] entre o meu povo e o seu povo. Amanhã vai acontecer este sinal.'"
+**19** Vou fazer diferença^[Hebraico: pedut, "resgate", "salvamento". A tradução "fazer diferença" segue o sentido pedido pelo contexto e por versões antigas.] entre o meu povo e o teu povo. Amanhã vai acontecer este sinal.'"
 
 **20** E o SENHOR fez assim: vieram enxames grandes sobre a casa de Faraó e sobre as casas dos seus servos; e em toda a terra do Egito a terra ficou destruída por causa dos enxames.
 
@@ -442,11 +442,11 @@ status: checked
 
 ## 9
 
-**1** O SENHOR disse a Moisés: "Vá até Faraó e diga a ele: 'Assim diz o SENHOR, o Deus dos hebreus: Deixe o meu povo ir, para que ele me sirva.
+**1** O SENHOR disse a Moisés: "Vai até Faraó e diz a ele: 'Assim diz o SENHOR, o Deus dos hebreus: Deixa o meu povo ir, para que ele me sirva.
 
-**2** Se você não quiser deixá-lo ir e continuar segurando o povo,
+**2** Se tu não quiseres deixá-lo ir e continuares segurando o povo,
 
-**3** a mão do SENHOR vai atacar o seu gado que está no campo: os cavalos, os jumentos, os camelos, os bois e as ovelhas. Vai ser uma doença muito grave.
+**3** a mão do SENHOR vai atacar o teu gado que está no campo: os cavalos, os jumentos, os camelos, os bois e as ovelhas. Vai ser uma doença muito grave.
 
 **4** Mas o SENHOR vai fazer diferença entre o gado de Israel e o gado do Egito; de tudo o que pertence aos israelitas, nada vai morrer.'"
 
@@ -466,25 +466,25 @@ status: checked
 
 **12** Mas o SENHOR endureceu o coração de Faraó, e ele não escutou Moisés e Arão, assim como o SENHOR tinha dito a Moisés.
 
-**13** O SENHOR disse a Moisés: "Levante-se bem cedo, vá até Faraó e diga a ele: 'Assim diz o SENHOR, o Deus dos hebreus: Deixe o meu povo ir, para que ele me sirva.
+**13** O SENHOR disse a Moisés: "Levanta-te bem cedo, vai até Faraó e diz a ele: 'Assim diz o SENHOR, o Deus dos hebreus: Deixa o meu povo ir, para que ele me sirva.
 
-**14** Porque desta vez vou mandar todas as minhas pragas contra você mesmo,^[Ou: "contra o seu coração". O hebraico diz literalmente "ao seu coração".] contra os seus servos e contra o seu povo, para que você saiba que não existe ninguém como eu em toda a terra.
+**14** Porque desta vez vou mandar todas as minhas pragas contra ti mesmo,^[Ou: "contra o teu coração". O hebraico diz literalmente "ao teu coração".] contra os teus servos e contra o teu povo, para que tu saibas que não existe ninguém como eu em toda a terra.
 
-**15** Se eu já tivesse agido contra você e contra o seu povo com a doença, você teria sido apagado da terra.^[Ou, lendo os verbos como passado: "Pois já agi e já feri..." O hebraico permite as duas leituras, e o v. 16 combina melhor com a ideia de "se eu tivesse".]
+**15** Se eu já tivesse agido contra ti e contra o teu povo com a doença, tu terias sido apagado da terra.^[Ou, lendo os verbos como passado: "Pois já agi e já feri..." O hebraico permite as duas leituras, e o v. 16 combina melhor com a ideia de "se eu tivesse".]
 
-**16** Mas foi por isto que eu deixei você continuar vivo: para mostrar a você o meu poder e para que o meu nome seja anunciado em toda a terra.
+**16** Mas foi por isto que eu te deixei continuar vivo: para te mostrar o meu poder e para que o meu nome seja anunciado em toda a terra.
 
-**17** Você ainda se acha melhor que o meu povo e não quer deixá-lo ir.
+**17** Tu ainda te achas melhor que o meu povo e não queres deixá-lo ir.
 
 **18** Amanhã, mais ou menos a esta hora, vou fazer cair uma chuva de pedra muito pesada, como nunca houve no Egito desde que o Egito começou até agora.
 
-**19** Agora, então, mande recolher o seu gado e tudo o que você tem no campo. Toda pessoa ou animal que ficar no campo e não for levado para casa vai morrer, quando a chuva de pedra cair sobre eles.'"
+**19** Agora, então, manda recolher o teu gado e tudo o que tens no campo. Toda pessoa ou animal que ficar no campo e não for levado para casa vai morrer, quando a chuva de pedra cair sobre eles.'"
 
 **20** Entre os servos de Faraó, quem teve medo da palavra do SENHOR fez os seus servos e o seu gado fugirem para as casas;
 
 **21** mas quem não ligou para a palavra do SENHOR deixou os seus servos e o seu gado no campo.
 
-**22** O SENHOR disse a Moisés: "Estenda a mão para o céu, e vai cair chuva de pedra em toda a terra do Egito: sobre as pessoas, sobre os animais e sobre todas as plantas do campo na terra do Egito".
+**22** O SENHOR disse a Moisés: "Estende a mão para o céu, e vai cair chuva de pedra em toda a terra do Egito: sobre as pessoas, sobre os animais e sobre todas as plantas do campo na terra do Egito".
 
 **23** Moisés estendeu o seu cajado para o céu, e o SENHOR mandou trovões e chuva de pedra, e fogo corria pela terra; o SENHOR fez cair chuva de pedra sobre a terra do Egito.
 
@@ -514,17 +514,17 @@ status: checked
 
 ## 10
 
-**1** O SENHOR disse a Moisés: "Vá até Faraó, porque eu deixei o coração dele e o coração dos seus servos teimosos, para fazer estes meus sinais no meio deles,
+**1** O SENHOR disse a Moisés: "Vai até Faraó, porque eu deixei o coração dele e o coração dos seus servos teimosos, para fazer estes meus sinais no meio deles,
 
-**2** e para que você conte para os seus filhos e para os seus netos como eu fui duro^[Ou: "como zombei deles". Hebraico: hitallel, agir como se quiser com alguém, deixando a pessoa em ridículo.] com os egípcios e que sinais eu fiz entre eles; assim vocês vão saber que eu sou o SENHOR".
+**2** e para que tu contes para os teus filhos e para os teus netos como eu fui duro^[Ou: "como zombei deles". Hebraico: hitallel, agir como se quiser com alguém, deixando a pessoa em ridículo.] com os egípcios e que sinais eu fiz entre eles; assim vocês vão saber que eu sou o SENHOR".
 
-**3** Moisés e Arão foram até Faraó e disseram a ele: "Assim diz o SENHOR, o Deus dos hebreus: 'Até quando você vai recusar se humilhar diante de mim? Deixe o meu povo ir, para que ele me sirva.
+**3** Moisés e Arão foram até Faraó e disseram a ele: "Assim diz o SENHOR, o Deus dos hebreus: 'Até quando tu vais recusar te humilhar diante de mim? Deixa o meu povo ir, para que ele me sirva.
 
-**4** Se você não quiser deixar o meu povo ir, amanhã eu vou fazer vir gafanhotos sobre o seu território.
+**4** Se tu não quiseres deixar o meu povo ir, amanhã eu vou fazer vir gafanhotos sobre o teu território.
 
 **5** Eles vão cobrir a terra toda, e ninguém vai conseguir ver o chão; eles vão comer o que sobrou, o que a chuva de pedra deixou para vocês, e vão comer todas as árvores que crescem nos seus campos.
 
-**6** Vão encher as suas casas, as casas de todos os seus servos e as casas de todos os egípcios, uma coisa que nem os seus pais nem os pais dos seus pais nunca viram, desde que eles nasceram nesta terra até hoje.'" Então Moisés virou-se e saiu de perto de Faraó.
+**6** Vão encher as tuas casas, as casas de todos os teus servos e as casas de todos os egípcios, uma coisa que nem os teus pais nem os pais dos teus pais nunca viram, desde que eles nasceram nesta terra até hoje.'" Então Moisés virou-se e saiu de perto de Faraó.
 
 **7** Os servos de Faraó disseram a ele: "Até quando este homem vai ser uma armadilha para nós? Deixe esses homens irem, para que sirvam ao SENHOR, o Deus deles. Você ainda não percebeu que o Egito está destruído?"
 
@@ -536,7 +536,7 @@ status: checked
 
 **11** De jeito nenhum! Só os homens vão, e vão servir ao SENHOR, porque é isso que vocês têm pedido". E foram expulsos de perto de Faraó.
 
-**12** O SENHOR disse a Moisés: "Estenda a mão sobre a terra do Egito, para que venham os gafanhotos: que eles subam sobre a terra do Egito e comam todas as plantas da terra, tudo o que a chuva de pedra deixou".
+**12** O SENHOR disse a Moisés: "Estende a mão sobre a terra do Egito, para que venham os gafanhotos: que eles subam sobre a terra do Egito e comam todas as plantas da terra, tudo o que a chuva de pedra deixou".
 
 **13** Moisés estendeu o seu cajado sobre a terra do Egito, e o SENHOR trouxe sobre a terra um vento do leste durante todo aquele dia e toda a noite. Quando amanheceu, o vento do leste já tinha trazido os gafanhotos.
 
@@ -554,7 +554,7 @@ status: checked
 
 **20** Mas o SENHOR endureceu o coração de Faraó, e ele não deixou os israelitas irem.
 
-**21** O SENHOR disse a Moisés: "Estenda a mão para o céu, e vai vir escuridão sobre a terra do Egito, uma escuridão tão grossa que dá para sentir com a mão".^[Hebraico: veyamesh choshekh, de sentido incerto; a tradição entende como "trevas que se podem tocar".]
+**21** O SENHOR disse a Moisés: "Estende a mão para o céu, e vai vir escuridão sobre a terra do Egito, uma escuridão tão grossa que dá para sentir com a mão".^[Hebraico: veyamesh choshekh, de sentido incerto; a tradição entende como "trevas que se podem tocar".]
 
 **22** Moisés estendeu a mão para o céu, e uma escuridão bem grossa cobriu toda a terra do Egito durante três dias.
 
@@ -576,7 +576,7 @@ status: checked
 
 **1** O SENHOR disse a Moisés: "Ainda vou trazer mais uma praga sobre Faraó e sobre o Egito. Depois disso ele vai deixar vocês saírem daqui; e, quando deixar, vai ser de vez: ele vai expulsar todos vocês daqui.
 
-**2** Fale ao povo para que cada homem peça ao seu vizinho, e cada mulher à sua vizinha, objetos de prata e objetos de ouro."
+**2** Fala ao povo para que cada homem peça ao seu vizinho, e cada mulher à sua vizinha, objetos de prata e objetos de ouro."
 
 **3** E o SENHOR fez com que os egípcios tratassem bem o povo. Além disso, o próprio Moisés era visto como muito importante na terra do Egito, tanto pelos servos de Faraó como pelo povo.
 
@@ -682,15 +682,15 @@ status: checked
 
 **43** O SENHOR disse a Moisés e a Arão: "Esta é a regra da Páscoa: nenhum estrangeiro vai comer dela.
 
-**44** Mas todo escravo comprado com dinheiro pode comer dela, depois que você o circuncidar.
+**44** Mas todo escravo comprado com dinheiro pode comer dela, depois que tu o circuncidares.
 
 **45** O estrangeiro que mora ali por pouco tempo e o trabalhador contratado não vão comer dela.
 
-**46** Ela deve ser comida dentro de uma única casa: você não vai levar nenhum pedaço da carne para fora da casa, e vocês não vão quebrar nenhum osso dela.
+**46** Ela deve ser comida dentro de uma única casa: tu não vais levar nenhum pedaço da carne para fora da casa, e vocês não vão quebrar nenhum osso dela.
 
 **47** Todo o povo de Israel vai celebrar essa festa.
 
-**48** Se um estrangeiro morar com você e quiser celebrar a Páscoa para o SENHOR, todos os homens da casa dele devem ser circuncidados; só então ele poderá participar da festa, como se fosse alguém nascido na terra. Mas nenhum homem não circuncidado vai comer dela.
+**48** Se um estrangeiro morar contigo e quiser celebrar a Páscoa para o SENHOR, todos os homens da casa dele devem ser circuncidados; só então ele poderá participar da festa, como se fosse alguém nascido na terra. Mas nenhum homem não circuncidado vai comer dela.
 
 **49** Essa mesma lei vale tanto para quem nasceu na terra quanto para o estrangeiro que morar entre vocês".
 
@@ -702,9 +702,9 @@ status: checked
 
 **1** O SENHOR falou com Moisés:
 
-**2** "Separe para mim todo filho mais velho. Todo primeiro filhote que nasce entre o povo de Israel, tanto das pessoas quanto dos animais, pertence a mim".
+**2** "Separa para mim todo filho mais velho. Todo primeiro filhote que nasce entre o povo de Israel, tanto das pessoas quanto dos animais, pertence a mim".
 
-**3** Moisés disse ao povo: "Lembrem-se deste dia, em que vocês saíram do Egito, do lugar onde eram escravos. Foi com grande poder que o SENHOR tirou vocês de lá. Não comam nada com fermento.
+**3** Moisés disse ao povo: "Lembrem-se deste dia, em que vocês saíram do Egito, do lugar onde eram escravos.^[No hebraico, a expressão é "casa de escravos".] Foi com grande poder que o SENHOR tirou vocês de lá. Não comam nada com fermento.
 
 **4** Hoje, no mês de abibe,^[Abibe: "mês das espigas", entre março e abril.] vocês estão saindo.
 
@@ -736,7 +736,7 @@ status: checked
 
 **18** Por isso Deus fez o povo dar a volta pelo caminho do deserto, na direção do mar Vermelho.^[Em hebraico, "mar de Juncos".] O povo de Israel subiu do Egito pronto para lutar, como um exército.^[Ou: "armado". Palavra hebraica de sentido discutido.]
 
-**19** Moisés levou consigo os ossos de José, porque José tinha feito o povo de Israel jurar: "Certamente Deus virá ajudar vocês. Quando isso acontecer, levem os meus ossos daqui junto com vocês".
+**19** Moisés levou consigo os ossos de José, porque José tinha feito o povo de Israel jurar: "Certamente Deus virá ajudar vocês.^[No hebraico, a frase é: "visitará vocês".] Quando isso acontecer, levem os meus ossos daqui junto com vocês".
 
 **20** Eles saíram de Sucote e armaram acampamento em Etã, na beira do deserto.
 
@@ -748,7 +748,7 @@ status: checked
 
 **1** O SENHOR falou com Moisés:
 
-**2** "Diga ao povo de Israel para voltar e acampar diante de Pi-Hairote, entre Migdol e o mar, diante de Baal-Zefom. Acampem bem ali, perto do mar.
+**2** "Diz ao povo de Israel para voltar e acampar diante de Pi-Hairote, entre Migdol e o mar, diante de Baal-Zefom. Acampem bem ali, perto do mar.
 
 **3** O Faraó vai pensar sobre o povo de Israel: 'Eles estão perdidos na terra; o deserto os cercou'.
 
@@ -774,9 +774,9 @@ status: checked
 
 **14** O SENHOR vai lutar por vocês. Vocês só precisam ficar quietos".
 
-**15** O SENHOR disse a Moisés: "Por que você está clamando a mim? Diga ao povo de Israel que continue andando.
+**15** O SENHOR disse a Moisés: "Por que tu estás clamando a mim? Diz ao povo de Israel que continue andando.
 
-**16** E você, levante o seu cajado, estenda a mão sobre o mar e divida a água em duas partes, para que o povo de Israel entre no meio do mar, em terra seca.
+**16** E tu, levanta o teu cajado, estende a mão sobre o mar e divide a água em duas partes, para que o povo de Israel entre no meio do mar, em terra seca.
 
 **17** Quanto a mim, vou deixar o coração dos egípcios duro, para que eles entrem atrás do povo de Israel. Assim mostrarei a minha glória por meio do Faraó, de todo o seu exército, dos seus carros e dos seus cavaleiros.
 
@@ -796,7 +796,7 @@ status: checked
 
 **25** Ele tirou as rodas dos carros deles,^[Assim diz o texto hebraico; versões antigas leem "travou as rodas".] fazendo com que andassem com muita dificuldade. Então os egípcios disseram: "Vamos fugir de Israel, porque o SENHOR está lutando por eles contra o Egito!"
 
-**26** O SENHOR disse a Moisés: "Estenda a mão sobre o mar, para que as águas voltem e cubram os egípcios, os seus carros e os seus cavaleiros".
+**26** O SENHOR disse a Moisés: "Estende a mão sobre o mar, para que as águas voltem e cubram os egípcios, os seus carros e os seus cavaleiros".
 
 **27** Moisés estendeu a mão sobre o mar, e ao amanhecer o mar voltou ao seu lugar normal. Os egípcios corriam de volta bem na direção do mar, e o SENHOR jogou os egípcios no meio da água.
 
@@ -812,37 +812,37 @@ status: checked
 
 **1** Então Moisés e o povo de Israel cantaram este cântico para o SENHOR: "Vou cantar para o SENHOR, porque ele venceu com muita grandeza:^[Em hebraico, "porque se exaltou soberanamente".] ele jogou no mar o cavalo e o seu cavaleiro.
 
-**2** O SENHOR^[Em hebraico, Yah, forma curta do nome SENHOR.] é a minha força e o meu cântico; ele se tornou a minha salvação. Este é o meu Deus, e eu vou louvá-lo; é o Deus do meu pai, e eu vou exaltá-lo.
+**2** O SENHOR^[Em hebraico, Yah, forma curta do nome SENHOR.] é a minha força e o meu cântico;^[Outra tradução possível: "a minha força e a minha proteção". No hebraico, a palavra é zimrat, cujo sentido exato é discutido.] ele se tornou a minha salvação. Este é o meu Deus, e eu vou louvá-lo; é o Deus do meu pai, e eu vou exaltá-lo.
 
-**3** O SENHOR é guerreiro; SENHOR é o seu nome.
+**3** O SENHOR é guerreiro;^[No hebraico, a frase é: "homem de guerra".] SENHOR é o seu nome.
 
 **4** Ele jogou no mar os carros do Faraó e o seu exército; os seus melhores oficiais afundaram no mar Vermelho.
 
 **5** As águas profundas os cobriram; eles desceram como pedra até o fundo.
 
-**6** A sua mão direita, ó SENHOR, é poderosa e cheia de força; a sua mão direita, ó SENHOR, esmaga o inimigo.
+**6** A tua mão direita, ó SENHOR, é poderosa e cheia de força; a tua mão direita, ó SENHOR, esmaga o inimigo.
 
-**7** Com a sua grande força, você derruba os que se levantam contra você. Você solta o seu furor, e ele consome os inimigos como palha.
+**7** Com a tua grande força, tu derrubas os que se levantam contra ti. Tu soltas o teu furor, e ele consome os inimigos como palha.
 
-**8** Com o sopro das suas narinas as águas se amontoaram; as correntes se ergueram firmes como uma parede; as águas profundas ficaram duras no meio do mar.
+**8** Com o sopro das tuas narinas as águas se amontoaram; as correntes se ergueram firmes como uma parede; as águas profundas ficaram duras no meio do mar.
 
 **9** O inimigo dizia: 'Vou perseguir, vou alcançar, vou dividir o que roubei; eu vou ficar satisfeito com eles. Vou tirar a minha espada, e a minha mão vai destruí-los'.
 
-**10** Mas você soprou com o seu vento, e o mar os cobriu; eles afundaram como chumbo nas águas fortes.
+**10** Mas tu sopraste com o teu vento, e o mar os cobriu; eles afundaram como chumbo nas águas fortes.
 
-**11** Quem é como você entre os deuses, ó SENHOR? Quem é como você, tão santo e poderoso, tão temível e digno de louvor, que faz coisas maravilhosas?
+**11** Quem é como tu entre os deuses, ó SENHOR? Quem é como tu, tão santo e poderoso, tão temível e digno de louvor,^[No hebraico, a frase é: "temível em louvores".] que faz coisas maravilhosas?
 
-**12** Você estendeu a sua mão direita, e a terra os engoliu.
+**12** Tu estendeste a tua mão direita, e a terra os engoliu.
 
-**13** Com o seu amor fiel você guiou o povo que resgatou; com a sua força você o levou até a sua morada santa.
+**13** Com o teu amor fiel tu guiaste o povo que resgataste; com a tua força tu o levaste até a tua morada santa.
 
 **14** Os povos ouviram e ficaram com medo; a angústia tomou conta dos moradores da Filístia.
 
 **15** Então os chefes de Edom ficaram apavorados; o tremor tomou conta dos líderes^[Em hebraico, "carneiros", uma imagem para líderes.] de Moabe; todos os moradores de Canaã derreteram *de medo*.
 
-**16** Terror e pavor caíram sobre eles; pela força do seu braço, eles ficaram parados como pedra, até que passasse o seu povo, ó SENHOR, até que passasse o povo que você conquistou.^[Ou: "que você criou".]
+**16** Terror e pavor caíram sobre eles; pela força do teu braço, eles ficaram parados como pedra, até que passasse o teu povo, ó SENHOR, até que passasse o povo que tu conquistaste.^[Ou: "que tu criaste".]
 
-**17** Você vai trazer o seu povo e plantá-lo no monte que é a sua herança, no lugar que você, SENHOR, preparou para morar, no santuário, Senhor, que as suas próprias mãos construíram.
+**17** Tu vais trazer o teu povo e plantá-lo no monte que é a tua herança, no lugar que tu, SENHOR, preparaste para morar, no santuário, Senhor, que as tuas próprias mãos construíram.
 
 **18** O SENHOR vai reinar para sempre".
 
@@ -860,7 +860,7 @@ status: checked
 
 **25** Moisés clamou ao SENHOR, e o SENHOR mostrou a ele uma árvore.^[Ou: "um pedaço de madeira".] Moisés jogou a árvore na água, e a água ficou doce. Ali o SENHOR deu ao povo uma regra e uma ordem, e ali ele testou o povo.
 
-**26** E disse: "Se você escutar bem a voz do SENHOR, seu Deus, fizer o que é certo aos olhos dele, prestar atenção nos mandamentos dele e guardar todas as regras dele, eu não vou trazer sobre você nenhuma das doenças que trouxe sobre o Egito. Pois eu sou o SENHOR, que cuida da sua saúde".
+**26** E disse: "Se tu escutares bem a voz do SENHOR, teu Deus, fizeres o que é certo aos olhos dele, prestares atenção nos mandamentos dele e guardares todas as regras dele, eu não vou trazer sobre ti nenhuma das doenças que trouxe sobre o Egito. Pois eu sou o SENHOR, que cuida da tua saúde".
 
 **27** Depois chegaram a Elim, onde havia doze fontes de água e setenta palmeiras. Eles acamparam ali, perto da água.
 
@@ -888,7 +888,7 @@ status: checked
 
 **11** O SENHOR falou a Moisés:
 
-**12** "Eu ouvi as reclamações dos filhos de Israel. Fale com eles e diga: 'No fim da tarde^[Em hebraico: "entre as duas tardes", o final da tarde.] vocês vão comer carne, e de manhã vão ficar fartos de pão. Assim vão saber que eu sou o SENHOR, o Deus de vocês.'"
+**12** "Eu ouvi as reclamações dos filhos de Israel. Fala com eles: 'No fim da tarde^[Em hebraico: "entre as duas tardes", o final da tarde.] vocês vão comer carne, e de manhã vão ficar fartos de pão. Assim vão saber que eu sou o SENHOR, o Deus de vocês.'"
 
 **13** À tarde, muitas codornas subiram e cobriram o acampamento; e de manhã havia uma camada de orvalho ao redor do acampamento.
 
@@ -928,7 +928,7 @@ status: checked
 
 **31** O povo de Israel deu a essa comida o nome de maná. Era como semente de coentro, branco, e tinha gosto de bolo fino com mel.
 
-**32** Moisés disse: "Foi isto que o SENHOR mandou: 'Enchem um ômer com maná e guardem para as próximas gerações, para que vejam o pão que eu dei para vocês comerem no deserto, quando eu os tirei do Egito.'"
+**32** Moisés disse: "Foi isto que o SENHOR mandou: 'Encham um ômer com maná e guardem para as próximas gerações, para que vejam o pão que eu dei para vocês comerem no deserto, quando eu os tirei do Egito.'"
 
 **33** E Moisés disse a Arão: "Pegue um vasilhame, ponha nele um ômer cheio de maná e coloque diante do SENHOR, para ser guardado pelas próximas gerações."
 
@@ -948,9 +948,9 @@ status: checked
 
 **4** Moisés gritou ao SENHOR: "O que vou fazer com este povo? Falta pouco para eles me matarem a pedradas."
 
-**5** O SENHOR disse a Moisés: "Passe na frente do povo e leve com você alguns dos líderes de Israel; pegue na mão o cajado com que você bateu no rio Nilo, e vá.
+**5** O SENHOR disse a Moisés: "Passa na frente do povo e leva contigo alguns dos líderes de Israel; pega na mão o cajado com que bateste no rio Nilo, e vai.
 
-**6** Eu vou estar ali na sua frente, sobre a rocha, em Horebe. Você vai bater na rocha, água vai sair dela, e o povo vai beber." Moisés fez assim, na frente dos líderes de Israel.
+**6** Eu vou estar ali na tua frente, sobre a rocha, em Horebe. Tu vais bater na rocha, água vai sair dela, e o povo vai beber." Moisés fez assim, na frente dos líderes de Israel.
 
 **7** E ele deu a esse lugar o nome de Massá e Meribá,^[Massá quer dizer "prova"; Meribá quer dizer "briga".] por causa da briga dos filhos de Israel e porque eles puseram o SENHOR à prova, dizendo: "O SENHOR está no meio de nós, ou não está?"
 
@@ -966,7 +966,7 @@ status: checked
 
 **13** E Josué derrotou Amaleque e o seu povo à espada.
 
-**14** O SENHOR disse a Moisés: "Escreva isto num livro, para lembrar sempre, e diga a Josué: eu vou apagar por completo a lembrança de Amaleque de debaixo do céu."
+**14** O SENHOR disse a Moisés: "Escreve isto num livro, para lembrar sempre, e fala a Josué: eu vou apagar por completo a lembrança de Amaleque de debaixo do céu."
 
 **15** Moisés construiu um altar e deu a ele o nome de "O SENHOR é a minha bandeira",^[Em hebraico: YHWH nissi.]
 
@@ -1034,25 +1034,25 @@ status: checked
 
 **2** Depois de sair de Refidim, chegaram ao deserto do Sinai e acamparam ali; Israel acampou em frente ao monte.
 
-**3** Moisés subiu para encontrar Deus, e o SENHOR o chamou do monte: "Diga isto à casa de Jacó e anuncie aos filhos de Israel:
+**3** Moisés subiu para encontrar Deus, e o SENHOR o chamou do monte: "Fala isto à casa de Jacó e anuncia aos filhos de Israel:
 
 **4** 'Vocês viram o que eu fiz aos egípcios, e como eu os carreguei sobre asas de águias e os trouxe até mim.
 
 **5** Agora, se vocês realmente ouvirem a minha voz e guardarem o meu acordo, vocês serão o meu tesouro especial^[Em hebraico: segullah, o bem valioso que um rei guarda só para si.] entre todos os povos, porque toda a terra é minha;
 
-**6** e vocês vão ser para mim um reino de sacerdotes e um povo consagrado a Deus'. Estas são as palavras que você vai dizer aos filhos de Israel."
+**6** e vocês vão ser para mim um reino de sacerdotes e um povo consagrado a Deus'. Estas são as palavras que vais dizer aos filhos de Israel."
 
 **7** Moisés voltou, chamou os líderes do povo e contou a eles todas essas palavras que o SENHOR tinha mandado.
 
 **8** E todo o povo respondeu junto: "Tudo o que o SENHOR falou, nós vamos fazer". E Moisés levou ao SENHOR a resposta do povo.
 
-**9** O SENHOR disse a Moisés: "Vejam, eu vou até você numa nuvem espessa, para que o povo ouça quando eu falar com você, e também confie em você para sempre". E Moisés contou ao SENHOR a resposta do povo.
+**9** O SENHOR disse a Moisés: "Olha, eu vou até ti numa nuvem espessa, para que o povo ouça quando eu falar contigo, e também confie em ti para sempre". E Moisés contou ao SENHOR a resposta do povo.
 
-**10** O SENHOR disse a Moisés: "Vá ao povo e prepare-os para me adorar hoje e amanhã. Que eles lavem as suas roupas
+**10** O SENHOR disse a Moisés: "Vai ao povo e prepara-os para me adorar hoje e amanhã. Que eles lavem as suas roupas
 
 **11** e estejam prontos para o terceiro dia, porque no terceiro dia o SENHOR vai descer sobre o monte Sinai à vista de todo o povo.
 
-**12** Marque limites ao redor do povo, dizendo: 'Cuidado! Não subam ao monte, nem toquem na sua borda. Quem tocar no monte vai morrer com certeza.
+**12** Marca limites ao redor do povo, dizendo: 'Cuidado! Não subam ao monte, nem toquem na sua borda. Quem tocar no monte vai morrer com certeza.
 
 **13** Ninguém vai encostar a mão nele:^[Ou seja, na pessoa que desobedecer, que deve ser morta a distância; alguns entendem que é "no monte".] essa pessoa será morta com pedras ou com flechas; seja animal, seja pessoa, não vai continuar viva'. Quando a trombeta^[Em hebraico: yovel, a trombeta feita de chifre de carneiro.] tocar um som longo, então eles poderão subir ao monte."
 
@@ -1070,13 +1070,13 @@ status: checked
 
 **20** O SENHOR desceu sobre o monte Sinai, sobre o topo do monte. E o SENHOR chamou Moisés ao topo do monte, e Moisés subiu.
 
-**21** O SENHOR disse a Moisés: "Desça e avise o povo, para que eles não rompam os limites para ver o SENHOR e muitos deles morram.
+**21** O SENHOR disse a Moisés: "Desce e avisa o povo, para que eles não rompam os limites para ver o SENHOR e muitos deles morram.
 
 **22** Também os sacerdotes^[O texto fala em sacerdotes antes de Deus instituir esse cargo mais tarde (Êx 28); provavelmente eram os que já faziam esse trabalho.] que se aproximam do SENHOR devem se preparar para adorar, para que o SENHOR não os castigue de repente."
 
-**23** Moisés disse ao SENHOR: "O povo não vai poder subir ao monte Sinai, porque você mesmo nos avisou: 'Marque limites ao redor do monte e prepare o povo para me adorar.'"
+**23** Moisés disse ao SENHOR: "O povo não vai poder subir ao monte Sinai, porque tu mesmo nos avisaste: 'Marca limites ao redor do monte e prepara o povo para me adorar.'"
 
-**24** O SENHOR disse a ele: "Vá, desça; depois suba, você e Arão com você. Mas os sacerdotes e o povo não devem romper os limites para subir até o SENHOR, para que ele não os castigue de repente."
+**24** O SENHOR disse a ele: "Vai, desce; depois sobe, tu e Arão contigo. Mas os sacerdotes e o povo não devem romper os limites para subir até o SENHOR, para que ele não os castigue de repente."
 
 **25** Moisés desceu até o povo e falou com eles.^[O hebraico termina de forma abrupta: "e disse-lhes", sem contar o que ele disse; provavelmente é o aviso dos vv. 21-24.]
 
@@ -1084,37 +1084,37 @@ status: checked
 
 **1** Então Deus falou todas estas palavras:
 
-**2** "Eu sou o SENHOR, seu Deus. Fui eu que tirei você da terra do Egito, onde você vivia como escravo.^[Ou: "da casa dos escravos".]
+**2** "Eu sou o SENHOR, teu Deus. Fui eu que te tirei da terra do Egito, onde tu vivias como escravo.^[Ou: "da casa dos escravos".]
 
-**3** Não tenha outros deuses além de mim.^[Outra tradução possível: "na minha frente" ou "contra mim".]
+**3** Não terás outros deuses além de mim.^[Outra tradução possível: "na minha frente" ou "contra mim".]
 
-**4** Não faça para você nenhuma imagem esculpida, nem cópia de nada que existe lá em cima no céu, aqui embaixo na terra ou nas águas debaixo da terra.
+**4** Não farás para ti nenhuma imagem esculpida, nem cópia de nada que existe lá em cima no céu, aqui embaixo na terra ou nas águas debaixo da terra.
 
-**5** Não se curve diante delas e não as sirva, porque eu, o SENHOR, seu Deus, sou um Deus que exige fidelidade total,^[Outra tradução possível: "Deus ciumento".] e castigo o pecado dos pais nos filhos até a terceira e a quarta geração dos que me odeiam,
+**5** Não te curves diante delas e não as sirvas, porque eu, o SENHOR, teu Deus, sou um Deus que exige fidelidade total,^[Outra tradução possível: "Deus ciumento".] e castigo o pecado dos pais nos filhos até a terceira e a quarta geração dos que me odeiam,
 
 **6** mas mostro amor fiel a milhares de pessoas^[Outra tradução possível: "até a milésima geração".] que me amam e obedecem aos meus mandamentos.
 
-**7** Não use o nome do SENHOR, seu Deus, sem respeito, porque o SENHOR vai punir quem usar o seu nome sem respeito.
+**7** Não usarás o nome do SENHOR, teu Deus, sem respeito, porque o SENHOR vai punir quem usar o seu nome sem respeito.
 
-**8** Lembre-se do dia de sábado, para separá-lo como sagrado.
+**8** Lembra-te do dia de sábado, para separá-lo como sagrado.
 
-**9** Trabalhe seis dias e faça tudo o que você tem para fazer,
+**9** Trabalharás seis dias e farás tudo o que tens para fazer,
 
-**10** mas o sétimo dia é sábado, dedicado ao SENHOR, seu Deus. Não faça nenhum trabalho nesse dia: nem você, nem seu filho, nem sua filha, nem seu escravo, nem sua escrava, nem seu animal, nem o estrangeiro que mora nas suas cidades.
+**10** mas o sétimo dia é sábado, dedicado ao SENHOR, teu Deus. Não farás nenhum trabalho nesse dia: nem tu, nem teu filho, nem tua filha, nem teu escravo, nem tua escrava, nem teu animal, nem o estrangeiro que mora nas tuas cidades.^[No hebraico, a frase é: "dentro das tuas portas".]
 
 **11** Porque em seis dias o SENHOR fez o céu, a terra, o mar e tudo o que existe neles, e no sétimo dia descansou. Por isso o SENHOR abençoou o dia de sábado e o separou como sagrado.
 
-**12** Respeite seu pai e sua mãe, para que você viva muitos anos na terra que o SENHOR, seu Deus, dá a você.
+**12** Respeita teu pai e tua mãe, para que vivas muitos anos na terra que o SENHOR, teu Deus, te dá.
 
-**13** Não mate.^[O verbo hebraico fala de matar alguém sem justa causa, isto é, assassinato. Não inclui a guerra, a pena de morte decidida por juízes ou a morte por acidente.]
+**13** Não matarás.^[O verbo hebraico fala de matar alguém sem justa causa, isto é, assassinato. Não inclui a guerra, a pena de morte decidida por juízes ou a morte por acidente.]
 
-**14** Não cometa adultério.
+**14** Não cometerás adultério.
 
-**15** Não roube.
+**15** Não roubarás.
 
-**16** Não dê testemunho falso contra o seu próximo.
+**16** Não darás testemunho falso contra o teu próximo.
 
-**17** Não cobice a casa do seu próximo. Não cobice a mulher do seu próximo, nem seu escravo, nem sua escrava, nem seu boi, nem seu jumento, nem nada que pertença ao seu próximo."
+**17** Não cobiçarás a casa do teu próximo. Não cobiçarás a mulher do teu próximo, nem seu escravo, nem sua escrava, nem seu boi, nem seu jumento, nem nada que pertença ao seu próximo."
 
 **18** Todo o povo viu os trovões e os relâmpagos,^[Hebraico: "viu as vozes e as tochas".] ouviu o som da trombeta e viu a fumaça no monte. Ao ver tudo isso, o povo tremeu de medo e ficou longe.
 
@@ -1124,21 +1124,21 @@ status: checked
 
 **21** O povo ficou longe, e Moisés se aproximou da escuridão espessa onde Deus estava.
 
-**22** Então o SENHOR disse a Moisés: "Diga isto aos filhos de Israel: 'Vocês viram que eu falei com vocês lá do céu.
+**22** Então o SENHOR disse a Moisés: "Fala isto aos filhos de Israel: 'Vocês viram que eu falei com vocês lá do céu.
 
 **23** Não façam outros deuses ao meu lado:^[Outra tradução possível: "Não me representem com imagens".] deuses de prata e deuses de ouro, não façam para vocês.
 
-**24** Você vai fazer para mim um altar de terra, e sobre ele vai oferecer os seus animais totalmente queimados^[Ou: "holocaustos".] e as suas ofertas de paz com Deus, as suas ovelhas e os seus bois. Em todo lugar onde eu fizer as pessoas lembrarem do meu nome, eu virei até você e vou abençoar você.
+**24** Tu vais fazer para mim um altar de terra, e sobre ele vais oferecer os teus animais totalmente queimados^[Ou: "holocaustos".] e as tuas ofertas de paz com Deus, as tuas ovelhas e os teus bois. Em todo lugar onde eu fizer as pessoas lembrarem do meu nome, eu virei até ti e vou te abençoar.
 
-**25** Se você fizer um altar de pedras, não construa com pedras cortadas por ferramentas, porque, se você usar uma ferramenta de corte^[Hebraico: "a tua espada".] nas pedras, você as tornará impuras.
+**25** Se fizeres um altar de pedras, não o construas com pedras cortadas por ferramentas, porque, se usares uma ferramenta de corte^[Hebraico: "a tua espada".] nas pedras, tu as tornarás impuras.
 
-**26** E não suba ao meu altar por degraus, para que ninguém veja o seu corpo nu.
+**26** E não subas ao meu altar por degraus, para que ninguém veja o teu corpo nu.
 
 ## 21
 
-**1** Estas são as leis que você vai apresentar ao povo.
+**1** Estas são as leis que vais apresentar ao povo.
 
-**2** Se você comprar um escravo hebreu,^[A lei fala de uma escravidão temporária, quase sempre por causa de uma dívida. O hebraico usa a mesma palavra para "escravo" e para "servo".] ele vai servir seis anos. No sétimo ano, ele sairá livre, sem pagar nada.
+**2** Se comprares um escravo hebreu,^[A lei fala de uma escravidão temporária, quase sempre por causa de uma dívida. O hebraico usa a mesma palavra para "escravo" e para "servo".] ele vai servir seis anos. No sétimo ano, ele sairá livre, sem pagar nada.
 
 **3** Se ele entrou sozinho, sairá sozinho. Se era casado, sua mulher sairá com ele.
 
@@ -1162,7 +1162,7 @@ status: checked
 
 **13** Mas, se não foi de propósito, e Deus permitiu que ele caísse na mão dele, eu vou indicar um lugar para onde ele poderá fugir.
 
-**14** Porém, se alguém planejar matar o seu próximo com maldade, matando-o à traição, você vai tirá-lo até mesmo do meu altar para que ele morra.
+**14** Porém, se alguém planejar matar o seu próximo com maldade, matando-o à traição, tu vais tirá-lo até mesmo do meu altar para que ele morra.
 
 **15** Quem bater no pai ou na mãe será morto.
 
@@ -1244,105 +1244,105 @@ status: checked
 
 **16** Se o pai dela não quiser de jeito nenhum entregá-la, ele vai pagar em prata o valor equivalente ao preço do casamento de uma virgem.
 
-**17** Não deixe viver a mulher que pratica feitiçaria.
+**17** Não deixes viver a mulher que pratica feitiçaria.
 
 **18** Todo aquele que se deitar com um animal será morto.
 
 **19** Quem oferecer sacrifício a outros deuses, e não somente ao SENHOR, será totalmente destruído.^[Isto é, será entregue por completo à destruição, sem chance de ser salvo.]
 
-**20** Não maltrate o estrangeiro nem o oprima, porque vocês também foram estrangeiros na terra do Egito.
+**20** Não maltrates o estrangeiro nem o oprimas, porque vocês também foram estrangeiros na terra do Egito.
 
 **21** Não façam mal a nenhuma viúva nem a nenhum órfão.
 
-**22** Se você fizer mal a eles de qualquer jeito, e eles clamarem a mim, eu vou ouvir o clamor deles com certeza;
+**22** Se fizeres mal a eles de qualquer jeito, e eles clamarem a mim, eu vou ouvir o clamor deles com certeza;
 
 **23** a minha raiva vai se acender, e eu vou matar vocês com a espada; as mulheres de vocês vão ficar viúvas, e os filhos de vocês, órfãos.
 
-**24** Se você emprestar dinheiro para alguém do meu povo, para o pobre que está com você, não trate essa pessoa como um credor: não cobrem juros dela.
+**24** Se emprestares dinheiro para alguém do meu povo, para o pobre que está contigo, não trates essa pessoa como um credor: não cobrem juros dela.
 
-**25** Se você pegar como garantia o casaco do seu próximo, devolva antes do pôr do sol,
+**25** Se pegares como garantia o casaco do teu próximo, devolve antes do pôr do sol,
 
 **26** porque é a única coberta dele, é a roupa para o corpo dele. Com que mais ele vai dormir? Quando ele clamar a mim, eu vou ouvir, porque eu tenho compaixão.
 
-**27** Não fale mal de Deus^[Outra tradução possível: "Não amaldiçoe os juízes".] nem xingue uma autoridade do seu povo.
+**27** Não fales mal de Deus^[Outra tradução possível: "Não amaldiçoes os juízes".] nem xingues uma autoridade do teu povo.
 
-**28** Não demore para dar a oferta da sua colheita e do seu vinho.^[O hebraico deste trecho é difícil de entender; entende-se que fala das ofertas do cereal, do vinho e do azeite.] Dê a mim o primeiro filho homem que você tiver.
+**28** Não demores para dar a oferta da tua colheita e do teu vinho.^[O hebraico deste trecho é difícil de entender; entende-se que fala das ofertas do cereal, do vinho e do azeite.] Dá a mim o primeiro filho homem que tiveres.
 
-**29** Faça o mesmo com o seu boi e a sua ovelha: sete dias o filhote vai ficar com a mãe; no oitavo dia, entregue-o a mim.
+**29** Vais fazer o mesmo com o teu boi e a tua ovelha: sete dias o filhote vai ficar com a mãe; no oitavo dia, entrega-o a mim.
 
 **30** Vocês serão para mim um povo santo: não comam a carne de animal despedaçado *por animais selvagens* no campo; joguem essa carne para os cachorros.
 
 ## 23
 
-**1** Não espalhe notícia falsa.^[Outra tradução possível: "Não acredite em boato falso".] Não ajude o culpado, servindo de testemunha maldosa.^[Isto é, uma testemunha que quer prejudicar alguém.]
+**1** Não espalhes notícia falsa.^[Outra tradução possível: "Não acredites em boato falso".] Não ajudes o culpado, servindo de testemunha maldosa.^[Isto é, uma testemunha que quer prejudicar alguém.]
 
-**2** Não siga a maioria para fazer o mal, nem fale a favor da maioria numa causa, torcendo a justiça.^[Este versículo é difícil de traduzir do hebraico; a tradução segue o sentido mais aceito.]
+**2** Não sigas a maioria para fazer o mal, nem fales a favor da maioria numa causa, torcendo a justiça.^[Este versículo é difícil de traduzir do hebraico; a tradução segue o sentido mais aceito.]
 
-**3** Nem mesmo o pobre você deve favorecer na causa dele.^[Alguns acham que o texto deveria ser lido "ao poderoso" em vez de "ao pobre"; compare com Levítico 19.15.]
+**3** Nem mesmo o pobre deves favorecer na causa dele.^[Alguns acham que o texto deveria ser lido "ao poderoso" em vez de "ao pobre"; compare com Levítico 19.15.]
 
-**4** Se você encontrar perdido o boi ou o jumento do seu inimigo, leve o animal de volta para ele, sem falta.
+**4** Se encontrares perdido o boi ou o jumento do teu inimigo, leva o animal de volta para ele, sem falta.
 
-**5** Se você ver o jumento de alguém que odeia você caído debaixo da carga, não vá embora: ajude o dono a soltar o animal.^[No hebraico há um jogo de palavras com o verbo "soltar/abandonar": "vai deixar de soltá-lo? Vai soltar com ele".]
+**5** Se vires o jumento de alguém que te odeia caído debaixo da carga, não vás embora: ajuda o dono a soltar o animal.^[No hebraico há um jogo de palavras com o verbo "soltar/abandonar": "vai deixar de soltá-lo? Vai soltar com ele".]
 
-**6** Não seja injusto com o pobre na causa dele.
+**6** Não sejas injusto com o pobre na causa dele.
 
-**7** Fique longe da acusação mentirosa e não mate quem é inocente e correto, porque eu não vou livrar o culpado.
+**7** Fica longe da acusação mentirosa e não mates quem é inocente e correto, porque eu não vou livrar o culpado.
 
-**8** Não aceite suborno, porque o suborno deixa cego quem enxerga bem e torce as palavras de quem tem razão.
+**8** Não aceites suborno, porque o suborno deixa cego quem enxerga bem e torce as palavras de quem tem razão.
 
-**9** Não oprima o estrangeiro: vocês sabem como é a vida^[Hebraico: nefesh, o que a pessoa sente por dentro.] do estrangeiro, porque vocês foram estrangeiros na terra do Egito.
+**9** Não oprimas o estrangeiro: vocês sabem como é a vida^[Hebraico: nefesh, o que a pessoa sente por dentro.] do estrangeiro, porque vocês foram estrangeiros na terra do Egito.
 
-**10** Durante seis anos você vai plantar na sua terra e colher a sua colheita,
+**10** Durante seis anos vais plantar na tua terra e colher a tua colheita,
 
-**11** mas no sétimo ano você vai deixar a terra descansar, sem plantar nada, e os pobres do seu povo vão comer o que crescer nela; o que sobrar, os animais do campo vão comer. Faça o mesmo com a sua vinha e o seu olival.
+**11** mas no sétimo ano vais deixar a terra descansar, sem plantar nada, e os pobres do teu povo vão comer o que crescer nela; o que sobrar, os animais do campo vão comer. Vais fazer o mesmo com a tua vinha e o teu olival.
 
-**12** Seis dias você vai trabalhar, mas no sétimo dia vai descansar, para que descansem também o seu boi e o seu jumento, e para que o filho da sua escrava e o estrangeiro recuperem as forças.
+**12** Seis dias vais trabalhar, mas no sétimo dia vais descansar, para que descansem também o teu boi e o teu jumento, e para que o filho da tua escrava e o estrangeiro recuperem as forças.
 
 **13** Obedeçam tudo o que eu disse a vocês. Não mencionem o nome de outros deuses; ninguém deve nem falar isso.
 
-**14** Três vezes por ano você vai celebrar uma festa para mim.
+**14** Três vezes por ano vais celebrar uma festa para mim.
 
-**15** Guarde a festa dos Pães sem Fermento: durante sete dias você vai comer pão sem fermento, como eu ordenei, no tempo certo do mês de abibe,^[O mês em que as espigas ainda estão verdes, entre março e abril.] porque foi nesse mês que você saiu do Egito. E ninguém deve aparecer diante de mim de mãos vazias.
+**15** Guarda a festa dos Pães sem Fermento: durante sete dias vais comer pão sem fermento, como eu ordenei, no tempo certo do mês de abibe,^[O mês em que as espigas ainda estão verdes, entre março e abril.] porque foi nesse mês que tu saíste do Egito. E ninguém deve aparecer diante de mim de mãos vazias.
 
-**16** Guarde também a festa da Colheita, com os primeiros frutos^[Os primeiros frutos que a terra dá na colheita.] do seu trabalho, do que você plantou no campo; e a festa da Reunião, no fim do ano, quando você recolher do campo tudo o que o seu trabalho produziu.
+**16** Guarda também a festa da Colheita, com os primeiros frutos^[Os primeiros frutos que a terra dá na colheita.] do teu trabalho, do que plantaste no campo; e a festa da Reunião, no fim do ano, quando recolheres do campo tudo o que o teu trabalho produziu.
 
-**17** Três vezes por ano, todos os homens de vocês^[Isto é, todo homem do povo.] vão aparecer diante do Soberano, o SENHOR.
+**17** Três vezes por ano, todos os teus homens^[Isto é, todo homem do povo.] vão aparecer diante do Soberano, o SENHOR.
 
-**18** Não ofereça o sangue do meu sacrifício junto com pão fermentado, e não deixe a gordura da minha festa ficar guardada até a manhã seguinte.
+**18** Não ofereças o sangue do meu sacrifício junto com pão fermentado, e não deixes a gordura da minha festa ficar guardada até a manhã seguinte.
 
-**19** Traga o melhor dos primeiros frutos da sua terra à casa do SENHOR, seu Deus. Não cozinhe o cabrito no leite da própria mãe dele.
+**19** Vais trazer o melhor dos primeiros frutos da tua terra à casa do SENHOR, teu Deus. Não cozinhes o cabrito no leite da própria mãe dele.
 
-**20** Olhe, eu envio um anjo na frente de você, para proteger você no caminho e levar você ao lugar que eu preparei.
+**20** Olha, eu envio um anjo na tua frente, para te proteger no caminho e te levar ao lugar que eu preparei.
 
-**21** Tenha cuidado diante dele e escute a voz dele; não se revolte contra ele, porque ele não vai perdoar a desobediência de vocês, pois o meu nome está nele.
+**21** Tem cuidado diante dele e escuta a voz dele; não te revoltes contra ele, porque ele não vai perdoar a desobediência de vocês, pois o meu nome está nele.
 
-**22** Mas, se você escutar bem a voz dele e fizer tudo o que eu disser, eu serei inimigo dos inimigos de vocês e adversário dos adversários de vocês.
+**22** Mas, se escutares bem a voz dele e fizeres tudo o que eu disser, eu serei inimigo dos teus inimigos e adversário dos teus adversários.
 
-**23** Porque o meu anjo vai adiante de você e vai levar você até os amorreus, os hititas, os perizeus, os cananeus, os heveus e os jebuseus, e eu vou destruí-los.
+**23** Porque o meu anjo vai adiante de ti e vai te levar até os amorreus, os hititas, os perizeus, os cananeus, os heveus e os jebuseus, e eu vou destruí-los.
 
-**24** Não se curve diante dos deuses deles, não os sirva nem imite o que eles fazem; pelo contrário, derrube completamente esses deuses e quebre as colunas sagradas deles.^[Colunas de pedra usadas na religião cananeia.]
+**24** Não te curves diante dos deuses deles, não os sirvas nem imites o que eles fazem; pelo contrário, derruba completamente esses deuses e quebra as colunas sagradas deles.^[Colunas de pedra usadas na religião cananeia.]
 
-**25** Sirvam ao SENHOR, o Deus de vocês, e ele vai abençoar^[O hebraico alterna entre "ele" e "eu" na fala de Deus.] o pão e a água de vocês; e eu vou afastar a doença de você.
+**25** Sirvam ao SENHOR, o Deus de vocês, e ele vai abençoar^[O hebraico alterna entre "ele" e "eu" na fala de Deus.] o teu pão e a tua água; e eu vou afastar a doença de ti.
 
-**26** Na sua terra não vai haver mulher que perca os filhos, nem mulher sem filhos; eu vou completar o número dos seus dias de vida.
+**26** Na tua terra não vai haver mulher que perca os filhos, nem mulher sem filhos; eu vou completar o número dos teus dias de vida.
 
-**27** Eu vou mandar o meu terror na frente de você, vou espalhar pânico em todo povo que você encontrar e vou fazer todos os seus inimigos fugirem de você.^[Isto é, eles vão fugir diante de você.]
+**27** Eu vou mandar o meu terror na tua frente, vou espalhar pânico em todo povo que encontrares e vou fazer todos os teus inimigos fugirem de ti.^[Isto é, eles vão fugir diante de ti.]
 
-**28** Eu vou mandar vespas^[Palavra hebraica de sentido incerto; alguns entendem como "pânico".] na frente de você, e elas vão expulsar da sua frente os heveus, os cananeus e os hititas.
+**28** Eu vou mandar vespas^[Palavra hebraica de sentido incerto; alguns entendem como "pânico".] na tua frente, e elas vão expulsar da tua frente os heveus, os cananeus e os hititas.
 
-**29** Eu não vou expulsá-los da sua frente num só ano, para que a terra não fique vazia e os animais do campo não se multipliquem contra você.
+**29** Eu não vou expulsá-los da tua frente num só ano, para que a terra não fique vazia e os animais do campo não se multipliquem contra ti.
 
-**30** Pouco a pouco eu vou expulsá-los da sua frente, até que você cresça em número e tome posse da terra.
+**30** Pouco a pouco eu vou expulsá-los da tua frente, até que cresças em número e tomes posse da terra.
 
-**31** Eu vou estabelecer os limites da sua terra desde o mar Vermelho até o mar dos filisteus, e desde o deserto até o rio,^[O rio Eufrates.] porque eu vou entregar nas mãos de vocês os moradores da terra, e você vai expulsá-los da sua frente.
+**31** Eu vou estabelecer os limites da tua terra desde o mar Vermelho até o mar dos filisteus, e desde o deserto até o rio,^[O rio Eufrates.] porque eu vou entregar nas mãos de vocês os moradores da terra, e tu vais expulsá-los da tua frente.
 
-**32** Não faça aliança com eles nem com os deuses deles.
+**32** Não faças aliança com eles nem com os deuses deles.
 
-**33** Eles não vão morar na sua terra, para que não façam você pecar contra mim; porque, se você servir aos deuses deles, isso vai ser uma armadilha para você."
+**33** Eles não vão morar na tua terra, para que não te façam pecar contra mim; porque, se servires aos deuses deles, isso vai ser uma armadilha para ti."
 
 ## 24
 
-**1** Ele disse a Moisés: "Suba até o SENHOR. Leve Arão, Nadabe e Abiú, e mais setenta dos líderes de Israel. Fiquem longe e se ajoelhem com o rosto no chão.
+**1** Ele disse a Moisés: "Sobe até o SENHOR. Leva Arão, Nadabe e Abiú, e mais setenta dos líderes de Israel. Fiquem longe e se ajoelhem com o rosto no chão.
 
 **2** Só Moisés vai chegar perto do SENHOR. Os outros não vão chegar perto, e o povo não vai subir com ele."
 
@@ -1350,11 +1350,11 @@ status: checked
 
 **4** Moisés escreveu tudo o que o SENHOR tinha dito. Bem cedo, ele se levantou, construiu um altar ao pé do monte e colocou doze *pedras em pé*, uma para cada tribo de Israel.
 
-**5** Depois mandou alguns rapazes israelitas oferecerem sacrifícios. Eles ofereceram animais totalmente queimados e mataram novilhos como ofertas de paz para o SENHOR.
+**5** Depois mandou alguns rapazes israelitas oferecerem sacrifícios. Eles ofereceram animais totalmente queimados e mataram novilhos como ofertas de paz^[No hebraico, shelamim; também pode ser traduzido como "sacrifícios de comunhão".] para o SENHOR.
 
 **6** Moisés pegou metade do sangue e colocou em bacias. A outra metade ele jogou sobre o altar.
 
-**7** Ele pegou o livro da aliança e leu para o povo. Eles disseram: "Vamos fazer tudo o que o SENHOR falou. Vamos obedecer."
+**7** Ele pegou o livro da aliança e leu para o povo. Eles disseram: "Vamos fazer tudo o que o SENHOR falou. Vamos obedecer."^[Ao pé da letra, no hebraico: "faremos e ouviremos".]
 
 **8** Então Moisés pegou o sangue, jogou sobre o povo e disse: "Este é o sangue da aliança. Com ele, o SENHOR fez esta aliança com vocês, baseada em tudo o que foi dito."
 
@@ -1364,7 +1364,7 @@ status: checked
 
 **11** Deus não fez mal aos líderes^[Outra tradução possível: os nobres, ou seja, as pessoas mais importantes do povo.] de Israel. Eles viram a Deus, e comeram e beberam.
 
-**12** O SENHOR disse a Moisés: "Suba até mim, ao monte, e fique lá. Eu vou lhe dar as placas de pedra, com a lei e os mandamentos que escrevi para ensinar o povo."
+**12** O SENHOR disse a Moisés: "Sobe até mim, ao monte, e fica lá. Eu vou te dar as placas de pedra, com a lei e os mandamentos que escrevi para ensinar o povo."
 
 **13** Moisés se levantou com Josué, seu ajudante, e subiu ao monte de Deus.
 
@@ -1382,13 +1382,13 @@ status: checked
 
 **1** O SENHOR falou a Moisés:
 
-**2** "Diga aos israelitas que separem *uma contribuição* para mim. Recebam essa contribuição de todo homem que quiser dar, de coração.
+**2** "Fala aos israelitas que separem *uma contribuição*^[No hebraico, terumah: uma contribuição dada por livre vontade, separada para uso sagrado.] para mim. Recebam essa contribuição de todo homem que quiser dar, de coração.
 
 **3** Esta é a contribuição que vocês vão receber deles: ouro, prata e bronze^[Outra tradução possível: cobre.];
 
 **4** *fios* de azul, roxo e vermelho, linho fino e pelo de cabra;
 
-**5** peles de carneiro tingidas de vermelho, peles finas de outro animal e madeira de acácia;
+**5** peles de carneiro tingidas de vermelho, peles finas de outro animal^[No hebraico, techashim, um animal que não se sabe ao certo qual é, talvez um mamífero marinho; ou ainda: "couro fino".] e madeira de acácia;
 
 **6** azeite para as lâmpadas, especiarias para o óleo sagrado e para o incenso perfumado;
 
@@ -1396,51 +1396,51 @@ status: checked
 
 **8** Eles vão construir um lugar sagrado para mim, e eu vou morar no meio deles.
 
-**9** Façam tudo exatamente como eu vou mostrar a você: o modelo do *tabernáculo*^[Tabernáculo: a tenda sagrada onde Deus morava no meio do povo.] e de todos os seus objetos.
+**9** Façam tudo exatamente como eu vou te mostrar: o modelo do *tabernáculo*^[Tabernáculo: a tenda sagrada onde Deus morava no meio do povo.] e de todos os seus objetos.
 
 **10** Façam uma arca de madeira de acácia. Ela deve ter cerca de 1,10 metro de comprimento e 68 centímetros de largura e de altura.^[O côvado, unidade de medida original, media cerca de 45 centímetros.]
 
-**11** Cubra-a de ouro puro por dentro e por fora, e faça uma borda de ouro ao redor dela.
+**11** Cobrirás a arca de ouro puro por dentro e por fora, e farás uma borda^[No hebraico, zer, palavra de sentido exato incerto; outra tradução possível: "bordadura".] de ouro ao redor dela.
 
-**12** Faça quatro argolas de ouro e prenda nos quatro pés da arca: duas argolas de um lado e duas do outro.
+**12** Farás quatro argolas de ouro e prenderás nos quatro pés da arca: duas argolas de um lado e duas do outro.
 
-**13** Faça varas de madeira de acácia e cubra-as de ouro.
+**13** Farás varas de madeira de acácia e as cobrirás de ouro.
 
-**14** Coloque as varas nas argolas dos lados da arca, para poder carregar a arca com elas.
+**14** Colocarás as varas nas argolas dos lados da arca, para poder carregar a arca com elas.
 
 **15** As varas devem ficar sempre nas argolas da arca. Nunca devem ser tiradas.
 
-**16** Dentro da arca, coloque *as tábuas da lei* que eu vou lhe dar.
+**16** Dentro da arca, colocarás *as tábuas da lei*^[No hebraico, o texto diz "o testemunho" (edut); é assim que a Bíblia chama as tábuas da lei.] que eu vou te dar.
 
-**17** Faça uma *tampa*^[Essa tampa de ouro era o lugar onde se fazia expiação pelos pecados do povo.] de ouro puro para a arca: cerca de 1,10 metro de comprimento e 68 centímetros de largura.
+**17** Farás uma *tampa*^[Essa tampa de ouro era o lugar onde se fazia expiação pelos pecados do povo.] de ouro puro para a arca: cerca de 1,10 metro de comprimento e 68 centímetros de largura.
 
-**18** Faça dois *querubins*^[Querubins: seres do céu, com asas, que guardam a presença de Deus.] de ouro batido, um em cada ponta da tampa.
+**18** Farás dois *querubins*^[Querubins: seres do céu, com asas, que guardam a presença de Deus.] de ouro batido, um em cada ponta da tampa.
 
-**19** Faça um querubim numa ponta e o outro na outra ponta. Os querubins devem formar uma só peça com a tampa, nas suas duas pontas.
+**19** Farás um querubim numa ponta e o outro na outra ponta. Os querubins devem formar uma só peça com a tampa, nas suas duas pontas.
 
 **20** Os querubins vão ter as asas abertas para cima, cobrindo a tampa. Eles vão ficar de frente um para o outro, olhando para a tampa.
 
-**21** Coloque a tampa em cima da arca. E dentro da arca, coloque as tábuas da lei que eu vou lhe dar.
+**21** Colocarás a tampa em cima da arca. E dentro da arca, colocarás as tábuas da lei que eu vou te dar.
 
-**22** Ali eu vou me encontrar com você. Vou falar com você de cima da tampa, entre os dois querubins que estão sobre a arca da lei. Vou dizer tudo o que você deve mandar aos israelitas.
+**22** Ali eu vou me encontrar contigo. Vou falar contigo de cima da tampa, entre os dois querubins que estão sobre a arca da lei. Vou dizer tudo o que tu deves mandar aos israelitas.
 
-**23** Faça uma mesa de madeira de acácia: cerca de 90 centímetros de comprimento, 45 centímetros de largura e 68 centímetros de altura.
+**23** Farás uma mesa de madeira de acácia: cerca de 90 centímetros de comprimento, 45 centímetros de largura e 68 centímetros de altura.
 
-**24** Cubra-a de ouro puro e faça para ela uma borda de ouro ao redor.
+**24** Cobrirás a mesa de ouro puro e farás para ela uma borda de ouro ao redor.
 
-**25** Faça também uma beirada de cerca de 8 centímetros ao redor da mesa, e outra borda de ouro ao redor dessa beirada.
+**25** Farás também uma beirada de cerca de 8 centímetros^[No hebraico, a medida é um tofach, a largura de uma mão, cerca de 7,5 centímetros.] ao redor da mesa, e outra borda de ouro ao redor dessa beirada.
 
-**26** Faça quatro argolas de ouro e prenda nos quatro cantos da mesa, perto dos quatro pés.
+**26** Farás quatro argolas de ouro e prenderás nos quatro cantos da mesa, perto dos quatro pés.
 
 **27** As argolas devem ficar perto da beirada, para prender as varas que vão carregar a mesa.
 
-**28** Faça as varas de madeira de acácia e cubra-as de ouro. Com elas, vão carregar a mesa.
+**28** Farás as varas de madeira de acácia e as cobrirás de ouro. Com elas, vão carregar a mesa.
 
-**29** Faça também os pratos, os recipientes para incenso^[Outra tradução possível: colheres.], as jarras e as taças usadas para derramar vinho como oferta a Deus. Faça tudo isso de ouro puro.
+**29** Farás também os pratos, os recipientes para incenso^[Outra tradução possível: colheres.], as jarras e as taças usadas para derramar vinho como oferta a Deus.^[Esse tipo de oferta se chama libação.] Farás tudo isso de ouro puro.
 
-**30** Ponha sobre a mesa o pão que fica sempre diante de mim.
+**30** Porás sobre a mesa o pão^[No hebraico, esse pão é chamado de "pão da face" (lechem panim); tradicionalmente, também se chama "pães da proposição".] que fica sempre diante de mim.
 
-**31** Faça um candelabro de ouro puro, feito de ouro batido. A base, a haste, as taças, os botões e as flores devem formar uma só peça com o candelabro.
+**31** Farás um candelabro de ouro puro, feito de ouro batido. A base, a haste, as taças, os botões e as flores devem formar uma só peça com o candelabro.
 
 **32** Seis braços vão sair dos lados do candelabro: três de um lado e três do outro.
 
@@ -1452,123 +1452,123 @@ status: checked
 
 **36** Os botões e os braços vão formar uma só peça com o candelabro. Tudo será feito de uma única peça de ouro puro batido.
 
-**37** Faça as sete lâmpadas do candelabro. Elas devem ficar acesas para iluminar a área na frente dele.
+**37** Farás as sete lâmpadas do candelabro. Elas devem ficar acesas para iluminar a área na frente dele.
 
 **38** Os apagadores e as bandejas do candelabro devem ser de ouro puro.
 
-**39** Use cerca de 34 quilos^[O talento, unidade de peso original, pesava cerca de 34 quilos.] de ouro puro para fazer o candelabro com todos os seus objetos.
+**39** Usarás cerca de 34 quilos^[O talento, unidade de peso original, pesava cerca de 34 quilos.] de ouro puro para fazer o candelabro com todos os seus objetos.
 
-**40** Vejam bem e façam tudo conforme o modelo que lhes mostrei no monte.
+**40** Cuida de fazer tudo conforme o modelo que te mostrei no monte.
 
 ## 26
 
-**1** Faça o tabernáculo com dez cortinas de linho fino trançado, com fios azuis, roxos e vermelhos. Nessas cortinas, ponha desenhos de querubins, feitos por um artesão habilidoso.
+**1** Farás o tabernáculo com dez cortinas de linho fino trançado, com fios azuis, roxos e vermelhos. Nessas cortinas, porás desenhos de querubins, feitos por um artesão habilidoso.
 
 **2** Cada cortina deve ter cerca de 12,6 metros de comprimento e 1,8 metro de largura. Todas as cortinas terão o mesmo tamanho.
 
 **3** Cinco cortinas serão unidas, formando um grupo. As outras cinco também serão unidas, formando outro grupo.
 
-**4** Faça laços de fio azul na borda da última cortina do primeiro grupo. Faça o mesmo na borda da última cortina do segundo grupo.
+**4** Farás laços de fio azul na borda da última cortina do primeiro grupo. Farás o mesmo na borda da última cortina do segundo grupo.
 
-**5** Faça cinquenta laços numa cortina e cinquenta laços na outra cortina do segundo grupo. Os laços devem ficar um na frente do outro.
+**5** Farás cinquenta laços numa cortina e cinquenta laços na outra cortina do segundo grupo. Os laços devem ficar um na frente do outro.
 
-**6** Faça cinquenta ganchos de ouro. Use os ganchos para prender as cortinas umas às outras, formando um só tabernáculo.
+**6** Farás cinquenta ganchos de ouro. Usarás os ganchos para prender as cortinas umas às outras, formando um só tabernáculo.
 
-**7** Faça também cortinas de pelo de cabra, para servirem de cobertura sobre o tabernáculo. Faça onze cortinas.
+**7** Farás também cortinas de pelo de cabra, para servirem de cobertura sobre o tabernáculo. Farás onze cortinas.
 
 **8** Cada cortina deve ter cerca de 13,5 metros de comprimento e 1,8 metro de largura. As onze cortinas terão o mesmo tamanho.
 
-**9** Junte cinco cortinas de um lado e seis cortinas do outro lado. Dobre a sexta cortina na frente da tenda.
+**9** Juntarás cinco cortinas de um lado e seis cortinas do outro lado. Dobrarás a sexta cortina na frente da tenda.
 
-**10** Faça cinquenta laços na borda da última cortina do primeiro grupo, e cinquenta laços na borda da cortina do segundo grupo.
+**10** Farás cinquenta laços na borda da última cortina do primeiro grupo, e cinquenta laços na borda da cortina do segundo grupo.
 
-**11** Faça cinquenta ganchos de bronze. Coloque os ganchos nos laços e junte a tenda, formando uma só peça.
+**11** Farás cinquenta ganchos de bronze. Colocarás os ganchos nos laços e juntarás a tenda, formando uma só peça.
 
 **12** A parte que sobrar das cortinas da tenda vai pendurar sobre a parte de trás do tabernáculo.
 
 **13** Nos dois lados vai sobrar cerca de 45 centímetros de cortina. Essa parte vai cair sobre os lados do tabernáculo, para cobri-lo.
 
-**14** Faça para a tenda uma cobertura de peles de carneiro tingidas de vermelho. Por cima dela, coloque outra cobertura de peles finas.
+**14** Farás para a tenda uma cobertura de peles de carneiro tingidas de vermelho. Por cima dela, colocarás outra cobertura de peles finas.
 
-**15** Faça as *tábuas*^[Outra tradução possível: as armações de madeira.] do tabernáculo com madeira de acácia. Elas ficarão em pé.
+**15** Farás as *tábuas*^[Outra tradução possível: as armações de madeira.] do tabernáculo com madeira de acácia. Elas ficarão em pé.
 
 **16** Cada tábua terá cerca de 4,5 metros de comprimento e 68 centímetros de largura.
 
-**17** Cada tábua terá dois encaixes, ligados um ao outro. Faça assim todas as tábuas do tabernáculo.
+**17** Cada tábua terá dois encaixes, ligados um ao outro. Farás assim todas as tábuas do tabernáculo.
 
-**18** Faça as tábuas do tabernáculo: vinte tábuas para o lado sul,
+**18** Farás as tábuas do tabernáculo: vinte tábuas para o lado sul,
 
-**19** e faça quarenta bases de prata para ficar debaixo das vinte tábuas: duas bases debaixo de cada tábua, para encaixar os dois pinos dela.
+**19** e farás quarenta bases de prata para ficar debaixo das vinte tábuas: duas bases debaixo de cada tábua, para encaixar os dois pinos dela.
 
-**20** Para o outro lado do tabernáculo, o lado norte, faça vinte tábuas,
+**20** Para o outro lado do tabernáculo, o lado norte, farás vinte tábuas,
 
 **21** com quarenta bases de prata: duas bases debaixo de cada tábua.
 
-**22** Para o fundo do tabernáculo, do lado oeste, faça seis tábuas.
+**22** Para o fundo do tabernáculo, do lado oeste, farás seis tábuas.
 
-**23** Faça também duas tábuas para os cantos do tabernáculo, no fundo.
+**23** Farás também duas tábuas para os cantos do tabernáculo, no fundo.
 
 **24** Essas tábuas serão duplas na parte de baixo, e também vão se juntar no alto, perto da primeira argola.^[O sentido exato deste versículo em hebraico não é totalmente claro.] Assim, as duas tábuas formarão os dois cantos.
 
 **25** No total, serão oito tábuas com suas bases de prata: dezesseis bases, duas debaixo de cada tábua.
 
-**26** Faça travessas de madeira de acácia: cinco para as tábuas de um lado do tabernáculo,
+**26** Farás travessas de madeira de acácia: cinco para as tábuas de um lado do tabernáculo,
 
 **27** cinco travessas para as tábuas do outro lado, e cinco travessas para as tábuas do fundo, do lado oeste.
 
 **28** A travessa do meio vai passar pelo centro das tábuas, de uma ponta à outra.
 
-**29** Cubra as tábuas de ouro. Faça argolas de ouro para prender as travessas, e cubra as travessas de ouro também.
+**29** Cobrirás as tábuas de ouro. Farás argolas de ouro para prender as travessas, e cobrirás as travessas de ouro também.
 
-**30** Monte o tabernáculo conforme o modelo que lhe foi mostrado no monte.
+**30** Levantarás o tabernáculo conforme o modelo que te foi mostrado no monte.
 
-**31** Faça um véu com fios azuis, roxos e vermelhos, e linho fino trançado. Ponha nele desenhos de querubins, feitos por um artesão habilidoso.
+**31** Farás um véu^[No hebraico, parokhet: a cortina que separava o Lugar Santíssimo.] com fios azuis, roxos e vermelhos, e linho fino trançado. Porás nele desenhos de querubins, feitos por um artesão habilidoso.
 
-**32** Pendure o véu em quatro colunas de acácia cobertas de ouro, com ganchos de ouro, sobre quatro bases de prata.
+**32** Pendurarás o véu em quatro colunas de acácia cobertas de ouro, com ganchos de ouro, sobre quatro bases de prata.
 
-**33** Pendure o véu debaixo dos ganchos e leve a arca da lei para dentro dele. O véu vai separar o Lugar Santo do Lugar Santíssimo.
+**33** Pendurarás o véu debaixo dos ganchos e levarás a arca da lei para dentro dele. O véu vai separar o Lugar Santo do Lugar Santíssimo.
 
-**34** Ponha a tampa sobre a arca da lei, dentro do Lugar Santíssimo.
+**34** Porás a tampa sobre a arca da lei, dentro do Lugar Santíssimo.
 
-**35** Ponha a mesa do lado de fora do véu, e o candelabro na frente da mesa, no lado sul do tabernáculo. A mesa vai ficar no lado norte.
+**35** Porás a mesa do lado de fora do véu, e o candelabro na frente da mesa, no lado sul do tabernáculo. A mesa vai ficar no lado norte.
 
-**36** Faça para a entrada da tenda uma cortina com fios azuis, roxos e vermelhos, e linho fino trançado, feita por um bordador.
+**36** Farás para a entrada da tenda uma cortina com fios azuis, roxos e vermelhos, e linho fino trançado, feita por um bordador.
 
-**37** Faça cinco colunas de acácia para essa cortina e cubra-as de ouro. Os ganchos serão de ouro, e você vai fazer cinco bases de bronze para elas.
+**37** Farás cinco colunas de acácia para essa cortina e as cobrirás de ouro. Os ganchos serão de ouro, e tu vais fazer cinco bases de bronze para elas.
 
 ## 27
 
-**1** Faça o altar de madeira de acácia. Ele deve ser quadrado: cerca de 2,25 metros de comprimento, 2,25 metros de largura e 1,35 metro de altura.
+**1** Farás o altar de madeira de acácia. Ele deve ser quadrado: cerca de 2,25 metros de comprimento, 2,25 metros de largura e 1,35 metro de altura.
 
-**2** Faça chifres nos quatro cantos do altar, formando uma só peça com ele. Cubra tudo de bronze.
+**2** Farás chifres nos quatro cantos do altar, formando uma só peça com ele. Cobrirás tudo de bronze.
 
-**3** Faça os recipientes para recolher as cinzas, as pás, as bacias, os garfos e os braseiros. Faça todos esses objetos de bronze.
+**3** Farás os recipientes para recolher as cinzas, as pás, as bacias, os garfos e os braseiros. Farás todos esses objetos de bronze.
 
-**4** Faça para o altar uma grelha, uma rede de bronze. Nessa rede, faça quatro argolas de bronze, uma em cada ponta.
+**4** Farás para o altar uma grelha, uma rede de bronze. Nessa rede, farás quatro argolas de bronze, uma em cada ponta.
 
-**5** Coloque a rede debaixo da borda^[O sentido exato desta palavra em hebraico não é totalmente claro.] do altar, na parte de baixo. A rede deve chegar até a metade da altura do altar.
+**5** Colocarás a rede debaixo da borda^[O sentido exato desta palavra em hebraico não é totalmente claro.] do altar, na parte de baixo. A rede deve chegar até a metade da altura do altar.
 
-**6** Faça varas de madeira de acácia para o altar e cubra-as de bronze.
+**6** Farás varas de madeira de acácia para o altar e as cobrirás de bronze.
 
 **7** As varas vão passar pelas argolas e ficar nos dois lados do altar, para carregá-lo.
 
-**8** Faça o altar oco, de tábuas. Vão fazer tudo como foi mostrado a você no monte.
+**8** Farás o altar oco, de tábuas. Vão fazer tudo como te foi mostrado no monte.
 
-**9** Faça o pátio do tabernáculo. No lado sul, ponha cortinas de linho fino trançado, com cerca de 45 metros de comprimento nesse lado.
+**9** Farás o pátio do tabernáculo. No lado sul, porás cortinas de linho fino trançado, com cerca de 45 metros de comprimento nesse lado.
 
 **10** As vinte colunas e as vinte bases desse lado serão de bronze. Os ganchos das colunas e as faixas serão de prata.
 
-**11** Do mesmo jeito, no lado norte, ponha cortinas com cerca de 45 metros de comprimento, com vinte colunas e vinte bases de bronze. Os ganchos e as faixas serão de prata.
+**11** Do mesmo jeito, no lado norte, porás cortinas com cerca de 45 metros de comprimento, com vinte colunas e vinte bases de bronze. Os ganchos e as faixas serão de prata.
 
-**12** Na largura do pátio, do lado oeste, ponha cortinas de cerca de 22,5 metros, com dez colunas e dez bases.
+**12** Na largura do pátio, do lado oeste, porás cortinas de cerca de 22,5 metros, com dez colunas e dez bases.
 
 **13** A largura do pátio do lado leste, onde o sol nasce, também será de cerca de 22,5 metros.
 
-**14** De um lado da entrada, ponha cerca de 6,75 metros de cortinas, com três colunas e três bases;
+**14** De um lado da entrada, porás cerca de 6,75 metros de cortinas, com três colunas e três bases;
 
-**15** do outro lado, ponha também cerca de 6,75 metros de cortinas, com três colunas e três bases.
+**15** do outro lado, porás também cerca de 6,75 metros de cortinas, com três colunas e três bases.
 
-**16** Para a entrada do pátio, ponha uma cortina de cerca de 9 metros, com fios azuis, roxos e vermelhos, e linho fino trançado, feita por um bordador, com quatro colunas e quatro bases.
+**16** Para a entrada do pátio, porás uma cortina de cerca de 9 metros, com fios azuis, roxos e vermelhos, e linho fino trançado, feita por um bordador, com quatro colunas e quatro bases.
 
 **17** Todas as colunas ao redor do pátio terão faixas de prata. Os ganchos serão de prata, e as bases, de bronze.
 
@@ -1576,17 +1576,17 @@ status: checked
 
 **19** Todos os utensílios do tabernáculo usados no culto, todas as estacas do tabernáculo e todas as estacas do pátio serão de bronze.
 
-**20** Mande os israelitas trazerem para você azeite puro de oliva batida, para as lâmpadas ficarem sempre acesas.
+**20** Mandarás os israelitas trazerem para ti azeite puro de oliva batida, para as lâmpadas ficarem sempre acesas.
 
-**21** Na *tenda do encontro*, do lado de fora do véu que fica diante das tábuas da lei, Arão e os filhos dele vão cuidar da lâmpada, da tarde até de manhã, diante do SENHOR. Essa é uma regra para sempre, para os israelitas, por todas as gerações.
+**21** Na *tenda do encontro*^[No hebraico, ohel moed, "tenda do encontro": assim se chamava o santuário, como o lugar onde Deus se encontra com o povo; é uma palavra diferente de mishkan, "tabernáculo".], do lado de fora do véu que fica diante das tábuas da lei, Arão e os filhos dele vão cuidar da lâmpada, da tarde até de manhã, diante do SENHOR. Essa é uma regra para sempre, para os israelitas, por todas as gerações.
 
 ## 28
 
-**1** Agora, mande chamar Arão, seu irmão. Traga-o para perto de você, junto com os filhos dele: Nadabe, Abiú, Eleazar e Itamar. Tire-os do meio dos filhos de Israel, para que eles sirvam como sacerdotes para mim.
+**1** Agora, manda chamar Arão, teu irmão. Manda que ele venha para perto de ti, junto com os filhos dele: Nadabe, Abiú, Eleazar e Itamar. Tira-os do meio dos filhos de Israel, para que eles sirvam como sacerdotes para mim.
 
-**2** Faça roupas especiais e sagradas para Arão, seu irmão. Elas vão mostrar a honra e a beleza dele.
+**2** Farás roupas especiais e sagradas para Arão, teu irmão. Elas vão mostrar a honra e a beleza dele.
 
-**3** Fale com todos os artesãos habilidosos^[Hebraico: "sábios de coração".] que eu enchi de sabedoria. Eles vão fazer as roupas de Arão, para separá-lo para mim, a fim de que ele sirva como sacerdote.
+**3** Falarás com todos os artesãos habilidosos^[Hebraico: "sábios de coração".] que eu enchi de sabedoria. Eles vão fazer as roupas de Arão, para separá-lo para mim, a fim de que ele sirva como sacerdote.
 
 **4** Estas são as roupas que eles vão fazer: um peitoral, um éfode,^[O éfode era uma espécie de colete ou avental sagrado, usado por cima das outras roupas.] um manto, uma túnica com desenho quadriculado, um turbante e uma faixa. Eles vão fazer essas roupas sagradas para Arão e para os filhos dele, para que sirvam como sacerdotes para mim.
 
@@ -1598,23 +1598,23 @@ status: checked
 
 **8** O cinto que fica sobre o éfode, para ajustá-lo, vai ser feito do mesmo material e vai formar uma só peça com ele: ouro, fio azul, fio roxo, fio vermelho e linho fino trançado.
 
-**9** Pegue duas pedras de ônix e grave nelas os nomes dos filhos de Israel:
+**9** Pegarás duas pedras de ônix e gravarás nelas os nomes dos filhos de Israel:
 
 **10** seis nomes numa pedra e os outros seis nomes na outra pedra, na ordem em que nasceram.
 
-**11** Grave os nomes dos filhos de Israel nas duas pedras, como um artesão grava um selo. Depois, prenda as pedras em engastes de ouro, ao redor.
+**11** Gravarás os nomes dos filhos de Israel nas duas pedras, como um artesão grava um selo. Depois, prenderás as pedras em engastes de ouro, ao redor.
 
-**12** Coloque as duas pedras sobre os ombros do éfode, como pedras que lembram os filhos de Israel. Assim, Arão vai levar os nomes deles diante do SENHOR, sobre os seus dois ombros, para lembrança.
+**12** Colocarás as duas pedras sobre os ombros do éfode, como pedras que lembram os filhos de Israel. Assim, Arão vai levar os nomes deles diante do SENHOR, sobre os seus dois ombros, para lembrança.
 
-**13** Faça engastes de ouro
+**13** Farás engastes de ouro
 
-**14** e duas correntes de ouro puro, trançadas como cordões. Prenda essas correntes trançadas aos engastes.
+**14** e duas correntes de ouro puro, trançadas como cordões. Prenderás essas correntes trançadas aos engastes.
 
-**15** Faça o peitoral sagrado, *que Arão vai usar para saber a decisão de Deus*. Um artesão habilidoso vai fazê-lo, do mesmo jeito que fez o éfode: de ouro, fio azul, fio roxo, fio vermelho e linho fino trançado.
+**15** Farás o peitoral sagrado, *que Arão vai usar para saber a decisão de Deus*.^[Esse peitoral guardava dois objetos chamados Urim e Tumim, usados para descobrir a decisão de Deus (v. 30).] Um artesão habilidoso vai fazê-lo, do mesmo jeito que fez o éfode: de ouro, fio azul, fio roxo, fio vermelho e linho fino trançado.
 
 **16** Ele vai ser quadrado e dobrado ao meio, com vinte e dois centímetros^[Hebraico: um palmo (zeret).] de comprimento e vinte e dois centímetros de largura.
 
-**17** Cubra-o com quatro fileiras de pedras preciosas. Na primeira fileira: uma cornalina, um topázio e uma esmeralda.
+**17** Cobrirás o peitoral com quatro fileiras de pedras preciosas. Na primeira fileira: uma cornalina, um topázio e uma esmeralda.^[Não se sabe ao certo quais eram várias destas doze pedras preciosas.]
 
 **18** Na segunda fileira: uma turquesa, uma safira e um diamante.
 
@@ -1624,105 +1624,105 @@ status: checked
 
 **21** As doze pedras vão representar os nomes dos filhos de Israel, uma pedra para cada nome. Cada pedra vai ter um nome gravado, como um selo, para as doze tribos.
 
-**22** Faça correntes trançadas de ouro puro para o peitoral, como cordões.
+**22** Farás correntes trançadas de ouro puro para o peitoral, como cordões.
 
-**23** Faça duas argolas de ouro para o peitoral e coloque-as nas duas pontas de cima dele.
+**23** Farás duas argolas de ouro para o peitoral e as colocarás nas duas pontas de cima dele.
 
-**24** Prenda os dois cordões de ouro às duas argolas, nas pontas do peitoral,
+**24** Prenderás os dois cordões de ouro às duas argolas, nas pontas do peitoral,
 
-**25** e prenda as outras duas pontas dos cordões aos dois engastes. Coloque-os sobre os ombros do éfode, na parte da frente.
+**25** e prenderás as outras duas pontas dos cordões aos dois engastes. Colocarás os engastes sobre os ombros do éfode, na parte da frente.
 
-**26** Faça duas argolas de ouro e coloque-as nas duas pontas de baixo do peitoral, na borda de dentro, do lado que fica virado para o éfode.
+**26** Farás duas argolas de ouro e as colocarás nas duas pontas de baixo do peitoral, na borda de dentro, do lado que fica virado para o éfode.
 
-**27** Faça mais duas argolas de ouro e prenda-as às duas tiras do éfode, por baixo, na frente, perto da costura, logo acima do cinto do éfode.
+**27** Farás mais duas argolas de ouro e as prenderás às duas tiras do éfode, por baixo, na frente, perto da costura, logo acima do cinto do éfode.
 
 **28** Amarrem o peitoral pelas suas argolas às argolas do éfode, com um cordão azul, para que ele fique preso acima do cinto do éfode e não se solte.
 
 **29** Assim, toda vez que Arão entrar no Lugar Santo, ele vai levar os nomes dos filhos de Israel no peitoral, sobre o coração, como lembrança diante do SENHOR, sempre.
 
-**30** Coloque no peitoral o Urim e o Tumim,^[Objetos usados para conhecer a vontade de Deus; os nomes talvez signifiquem "luzes" e "perfeições".] para que fiquem sobre o coração de Arão quando ele entrar diante do SENHOR. Assim, Arão vai levar sempre, sobre o coração, diante do SENHOR, o meio de saber a decisão de Deus para os filhos de Israel.
+**30** Colocarás no peitoral o Urim e o Tumim,^[Objetos usados para conhecer a vontade de Deus; os nomes talvez signifiquem "luzes" e "perfeições".] para que fiquem sobre o coração de Arão quando ele entrar diante do SENHOR. Assim, Arão vai levar sempre, sobre o coração, diante do SENHOR, o meio de saber a decisão de Deus para os filhos de Israel.
 
-**31** Faça o manto do éfode todo de fio azul.
+**31** Farás o manto do éfode todo de fio azul.
 
-**32** No meio do manto, faça uma abertura para a cabeça, com uma borda tecida ao redor, como a abertura de um colete de couro, para que não se rasgue.
+**32** No meio do manto, farás uma abertura para a cabeça, com uma borda tecida ao redor, como a abertura de um colete de couro,^[No hebraico, tachra, uma palavra de sentido incerto; talvez fosse um colete militar de couro.] para que não se rasgue.
 
-**33** Na barra de baixo do manto, faça romãs de fio azul, fio roxo e fio vermelho, ao redor de toda a barra. Coloque sininhos de ouro entre elas, ao redor:
+**33** Na barra de baixo do manto, farás romãs de fio azul, fio roxo e fio vermelho, ao redor de toda a barra. Colocarás sininhos de ouro entre elas, ao redor:
 
 **34** um sininho de ouro e uma romã, um sininho de ouro e uma romã, assim ao redor de toda a barra do manto.
 
 **35** Arão vai usar esse manto quando estiver servindo como sacerdote. O som dos sininhos vai ser ouvido quando ele entrar no Lugar Santo, diante do SENHOR, e quando sair, para que ele não morra.
 
-**36** Faça uma placa de ouro puro e grave nela, como se grava um selo: "Separado para o SENHOR."
+**36** Farás uma placa de ouro puro e gravarás nela, como se grava um selo: "Separado para o SENHOR."^[No hebraico, a frase gravada é qodesh laYHWH, que significa "isto pertence ao SENHOR, é dele".]
 
-**37** Prenda essa placa com um cordão azul, na parte da frente do turbante.
+**37** Prenderás essa placa com um cordão azul, na parte da frente do turbante.
 
 **38** Ela vai ficar sobre a testa de Arão. Assim, Arão vai carregar a culpa de qualquer falha nas ofertas sagradas que os filhos de Israel oferecerem. A placa vai ficar sempre sobre a sua testa, para que o povo alcance o favor do SENHOR.
 
-**39** Faça a túnica de linho fino, com desenho quadriculado. Faça também um turbante de linho fino e uma faixa, feita por um bom artesão.
+**39** Farás a túnica de linho fino, com desenho quadriculado. Farás também um turbante de linho fino e uma faixa, feita por um bom artesão.
 
-**40** Para os filhos de Arão, faça túnicas, faixas e toucas. Elas vão mostrar a honra e a beleza deles.
+**40** Para os filhos de Arão, farás túnicas, faixas e toucas. Elas vão mostrar a honra e a beleza deles.
 
-**41** Vista essas roupas em Arão e nos filhos dele. Unja-os com óleo, dê a eles o cargo de sacerdotes e separe-os para mim, para que sirvam como sacerdotes.
+**41** Vestirás essas roupas em Arão e nos filhos dele. Tu os ungirás com óleo, darás a eles o cargo de sacerdotes^[No hebraico, ao pé da letra: "encha as mãos deles", uma expressão que significa dar a alguém o cargo de sacerdote.] e os separarás para mim, para que sirvam como sacerdotes.
 
-**42** Faça também roupas de baixo de linho, para cobrir o corpo deles, da cintura até as coxas.
+**42** Farás também roupas de baixo de linho, para cobrir o corpo deles, da cintura até as coxas.
 
 **43** Arão e os filhos dele vão usar essas roupas sempre que entrarem na tenda do encontro ou quando se aproximarem do altar para servir no Lugar Santo. Assim, eles não vão levar culpa e morrer. Esta é uma regra para sempre, para Arão e para os seus descendentes.
 
 ## 29
 
-**1** Isto é o que você vai fazer para separar Arão e os filhos dele, a fim de que sirvam como sacerdotes para mim: pegue um novilho e dois carneiros sem defeito,
+**1** Isto é o que tu vais fazer para separar Arão e os filhos dele, a fim de que sirvam como sacerdotes para mim: toma um novilho e dois carneiros sem defeito,
 
-**2** pães sem fermento, bolos sem fermento amassados com azeite e pães finos sem fermento passados com azeite. Faça tudo isso com farinha de trigo bem fina.
+**2** pães sem fermento, bolos sem fermento amassados com azeite e pães finos sem fermento passados com azeite. Farás tudo isso com farinha de trigo bem fina.
 
-**3** Coloque-os num cesto e leve-os nesse cesto, junto com o novilho e os dois carneiros.
+**3** Colocarás tudo num cesto e levarás nesse cesto, junto com o novilho e os dois carneiros.
 
-**4** Traga Arão e os filhos dele até a entrada da tenda do encontro e lave-os com água.
+**4** Trarás Arão e os filhos dele até a entrada da tenda do encontro e os lavarás com água.
 
-**5** Pegue as roupas e vista Arão com a túnica, o manto do éfode, o éfode e o peitoral. Ajuste o éfode com o cinto dele.
+**5** Pegarás as roupas e vestirás Arão com a túnica, o manto do éfode, o éfode e o peitoral. Ajustarás o éfode com o cinto dele.
 
-**6** Coloque o turbante na cabeça dele e ponha sobre o turbante a placa sagrada.
+**6** Colocarás o turbante na cabeça dele e porás sobre o turbante a placa sagrada.
 
-**7** Pegue o óleo da unção, derrame-o sobre a cabeça de Arão e unja-o.
+**7** Pegarás o óleo da unção, derramarás sobre a cabeça de Arão e o ungirás.
 
-**8** Traga os filhos de Arão e vista-os com as túnicas.
+**8** Trarás os filhos de Arão e os vestirás com as túnicas.
 
-**9** Amarre as faixas em Arão e nos filhos dele e coloque neles as toucas. O cargo de sacerdote vai pertencer a eles para sempre. É assim que você vai dar a Arão e aos filhos dele o cargo de sacerdotes.
+**9** Amarrarás as faixas em Arão e nos filhos dele e colocarás neles as toucas. O cargo de sacerdote vai pertencer a eles para sempre. É assim que tu vais dar a Arão e aos filhos dele o cargo de sacerdotes.
 
-**10** Traga o novilho para a frente da tenda do encontro, e Arão e os filhos dele vão pôr as mãos sobre a cabeça do novilho.
+**10** Trarás o novilho para a frente da tenda do encontro, e Arão e os filhos dele vão pôr as mãos sobre a cabeça do novilho.
 
-**11** Mate o novilho diante do SENHOR, na entrada da tenda do encontro.
+**11** Matarás o novilho diante do SENHOR, na entrada da tenda do encontro.
 
-**12** Pegue um pouco do sangue do novilho e passe-o com o dedo nas pontas^[As saliências nos quatro cantos do altar.] do altar. Depois, derrame todo o resto do sangue na base do altar.
+**12** Pegarás um pouco do sangue do novilho e o passarás com o dedo nas pontas^[As saliências nos quatro cantos do altar.] do altar. Depois, derramarás todo o resto do sangue na base do altar.
 
-**13** Pegue toda a gordura que cobre as vísceras, a parte de cima do fígado e os dois rins com a gordura ao redor deles, e queime tudo isso sobre o altar.
+**13** Pegarás toda a gordura que cobre as vísceras, a parte de cima do fígado e os dois rins com a gordura ao redor deles, e queimarás tudo isso sobre o altar.
 
-**14** Mas a carne do novilho, a pele e o esterco dele, queime no fogo fora do acampamento. Isso é uma oferta pelo pecado.
+**14** Mas a carne do novilho, a pele e o esterco dele, queimarás no fogo fora do acampamento. Isso é uma oferta pelo pecado.^[No hebraico, chattat: o sacrifício que purifica a pessoa do pecado.]
 
-**15** Pegue um dos carneiros, e Arão e os filhos dele vão pôr as mãos sobre a cabeça do carneiro.
+**15** Pegarás um dos carneiros, e Arão e os filhos dele vão pôr as mãos sobre a cabeça do carneiro.
 
-**16** Mate o carneiro, pegue o sangue dele e jogue-o sobre o altar, ao redor.
+**16** Matarás o carneiro, pegarás o sangue dele e o jogarás sobre o altar, ao redor.
 
-**17** Corte o carneiro em pedaços, lave as vísceras e as pernas dele, e coloque-as sobre os pedaços e sobre a cabeça.
+**17** Cortarás o carneiro em pedaços, lavarás as vísceras e as pernas dele, e as colocarás sobre os pedaços e sobre a cabeça.
 
-**18** Queime o carneiro inteiro sobre o altar. Isso é uma oferta totalmente queimada ao SENHOR, um cheiro que agrada a ele, uma oferta feita pelo fogo.
+**18** Queimarás o carneiro inteiro sobre o altar. Isso é uma oferta totalmente queimada ao SENHOR, um cheiro que agrada a ele, uma oferta feita pelo fogo.^[No hebraico, ishsheh: a oferta que era consumida pelo fogo.]
 
-**19** Pegue o segundo carneiro, e Arão e os filhos dele vão pôr as mãos sobre a cabeça do carneiro.
+**19** Pegarás o segundo carneiro, e Arão e os filhos dele vão pôr as mãos sobre a cabeça do carneiro.
 
-**20** Mate o carneiro, pegue um pouco do sangue dele e passe na ponta da orelha direita de Arão, na ponta da orelha direita dos filhos dele, no polegar da mão direita deles e no dedão do pé direito deles. Depois, jogue o resto do sangue sobre o altar, ao redor.
+**20** Matarás o carneiro, pegarás um pouco do sangue dele e passarás na ponta da orelha direita de Arão, na ponta da orelha direita dos filhos dele, no polegar da mão direita deles e no dedão do pé direito deles. Depois, jogarás o resto do sangue sobre o altar, ao redor.
 
-**21** Pegue um pouco do sangue que está sobre o altar e do óleo da unção, e jogue essa mistura sobre Arão, sobre as roupas dele, sobre os filhos dele e sobre as roupas deles. Assim, Arão e as suas roupas vão ficar separados para Deus, e os filhos dele e as roupas deles também.
+**21** Pegarás um pouco do sangue que está sobre o altar e do óleo da unção, e jogarás essa mistura sobre Arão, sobre as roupas dele, sobre os filhos dele e sobre as roupas deles. Assim, Arão e as suas roupas vão ficar separados para Deus, e os filhos dele e as roupas deles também.
 
-**22** Do carneiro, pegue a gordura, a cauda gorda, a gordura que cobre as vísceras, a parte de cima do fígado, os dois rins com a gordura ao redor deles e a coxa direita, porque esse é o carneiro usado para dar aos sacerdotes o seu cargo.
+**22** Do carneiro, pegarás a gordura, a cauda gorda, a gordura que cobre as vísceras, a parte de cima do fígado, os dois rins com a gordura ao redor deles e a coxa direita, porque esse é o carneiro usado para dar aos sacerdotes o seu cargo.^[No hebraico, esse rito se chama milluim, que significa "encher as mãos", e marca o momento em que alguém recebe o cargo de sacerdote.]
 
-**23** Pegue também um pão, um bolo de pão feito com azeite e um pão fino, do cesto de pães sem fermento que está diante do SENHOR,
+**23** Pegarás também um pão, um bolo de pão feito com azeite e um pão fino, do cesto de pães sem fermento que está diante do SENHOR,
 
-**24** e ponha tudo isso nas mãos de Arão e nas mãos dos filhos dele. Levante e balance essas coisas diante do SENHOR, como uma oferta apresentada a ele.
+**24** e porás tudo isso nas mãos de Arão e nas mãos dos filhos dele. Levantarás e balançarás essas coisas diante do SENHOR, como uma oferta apresentada a ele.^[No hebraico, esse tipo de oferta se chama tenufah, "oferta balançada": ela era balançada diante de Deus como gesto de apresentação.]
 
-**25** Depois, pegue tudo de volta das mãos deles e queime sobre o altar, em cima da oferta totalmente queimada, como um cheiro agradável diante do SENHOR. Isso é uma oferta feita pelo fogo ao SENHOR.
+**25** Depois, pegarás tudo de volta das mãos deles e queimarás sobre o altar, em cima da oferta totalmente queimada, como um cheiro agradável diante do SENHOR. Isso é uma oferta feita pelo fogo ao SENHOR.
 
-**26** Pegue o peito do carneiro usado para dar a Arão o seu cargo, e balance-o diante do SENHOR, como uma oferta apresentada a ele. Essa parte será a sua porção.
+**26** Pegarás o peito do carneiro usado para dar a Arão o seu cargo, e o balançarás diante do SENHOR, como uma oferta apresentada a ele. Essa parte será a tua porção.
 
-**27** Separe para o SENHOR o peito que foi balançado e a coxa que foi separada como contribuição, aquilo que foi balançado e apresentado do carneiro usado para dar o cargo, tanto a parte de Arão quanto a dos filhos dele.
+**27** Separarás para o SENHOR o peito que foi balançado e a coxa que foi separada como contribuição^[No hebraico, terumah: uma porção separada e oferecida a Deus.], aquilo que foi balançado e apresentado do carneiro usado para dar o cargo, tanto a parte de Arão quanto a dos filhos dele.
 
 **28** Isso vai pertencer sempre a Arão e aos filhos dele, entregue pelos filhos de Israel. É uma contribuição: a parte que os filhos de Israel vão tirar das suas ofertas de paz^[Outra tradução possível: "sacrifícios de comunhão".] e dar ao SENHOR.
 
@@ -1730,29 +1730,29 @@ status: checked
 
 **30** O sacerdote que vier depois de Arão, entre os filhos dele, e que entrar na tenda do encontro para servir no Lugar Santo, vai usar essas roupas durante sete dias.
 
-**31** Pegue o carneiro usado para dar o cargo de sacerdote e cozinhe a carne dele num lugar santo.
+**31** Pegarás o carneiro usado para dar o cargo de sacerdote e cozinharás a carne dele num lugar santo.
 
 **32** Arão e os filhos dele vão comer a carne do carneiro e o pão que está no cesto, na entrada da tenda do encontro.
 
 **33** Eles vão comer aquilo que serviu para pagar pelos seus pecados, quando receberam o cargo e foram separados para Deus. Mas nenhuma pessoa *que não seja sacerdote* pode comer isso, porque são coisas sagradas.
 
-**34** Se sobrar carne do carneiro do cargo ou pão até a manhã seguinte, queime no fogo o que sobrou. Ninguém pode comer isso, porque é sagrado.
+**34** Se sobrar carne do carneiro do cargo ou pão até a manhã seguinte, queimarás no fogo o que sobrou. Ninguém pode comer isso, porque é sagrado.
 
-**35** Faça tudo isso com Arão e com os filhos dele, exatamente como eu ordenei a você. Durante sete dias, você vai dar a eles o cargo de sacerdotes.
+**35** Farás tudo isso com Arão e com os filhos dele, exatamente como eu te ordenei. Durante sete dias, tu vais dar a eles o cargo de sacerdotes.
 
-**36** Todo dia, você vai oferecer um novilho como oferta pelo pecado, para pagar pelas faltas. Purifique o altar fazendo essa oferta por ele, e unja-o para separá-lo para Deus.
+**36** Todo dia, tu vais oferecer um novilho como oferta pelo pecado, para pagar pelas faltas. Purificarás o altar fazendo essa oferta por ele, e o ungirás para separá-lo para Deus.
 
-**37** Durante sete dias, você vai purificar o altar e separá-lo para Deus. Assim, o altar vai se tornar santíssimo, e tudo o que tocar nele vai ficar santo.^[Outra tradução possível: "e toda pessoa que tocar no altar vai ficar santa". O hebraico permite os dois sentidos.]
+**37** Durante sete dias, tu vais purificar o altar e separá-lo para Deus. Assim, o altar vai se tornar santíssimo, e tudo o que tocar nele vai ficar santo.^[Outra tradução possível: "e toda pessoa que tocar no altar vai ficar santa". O hebraico permite os dois sentidos.]
 
-**38** Isto é o que você vai oferecer sobre o altar: dois cordeiros de um ano, todos os dias, sem parar.
+**38** Isto é o que tu vais oferecer sobre o altar: dois cordeiros de um ano, todos os dias, sem parar.
 
-**39** Ofereça um cordeiro de manhã e o outro cordeiro ao entardecer.
+**39** Oferecerás um cordeiro de manhã e o outro cordeiro ao entardecer.
 
-**40** Junto com o primeiro cordeiro, ofereça dois litros^[Hebraico: um décimo de efa (issaron).] de farinha fina misturada com quase um litro^[Hebraico: um quarto de hin.] de azeite batido, e mais quase um litro de vinho, derramado como oferta diante de Deus.
+**40** Junto com o primeiro cordeiro, oferecerás dois litros^[Hebraico: um décimo de efa (issaron).] de farinha fina misturada com quase um litro^[Hebraico: um quarto de hin.] de azeite batido, e mais quase um litro de vinho, derramado como oferta diante de Deus.^[Esse tipo de oferta se chama libação.]
 
-**41** Ofereça o segundo cordeiro ao entardecer, com a mesma oferta de farinha e a mesma oferta de vinho da manhã. Isso é um cheiro agradável, uma oferta feita pelo fogo ao SENHOR.
+**41** Oferecerás o segundo cordeiro ao entardecer, com a mesma oferta de farinha e a mesma oferta de vinho da manhã. Isso é um cheiro agradável, uma oferta feita pelo fogo ao SENHOR.
 
-**42** Essa oferta totalmente queimada vai ser feita sempre, geração após geração, na entrada da tenda do encontro, diante do SENHOR. Ali eu vou me encontrar com vocês, para falar com você.
+**42** Essa oferta totalmente queimada vai ser feita sempre, geração após geração, na entrada da tenda do encontro, diante do SENHOR. Ali eu vou me encontrar com vocês, para falar contigo.
 
 **43** Ali eu vou me encontrar com os filhos de Israel, e *aquele lugar*^[O hebraico não diz claramente o que será separado para Deus; talvez seja a tenda.] vai ficar separado para Deus por causa da minha glória.
 
@@ -1764,29 +1764,29 @@ status: checked
 
 ## 30
 
-**1** Faça um altar para queimar incenso. Faça-o de madeira de acácia.
+**1** Farás um altar para queimar incenso. Tu o farás de madeira de acácia.
 
 **2** O altar vai ter quarenta e cinco centímetros^[Hebraico: um côvado.] de comprimento e quarenta e cinco centímetros de largura. Vai ser quadrado, com noventa centímetros de altura. As pontas do altar vão formar uma só peça com ele.
 
-**3** Cubra-o de ouro puro: a parte de cima, as paredes ao redor e as pontas. Faça também uma moldura de ouro ao redor.
+**3** Cobrirás o altar de ouro puro: a parte de cima, as paredes ao redor e as pontas. Farás também uma moldura de ouro ao redor.
 
-**4** Faça duas argolas de ouro, abaixo da moldura, uma em cada lado do altar. Elas vão segurar as varas usadas para carregá-lo.
+**4** Farás duas argolas de ouro, abaixo da moldura, uma em cada lado do altar. Elas vão segurar as varas usadas para carregá-lo.
 
-**5** Faça as varas de madeira de acácia e cubra-as de ouro.
+**5** Farás as varas de madeira de acácia e as cobrirás de ouro.
 
-**6** Coloque o altar na frente do véu que fica junto à arca da lei, na frente da tampa sagrada da arca, onde eu vou me encontrar com você.
+**6** Colocarás o altar na frente do véu que fica junto à arca da lei, na frente da tampa sagrada da arca, onde eu vou me encontrar contigo.
 
 **7** Todas as manhãs, quando Arão preparar as lâmpadas, ele vai queimar ali incenso cheiroso.
 
 **8** E quando Arão acender as lâmpadas ao entardecer, ele vai queimar incenso de novo. Isso vai ser feito sempre, diante do SENHOR, geração após geração.
 
-**9** Não ofereçam nesse altar incenso *que eu não mandei fazer*, nem oferta totalmente queimada, nem oferta de cereais. Também não derramem nele oferta de vinho.
+**9** Não ofereçam nesse altar incenso *que eu não mandei fazer*^[Isto é, incenso que não foi mandado por Deus.], nem oferta totalmente queimada, nem oferta de cereais. Também não derramem nele oferta de vinho.
 
 **10** Uma vez por ano, Arão vai fazer uma oferta para pagar pelos pecados sobre as pontas do altar. Com o sangue da oferta pelo pecado, ele vai fazer isso uma vez por ano, geração após geração. Esse altar é santíssimo para o SENHOR.
 
 **11** O SENHOR disse a Moisés:
 
-**12** "Quando você contar os filhos de Israel, cada um deles vai dar ao SENHOR um preço para pagar por sua vida quando for contado, para que nenhuma praga caia sobre eles por serem contados.
+**12** "Quando tu contares os filhos de Israel, cada um deles vai dar ao SENHOR um preço para pagar por sua vida quando for contado, para que nenhuma praga caia sobre eles por serem contados.
 
 **13** Todo aquele que for contado vai dar seis gramas de prata,^[Hebraico: meio siclo, conforme o siclo do santuário (cerca de onze gramas e meio), que equivale a vinte geras.] como contribuição ao SENHOR.
 
@@ -1794,11 +1794,11 @@ status: checked
 
 **15** O rico não vai dar mais, e o pobre não vai dar menos do que essas seis gramas de prata, quando entregarem a contribuição ao SENHOR para pagar pela sua vida.
 
-**16** Pegue dos filhos de Israel o dinheiro dessa oferta e use-o no serviço da tenda do encontro. Isso vai ser uma lembrança dos filhos de Israel diante do SENHOR, para pagar pela vida deles."
+**16** Pegarás dos filhos de Israel o dinheiro dessa oferta e vais usá-lo no serviço da tenda do encontro. Isso vai ser uma lembrança dos filhos de Israel diante do SENHOR, para pagar pela vida deles."
 
 **17** O SENHOR disse a Moisés:
 
-**18** "Faça uma bacia de bronze, com uma base de bronze, para lavagens. Coloque-a entre a tenda do encontro e o altar, e ponha água nela.
+**18** "Farás uma bacia de bronze, com uma base de bronze, para lavagens. Tu a colocarás entre a tenda do encontro e o altar, e porás água nela.
 
 **19** Ali, Arão e os filhos dele vão lavar as mãos e os pés.
 
@@ -1808,35 +1808,35 @@ status: checked
 
 **22** O SENHOR disse a Moisés:
 
-**23** "Pegue os melhores perfumes: quase seis quilos^[Hebraico: quinhentos siclos.] de mirra líquida, a metade disso, quase três quilos,^[Hebraico: duzentos e cinquenta siclos.] de canela cheirosa e mais quase três quilos de cálamo cheiroso,
+**23** "Toma os melhores perfumes: quase seis quilos^[Hebraico: quinhentos siclos.] de mirra líquida, a metade disso, quase três quilos,^[Hebraico: duzentos e cinquenta siclos.] de canela cheirosa e mais quase três quilos de cálamo cheiroso,
 
 **24** e quase seis quilos de cássia, pesados conforme o peso oficial do santuário, e quatro litros^[Hebraico: um hin.] de azeite de oliva.
 
-**25** Com isso, faça o óleo sagrado da unção, um perfume bem preparado, feito por um bom perfumista. Esse vai ser o óleo sagrado da unção.
+**25** Com isso, farás o óleo sagrado da unção, um perfume bem preparado, feito por um bom perfumista. Esse vai ser o óleo sagrado da unção.
 
-**26** Com esse óleo, unja a tenda do encontro e a arca da lei,
+**26** Com esse óleo, ungirás a tenda do encontro e a arca da lei,
 
 **27** a mesa com todos os seus utensílios, o candelabro com os seus utensílios, o altar do incenso,
 
 **28** o altar das ofertas queimadas com todos os seus utensílios, e a bacia com a sua base.
 
-**29** Separe-os para Deus, e eles vão se tornar santíssimos. Tudo o que tocar neles vai ficar santo.
+**29** Tu os separarás para Deus, e eles vão se tornar santíssimos. Tudo o que tocar neles vai ficar santo.
 
-**30** Unja Arão e os filhos dele e separe-os para Deus, para que sirvam como sacerdotes para mim.
+**30** Ungirás Arão e os filhos dele e os separarás para Deus, para que sirvam como sacerdotes para mim.
 
-**31** Diga aos filhos de Israel: 'Este será, para mim, o óleo sagrado da unção, geração após geração.
+**31** Dirás aos filhos de Israel: 'Este será, para mim, o óleo sagrado da unção, geração após geração.
 
 **32** Ele não pode ser derramado sobre o corpo de nenhum outro homem, e vocês não podem fazer outro óleo com a mesma mistura. Ele é santo, e assim deve ser considerado por vocês.
 
-**33** Quem preparar um perfume igual a esse, ou colocar dele sobre alguém que não seja sacerdote, será expulso do meio do seu povo.'"
+**33** Quem preparar um perfume igual a esse, ou colocar dele sobre alguém que não seja sacerdote,^[No hebraico, ao pé da letra: "cortado", isto é, excluído do meio do povo.] será expulso do meio do seu povo.'"
 
-**34** O SENHOR disse a Moisés: "Pegue especiarias cheirosas: estoraque, ônica e gálbano, especiarias com incenso puro, tudo em partes iguais,
+**34** O SENHOR disse a Moisés: "Toma especiarias cheirosas: estoraque, ônica e gálbano,^[Não se sabe ao certo quais eram exatamente essas resinas perfumadas.] especiarias com incenso puro, tudo em partes iguais,
 
-**35** e faça o incenso, um perfume bem preparado, feito por um bom perfumista, temperado com sal, puro e santo.
+**35** e farás o incenso, um perfume bem preparado, feito por um bom perfumista, temperado com sal^[Outra tradução possível: "bem misturado".], puro e santo.
 
-**36** Amasse uma parte até virar pó fino e coloque um pouco na frente das tábuas da lei, na tenda do encontro, onde eu vou me encontrar com você. Esse incenso vai ser santíssimo para vocês.
+**36** Vais moer uma parte até virar pó fino e colocarás um pouco na frente das tábuas da lei, na tenda do encontro, onde eu vou me encontrar contigo. Esse incenso vai ser santíssimo para vocês.
 
-**37** Vocês não podem fazer, para uso próprio, outro incenso igual ao que você vai fazer com essa mistura. Para você, ele deve ser santo, reservado para o SENHOR.
+**37** Vocês não podem fazer, para uso próprio, outro incenso igual ao que tu vais fazer com essa mistura. Para ti, ele deve ser santo, reservado para o SENHOR.
 
 **38** Quem fizer outro incenso igual a esse, só para sentir o seu perfume, será expulso do meio do seu povo."
 
@@ -1844,7 +1844,7 @@ status: checked
 
 **1** O SENHOR disse a Moisés:
 
-**2** "Veja, eu escolhi pelo nome Bezalel, filho de Uri, filho de Hur, da tribo de Judá,
+**2** "Olha, eu escolhi pelo nome Bezalel, filho de Uri, filho de Hur, da tribo de Judá,
 
 **3** e o enchi do Espírito de Deus,^[Outra tradução possível: "de um espírito de Deus", ou seja, de uma capacidade que Deus deu a ele.] com sabedoria, entendimento, conhecimento e habilidade para todo tipo de trabalho:
 
@@ -1852,25 +1852,25 @@ status: checked
 
 **5** para lapidar pedras preciosas e para trabalhar madeira, e para fazer todo tipo de trabalho.
 
-**6** E eu escolhi, para trabalhar com ele, Aoliabe, filho de Aisamaque, da tribo de Dã. Também dei sabedoria a todos os artesãos habilidosos, para que façam tudo o que eu ordenei a você:
+**6** E eu escolhi, para trabalhar com ele, Aoliabe, filho de Aisamaque, da tribo de Dã. Também dei sabedoria a todos os artesãos habilidosos, para que façam tudo o que eu te ordenei:
 
 **7** a tenda do encontro, a arca da lei, a tampa sagrada que fica sobre ela e todos os utensílios da tenda;
 
-**8** a mesa com os seus utensílios, o candelabro de ouro puro com todos os seus utensílios, o altar do incenso,
+**8** a mesa com os seus utensílios, o candelabro de ouro puro^[No hebraico, "o candelabro puro".] com todos os seus utensílios, o altar do incenso,
 
 **9** o altar das ofertas queimadas com todos os seus utensílios e a bacia com a sua base;
 
-**10** as roupas usadas no serviço do santuário, as roupas sagradas do sacerdote Arão e as roupas dos filhos dele para o trabalho de sacerdotes;
+**10** as roupas usadas no serviço do santuário,^[No hebraico, bigdei haserad, expressão de sentido incerto; talvez roupas de tecido trançado para o serviço do santuário.] as roupas sagradas do sacerdote Arão e as roupas dos filhos dele para o trabalho de sacerdotes;
 
-**11** o óleo da unção e o incenso cheiroso para o santuário. Eles vão fazer tudo exatamente como eu ordenei a você."
+**11** o óleo da unção e o incenso cheiroso para o santuário. Eles vão fazer tudo exatamente como eu te ordenei."
 
 **12** O SENHOR disse a Moisés:
 
-**13** "Fale aos filhos de Israel: 'Guardem os meus sábados, porque isso é um sinal entre mim e vocês, geração após geração, para que vocês saibam que eu sou o SENHOR, que os separa para mim.
+**13** "Fala aos filhos de Israel: 'Guardem os meus sábados, porque isso é um sinal entre mim e vocês, geração após geração, para que vocês saibam que eu sou o SENHOR, que os separa para mim.
 
 **14** Guardem o sábado, porque ele é sagrado para vocês. Quem não respeitar o sábado será morto. Todo aquele que trabalhar nesse dia será expulso do meio do seu povo.
 
-**15** Durante seis dias, vocês vão trabalhar, mas o sétimo dia é um sábado de descanso completo, dedicado ao SENHOR. Todo aquele que trabalhar no dia de sábado será morto.
+**15** Durante seis dias, vocês vão trabalhar, mas o sétimo dia é um sábado de descanso completo,^[No hebraico, shabbat shabbaton, "sábado de descanso total".] dedicado ao SENHOR. Todo aquele que trabalhar no dia de sábado será morto.
 
 **16** Os filhos de Israel vão guardar o sábado, celebrando-o geração após geração, como um acordo para sempre.
 
@@ -1890,21 +1890,21 @@ status: checked
 
 **5** Quando Arão viu isso, construiu um altar na frente do bezerro e anunciou: "Amanhã haverá uma festa para o SENHOR."
 
-**6** No dia seguinte, o povo se levantou cedo. Eles queimaram ofertas totalmente queimadas e trouxeram ofertas de paz. O povo sentou para comer e beber, e se levantou para se divertir.
+**6** No dia seguinte, o povo se levantou cedo. Eles queimaram ofertas totalmente queimadas e trouxeram ofertas de paz.^[No hebraico, shelamim, sacrifícios em que parte da carne era comida pelas próprias pessoas que ofereciam.] O povo sentou para comer e beber, e se levantou para se divertir.^[No hebraico, o verbo pode significar rir, brincar, mas também pode indicar uma festa descontrolada.]
 
-**7** Então o SENHOR disse a Moisés: "Vá, desça do monte, porque o seu povo, que você tirou do Egito, se corrompeu.
+**7** Então o SENHOR disse a Moisés: "Vai, desce do monte, porque o teu povo, que tu tiraste do Egito, se corrompeu.
 
 **8** Eles se desviaram depressa do caminho que eu mandei. Fizeram um bezerro de metal, se ajoelharam diante dele, ofereceram sacrifícios a ele e disseram: 'Israel, estes são os seus deuses, que tiraram você do Egito!'"
 
-**9** O SENHOR disse mais a Moisés: "Eu vi este povo, e ele é um povo teimoso.
+**9** O SENHOR disse mais a Moisés: "Eu vi este povo, e ele é um povo teimoso.^[No hebraico, ao pé da letra, "de pescoço duro", como um animal que não se dobra ao jugo.]
 
-**10** Agora, deixe a minha ira se acender contra eles, para que eu os destrua. Depois farei de você uma grande nação."
+**10** Agora, deixa a minha ira se acender contra eles, para que eu os destrua. Depois farei de ti uma grande nação."
 
-**11** Mas Moisés implorou ao SENHOR, seu Deus: "SENHOR, por que a sua ira se acende contra o seu povo, que você tirou do Egito com grande força e mão poderosa?
+**11** Mas Moisés implorou ao SENHOR, seu Deus: "SENHOR, por que a tua ira se acende contra o teu povo, que tu tiraste do Egito com grande força e mão poderosa?
 
-**12** Por que os egípcios vão dizer: 'Foi para o mal que ele os tirou, para matá-los nos montes e acabar com eles da face da terra'? Não fique mais irado. Desista do mal contra o seu povo.
+**12** Por que os egípcios vão dizer: 'Foi para o mal que ele os tirou, para matá-los nos montes e acabar com eles da face da terra'? Não fiques mais irado. Desiste do mal contra o teu povo.
 
-**13** Lembre-se de Abraão, de Isaque e de Israel, seus servos. Você jurou por si mesmo e disse a eles: 'Multiplicarei os seus descendentes como as estrelas do céu, e darei a eles toda esta terra de que falei, para que a possuam para sempre.'"
+**13** Lembra-te de Abraão, de Isaque e de Israel, teus servos. Tu juraste por ti mesmo e disseste a eles: 'Multiplicarei os descendentes de vocês como as estrelas do céu, e darei a eles toda esta terra de que falei, para que a possuam para sempre.'"
 
 **14** E o SENHOR mudou de ideia^[Ou: "arrependeu-se".] sobre o mal que tinha dito que faria ao seu povo.
 
@@ -1914,7 +1914,7 @@ status: checked
 
 **17** Josué ouviu o barulho do povo gritando e disse a Moisés: "Há barulho de guerra no acampamento."
 
-**18** Moisés respondeu: "Não é som de canto de vitória, nem som de canto de derrota. O que eu ouço é som de cantoria."
+**18** Moisés respondeu: "Não é som de canto de vitória, nem som de canto de derrota. O que eu ouço é som de cantoria."^[No hebraico, há um jogo de palavras: a mesma palavra que significa "responder em canto" aparece nas três frases.]
 
 **19** Quando Moisés se aproximou do acampamento e viu o bezerro e as danças, ficou com muita raiva. Ele jogou as tábuas no chão e as quebrou ao pé do monte.
 
@@ -1936,31 +1936,31 @@ status: checked
 
 **28** Os filhos de Levi fizeram o que Moisés mandou, e naquele dia morreram cerca de três mil homens do povo.
 
-**29** Moisés disse: "Hoje vocês se consagraram ao SENHOR, cada um contra o próprio filho ou irmão, para que ele lhes dê hoje uma bênção."
+**29** Moisés disse: "Hoje vocês se consagraram ao SENHOR, cada um contra o próprio filho ou irmão^[No hebraico, ao pé da letra: "encham hoje as suas mãos", expressão usada para dar a alguém um cargo sagrado.], para que ele lhes dê hoje uma bênção."
 
 **30** No dia seguinte, Moisés disse ao povo: "Vocês cometeram um grande pecado. Agora vou subir até o SENHOR. Talvez eu consiga pagar pelo pecado de vocês."
 
 **31** Moisés voltou ao SENHOR e disse: "Ah, este povo cometeu um grande pecado: fizeram para si deuses de ouro.
 
-**32** Agora, se você perdoar o pecado deles...^[A frase fica incompleta no hebraico.] Se não perdoar, apague o meu nome, por favor, do livro que você escreveu."
+**32** Agora, se tu perdoares o pecado deles...^[A frase fica incompleta no hebraico.] Se não perdoares, apaga o meu nome, por favor, do livro que tu escreveste."
 
 **33** O SENHOR respondeu a Moisés: "Quem pecar contra mim, esse eu vou apagar do meu livro.
 
-**34** Agora vá, leve o povo ao lugar que eu disse. O meu anjo irá na sua frente. Mas, no dia em que eu ajustar contas *com eles*, vou castigar o pecado deles."
+**34** Agora vai, leva o povo ao lugar que eu disse. O meu anjo irá na tua frente. Mas, no dia em que eu ajustar contas *com eles*,^[No hebraico, paqad, "visitar"; aqui, no sentido de agir para punir.] vou castigar o pecado deles."
 
 **35** E o SENHOR castigou o povo, porque eles fizeram o bezerro que Arão tinha feito.
 
 ## 33
 
-**1** O SENHOR disse a Moisés: "Vá, suba daqui, você e o povo que você tirou do Egito, para a terra que jurei dar a Abraão, a Isaque e a Jacó, quando disse: 'Eu darei essa terra aos seus descendentes.'
+**1** O SENHOR disse a Moisés: "Vai, sobe daqui, tu e o povo que tu tiraste do Egito, para a terra que jurei dar a Abraão, a Isaque e a Jacó, quando disse: 'Eu darei essa terra aos teus descendentes.'
 
-**2** Enviarei um anjo na sua frente, e expulsarei o cananeu, o amorreu, o heteu, o perizeu, o heveu e o jebuseu.
+**2** Enviarei um anjo na tua frente, e expulsarei o cananeu, o amorreu, o heteu, o perizeu, o heveu e o jebuseu.
 
-**3** Suba para uma terra onde há fartura de leite e mel. Mas eu não vou subir com vocês, porque vocês são um povo teimoso, e eu poderia destruir vocês pelo caminho."
+**3** Sobe para uma terra onde há fartura de leite e mel. Mas eu não vou subir no meio de ti, porque tu és um povo teimoso, e eu poderia te destruir pelo caminho."
 
 **4** Quando o povo ouviu essa má notícia, ficou de luto, e ninguém colocou os seus enfeites.
 
-**5** Porque o SENHOR tinha dito a Moisés: "Diga aos filhos de Israel: 'Vocês são um povo teimoso. Se eu subisse com vocês, mesmo que fosse só um momento, eu destruiria vocês. Agora, tirem os seus enfeites, e eu vou decidir o que fazer com vocês.'"
+**5** Porque o SENHOR tinha dito a Moisés: "Dirás aos filhos de Israel: 'Vocês são um povo teimoso. Se eu subisse no meio de ti, mesmo que fosse só um momento, eu te destruiria. Agora, tira os teus enfeites, e eu vou decidir o que fazer contigo.'"
 
 **6** Então os filhos de Israel tiraram os seus enfeites, desde o monte Horebe.
 
@@ -1974,89 +1974,89 @@ status: checked
 
 **11** O SENHOR falava com Moisés face a face, como um homem fala com o seu amigo. Depois Moisés voltava para o acampamento. Mas o seu ajudante, o jovem Josué, filho de Num, não saía de dentro da tenda.
 
-**12** Moisés disse ao SENHOR: "Veja, você me diz: 'Leve este povo para lá', mas não me disse quem vai enviar comigo. E você disse: 'Eu conheço você pelo nome, e você tem o meu favor.'
+**12** Moisés disse ao SENHOR: "Olha, tu me dizes: 'Leva este povo para lá', mas não me disseste quem vais enviar comigo. E tu disseste: 'Eu te conheço pelo nome, e tu tens o meu favor.'
 
-**13** Agora, se de fato eu tenho o seu favor, mostre-me, por favor, o seu caminho, para que eu conheça você e continue tendo o seu favor. E lembre-se de que esta nação é o seu povo."
+**13** Agora, se de fato eu tenho o teu favor, mostra-me, por favor, o teu caminho, para que eu te conheça e continue tendo o teu favor. E lembra-te de que esta nação é o teu povo."
 
-**14** Ele respondeu: "A minha presença irá *com você*, e vou dar descanso a você."
+**14** Ele respondeu: "A minha presença^[No hebraico, "a minha face".] irá *contigo*, e vou te dar descanso."
 
-**15** Moisés lhe disse: "Se você não for *conosco*, não nos faça sair daqui.
+**15** Moisés lhe disse: "Se tu não fores *conosco*, não nos faças sair daqui.
 
-**16** Como vamos saber, afinal, que eu tenho o seu favor, eu e o seu povo? Não é justamente porque você vai conosco? Assim seremos diferentes, eu e o seu povo, de todos os povos que existem na face da terra."
+**16** Como vamos saber, afinal, que eu tenho o teu favor, eu e o teu povo? Não é justamente porque tu vais conosco? Assim seremos diferentes, eu e o teu povo, de todos os povos que existem na face da terra."
 
-**17** O SENHOR disse a Moisés: "Vou fazer também isto que você pediu, porque você tem o meu favor, e eu conheço você pelo nome."
+**17** O SENHOR disse a Moisés: "Vou fazer também isto que tu pediste, porque tu tens o meu favor, e eu te conheço pelo nome."
 
-**18** Então Moisés pediu: "Mostre-me, por favor, a sua glória."
+**18** Então Moisés pediu: "Mostra-me, por favor, a tua glória."
 
-**19** Ele respondeu: "Vou passar diante de você mostrando toda a minha bondade, e vou dizer diante de você o nome do SENHOR. Terei favor de quem eu quiser ter favor, e terei compaixão de quem eu quiser ter compaixão."
+**19** Ele respondeu: "Vou passar diante de ti mostrando toda a minha bondade, e vou dizer diante de ti o nome do SENHOR. Terei favor de quem eu quiser ter favor, e terei compaixão de quem eu quiser ter compaixão."
 
-**20** E acrescentou: "Você não pode ver o meu rosto, porque nenhum ser humano pode me ver e continuar vivo."
+**20** E acrescentou: "Tu não podes ver o meu rosto, porque nenhum ser humano pode me ver e continuar vivo."
 
-**21** O SENHOR disse ainda: "Aqui há um lugar perto de mim; você vai ficar em pé sobre a rocha.
+**21** O SENHOR disse ainda: "Aqui há um lugar perto de mim; tu vais ficar em pé sobre a rocha.
 
-**22** Quando a minha glória passar, eu vou colocar você numa fenda da rocha e vou cobrir você com a minha mão até eu terminar de passar.
+**22** Quando a minha glória passar, eu vou te colocar numa fenda da rocha e vou te cobrir com a minha mão até eu terminar de passar.
 
-**23** Depois vou tirar a minha mão, e você vai ver as minhas costas. Mas o meu rosto não pode ser visto."
+**23** Depois vou tirar a minha mão, e tu vais ver as minhas costas. Mas o meu rosto não pode ser visto."
 
 ## 34
 
-**1** O SENHOR disse a Moisés: "Corte duas tábuas de pedra como as primeiras. Eu vou escrever nelas as mesmas palavras que estavam nas primeiras tábuas, que você quebrou.
+**1** O SENHOR disse a Moisés: "Corta duas tábuas de pedra como as primeiras. Eu vou escrever nelas as mesmas palavras que estavam nas primeiras tábuas, que tu quebraste.
 
-**2** Fique pronto de manhã. Suba de manhã ao monte Sinai e apresente-se a mim lá, no topo do monte.
+**2** Fica pronto de manhã. Sobe de manhã ao monte Sinai e apresenta-te a mim lá, no topo do monte.
 
-**3** Ninguém suba com você, e ninguém apareça em todo o monte. Nem as ovelhas nem os bois podem pastar na frente desse monte."
+**3** Ninguém suba contigo, e ninguém apareça em todo o monte. Nem as ovelhas nem os bois podem pastar na frente desse monte."
 
 **4** Moisés cortou duas tábuas de pedra como as primeiras. Ele se levantou de madrugada e subiu ao monte Sinai, como o SENHOR tinha mandado, levando nas mãos as duas tábuas de pedra.
 
 **5** O SENHOR desceu na nuvem, ficou ali com ele e disse o nome do SENHOR em voz alta.
 
-**6** O SENHOR passou na frente dele e disse: "SENHOR, SENHOR, Deus cheio de compaixão e misericórdia, que demora para ficar com raiva e é cheio de amor fiel e fidelidade,
+**6** O SENHOR passou na frente dele e disse: "SENHOR, SENHOR, Deus cheio de compaixão e misericórdia, que demora para ficar com raiva e é cheio de amor fiel e fidelidade,^[Outra tradução possível: "e verdade". No hebraico, emet.]
 
 **7** que mantém o seu amor fiel por milhares de pessoas, que perdoa a culpa, a rebeldia e o pecado, mas não deixa o culpado sem castigo. Ele faz os filhos e os netos pagarem pela culpa dos pais, até a terceira e a quarta geração."
 
 **8** Na mesma hora Moisés se curvou até o chão e adorou.
 
-**9** E disse: "Senhor, se eu tenho o seu favor, que o Senhor vá no meio de nós, mesmo sendo este um povo teimoso. Perdoe a nossa culpa e o nosso pecado, e faça de nós a sua herança."
+**9** E disse: "Senhor, se eu tenho o teu favor, que o Senhor vá no meio de nós, mesmo sendo este um povo teimoso. Perdoa a nossa culpa e o nosso pecado, e toma-nos como a tua herança."
 
-**10** Ele respondeu: "Eu vou fazer um acordo: na frente de todo o seu povo vou fazer coisas incríveis, que nunca foram feitas em toda a terra, em nenhuma nação. Todo o povo no meio do qual você está vai ver a obra do SENHOR, porque é algo assustador o que vou fazer com você.
+**10** Ele respondeu: "Eu vou fazer um acordo: na frente de todo o teu povo vou fazer coisas incríveis, que nunca foram feitas em toda a terra, em nenhuma nação. Todo o povo no meio do qual tu estás vai ver a obra do SENHOR, porque é algo assustador o que vou fazer contigo.
 
-**11** Guarde o que hoje eu ordeno. Eu vou expulsar da sua frente o amorreu, o cananeu, o heteu, o perizeu, o heveu e o jebuseu.
+**11** Guarda o que hoje eu te ordeno. Eu vou expulsar da tua frente o amorreu, o cananeu, o heteu, o perizeu, o heveu e o jebuseu.
 
-**12** Cuidado para não fazer acordo com quem mora na terra em que você vai entrar, para que isso não se torne uma armadilha no meio de vocês.
+**12** Cuidado para não fazer acordo com quem mora na terra em que tu vais entrar, para que isso não se torne uma armadilha no meio de ti.
 
-**13** Pelo contrário, derrubem os altares deles, quebrem as suas colunas e cortem os seus postes sagrados.
+**13** Pelo contrário, derrubem os altares deles, quebrem as suas colunas e cortem os seus postes sagrados.^[No hebraico, asherim, postes usados no culto à deusa Aserá.]
 
-**14** Não se ajoelhe diante de outro deus, porque o SENHOR, cujo nome é Zeloso, é um Deus zeloso.^[Outra tradução possível: "ciumento".]
+**14** Não te ajoelharás diante de outro deus, porque o SENHOR, cujo nome é Zeloso, é um Deus zeloso.^[Outra tradução possível: "ciumento".]
 
-**15** Não faça acordo com quem mora na terra, porque, quando eles se prostituírem atrás dos seus deuses e oferecerem sacrifícios a eles, alguém vai convidar você, e você vai comer do sacrifício deles.
+**15** Não farás acordo com quem mora na terra, porque, quando eles se prostituírem atrás dos seus deuses e oferecerem sacrifícios a eles, alguém vai te convidar, e tu vais comer do sacrifício deles.
 
-**16** E você vai pegar as filhas deles como mulheres para os seus filhos. E as filhas deles, se prostituindo atrás dos seus deuses, vão levar os seus filhos a se prostituírem atrás dos deuses delas também.
+**16** E tu vais pegar as filhas deles como mulheres para os teus filhos. E as filhas deles, se prostituindo atrás dos seus deuses, vão levar os teus filhos a se prostituírem atrás dos deuses delas também.
 
-**17** Não faça para si deuses de metal.
+**17** Não farás para ti deuses de metal.
 
-**18** Guarde a festa dos Pães sem Fermento. Durante sete dias coma pães sem fermento, como eu ordenei, no tempo certo do mês de abibe,^[O mês das espigas verdes, entre março e abril.] porque foi no mês de abibe que você saiu do Egito.
+**18** Guarda a festa dos Pães sem Fermento. Durante sete dias comerás pães sem fermento, como eu te ordenei, no tempo certo do mês de abibe,^[O mês das espigas verdes, entre março e abril.] porque foi no mês de abibe que tu saíste do Egito.
 
-**19** Tudo o que nasce primeiro pertence a mim, inclusive todo primeiro macho do seu rebanho, seja bezerro ou cordeiro.
+**19** Tudo o que nasce primeiro pertence a mim, inclusive todo primeiro macho do teu rebanho,^[O hebraico deste trecho é difícil de entender; ao pé da letra: "todo o teu gado será lembrado como macho".] seja bezerro ou cordeiro.
 
-**20** O primeiro filhote da jumenta você vai resgatar com um cordeiro. Se não resgatar, quebre o pescoço dele. Todo filho mais velho você vai resgatar. E ninguém vai aparecer diante de mim de mãos vazias.
+**20** O primeiro filhote da jumenta tu vais resgatar com um cordeiro. Se não resgatares, quebra o pescoço dele. Todo filho mais velho tu vais resgatar. E ninguém vai aparecer diante de mim de mãos vazias.
 
-**21** Trabalhe seis dias, mas no sétimo dia descanse. Mesmo na época de arar e de colher, descanse.
+**21** Trabalharás seis dias, mas no sétimo dia vais descansar. Mesmo na época de arar e de colher, vais descansar.
 
-**22** Celebre a festa das Semanas, com os primeiros frutos da colheita do trigo, e a festa do Recolhimento, na virada do ano.
+**22** Celebrarás a festa das Semanas, com os primeiros frutos da colheita do trigo, e a festa do Recolhimento, na virada do ano.
 
-**23** Três vezes por ano todos os seus homens vão aparecer diante do Soberano, o SENHOR, o Deus de Israel.
+**23** Três vezes por ano todos os teus homens vão aparecer diante do Soberano, o SENHOR, o Deus de Israel.
 
-**24** Porque eu vou expulsar nações da sua frente e vou aumentar as suas fronteiras. E ninguém vai cobiçar a sua terra quando você subir para aparecer diante do SENHOR, seu Deus, três vezes por ano.
+**24** Porque eu vou expulsar nações da tua frente e vou aumentar as tuas fronteiras. E ninguém vai cobiçar a tua terra quando tu subires para aparecer diante do SENHOR, teu Deus, três vezes por ano.
 
-**25** Não ofereça o sangue do meu sacrifício junto com pão fermentado. E não deixe até a manhã seguinte o sacrifício da festa da Páscoa.
+**25** Não oferecerás o sangue do meu sacrifício junto com pão fermentado. E não deixarás até a manhã seguinte o sacrifício da festa da Páscoa.
 
-**26** Traga o melhor dos primeiros frutos da sua terra para a casa do SENHOR, seu Deus. Não cozinhe o cabrito no leite da própria mãe.
+**26** Trarás o melhor dos primeiros frutos da tua terra para a casa do SENHOR, teu Deus. Não cozinharás o cabrito no leite da própria mãe.
 
-**27** O SENHOR disse a Moisés: "Escreva estas palavras, porque com base nelas eu faço um acordo com você e com Israel."
+**27** O SENHOR disse a Moisés: "Escreve estas palavras, porque com base nelas eu faço um acordo contigo e com Israel."
 
 **28** Moisés ficou lá com o SENHOR quarenta dias e quarenta noites, sem comer pão nem beber água. E escreveu nas tábuas as palavras do acordo, as dez palavras.^[Tradicionalmente chamadas de os Dez Mandamentos.]
 
-**29** Quando Moisés desceu do monte Sinai com as duas tábuas da lei nas mãos, ele não sabia que a pele do seu rosto estava brilhando por ter falado com o SENHOR.
+**29** Quando Moisés desceu do monte Sinai com as duas tábuas da lei nas mãos, ele não sabia que a pele do seu rosto estava brilhando^[No hebraico, o verbo usado aqui, qaran, vem da mesma raiz da palavra "chifre" (qeren).] por ter falado com o SENHOR.
 
 **30** Arão e todos os filhos de Israel viram Moisés, e a pele do seu rosto estava brilhando. Eles tiveram medo de chegar perto dele.
 
@@ -2090,7 +2090,7 @@ status: checked
 
 **9** pedras de ônix e pedras para o éfode e para o peitoral.
 
-**10** Venham todos vocês que sabem fazer trabalhos manuais e façam tudo o que o SENHOR ordenou:
+**10** Venham todos vocês que sabem fazer trabalhos manuais^[No hebraico, ao pé da letra, "sábios de coração".] e façam tudo o que o SENHOR ordenou:
 
 **11** o tabernáculo, a sua tenda e a sua coberta, os seus ganchos, as suas armações, as suas travessas, as suas colunas e as suas bases;
 
@@ -2114,7 +2114,7 @@ status: checked
 
 **21** E vieram todos aqueles que o coração impulsionava, e todos aqueles a quem o espírito movia, e trouxeram a oferta do SENHOR para a obra da tenda do encontro, para todo o seu serviço e para as roupas sagradas.
 
-**22** Vieram homens e mulheres. Todos os que tinham vontade trouxeram broches, brincos, anéis e colares, objetos de ouro de todo tipo, todos oferecendo ouro ao SENHOR.
+**22** Vieram homens e mulheres. Todos os que tinham vontade trouxeram broches, brincos, anéis e colares,^[No hebraico, kumaz, um adorno de ouro cuja forma exata não se sabe.] objetos de ouro de todo tipo, todos oferecendo ouro ao SENHOR.
 
 **23** Todo aquele que tinha fio azul, roxo e vermelho, linho fino, pelos de cabra, peles de carneiro tingidas de vermelho ou peles finas, trouxe.
 
@@ -2144,7 +2144,7 @@ status: checked
 
 ## 36
 
-**1** "Bezalel, Aoliabe e todos os que sabem trabalhar bem *com as mãos* vão fazer tudo isso. O SENHOR deu a eles sabedoria e capacidade para fazer toda a obra do santuário. Vão fazer tudo como o SENHOR mandou."
+**1** "Bezalel, Aoliabe e todos os que sabem trabalhar bem *com as mãos*^[No hebraico, ao pé da letra, "sábios de coração".] vão fazer tudo isso. O SENHOR deu a eles sabedoria e capacidade para fazer toda a obra do santuário. Vão fazer tudo como o SENHOR mandou."
 
 **2** Moisés chamou Bezalel, Aoliabe e todos os que sabiam trabalhar bem. O SENHOR tinha posto sabedoria no coração deles. Eram pessoas que queriam vir trabalhar na obra.
 
@@ -2158,7 +2158,7 @@ status: checked
 
 **7** O material já era suficiente para toda a obra, e ainda sobrava.
 
-**8** Todos os que sabiam trabalhar bem, entre os que faziam a obra, fizeram o tabernáculo. Usaram dez cortinas de linho fino trançado, com fio azul, roxo e vermelho. Fizeram nelas desenhos de querubins, um trabalho bem feito.
+**8** Todos os que sabiam trabalhar bem, entre os que faziam a obra, fizeram o tabernáculo. Usaram dez cortinas de linho fino trançado, com fio azul, roxo e vermelho. Fizeram nelas desenhos de querubins, um trabalho bem feito.^[No hebraico, essa técnica se chama maaseh choshev, um tipo de tecelagem artística que forma figuras no próprio tecido.]
 
 **9** Cada cortina tinha *quase treze metros*^[O côvado media cerca de 45 centímetros.] de comprimento e *quase dois metros* de largura. Todas as cortinas tinham a mesma medida.
 
@@ -2270,7 +2270,7 @@ status: checked
 
 **24** Usou *quase trinta e quatro quilos*^[O talento pesava cerca de 34 quilos.] de ouro puro para fazer o candelabro e todos os seus objetos.
 
-**25** Fez o altar do incenso com madeira de acácia: *quase meio metro* de comprimento, *quase meio metro* de largura, formando um quadrado, e *quase um metro* de altura. As suas pontas formavam uma peça só com ele.
+**25** Fez o altar do incenso com madeira de acácia: *quase meio metro* de comprimento, *quase meio metro* de largura, formando um quadrado, e *quase um metro* de altura. As suas pontas^[No hebraico, qarnot, "chifres": partes salientes em forma de chifre nos cantos do altar.] formavam uma peça só com ele.
 
 **26** Cobriu-o de ouro puro: a parte de cima, as paredes ao redor e as pontas. E fez ao redor uma borda de ouro.
 
@@ -2328,11 +2328,11 @@ status: checked
 
 **23** Com ele estava Aoliabe, filho de Aisamaque, da tribo de Dã, um artesão que sabia desenhar e bordar com fio azul, roxo, vermelho e linho fino.
 
-**24** Todo o ouro usado na obra do santuário, oferecido *como presente para o SENHOR*, foi de *quase novecentos e oitenta e seis quilos*, mais setecentos e trinta pedaços de prata,^[O talento pesava cerca de 34 quilos; o siclo, cerca de 11,5 gramas.] pesados segundo o padrão do santuário.
+**24** Todo o ouro usado na obra do santuário, oferecido *como presente para o SENHOR*,^[No hebraico, esse tipo de oferta se chama tenufah, "oferta balançada", apresentada a Deus com um gesto ritual.] foi de *quase novecentos e oitenta e seis quilos*, mais setecentos e trinta pedaços de prata,^[O talento pesava cerca de 34 quilos; o siclo, cerca de 11,5 gramas.] pesados segundo o padrão do santuário.
 
 **25** A prata que o povo trouxe quando foi contado foi de *quase três mil quatrocentos e vinte quilos*, pesada segundo o padrão do santuário:
 
-**26** *seis gramas* por pessoa, ou seja, meio siclo, pelo padrão do santuário, de cada um dos que tinham vinte anos ou mais: seiscentos e três mil quinhentos e cinquenta homens.
+**26** *seis gramas*^[Esse peso se chama, no hebraico, um beca.] por pessoa, ou seja, meio siclo, pelo padrão do santuário, de cada um dos que tinham vinte anos ou mais: seiscentos e três mil quinhentos e cinquenta homens.
 
 **27** A prata serviu para fazer as bases do santuário e as bases do véu: cem bases, uma base para cada *trinta e quatro quilos*.
 
@@ -2404,7 +2404,7 @@ status: checked
 
 **29** e o cinto de linho fino trançado, com fio azul, roxo e vermelho, bem bordado, como o SENHOR tinha mandado a Moisés.
 
-**30** Fizeram de ouro puro a placa da coroa sagrada e gravaram nela, como se grava um selo: Consagrado ao SENHOR.
+**30** Fizeram de ouro puro a placa da coroa sagrada e gravaram nela, como se grava um selo: Consagrado ao SENHOR.^[No hebraico, qodesh laYHWH, "isto pertence ao SENHOR, é dele".]
 
 **31** Prenderam nela um cordão de fio azul, para fixá-la na parte de cima do turbante, como o SENHOR tinha mandado a Moisés.
 
@@ -2416,7 +2416,7 @@ status: checked
 
 **35** a arca da lei, com as suas varas e a sua tampa;
 
-**36** a mesa com todos os seus objetos e os pães que ficavam sempre diante de Deus;
+**36** a mesa com todos os seus objetos e os pães que ficavam sempre diante de Deus;^[No hebraico, "pão da face" (lechem panim).]
 
 **37** o candelabro puro,^[Isto é, feito de ouro puro.] com as suas lâmpadas em ordem, todos os seus objetos e o óleo para acender;
 
@@ -2436,33 +2436,33 @@ status: checked
 
 **1** O SENHOR disse a Moisés:
 
-**2** "No primeiro dia do primeiro mês, você vai levantar o tabernáculo, a tenda do encontro.
+**2** "No primeiro dia do primeiro mês, tu vais levantar o tabernáculo, a tenda do encontro.
 
-**3** Coloque ali a arca da lei e cubra a arca com o véu.
+**3** Colocarás ali a arca da lei e cobrirás a arca com o véu.
 
-**4** Traga a mesa e arrume sobre ela os pães que devem ficar em ordem.^[Refere-se aos pães que ficavam sempre diante de Deus.] Traga o candelabro e acenda as suas lâmpadas.
+**4** Trarás a mesa e vais arrumar sobre ela os pães que devem ficar em ordem.^[Refere-se aos pães que ficavam sempre diante de Deus.] Trarás o candelabro e vais acender as suas lâmpadas.
 
-**5** Coloque o altar de ouro para o incenso na frente da arca da lei, e ponha a cortina na entrada do tabernáculo.
+**5** Colocarás o altar de ouro para o incenso na frente da arca da lei, e porás a cortina na entrada do tabernáculo.
 
-**6** Coloque o altar do holocausto na entrada do tabernáculo, a tenda do encontro.
+**6** Colocarás o altar do holocausto na entrada do tabernáculo, a tenda do encontro.
 
-**7** Coloque a bacia entre a tenda do encontro e o altar, e ponha água nela.
+**7** Colocarás a bacia entre a tenda do encontro e o altar, e porás água nela.
 
-**8** Arme o pátio ao redor e coloque a cortina na porta do pátio.
+**8** Armarás o pátio ao redor e colocarás a cortina na porta do pátio.
 
-**9** Pegue o óleo da unção e unja o tabernáculo e tudo o que há nele. Consagre-o, junto com todos os seus objetos, e ele será santo.
+**9** Pegarás o óleo da unção e vais ungir o tabernáculo e tudo o que há nele. Vais consagrá-lo, junto com todos os seus objetos, e ele será santo.
 
-**10** Unja o altar do holocausto e todos os seus objetos. Consagre o altar, e o altar será santíssimo.
+**10** Ungirás o altar do holocausto e todos os seus objetos. Consagrarás o altar, e o altar será santíssimo.
 
-**11** Unja a bacia e o seu apoio e consagre-a.
+**11** Ungirás a bacia e o seu apoio e vais consagrá-la.
 
-**12** Faça Arão e os seus filhos chegarem perto da entrada da tenda do encontro, e lave-os com água.
+**12** Farás Arão e os seus filhos chegarem perto da entrada da tenda do encontro, e os lavarás com água.
 
-**13** Vista Arão com as roupas sagradas, unja-o e consagre-o, para que ele me sirva como sacerdote.
+**13** Vestirás Arão com as roupas sagradas, e vais ungi-lo e consagrá-lo, para que ele me sirva como sacerdote.
 
-**14** Faça os seus filhos chegarem perto, vista-os com túnicas
+**14** Farás os seus filhos chegarem perto, e os vestirás com túnicas
 
-**15** e unja-os, do mesmo jeito que você ungiu o pai deles, para que eles me sirvam como sacerdotes. Essa unção vai dar a eles o sacerdócio para sempre, por todas as gerações."
+**15** e vais ungi-los, do mesmo jeito que tu ungiste o pai deles, para que eles me sirvam como sacerdotes. Essa unção vai dar a eles o sacerdócio para sempre, por todas as gerações."
 
 **16** Moisés fez tudo exatamente como o SENHOR tinha mandado.
 
@@ -2490,7 +2490,7 @@ status: checked
 
 **28** Colocou a cortina na entrada do tabernáculo.
 
-**29** Colocou o altar do holocausto na entrada do tabernáculo, a tenda do encontro, e ofereceu nele o holocausto e a oferta de farinha, como o SENHOR tinha mandado a Moisés.
+**29** Colocou o altar do holocausto na entrada do tabernáculo, a tenda do encontro, e ofereceu nele o holocausto e a oferta de farinha^[No hebraico, minchah: oferta de farinha e azeite.], como o SENHOR tinha mandado a Moisés.
 
 **30** Colocou a bacia entre a tenda do encontro e o altar, e pôs água nela para as lavagens.
 

@@ -52,7 +52,7 @@ status: checked
 
 **4** Porque Gaza ficará abandonada, e Ascalom se tornará uma desolação; Asdode será expulsa em pleno meio-dia, e Ecrom será desarraigada.^[No hebraico há jogos de palavras: Gaza (azzah) e "abandonada" (azuvah); Ecrom (eqron) e "desarraigada" (teaqer).]
 
-**5** Ai dos que moram no litoral do mar, da nação dos quereteus!^[Quereteus: povo associado aos filisteus e ligado à ilha de Creta (cf. 1Sm 30.14).] A palavra do SENHOR é contra vocês, ó Canaã, terra dos filisteus: "Eu a destruirei até não restar morador."
+**5** Ai dos que moram no litoral do mar, da nação dos quereteus!^[Quereteus: povo associado aos filisteus e ligado à ilha de Creta (cf. 1Sm 30.14).] A palavra do SENHOR é contra vocês, ó Canaã, terra dos filisteus: "Eu te destruirei até não restar morador."
 
 **6** E o litoral do mar se tornará pastagens, com poços^[Hebraico: kerot, palavra incerta; talvez "poços" cavados pelos pastores, talvez um jogo com "quereteus" (v. 5).] de pastores e currais de ovelhas.
 
@@ -88,7 +88,7 @@ status: checked
 
 **6** Eliminei nações; os seus baluartes estão arrasados. Deixei desertas as suas ruas, e ninguém passa por elas. As suas cidades estão devastadas; não sobrou ninguém, nenhum morador.
 
-**7** Eu disse: "Certamente você me temerá e aceitará a correção!" Então a sua morada não seria eliminada, conforme tudo o que eu havia determinado contra ela.^[Hebraico difícil; ou: "e não viria sobre ela nada do que eu havia determinado".] Mas eles se levantaram cedo e corromperam todas as suas obras.^[Levantar cedo: expressão de empenho; eles se apressaram em agir de modo corrupto.]
+**7** Eu disse: "Certamente tu me temerás e aceitarás a correção!" Então a sua morada não seria eliminada, conforme tudo o que eu havia determinado contra ela.^[Hebraico difícil; ou: "e não viria sobre ela nada do que eu havia determinado".] Mas eles se levantaram cedo e corromperam todas as suas obras.^[Levantar cedo: expressão de empenho; eles se apressaram em agir de modo corrupto.]
 
 **8** Portanto, esperem por mim, declara o SENHOR, até o dia em que eu me levantar para tomar o despojo,^[Hebraico: le'ad, "para a presa"; pode ler-se também "para sempre" (la'ad) ou, com a Septuaginta, "como testemunha" (le'ed).] pois a minha decisão é ajuntar as nações e reunir os reinos, para derramar sobre eles a minha indignação, todo o furor da minha ira; pois toda a terra será consumida pelo fogo do meu zelo.
 
@@ -96,9 +96,9 @@ status: checked
 
 **10** Desde além dos rios da Etiópia,^[Hebraico: Cuxe.] os meus adoradores, os meus dispersos,^[Hebraico difícil; literalmente "os meus suplicantes, a filha dos meus dispersos". Outros entendem: "me trarão os meus dispersos como oferta".] me trarão a minha oferta.
 
-**11** Naquele dia você não será envergonhada por causa de todas as ações com que se rebelou contra mim, porque então tirarei do meio de você os que exultam na sua arrogância, e você nunca mais se ensoberbecerá no meu santo monte.
+**11** Naquele dia tu não serás envergonhada por causa de todas as ações com que te rebelaste contra mim, porque então tirarei do meio de ti os que exultam na tua arrogância, e tu nunca mais te ensoberbecerás no meu santo monte.
 
-**12** Deixarei no meio de você um povo humilde e pobre, e eles se refugiarão no nome do SENHOR.
+**12** Deixarei no meio de ti um povo humilde e pobre, e eles se refugiarão no nome do SENHOR.
 
 **13** O remanescente de Israel não cometerá injustiça nem falará mentira, e não se achará na boca deles língua enganosa. Eles se apascentarão e se deitarão, e não haverá quem os espante.
 
@@ -110,8 +110,8 @@ status: checked
 
 **17** O SENHOR, o seu Deus, está no meio de você; ele é um guerreiro que salva. Ele se alegrará em você com júbilo; no seu amor, ele se aquietará;^[Hebraico (Texto Massorético): yacharish, "se calará", "se aquietará", um amor tão profundo que dispensa palavras; a Septuaginta traz: "ele renovará você no seu amor".] por você exultará com brados de alegria.
 
-**18** Ajuntarei os que estão tristes, longe das festas solenes; eles vieram de você; o opróbrio pesa sobre eles.^[Hebraico muito difícil; tradução incerta. Literalmente: "sobre ela, um fardo, o opróbrio". A Septuaginta traz: "como num dia de festa; afastarei de você a desgraça".]
+**18** Ajuntarei os que estão tristes, longe das festas solenes; eles vieram de ti; o opróbrio pesa sobre eles.^[Hebraico muito difícil; tradução incerta. Literalmente: "sobre ela, um fardo, o opróbrio". A Septuaginta traz: "como num dia de festa; afastarei de ti a desgraça".]
 
-**19** Eis que naquele tempo agirei contra todos os que oprimiram você. Salvarei a que manca e reunirei a que foi dispersa; farei deles motivo de louvor e renome em toda terra onde sofreram vergonha.
+**19** Eis que naquele tempo agirei contra todos os que te oprimiram. Salvarei a que manca e reunirei a que foi dispersa; farei deles motivo de louvor e renome em toda terra onde sofreram vergonha.
 
 **20** Naquele tempo eu trarei vocês de volta, no tempo em que eu os reunir. Farei de vocês motivo de renome e louvor entre todos os povos da terra, quando eu mudar a sua sorte^[Ou: "quando eu trouxer de volta os seus cativos".] diante dos seus próprios olhos, diz o SENHOR.

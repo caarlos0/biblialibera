@@ -34,7 +34,7 @@ status: checked
 
 **14** Você vai ficar muito feliz, e muitas pessoas vão se alegrar com o nascimento dele,
 
-**15** porque ele será importante diante do Senhor. Ele nunca vai beber vinho nem bebida forte, e será cheio do Espírito Santo já desde antes de nascer.
+**15** porque ele será importante diante do Senhor. Ele nunca vai beber vinho nem bebida forte^[No grego, sikera: uma bebida alcoólica feita por fermentação, diferente do vinho.], e será cheio do Espírito Santo já desde antes de nascer.
 
 **16** Ele vai fazer muitos israelitas voltarem para o Senhor, o Deus deles,
 
@@ -72,7 +72,7 @@ status: checked
 
 **33** e ele vai reinar para sempre sobre o povo de Jacó. O reino dele nunca vai acabar."
 
-**34** Maria perguntou ao anjo: "Como isso vai acontecer, se eu ainda sou virgem?"
+**34** Maria perguntou ao anjo: "Como isso vai acontecer, se eu ainda sou virgem^[No grego, a frase é literalmente "eu não conheço homem", um jeito educado de dizer que ela é virgem.]?"
 
 **35** O anjo respondeu: "O Espírito Santo virá sobre você, e o poder do Altíssimo vai cobrir você com a sua sombra. Por isso, o filho santo que vai nascer será chamado Filho de Deus.^[Outra tradução possível: "aquele que vai nascer será chamado santo, Filho de Deus".]
 
@@ -80,7 +80,7 @@ status: checked
 
 **37** porque nada é impossível para Deus."^[No grego, literalmente: "nenhuma palavra será impossível para Deus".]
 
-**38** Maria disse: "Eu sou *serva* do Senhor. Que aconteça comigo conforme você disse." E o anjo foi embora.
+**38** Maria disse: "Eu sou *serva*^[No grego, doule, que significa literalmente "escrava".] do Senhor. Que aconteça comigo conforme você disse." E o anjo foi embora.
 
 **39** Naqueles dias, Maria se levantou e foi depressa a uma cidade na região montanhosa de Judá.
 
@@ -142,7 +142,7 @@ status: checked
 
 **68** "Bendito seja o Senhor, o Deus de Israel, porque ele veio ajudar o seu povo e o libertou,
 
-**69** e levantou para nós um grande poder de salvação, na família de Davi, seu servo,
+**69** e levantou para nós um grande poder de salvação^[No grego, literalmente "um chifre de salvação": o chifre era, na Bíblia, um símbolo de força.], na família de Davi, seu servo,
 
 **70** como ele tinha prometido, há muito tempo, pela boca dos seus santos profetas:
 
@@ -188,7 +188,7 @@ status: checked
 
 **10** Mas o anjo disse a eles: "Não tenham medo! Eu trago para vocês uma boa notícia, que vai trazer grande alegria para todo o povo:
 
-**11** hoje, na cidade de Davi, nasceu o Salvador de vocês, que é Cristo, o Senhor.
+**11** hoje, na cidade de Davi, nasceu o Salvador de vocês, que é Cristo^[Cristo, no grego, é a tradução da palavra hebraica "Messias", que quer dizer "o Ungido".], o Senhor.
 
 **12** E isto será um sinal para vocês: vão encontrar um bebê enrolado em panos e deitado numa manjedoura."
 
@@ -210,7 +210,7 @@ status: checked
 
 **21** Quando o menino completou oito dias, ele foi circuncidado e recebeu o nome de Jesus, o nome que o anjo tinha dado antes de ele ser gerado.
 
-**22** Quando chegou o tempo da purificação, segundo a lei de Moisés, os pais levaram o menino a Jerusalém para apresentá-lo ao Senhor,
+**22** Quando chegou o tempo da purificação^[Segundo a lei de Levítico 12, a purificação era da mãe; no grego, porém, o texto fala no plural, incluindo Maria e José.], segundo a lei de Moisés, os pais levaram o menino a Jerusalém para apresentá-lo ao Senhor,
 
 **23** como está escrito na lei do Senhor: "Todo primeiro filho homem será dedicado ao Senhor",
 
@@ -224,13 +224,13 @@ status: checked
 
 **28** Simeão pegou o menino nos braços, louvou a Deus e disse:
 
-**29** "Agora, *Dono e* Senhor, você deixa o seu servo partir em paz, como você prometeu,
+**29** "Agora, *Dono e* Senhor, tu deixas o teu servo partir em paz, como tu prometeste,
 
-**30** porque os meus olhos viram a sua salvação,
+**30** porque os meus olhos viram a tua salvação,
 
-**31** que você preparou diante de todos os povos:
+**31** que tu preparaste diante de todos os povos:
 
-**32** uma luz que mostra a verdade aos não judeus, e uma glória para o seu povo, Israel."
+**32** uma luz que mostra a verdade aos não judeus, e uma glória para o teu povo, Israel."
 
 **33** O pai e a mãe do menino ficaram admirados com o que Simeão disse sobre ele.
 
@@ -274,7 +274,7 @@ status: checked
 
 ## 3
 
-**1** No décimo quinto ano do governo do imperador Tibério César, quando Pôncio Pilatos era governador da Judeia, Herodes governava a Galileia, seu irmão Filipe governava a Itureia e Traconites, e Lisânias governava Abilene,
+**1** No décimo quinto ano do governo do imperador Tibério César, quando Pôncio Pilatos era governador da Judeia, Herodes governava a Galileia^[No grego, o título desses governantes era "tetrarca": alguém que governava a quarta parte de um território, sob a autoridade de Roma.], seu irmão Filipe governava a Itureia e Traconites, e Lisânias governava Abilene,
 
 **2** durante o tempo em que Anás e Caifás eram os Grandes Sacerdotes, a palavra de Deus veio a João, filho de Zacarias, no deserto.
 
@@ -284,7 +284,7 @@ status: checked
 
 **5** Todo vale vai ser cheio de terra, e todo monte e colina vão ser nivelados. Os caminhos tortos vão ficar retos, e os caminhos ruins vão ficar lisos;
 
-**6** e todas as pessoas vão ver a salvação de Deus.'"^[Isaías 40.3-5.]
+**6** e todas as pessoas^[No grego, literalmente "toda carne", um jeito de dizer "todo ser humano".] vão ver a salvação de Deus.'"^[Isaías 40.3-5.]
 
 **7** João dizia às multidões que iam ser batizadas por ele: "Vocês são como cobras venenosas! Quem disse a vocês que podem fugir do castigo que está chegando?
 
@@ -316,7 +316,7 @@ status: checked
 
 **21** Enquanto todo o povo estava sendo batizado, Jesus também foi batizado. E, enquanto ele orava, o céu se abriu,
 
-**22** e o Espírito Santo desceu sobre ele em forma visível, como uma pomba. E uma voz veio do céu: "Você é o meu Filho amado; em você eu me alegro."
+**22** e o Espírito Santo desceu sobre ele em forma visível, como uma pomba. E uma voz veio do céu: "Tu és o meu Filho amado; em ti eu me alegro."
 
 **23** Quando Jesus começou o seu trabalho, tinha cerca de trinta anos. As pessoas achavam que ele era filho de José, filho de Eli,
 
@@ -366,15 +366,15 @@ status: checked
 
 **7** Por isso, se você se curvar diante de mim, tudo isso será seu."
 
-**8** Jesus respondeu: "Está escrito: 'Adore o Senhor, seu Deus, e sirva somente a ele.'"
+**8** Jesus respondeu: "Está escrito: 'Adora o Senhor, teu Deus, e serve somente a ele.'"^[Deuteronômio 6.13.]
 
-**9** Depois o diabo o levou a Jerusalém, colocou-o no ponto mais alto do templo e disse: "Se você é o Filho de Deus, jogue-se daqui para baixo,
+**9** Depois o diabo o levou a Jerusalém, colocou-o no ponto mais alto do templo^[No grego, pterygion, que significa "pequena asa": provavelmente a beirada mais alta do templo.] e disse: "Se você é o Filho de Deus, jogue-se daqui para baixo,
 
 **10** porque está escrito: 'Ele vai mandar os anjos dele cuidarem de você,'
 
-**11** e: 'Eles vão segurar você com as mãos, para que o seu pé não bata em nenhuma pedra.'"
+**11** e: 'Eles vão segurar você com as mãos, para que o seu pé não bata em nenhuma pedra.'"^[Salmo 91.11-12.]
 
-**12** Jesus respondeu: "Também está escrito: 'Não ponha à prova o Senhor, seu Deus.'"
+**12** Jesus respondeu: "Também está escrito: 'Não ponhas à prova o Senhor, teu Deus.'"^[Deuteronômio 6.16.]
 
 **13** Quando terminou toda a tentação, o diabo foi embora. Mas voltaria em outro momento.
 
@@ -388,15 +388,15 @@ status: checked
 
 **18** "O Espírito do Senhor está em mim, porque ele me escolheu para anunciar a boa notícia aos pobres. Ele me enviou para anunciar liberdade aos presos e para os cegos voltarem a enxergar, para libertar os que estão sendo maltratados,
 
-**19** e para anunciar o ano em que o Senhor vai mostrar o seu favor."
+**19** e para anunciar o ano em que o Senhor vai mostrar o seu favor."^[Isaías 61.1-2, com um trecho de 58.6, segundo a Bíblia grega (Septuaginta).]
 
 **20** Depois ele fechou o livro, devolveu ao ajudante e sentou. Todos na sinagoga olhavam fixamente para ele.
 
-**21** Ele começou a dizer: "Hoje se cumpriu, diante de vocês, esta passagem da Escritura que vocês acabaram de ouvir."
+**21** Ele começou a dizer: "Hoje se cumpriu, diante de vocês, esta passagem da Escritura que vocês acabaram de ouvir^[No grego, literalmente: "aos ouvidos de vocês".]"
 
 **22** Todos falavam bem dele e ficavam admirados com as palavras cheias de graça^[Outra tradução possível: "palavras cheias de encanto".] que saíam da boca dele. E diziam: "Este não é o filho de José?"
 
-**23** Ele disse a eles: "Vocês certamente vão me dizer este ditado: 'Médico, cure a si mesmo. Faça aqui na sua terra o que ouvimos que você fez em Cafarnaum.'"
+**23** Ele disse a eles: "Vocês certamente vão me dizer este ditado^[No grego, parábole, aqui no sentido de um ditado popular.]: 'Médico, cure a si mesmo. Faça aqui na sua terra o que ouvimos que você fez em Cafarnaum.'"
 
 **24** E completou: "Eu digo a verdade: nenhum profeta é bem recebido na sua própria terra.
 
@@ -404,7 +404,7 @@ status: checked
 
 **26** Mas Elias não foi enviado a nenhuma delas. Ele foi enviado a uma viúva da cidade de Sarepta, na região de Sidom.
 
-**27** Também havia muitas pessoas com lepra em Israel no tempo do profeta Eliseu. Nenhuma delas foi curada. Só Naamã, o sírio, foi curado."
+**27** Também havia muitas pessoas com lepra^[No grego, o termo usado abrangia várias doenças de pele, não só a lepra como conhecemos hoje.] em Israel no tempo do profeta Eliseu. Nenhuma delas foi curada. Só Naamã, o sírio, foi curado."
 
 **28** Quando ouviram isso, todos na sinagoga ficaram com muita raiva.
 
@@ -418,7 +418,7 @@ status: checked
 
 **33** Na sinagoga havia um homem com um espírito mau, um demônio. Ele gritou bem alto:
 
-**34** "Ah! O que você quer com a gente, Jesus de Nazaré? Você veio nos destruir? Eu sei quem você é: o Santo de Deus!"
+**34** "Ah!^[No grego, Ea: uma expressão de espanto ou protesto.] O que você quer com a gente, Jesus de Nazaré? Você veio nos destruir? Eu sei quem você é: o Santo de Deus!"
 
 **35** Jesus repreendeu o demônio: "Fique quieto e saia dele!" O demônio jogou o homem no chão, na frente de todos, e saiu dele sem machucá-lo.
 
@@ -450,7 +450,7 @@ status: checked
 
 **4** Quando terminou de falar, disse a Simão: "Leve o barco para a parte funda, e joguem as redes de vocês para pescar."
 
-**5** Simão respondeu: "Mestre, trabalhamos a noite toda e não pegamos nada. Mas, já que você está mandando, vou jogar as redes."
+**5** Simão respondeu: "Mestre^[No grego, epistata: um jeito de dizer "chefe" ou "superior", diferente da palavra usada para "professor". É um tratamento que só aparece nos escritos de Lucas.], trabalhamos a noite toda e não pegamos nada. Mas, já que você está mandando, vou jogar as redes."
 
 **6** Assim que fizeram isso, pegaram uma quantidade enorme de peixes, e as redes começaram a rasgar.
 
@@ -460,7 +460,7 @@ status: checked
 
 **9** Pois ele e todos os que estavam com ele ficaram espantados com a quantidade de peixes que tinham pescado;
 
-**10** e Tiago e João, filhos de Zebedeu, que eram companheiros de Simão, também ficaram espantados. Jesus disse a Simão: "Não tenha medo. De agora em diante você vai pescar pessoas."
+**10** e Tiago e João, filhos de Zebedeu, que eram companheiros de Simão, também ficaram espantados. Jesus disse a Simão: "Não tenha medo. De agora em diante você vai pescar pessoas^[No grego, literalmente: "capturará vivos seres humanos" (zogron).]"
 
 **11** Eles trouxeram os barcos para a terra, deixaram tudo e seguiram Jesus.
 
@@ -474,7 +474,7 @@ status: checked
 
 **16** Mas ele costumava se retirar para lugares desertos, para orar.
 
-**17** Um dia, enquanto Jesus ensinava, estavam sentados ali fariseus e mestres da Lei. Eles tinham vindo de todas as aldeias da Galileia, da Judeia e de Jerusalém. E o poder do Senhor estava com Jesus, para ele curar as pessoas.
+**17** Um dia, enquanto Jesus ensinava, estavam sentados ali fariseus e mestres da Lei^[No grego, nomodidaskaloi, que significa "mestres da lei"; são os mesmos que o texto chama de "escribas" no versículo 21.]. Eles tinham vindo de todas as aldeias da Galileia, da Judeia e de Jerusalém. E o poder do Senhor estava com Jesus, para ele curar as pessoas.
 
 **18** Nisso, alguns homens trouxeram numa maca um homem paralítico. Eles tentavam levá-lo para dentro, para colocá-lo diante de Jesus.
 
@@ -508,7 +508,7 @@ status: checked
 
 **33** Eles disseram a Jesus: "Os discípulos de João jejuam com frequência e fazem orações. Os discípulos dos fariseus também. Mas os seus discípulos comem e bebem."
 
-**34** Jesus disse a eles: "Vocês conseguem fazer os convidados do casamento jejuarem enquanto o noivo ainda está com eles?
+**34** Jesus disse a eles: "Vocês conseguem fazer os convidados do casamento^[No grego, literalmente: "os filhos da sala do casamento".] jejuarem enquanto o noivo ainda está com eles?
 
 **35** Vão chegar dias em que o noivo vai ser tirado deles. Nesses dias, sim, eles vão jejuar."
 
@@ -542,7 +542,7 @@ status: checked
 
 **10** Jesus olhou ao redor, para todos eles, e disse ao homem: "Estenda a sua mão." O homem esticou a mão, e ela ficou boa outra vez.
 
-**11** Mas eles ficaram cheios de raiva e discutiam entre si o que fariam com Jesus.
+**11** Mas eles ficaram cheios de raiva^[No grego, literalmente "de insensatez" (anoia).] e discutiam entre si o que fariam com Jesus.
 
 **12** Naqueles dias, Jesus foi para o monte para orar. Ele passou a noite inteira orando a Deus.
 
@@ -584,7 +584,7 @@ status: checked
 
 **31** Do jeito que vocês querem que as pessoas tratem vocês, tratem elas assim também.
 
-**32** Se vocês amam só quem ama vocês, que mérito têm? Até os pecadores amam quem os ama.
+**32** Se vocês amam só quem ama vocês, que mérito^[No grego, literalmente "que graça" (charis), no sentido de algo que merece reconhecimento.] têm? Até os pecadores amam quem os ama.
 
 **33** E, se vocês fazem o bem só para quem faz o bem a vocês, que mérito têm? Até os pecadores fazem isso.
 
@@ -634,7 +634,7 @@ status: checked
 
 **6** Jesus foi com eles. Quando já estava perto da casa, o centurião mandou amigos dizerem a ele: "Senhor, não se incomode. Eu não sou digno de você entrar na minha casa.
 
-**7** Por isso, nem me achei digno de ir até você. Mas basta você dizer uma palavra, e o meu servo vai ficar curado.
+**7** Por isso, nem me achei digno de ir até você. Mas basta você dizer uma palavra, e o meu servo^[No grego, pais, que significa "menino" ou "criado"; é o mesmo escravo mencionado nos versículos 2 e 10.] vai ficar curado.
 
 **8** Porque eu também sou um homem sob autoridade, e tenho soldados sob o meu comando. Eu digo a um: 'Vá', e ele vai. Digo a outro: 'Venha', e ele vem. Digo ao meu escravo: 'Faça isto', e ele faz."
 
@@ -652,7 +652,7 @@ status: checked
 
 **15** O morto se sentou e começou a falar, e Jesus o entregou à mãe dele.
 
-**16** Todos ficaram com medo e louvavam a Deus, dizendo: "Um grande profeta apareceu entre nós" e "Deus veio ajudar o seu povo".
+**16** Todos ficaram com medo e louvavam a Deus, dizendo: "Um grande profeta apareceu entre nós" e "Deus veio ajudar^[No grego, literalmente "visitou" (episkeptomai): a ideia de Deus vindo em socorro do seu povo.] o seu povo".
 
 **17** E essa notícia sobre Jesus se espalhou por toda a Judeia e por toda a região ao redor.
 
@@ -666,7 +666,7 @@ status: checked
 
 **22** Então ele respondeu: "Vão contar a João o que vocês viram e ouviram: os cegos voltam a enxergar, os aleijados andam, os que tinham lepra ficam limpos, os surdos ouvem, os mortos ressuscitam, e aos pobres é anunciada a boa notícia;
 
-**23** e feliz é aquele que não deixa de acreditar em mim por causa disso."
+**23** e feliz é aquele que não deixa de acreditar em mim por causa disso^[No grego, o verbo é skandalizo, "tropeçar": a ideia de encontrar em Jesus um motivo para deixar de crer.]"
 
 **24** Depois que os mensageiros de João foram embora, Jesus começou a falar sobre João para as multidões: "O que vocês foram ver no deserto? Um caniço balançando ao vento?
 
@@ -674,11 +674,11 @@ status: checked
 
 **26** Mas então o que vocês foram ver? Um profeta? Sim, eu digo a vocês, e até mais do que um profeta.
 
-**27** Este é aquele de quem está escrito: 'Eu envio o meu mensageiro adiante de você; ele vai preparar o seu caminho.'
+**27** Este é aquele de quem está escrito: 'Eu envio o meu mensageiro na tua frente; ele vai preparar o teu caminho.'^[Malaquias 3.1.]
 
 **28** Eu digo a vocês: entre todos os que nasceram de mulher, ninguém é maior do que João. Mas o menor no Reino de Deus é maior do que ele."
 
-**29** Todo o povo que ouviu isso, até os cobradores de impostos, reconheceu que Deus é justo, porque tinham sido batizados com o batismo de João.
+**29** Todo o povo que ouviu isso, até os cobradores de impostos, reconheceu que Deus é justo^[No grego, literalmente "justificaram a Deus". Estes versículos podem ser um comentário do narrador ou a continuação da fala de Jesus.], porque tinham sido batizados com o batismo de João.
 
 **30** Mas os fariseus e os peritos na Lei^[No grego, nomikoi: especialistas na Lei de Moisés; são diferentes dos mestres da Lei.] rejeitaram o que Deus queria para eles, porque não tinham sido batizados por João.
 
@@ -690,7 +690,7 @@ status: checked
 
 **34** Veio o Filho do Homem, que come e bebe, e vocês dizem: 'Olha lá, um comilão e beberrão, amigo de cobradores de impostos e de pecadores.'
 
-**35** Mas a sabedoria se mostra certa por meio de todos os que a seguem."
+**35** Mas a sabedoria se mostra certa^[Isto é, os que acolhem a sabedoria provam que ela está certa.] por meio de todos os que a seguem."
 
 **36** Um dos fariseus convidou Jesus para comer com ele. Jesus entrou na casa do fariseu e se deitou à mesa, *como era costume na época*.
 
@@ -1004,7 +1004,7 @@ status: checked
 
 **20** Mas não fiquem alegres porque os espíritos obedecem a vocês; fiquem alegres, sim, porque os nomes de vocês estão escritos no céu."
 
-**21** Naquela mesma hora, Jesus ficou muito alegre no Espírito Santo e disse: "Eu louvo você, Pai, Senhor do céu e da terra, porque você escondeu estas coisas dos sábios e dos instruídos e as mostrou às crianças. Sim, Pai, porque foi isso que você quis.
+**21** Naquela mesma hora, Jesus ficou muito alegre no Espírito Santo e disse: "Eu te louvo, Pai, Senhor do céu e da terra, porque tu escondeste estas coisas dos sábios e dos instruídos e as mostraste às crianças. Sim, Pai, porque foi isso que tu quiseste.
 
 **22** Meu Pai me entregou todas as coisas. Ninguém sabe quem é o Filho, a não ser o Pai; e ninguém sabe quem é o Pai, a não ser o Filho e a pessoa a quem o Filho quiser mostrar.
 
@@ -1016,7 +1016,7 @@ status: checked
 
 **26** Jesus disse a ele: "O que está escrito na Lei? O que você lê ali?"
 
-**27** Ele respondeu: "'Ame o Senhor, seu Deus, com todo o seu coração, com toda a sua alma, com todas as suas forças e com toda a sua mente'^[Deuteronômio 6.5.] e 'ame o seu próximo como você ama a si mesmo'.^[Levítico 19.18.]"
+**27** Ele respondeu: "'Ama o Senhor, teu Deus, com todo o teu coração, com toda a tua alma, com todas as tuas forças e com toda a tua mente'^[Deuteronômio 6.5.] e 'ama o teu próximo como tu amas a ti mesmo'.^[Levítico 19.18.]"
 
 **28** Jesus disse a ele: "Você respondeu certo. Faça isso e vai viver."
 
@@ -1052,11 +1052,11 @@ status: checked
 
 **1** Um dia, Jesus estava orando em certo lugar. Quando terminou, um dos seus discípulos disse a ele: "Senhor, ensine a gente a orar, do jeito que João também ensinou os discípulos dele."
 
-**2** Ele disse a eles: "Quando vocês orarem, digam assim: Pai, que o seu nome seja santificado; que o seu Reino venha;^[Lucas traz a oração numa forma mais curta; muitos manuscritos e o texto tradicional acrescentam as frases de Mateus 6.9-13 ("Pai nosso, que está nos céus", "que a sua vontade seja feita, assim na terra como no céu").]
+**2** Ele disse a eles: "Quando vocês orarem, digam assim: Pai, que o teu nome seja santificado; que o teu Reino venha;^[Lucas traz a oração numa forma mais curta; muitos manuscritos e o texto tradicional acrescentam as frases de Mateus 6.9-13 ("Pai nosso, que estás nos céus", "que a tua vontade seja feita, assim na terra como no céu").]
 
-**3** dê para nós, a cada dia, o pão que precisamos para esse dia;^[Outra tradução possível: "o nosso pão para o dia que vem". O grego usa uma palavra rara, de sentido incerto.]
+**3** dá para nós, a cada dia, o pão que precisamos para esse dia;^[Outra tradução possível: "o nosso pão para o dia que vem". O grego usa uma palavra rara, de sentido incerto.]
 
-**4** e perdoe os nossos pecados, porque nós também perdoamos todo aquele que nos deve; e não deixe a gente cair em tentação."^[Outra tradução possível: "em provação". Muitos manuscritos acrescentam: "mas livre-nos do mal".]
+**4** e perdoa os nossos pecados, porque nós também perdoamos todo aquele que nos deve; e não deixes a gente cair em tentação."^[Outra tradução possível: "em provação". Muitos manuscritos acrescentam: "mas livra-nos do mal".]
 
 **5** E disse a eles: "Imaginem que um de vocês tem um amigo e vai até a casa dele à meia-noite para dizer: 'Amigo, me empreste três pães,
 
@@ -1090,7 +1090,7 @@ status: checked
 
 **20** Mas, se é pelo poder^[Literalmente: "dedo".] de Deus que eu expulso os demônios, então o Reino de Deus já chegou até vocês.
 
-**21** Quando um homem forte e bem armado guarda a sua casa,^[No grego, o pátio da casa.] o que ele tem fica em segurança.
+**21** Quando um homem forte e bem armado guarda a sua casa,^[No grego, o pátio da casa.] o que ele tem fica em segurança^[No grego, literalmente: "em paz".].
 
 **22** Mas, quando outro mais forte do que ele ataca e vence, ele tira as armas em que o homem confiava e reparte tudo que era dele.
 
@@ -1454,7 +1454,7 @@ status: checked
 
 **15** Então foi trabalhar para um homem daquele lugar, que o mandou cuidar dos porcos no campo.
 
-**16** Ele queria encher a barriga com a comida que os porcos comiam, mas ninguém lhe dava *nada*.
+**16** Ele queria encher a barriga com a comida^[Eram vagens da alfarrobeira, usadas como comida para os animais.] que os porcos comiam, mas ninguém lhe dava *nada*.
 
 **17** Então ele pensou bem e disse: 'Até os empregados do meu pai têm comida de sobra, e eu aqui, quase morrendo de fome!
 
@@ -1480,7 +1480,7 @@ status: checked
 
 **28** Então o filho mais velho ficou com raiva e não quis entrar. O pai saiu e insistia com ele.
 
-**29** Mas ele respondeu ao pai: 'Há tantos anos eu trabalho para você como um escravo, e nunca desobedeci a nenhuma ordem sua. E você nunca me deu nem um cabrito para eu fazer uma festa com os meus amigos.
+**29** Mas ele respondeu ao pai: 'Há tantos anos eu trabalho para você como um escravo^[No grego, douleuo: "trabalhar como escravo".], e nunca desobedeci a nenhuma ordem sua. E você nunca me deu nem um cabrito para eu fazer uma festa com os meus amigos.
 
 **30** Mas, quando chegou esse seu filho, que gastou tudo o que você tinha com mulheres da rua, você matou para ele o bezerro gordo.'
 
@@ -1506,7 +1506,7 @@ status: checked
 
 **8** O patrão elogiou o administrador desonesto,^[Pode ser o dono dos bens quem elogia, ou o próprio Senhor Jesus; o texto não deixa claro quem fala aqui.] porque ele agiu com esperteza. As pessoas deste mundo são mais espertas para lidar umas com as outras do que as pessoas que pertencem à luz.
 
-**9** Eu digo a vocês: usem o dinheiro deste mundo para fazer amigos. Assim, quando o dinheiro acabar, vocês serão recebidos nas casas eternas.
+**9** Eu digo a vocês: usem o dinheiro deste mundo^[No grego, mamonas, uma palavra aramaica para dinheiro e bens; aqui a expressão indica a riqueza deste mundo, que não é confiável.] para fazer amigos. Assim, quando o dinheiro acabar, vocês serão recebidos nas casas eternas.
 
 **10** Quem é fiel no pouco também é fiel no muito, e quem não é honesto no pouco também não é honesto no muito.
 
@@ -1534,7 +1534,7 @@ status: checked
 
 **22** O pobre morreu, e os anjos o levaram para perto de Abraão.^[Lugar de honra ao lado de Abraão, num banquete.] O rico também morreu e foi enterrado.
 
-**23** No mundo dos mortos,^[Hades, na cultura grega: o lugar dos mortos, como o Sheol dos hebreus.] em meio a muito sofrimento, o rico olhou para cima e viu Abraão bem longe, com Lázaro ao seu lado.
+**23** No mundo dos mortos,^[Hades, na cultura grega: o lugar dos mortos, como o Sheol dos hebreus.] em meio a muito sofrimento, o rico olhou para cima e viu Abraão bem longe, com Lázaro ao seu lado^[No grego, literalmente "no colo dele", uma expressão para o lugar de honra bem perto de Abraão.].
 
 **24** Então ele gritou: 'Pai Abraão, tenha pena de mim! Manda Lázaro molhar a ponta do dedo na água e refrescar a minha língua, porque estou sofrendo muito neste fogo.'
 
@@ -1576,9 +1576,9 @@ status: checked
 
 **11** A caminho de Jerusalém, Jesus estava passando entre Samaria e Galileia.
 
-**12** Quando ele entrou num povoado, dez leprosos vieram ao seu encontro. Eles pararam a certa distância
+**12** Quando ele entrou num povoado, dez leprosos^[No grego, o termo usado abrangia várias doenças de pele, não só a lepra como conhecemos hoje.] vieram ao seu encontro. Eles pararam a certa distância
 
-**13** e gritaram: "Jesus, Mestre, tenha pena de nós!"
+**13** e gritaram: "Jesus, Mestre^[No grego, epistata, tratamento característico de Lucas: "chefe", "superintendente".], tenha pena de nós!"
 
 **14** Ao vê-los, ele disse: "Vão se mostrar aos sacerdotes." E, enquanto eles iam, ficaram curados.
 
@@ -1636,7 +1636,7 @@ status: checked
 
 **4** Por um bom tempo ele não quis ajudar. Mas depois pensou: 'Eu não respeito a Deus nem me importo com as pessoas,
 
-**5** mas essa viúva não para de me incomodar. Vou fazer justiça para ela, para que ela pare de vir aqui me perturbar.'"
+**5** mas essa viúva não para de me incomodar. Vou fazer justiça para ela, para que ela pare de vir aqui me perturbar^[No grego, literalmente: "para que, vindo sem parar, ela não me esmurre o rosto", no sentido de desgastar pela insistência.]'"
 
 **6** E o Senhor disse: "Ouçam o que disse o juiz injusto.
 
@@ -1652,7 +1652,7 @@ status: checked
 
 **12** Eu jejuo duas vezes por semana e dou a décima parte de tudo o que ganho.'
 
-**13** O cobrador de impostos, porém, ficou longe e nem queria olhar para o céu. Ele batia no peito e dizia: 'Ó Deus, tenha pena de mim, porque eu sou pecador!'
+**13** O cobrador de impostos, porém, ficou longe e nem queria olhar para o céu. Ele batia no peito e dizia: 'Ó Deus, tem pena de mim, porque eu sou pecador!'^[No grego, literalmente "sê propício a mim", um verbo ligado ao sacrifício que tira o pecado.]
 
 **14** Eu digo a vocês: este homem voltou para casa aceito por Deus como justo, e o outro não. Porque todo aquele que se acha importante será humilhado, e quem se humilha será exaltado."
 
@@ -1760,7 +1760,7 @@ status: checked
 
 **22** O rei disse: 'Pelas suas próprias palavras eu vou julgar você, escravo mau. Você sabia que eu sou um homem duro, que toma o que não colocou lá e colhe o que não plantou?
 
-**23** Então por que você não colocou o meu dinheiro no banco? Assim, quando eu voltasse, eu receberia o dinheiro de volta com juros.'
+**23** Então por que você não colocou o meu dinheiro no banco^[No grego, literalmente "na mesa" dos cambistas, que pagavam juros pelos depósitos.]? Assim, quando eu voltasse, eu receberia o dinheiro de volta com juros.'
 
 **24** E disse aos que estavam ali: 'Tirem dele a mina e deem a quem tem dez minas.'
 
@@ -1790,7 +1790,7 @@ status: checked
 
 **37** Quando ele já estava perto da descida do monte das Oliveiras, toda a multidão de discípulos, cheia de alegria, começou a louvar a Deus em voz alta por todos os milagres que tinham visto,
 
-**38** dizendo: "Bendito o Rei que vem em nome do Senhor! Paz no céu e glória lá no alto!"
+**38** dizendo: "Bendito o Rei^[No grego, a frase é literalmente "Bendito o que vem, o Rei, em nome do Senhor".] que vem em nome do Senhor! Paz no céu e glória lá no alto!"
 
 **39** Alguns fariseus, no meio da multidão, disseram a Jesus: "Mestre, repreenda os seus discípulos."
 
@@ -1802,7 +1802,7 @@ status: checked
 
 **43** Porque vão vir dias em que os seus inimigos vão cercar você com muros de guerra, vão rodeá-la e apertá-la de todos os lados.
 
-**44** Vão destruir você e os seus filhos que estão dentro de você, e não vão deixar nem uma pedra em cima da outra, porque você não reconheceu o tempo em que Deus veio ao seu encontro."
+**44** Vão destruir você e os seus filhos que estão dentro de você, e não vão deixar nem uma pedra em cima da outra, porque você não reconheceu o tempo em que Deus veio ao seu encontro^[No grego, episkope, "visitação": a palavra para o momento em que Deus vem ao encontro de alguém.]"
 
 **45** Jesus entrou no templo e começou a expulsar os vendedores,
 
@@ -1880,7 +1880,7 @@ status: checked
 
 **33** Então, na ressurreição, de qual dos sete ela vai ser esposa? Porque os sete se casaram com ela."
 
-**34** Jesus respondeu: "As pessoas deste mundo se casam e são dadas em casamento;
+**34** Jesus respondeu: "As pessoas deste mundo^[No grego, literalmente "desta era".] se casam e são dadas em casamento;
 
 **35** mas os que forem considerados dignos de fazer parte do mundo que vai vir, e de ressuscitar dos mortos, não vão se casar nem serão dados em casamento;
 
@@ -1896,9 +1896,9 @@ status: checked
 
 **41** Então Jesus disse a eles: "Por que dizem que o Cristo é filho de Davi?
 
-**42** Pois o próprio Davi diz no livro dos Salmos: 'O Senhor disse ao meu Senhor: sente-se à minha direita,
+**42** Pois o próprio Davi diz no livro dos Salmos: 'O Senhor disse ao meu Senhor: senta-te à minha direita,
 
-**43** até que eu coloque os seus inimigos debaixo dos seus pés.'
+**43** até que eu coloque os teus inimigos debaixo dos teus pés.'
 
 **44** Davi, portanto, o chama de Senhor; como, então, ele é filho de Davi?"
 
@@ -1930,7 +1930,7 @@ status: checked
 
 **10** Então Jesus dizia: "Nação vai se levantar contra nação, e reino contra reino.
 
-**11** Vão acontecer grandes terremotos e, em vários lugares, doenças e fome; e também vão acontecer coisas assustadoras e grandes sinais no céu.
+**11** Vão acontecer grandes terremotos e, em vários lugares, doenças e fome^[No grego, há um jogo de sons entre loimoi, "epidemias", e limoi, "fomes".]; e também vão acontecer coisas assustadoras e grandes sinais no céu.
 
 **12** Mas, antes de tudo isso, vão prender vocês e perseguir vocês. Vão levar vocês às sinagogas e às prisões, e vão colocar vocês diante de reis e governadores por causa do meu nome.
 
@@ -1938,7 +1938,7 @@ status: checked
 
 **14** Por isso, decidam agora que não vão se preocupar em preparar antes o que vão dizer para se defender;
 
-**15** porque eu vou dar a vocês palavras e sabedoria que nenhum inimigo de vocês vai conseguir enfrentar ou contradizer.
+**15** porque eu vou dar a vocês palavras^[No grego, literalmente "boca".] e sabedoria que nenhum inimigo de vocês vai conseguir enfrentar ou contradizer.
 
 **16** Vocês serão entregues até por pais, irmãos, parentes e amigos; e vão matar alguns de vocês.
 
@@ -2016,7 +2016,7 @@ status: checked
 
 **14** Quando chegou a hora, Jesus sentou-se à mesa, e os apóstolos sentaram com ele.
 
-**15** E disse a eles: "Eu quis muito comer esta Páscoa com vocês antes do meu sofrimento;
+**15** E disse a eles: "Eu quis muito^[No grego, literalmente "desejei com desejo", uma forma de expressar um desejo muito forte.] comer esta Páscoa com vocês antes do meu sofrimento;
 
 **16** porque eu digo a vocês que não vou comer isto de novo até que se cumpra no Reino de Deus."
 
@@ -2070,7 +2070,7 @@ status: checked
 
 **41** Ele se afastou deles, mais ou menos a distância de uma pedra jogada, e, ajoelhado, orava:
 
-**42** "Pai, se você quer, afaste de mim este cálice; mas que não se faça a minha vontade, e sim a sua."
+**42** "Pai, se tu queres, afasta de mim este cálice; mas que não se faça a minha vontade, e sim a tua."
 
 **43** Então um anjo do céu apareceu para ele e o fortalecia.^[Os versículos 43 e 44 não aparecem em vários manuscritos antigos importantes.]
 
@@ -2196,7 +2196,7 @@ status: checked
 
 **33** Quando chegaram ao lugar chamado Caveira, ali eles crucificaram Jesus e também os dois criminosos, um do lado direito e outro do lado esquerdo.
 
-**34** Jesus dizia: "Pai, perdoe essas pessoas, porque elas não sabem o que estão fazendo."^[Esta frase não aparece em vários manuscritos antigos importantes.] Enquanto isso, os soldados tiraram as roupas dele e sortearam entre si quem ficaria com cada parte.
+**34** Jesus dizia: "Pai, perdoa essas pessoas, porque elas não sabem o que estão fazendo."^[Esta frase não aparece em vários manuscritos antigos importantes.] Enquanto isso, os soldados tiraram as roupas dele e sortearam entre si quem ficaria com cada parte.
 
 **35** O povo estava ali, olhando. As autoridades zombavam dele e diziam: "Ele salvou os outros; que ele salve a si mesmo, se é o Cristo de Deus, o escolhido!"
 
@@ -2220,7 +2220,7 @@ status: checked
 
 **45** porque o sol deixou de brilhar.^[Grego: "tendo faltado o sol"; alguns entendem que houve um eclipse.] E a cortina do templo se rasgou ao meio.
 
-**46** Jesus gritou bem alto: "Pai, eu entrego o meu espírito nas suas mãos."^[Citação do Salmo 31.6.] Depois de dizer isso, ele morreu.
+**46** Jesus gritou bem alto: "Pai, eu entrego o meu espírito nas tuas mãos."^[Citação do Salmo 31.6.] Depois de dizer isso, ele morreu.
 
 **47** O comandante romano^[Oficial que comandava cem soldados.] viu o que tinha acontecido e louvou a Deus, dizendo: "De fato, este homem era justo."
 

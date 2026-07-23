@@ -22,11 +22,11 @@ status: checked
 
 **8** A filha de Sião ficou como uma barraca numa plantação de uvas, como uma cabana num campo de pepinos, como uma cidade cercada por inimigos.
 
-**9** Se o SENHOR dos Exércitos não tivesse deixado alguns de nós vivos, teríamos acabado como Sodoma, teríamos ficado iguais a Gomorra.
+**9** Se o SENHOR dos Exércitos^[No hebraico, YHWH tsevaot. Os "exércitos" são os exércitos do céu, os anjos.] não tivesse deixado alguns de nós vivos, teríamos acabado como Sodoma, teríamos ficado iguais a Gomorra.
 
-**10** Ouçam a palavra do SENHOR, chefes de Sodoma! Escutem o ensinamento do nosso Deus, povo de Gomorra!
+**10** Ouçam a palavra do SENHOR, chefes de Sodoma! Escutem o ensinamento^[No hebraico, torah: aqui significa a instrução de Deus, num sentido mais amplo.] do nosso Deus, povo de Gomorra!
 
-**11** De que me servem tantos sacrifícios?, diz o SENHOR. Estou farto das ofertas totalmente queimadas de carneiros e da gordura dos animais gordos; não tenho prazer no sangue de novilhos, cordeiros e bodes.
+**11** De que me servem tantos sacrifícios?, diz o SENHOR. Estou farto das ofertas totalmente queimadas^[No hebraico, esse tipo de oferta se chama holocausto: era totalmente queimada sobre o altar.] de carneiros e da gordura dos animais gordos; não tenho prazer no sangue de novilhos, cordeiros e bodes.
 
 **12** Quando vocês vêm se apresentar diante de mim, quem pediu que vocês ficassem pisando nos meus pátios?
 
@@ -54,15 +54,15 @@ status: checked
 
 **24** Por isso o Soberano, o SENHOR dos Exércitos, o Poderoso de Israel, declara isto: Ah! Vou descansar dos meus adversários, vou me vingar dos meus inimigos.
 
-**25** Vou virar a minha mão contra você, vou limpar a sua sujeira como quem purifica a prata no fogo, e vou tirar de você tudo o que não presta.
+**25** Vou virar a minha mão contra ti, vou limpar a tua sujeira como quem purifica a prata no fogo^[No hebraico, essa purificação era feita com uma substância chamada bor, um tipo de sal usado para limpar metais.], e vou tirar de ti tudo o que não presta^[No hebraico, literalmente "todo o seu estanho", o metal de menos valor que ficava misturado com a prata.].
 
-**26** Vou trazer de volta os seus juízes, como eram no começo, e os seus conselheiros, como no princípio. Depois disso você será chamada Cidade da Justiça, Cidade Fiel.
+**26** Vou trazer de volta os teus juízes, como eram no começo, e os teus conselheiros, como no princípio. Depois disso tu serás chamada Cidade da Justiça, Cidade Fiel.
 
 **27** Sião será salva porque Deus vai fazer justiça, e os que nela se arrependerem^[Outra tradução possível: "os que voltarem para ela".] serão salvos porque ele faz o que é certo.
 
 **28** Mas os rebeldes e os pecadores serão destruídos juntos, e os que abandonam o SENHOR vão desaparecer.
 
-**29** Vocês vão se envergonhar dos terebintos que tanto quiseram, e vão passar vergonha por causa dos jardins que escolheram.
+**29** Vocês vão se envergonhar dos terebintos que tanto quiseram, e vão passar vergonha por causa dos jardins que escolheram.^[Terebintos e jardins eram lugares onde o povo cultuava deuses falsos, num tipo de culto ligado à fertilidade.]
 
 **30** Porque vocês vão ficar como um terebinto de folhas secas, como um jardim sem água.
 
@@ -80,13 +80,13 @@ status: checked
 
 **5** Casa de Jacó, venham! Vamos andar na luz do SENHOR.
 
-**6** Na verdade, você abandonou o seu povo, a casa de Jacó, porque eles estão cheios de *práticas* do Oriente, adivinham como os filisteus e fecham acordo com estrangeiros.^[O hebraico deste trecho é difícil de traduzir com certeza.]
+**6** Na verdade, tu abandonaste o teu povo, a casa de Jacó, porque eles estão cheios de *práticas* do Oriente,^[No hebraico, literalmente "estão cheios desde o Oriente": provavelmente fala das práticas de adivinhação vindas do Oriente.] adivinham como os filisteus e fecham acordo com estrangeiros.^[O hebraico deste trecho é difícil de traduzir com certeza.]
 
 **7** A terra deles está cheia de prata e ouro, e as riquezas deles não têm fim; a terra deles está cheia de cavalos, e os carros de guerra deles não têm fim.
 
 **8** A terra deles está cheia de ídolos: eles se ajoelham diante do que as próprias mãos fizeram, diante do que os próprios dedos fabricaram.
 
-**9** Por isso o homem se curva, e o ser humano se rebaixa; não perdoe essa gente!^[O hebraico deste trecho é difícil de traduzir com certeza.]
+**9** Por isso o homem se curva, e o ser humano se rebaixa; não perdoes essa gente!^[O hebraico deste trecho é difícil de traduzir com certeza.]
 
 **10** Entrem nas rochas, escondam-se no chão, para fugir do terror do SENHOR e do brilho da sua grandeza.
 
@@ -108,7 +108,7 @@ status: checked
 
 **19** Os homens vão entrar nas cavernas das rochas e nos buracos da terra, para fugir do terror do SENHOR e do brilho da sua grandeza, quando ele se levantar para espalhar terror na terra.
 
-**20** Naquele dia os homens vão jogar fora, para as toupeiras e os morcegos, os ídolos de prata e os ídolos de ouro que fizeram para adorar,
+**20** Naquele dia os homens vão jogar fora, para as toupeiras^[A palavra hebraica aqui não é certa; "toupeiras" é a tradução mais provável.] e os morcegos, os ídolos de prata e os ídolos de ouro que fizeram para adorar,
 
 **21** e vão entrar nas fendas das rochas e nas brechas dos penhascos, para fugir do terror do SENHOR e do brilho da sua grandeza, quando ele se levantar para espalhar terror na terra.
 
@@ -116,19 +116,19 @@ status: checked
 
 ## 3
 
-**1** Vejam! O Soberano, o SENHOR dos Exércitos, vai tirar de Jerusalém e de Judá tudo o que sustenta o povo: todo o pão e toda a água;
+**1** Vejam! O Soberano, o SENHOR dos Exércitos, vai tirar de Jerusalém e de Judá tudo o que sustenta o povo:^[No hebraico, a frase usa a mesma palavra no masculino e no feminino, para dizer "tudo, sem exceção".] todo o pão e toda a água;
 
 **2** o valente e o soldado, o juiz e o profeta, o adivinho e o líder mais velho;
 
 **3** o comandante de cinquenta soldados e o homem importante, o conselheiro, o artesão habilidoso e quem sabe fazer feitiços.
 
-**4** Vou colocar meninos como líderes de vocês, e crianças cheias de caprichos vão governar sobre vocês.
+**4** Vou colocar meninos como líderes de vocês, e crianças cheias de caprichos^[A palavra hebraica aqui é rara e de sentido incerto: pode ser "caprichos" ou "arbitrariedades".] vão governar sobre vocês.
 
 **5** No meio do povo, um vai oprimir o outro, cada um vai oprimir o seu vizinho; o jovem vai desrespeitar o velho, e quem não tem valor vai desrespeitar quem é importante.
 
 **6** Quando um homem segurar o seu irmão na casa do próprio pai e disser: "Você tem uma roupa boa: seja o nosso chefe, cuide dessa ruína",
 
-**7** naquele dia o outro vai responder bem alto: "Eu não posso resolver este problema; na minha casa não tem pão nem roupa. Não me façam chefe do povo."
+**7** naquele dia o outro vai responder bem alto: "Eu não posso resolver este problema^[No hebraico, literalmente "eu não serei o que enfaixa", isto é, quem cuida dos ferimentos: ele diz que não pode resolver a situação do povo.]; na minha casa não tem pão nem roupa. Não me façam chefe do povo."
 
 **8** Porque Jerusalém tropeçou, e Judá caiu, porque o que eles falam e o que eles fazem é contra o SENHOR, e eles desafiam a glória dele bem na cara dele.
 
@@ -144,13 +144,13 @@ status: checked
 
 **14** O SENHOR entra em juízo contra os líderes mais velhos e os chefes do seu povo: "Vocês destruíram a minha vinha, e o que vocês roubaram dos pobres está guardado nas casas de vocês.
 
-**15** O que vocês pensam que estão fazendo, esmagando o meu povo e pisando na cara dos pobres?", diz o Senhor DEUS dos Exércitos.
+**15** O que vocês pensam que estão fazendo, esmagando o meu povo e pisando na cara dos pobres?", diz o Senhor DEUS^[No hebraico, Adonai YHWH.] dos Exércitos.
 
 **16** O SENHOR disse: Porque as mulheres de Sião são orgulhosas, andam de pescoço esticado, dando olhares sedutores, andando com passinhos curtos e fazendo barulho com os enfeites dos pés,
 
 **17** o Senhor vai cobrir de feridas a cabeça das mulheres de Sião, e o SENHOR vai deixar a testa delas à mostra.^[O hebraico desta palavra é incerto: pode ser "a testa" ou "as partes íntimas".]
 
-**18** Naquele dia o Senhor vai tirar os enfeites: as correntinhas dos tornozelos, as faixas na testa e os colares em forma de lua;
+**18** Naquele dia o Senhor vai tirar os enfeites: as correntinhas dos tornozelos, as faixas na testa e os colares em forma de lua;^[A identificação exata de vários destes enfeites (versículos 18 a 23) não é certa.]
 
 **19** os pingentes, os braceletes e os véus;
 
@@ -172,7 +172,7 @@ status: checked
 
 **1** Naquele dia sete mulheres vão segurar um só homem e vão dizer: "Nós vamos comer o nosso próprio pão e vestir a nossa própria roupa; só deixe que o seu nome seja dado a nós. Tire a nossa vergonha!"
 
-**2** Naquele dia o Renovo do SENHOR vai ser beleza e glória, e o fruto da terra vai ser o orgulho e o enfeite dos sobreviventes de Israel.
+**2** Naquele dia o Renovo^[No hebraico, tsemach, "broto" ou "rebento": um título para o Messias (compare Jr 23.5; Zc 3.8).] do SENHOR vai ser beleza e glória, e o fruto da terra vai ser o orgulho e o enfeite dos sobreviventes de Israel.
 
 **3** Então os que restarem em Sião e os que sobrarem em Jerusalém serão chamados santos: todos os que estiverem escritos em Jerusalém para viver.
 
@@ -184,7 +184,7 @@ status: checked
 
 ## 5
 
-**1** Vou cantar para o meu amado a canção do meu querido sobre a vinha dele: o meu amado tinha uma vinha numa colina boa para plantar.
+**1** Vou cantar para o meu amado a canção do meu querido sobre a vinha dele: o meu amado tinha uma vinha numa colina boa para plantar.^[No hebraico, literalmente "num chifre, filho do azeite", expressão para uma colina fértil e bem destacada.]
 
 **2** Ele cavou a terra, tirou as pedras e plantou nela as melhores videiras; construiu uma torre no meio e também fez um lagar. Ele esperava que a vinha desse uvas boas, mas ela deu uvas azedas.
 
@@ -196,13 +196,13 @@ status: checked
 
 **6** Vou deixar essa terra abandonada: ninguém vai podar nem capinar, e nela vão crescer espinhos e ervas daninhas. Também vou mandar as nuvens não deixarem cair chuva sobre ela.
 
-**7** Porque a vinha do SENHOR dos Exércitos é o povo de Israel, e os homens de Judá são a plantação que ele amava. Ele esperava justiça, e o que viu foi sangue derramado; esperava o que é certo, e o que ouviu foi o grito dos que sofrem.
+**7** Porque a vinha do SENHOR dos Exércitos é o povo de Israel, e os homens de Judá são a plantação que ele amava. Ele esperava justiça, e o que viu foi sangue derramado; esperava o que é certo, e o que ouviu foi o grito dos que sofrem.^[No hebraico, há um jogo de palavras: "o que é certo" (mishpat) soa parecido com "sangue derramado" (mispach), e "justiça" (tsedaqah) soa parecido com "grito" (tse'aqah).]
 
 **8** Ai dos que juntam casa com casa e campo com campo, até não sobrar espaço nenhum, e vocês ficarem morando sozinhos no meio da terra!
 
 **9** Eu ouvi o SENHOR dos Exércitos *jurar*: Com certeza muitas casas vão ficar vazias; casas grandes e bonitas vão ficar sem morador.
 
-**10** Porque uma vinha grande vai dar apenas 22 litros de vinho, e 220 litros de sementes plantadas vão dar apenas 22 litros de colheita.^[As medidas originais eram antigas e incertas; a ideia é que a colheita vai ser dez vezes menor do que o esperado.]
+**10** Porque uma vinha grande^[No hebraico, "dez jeiras": a área que dez parelhas de bois conseguem arar num dia, um terreno grande.] vai dar apenas 22 litros de vinho^[No hebraico, "um bato", medida antiga de líquidos, de cerca de 22 litros.], e 220 litros de sementes plantadas^[No hebraico, "um ômer", medida antiga de grãos, de cerca de 220 litros.] vão dar apenas 22 litros de colheita.^[As medidas originais eram antigas e incertas; a ideia é que a colheita vai ser dez vezes menor do que o esperado.]
 
 **11** Ai dos que se levantam cedo para ir atrás de bebida forte e ficam acordados até tarde da noite, bebendo vinho até ficar bêbados!
 
@@ -210,7 +210,7 @@ status: checked
 
 **13** Por isso o meu povo vai para o cativeiro porque não conhece a Deus; os líderes deles vão morrer de fome, e o povo vai ficar seco de sede.
 
-**14** Por isso o mundo dos mortos ficou com mais fome ainda e abriu a boca sem limite; e para lá descem a riqueza *de Jerusalém* e toda a sua gente, o seu barulho e os que lá dentro festejam.
+**14** Por isso o mundo dos mortos^[No hebraico, Sheol: assim os antigos hebreus chamavam o mundo dos mortos.] ficou com mais fome ainda e abriu a boca sem limite; e para lá descem a riqueza *de Jerusalém* e toda a sua gente, o seu barulho e os que lá dentro festejam.
 
 **15** O homem será rebaixado, o ser humano será humilhado, e os olhos dos orgulhosos serão abatidos.
 
@@ -234,7 +234,7 @@ status: checked
 
 **25** Por isso a ira do SENHOR se acendeu contra o seu povo; ele esticou a mão contra ele e o feriu. Os montes tremeram, e os corpos deles ficaram jogados como lixo no meio das ruas. Mesmo depois de tudo isso, a ira dele não passou, e a mão dele ainda está esticada.
 
-**26** Ele vai levantar uma bandeira para as nações distantes e vai assobiar para chamá-las lá dos confins da terra; e vejam, ela vem rápido e veloz.
+**26** Ele vai levantar uma bandeira para as nações distantes e vai assobiar para chamá-las lá dos confins da terra; e vejam, ela vem rápido e veloz.^[No hebraico, a frase começa falando de várias nações, mas termina no singular: quem é chamado é um só povo, a Assíria.]
 
 **27** Nesse povo ninguém se cansa nem tropeça; ninguém cochila nem dorme; o cinto na cintura não desamarra, e a tira da sandália não arrebenta.
 
@@ -248,7 +248,7 @@ status: checked
 
 **1** No ano em que o rei Uzias morreu, eu vi o Senhor sentado num trono alto e imponente, e as pontas do manto dele enchiam o templo.
 
-**2** Acima dele estavam serafins; cada um tinha seis asas: com duas cobriam o rosto, com duas cobriam os pés e com duas voavam.
+**2** Acima dele estavam serafins;^[No hebraico, serafim significa literalmente "os que queimam" ou "os ardentes": seres celestiais que servem diante do trono de Deus.] cada um tinha seis asas: com duas cobriam o rosto, com duas cobriam os pés e com duas voavam.
 
 **3** E um gritava para o outro: "Santo, santo, santo é o SENHOR dos Exércitos; toda a terra está cheia da sua glória."
 
@@ -260,11 +260,11 @@ status: checked
 
 **7** Ele tocou a minha boca com a brasa e disse: "Veja, isto tocou os seus lábios; a sua culpa foi tirada, e o seu pecado está perdoado."
 
-**8** Depois eu ouvi a voz do Senhor, que dizia: "Quem vou mandar? Quem vai por nós?" E eu disse: "Aqui estou eu. Me mande!"
+**8** Depois eu ouvi a voz do Senhor, que dizia: "Quem vou mandar? Quem vai por nós?" E eu disse: "Aqui estou eu. Me manda!"
 
-**9** Ele disse: "Vá e diga a este povo: 'Escutem bem, mas não entendam; olhem bem, mas não percebam.'
+**9** Ele disse: "Vai dizer a este povo: 'Escutem bem, mas não entendam; olhem bem, mas não percebam.'
 
-**10** Deixe duro o coração deste povo, deixe pesados os ouvidos dele e feche os olhos dele, para que ele não veja com os olhos, nem ouça com os ouvidos, nem entenda com o coração, nem se converta e seja curado."
+**10** Deixa duro o coração deste povo, deixa pesados os ouvidos dele e fecha os olhos dele, para que ele não veja com os olhos, nem ouça com os ouvidos, nem entenda com o coração, nem se converta e seja curado."
 
 **11** Então eu perguntei: "Até quando, Senhor?" Ele respondeu: "Até que as cidades fiquem destruídas e sem gente, as casas fiquem vazias, e a terra fique completamente deserta;
 
@@ -276,13 +276,13 @@ status: checked
 
 **1** Nos dias de Acaz, filho de Jotão e neto de Uzias, rei de Judá, Rezim, rei da Síria, e Peca, filho de Remalias, rei de Israel, subiram até Jerusalém para atacar a cidade, mas não conseguiram vencer.
 
-**2** Quando alguém contou para a casa de Davi: "A Síria fez aliança com Efraim", o coração de Acaz e o coração do seu povo tremeram, como as árvores da floresta tremem com o vento.
+**2** Quando alguém contou para a casa de Davi: "A Síria fez aliança com Efraim^[No hebraico, literalmente "pousou sobre", isto é, acampou junto com Efraim.]", o coração de Acaz e o coração do seu povo tremeram, como as árvores da floresta tremem com o vento.
 
-**3** Então o SENHOR disse a Isaías: "Vá encontrar Acaz, você e o seu filho Sear-Jasube,^[Sear-Jasube quer dizer "um grupo vai voltar".] no fim do canal que leva água para o açude de cima, na estrada do campo onde se lava roupa,
+**3** Então o SENHOR disse a Isaías: "Vai encontrar Acaz, tu e o teu filho Sear-Jasube,^[Sear-Jasube quer dizer "um grupo vai voltar".] no fim do canal que leva água para o açude de cima, na estrada do campo onde se lava roupa,
 
-**4** e diga a ele: 'Cuide-se e fique calmo. Não tenha medo, e não perca a coragem por causa desses dois pedaços de tição que ainda fumegam: o furor de Rezim, da Síria, e do filho de Remalias.
+**4** e diz a ele: 'Cuida-te e fica calmo. Não tenhas medo, e não percas a coragem por causa desses dois pedaços de tição que ainda fumegam: o furor de Rezim, da Síria, e do filho de Remalias.
 
-**5** A Síria, com Efraim e o filho de Remalias, planejou o mal contra você, dizendo:
+**5** A Síria, com Efraim e o filho de Remalias, planejou o mal contra ti, dizendo:
 
 **6** "Vamos atacar Judá, vamos apavorar o povo e conquistar a cidade para nós, e vamos colocar como rei o filho de Tabeel."
 
@@ -290,11 +290,11 @@ status: checked
 
 **8** Porque a capital da Síria é Damasco, e quem manda em Damasco é Rezim. Daqui a sessenta e cinco anos, Efraim vai ser destruído e vai deixar de ser um povo.
 
-**9** A capital de Efraim é Samaria, e quem manda em Samaria é o filho de Remalias. Se vocês não confiarem em Deus, vocês não vão ficar de pé.'"
+**9** A capital de Efraim é Samaria, e quem manda em Samaria é o filho de Remalias. Se vocês não confiarem em Deus, vocês não vão ficar de pé.^[No hebraico, há um jogo de palavras com a mesma raiz: "se não confiarem" (ta'aminu) e "não ficarão firmes" (te'amenu).]'"
 
 **10** O SENHOR tornou a falar com Acaz:
 
-**11** "Peça um sinal ao SENHOR, o seu Deus; peça lá embaixo, no fundo,^[Outra tradução possível: "no fundo do mundo dos mortos".] ou lá em cima, no alto."
+**11** "Pede um sinal ao SENHOR, o teu Deus; pede lá embaixo, no fundo,^[Outra tradução possível: "no fundo do mundo dos mortos".] ou lá em cima, no alto."
 
 **12** Mas Acaz respondeu: "Não vou pedir, nem vou testar o SENHOR."
 
@@ -310,9 +310,9 @@ status: checked
 
 **18** Naquele dia o SENHOR vai assobiar chamando as moscas que estão nos rios do Egito e as abelhas que estão na terra da Assíria.
 
-**19** Elas vão vir e pousar todas nos vales fundos e nas fendas das rochas, em todos os espinheiros e em todas as pastagens.
+**19** Elas vão vir e pousar todas nos vales fundos e nas fendas das rochas, em todos os espinheiros e em todas as pastagens.^[A última palavra hebraica deste versículo não é clara: pode ser "pastagens" ou "bebedouros".]
 
-**20** Naquele dia, com uma navalha alugada do outro lado do rio Eufrates, isto é, com o rei da Assíria, o Senhor vai raspar a cabeça e os pelos das pernas e vai tirar também a barba.
+**20** Naquele dia, com uma navalha alugada do outro lado do rio Eufrates,^[No hebraico, literalmente "o Rio", forma comum de se referir ao Eufrates.] isto é, com o rei da Assíria, o Senhor vai raspar a cabeça e os pelos das pernas^[No hebraico, literalmente "o pelo dos pés", um jeito educado de falar dos pelos da parte íntima.] e vai tirar também a barba.
 
 **21** Naquele dia um homem vai criar uma novilha e duas ovelhas,
 
@@ -326,11 +326,11 @@ status: checked
 
 ## 8
 
-**1** O SENHOR me disse: "Pegue uma placa grande e escreva nela, com letras que todo mundo entende: Maher-Salal-Hás-Baz."^[Maher-Salal-Hás-Baz quer dizer "rápido para saquear, veloz para roubar": o nome anuncia que a pilhagem da Síria e de Israel vai acontecer logo.]
+**1** O SENHOR me disse: "Pega uma placa grande e escreve nela, com letras que todo mundo entende:^[No hebraico, literalmente "com estilete de homem comum", ou seja, letras simples, que qualquer pessoa conseguia ler.] Maher-Salal-Hás-Baz."^[Maher-Salal-Hás-Baz quer dizer "rápido para saquear, veloz para roubar": o nome anuncia que a pilhagem da Síria e de Israel vai acontecer logo.]
 
 **2** E eu chamei testemunhas de confiança: o sacerdote Urias e Zacarias, filho de Jeberequias.^[Outra tradução possível: "E eu vou chamar testemunhas de confiança"; traduções antigas trazem a ordem "chame testemunhas".]
 
-**3** Então eu me aproximei da profetisa, e ela ficou grávida e deu à luz um filho. E o SENHOR me disse: "Dê a ele o nome de Maher-Salal-Hás-Baz.
+**3** Então eu me aproximei da profetisa, e ela ficou grávida e deu à luz um filho. E o SENHOR me disse: "Dá a ele o nome de Maher-Salal-Hás-Baz.
 
 **4** Porque, antes que o menino saiba dizer 'meu pai' e 'minha mãe', a riqueza de Damasco e o que for saqueado de Samaria vão ser levados diante do rei da Assíria."
 
@@ -338,13 +338,13 @@ status: checked
 
 **6** "Já que este povo rejeitou as águas de Siloé, que correm mansas, e se alegrou com Rezim e com o filho de Remalias,^[Outra tradução possível: "e treme de medo diante de Rezim e do filho de Remalias"; o hebraico aqui não é certo.]
 
-**7** o Senhor vai fazer subir sobre eles as águas do rio Eufrates, fortes e cheias: o rei da Assíria com toda a sua força. Esse rio vai subir sobre todos os seus canais e vai transbordar por todas as suas margens;
+**7** o Senhor vai fazer subir sobre eles as águas do rio Eufrates,^[O rio Eufrates representa aqui o poder do império assírio.] fortes e cheias: o rei da Assíria com toda a sua força. Esse rio vai subir sobre todos os seus canais e vai transbordar por todas as suas margens;
 
-**8** vai varrer Judá, vai inundar tudo e vai passar adiante, até chegar no pescoço. E as suas asas abertas vão cobrir toda a largura da sua terra, ó Emanuel!"
+**8** vai varrer Judá, vai inundar tudo e vai passar adiante, até chegar no pescoço. E as suas asas abertas vão cobrir toda a largura da tua terra, ó Emanuel!"
 
-**9** Fiquem furiosos, povos, e sejam despedaçados! Escutem, todos os países distantes! Preparem-se para a luta, e sejam despedaçados; preparem-se para a luta, e sejam despedaçados!
+**9** Fiquem furiosos,^[O hebraico aqui não é claro: pode ser "fiquem furiosos" ou "reúnam-se".] povos, e sejam despedaçados! Escutem, todos os países distantes! Preparem-se para a luta, e sejam despedaçados; preparem-se para a luta, e sejam despedaçados!
 
-**10** Façam planos, e eles vão fracassar; deem ordens, e elas não vão se cumprir, porque Deus está conosco.
+**10** Façam planos, e eles vão fracassar; deem ordens, e elas não vão se cumprir, porque Deus está conosco.^[No hebraico, "Deus está conosco" é immanu El, as mesmas palavras do nome Emanuel (veja 7.14; 8.8).]
 
 **11** Assim o SENHOR falou comigo, quando a mão dele me segurou com força e me avisou para eu não andar pelo caminho deste povo:
 
@@ -356,17 +356,17 @@ status: checked
 
 **15** Muitos deles vão tropeçar, cair e serem despedaçados; vão ficar presos e capturados."
 
-**16** Amarre o testemunho, guarde bem o ensinamento entre os meus discípulos.
+**16** Amarre o testemunho, guarde bem o ensinamento entre os meus discípulos.^[Não fica claro se quem fala aqui é o SENHOR ou o profeta; "os meus discípulos" são as pessoas que receberam esse ensinamento.]
 
 **17** Vou esperar pelo SENHOR, que esconde o rosto da casa de Jacó; nele vou colocar a minha esperança.
 
 **18** Aqui estou eu, com os filhos que o SENHOR me deu; nós somos sinais e avisos em Israel, da parte do SENHOR dos Exércitos, que mora no monte Sião.
 
-**19** Quando disserem a vocês: "Consultem os que falam com os mortos e os adivinhos, que sussurram e murmuram", respondam: "Não deve um povo consultar o seu Deus? Vamos consultar os mortos por causa dos vivos?"
+**19** Quando disserem a vocês: "Consultem os que falam com os mortos e os adivinhos,^[No hebraico, ovot e yidde'onim: pessoas que diziam falar com os mortos e com espíritos para dar respostas.] que sussurram e murmuram", respondam: "Não deve um povo consultar o seu Deus? Vamos consultar os mortos por causa dos vivos?"
 
 **20** Voltem para o ensinamento e para o testemunho! Se eles não falarem de acordo com essa palavra, não vai haver amanhecer para eles.^[Outra tradução possível: "essa palavra deles não traz a luz da manhã".]
 
-**21** Aflito e com fome, o povo vai vagar pela terra; e, quando tiver fome, vai ficar furioso e vai amaldiçoar o seu rei e o seu Deus. Vai olhar para cima,
+**21** Aflito e com fome, o povo vai vagar pela terra;^[Estes versículos são difíceis de entender no hebraico; o texto original não deixa claro quem é o sujeito.] e, quando tiver fome, vai ficar furioso e vai amaldiçoar o seu rei e o seu Deus. Vai olhar para cima,
 
 **22** depois vai olhar para a terra, e vai ver só aflição e escuridão, trevas de angústia; e vai ser jogado na escuridão total.
 
@@ -376,13 +376,13 @@ status: checked
 
 **1** O povo que andava na escuridão viu uma grande luz; sobre os que moravam na terra da sombra da morte,^[Outra tradução possível: "da escuridão profunda". Hebraico: tsalmavet.] uma luz brilhou.
 
-**2** Você multiplicou a nação e aumentou a alegria dela;^[A tradição de leitura do hebraico diz "aumentou a alegria dela"; o texto escrito diz "não aumentou a alegria".] o povo se alegra diante de você como quem se alegra na colheita, como quem comemora ao repartir o que ganhou na guerra.
+**2** Tu multiplicaste a nação e aumentaste a alegria dela;^[A tradição de leitura do hebraico diz "aumentou a alegria dela"; o texto escrito diz "não aumentou a alegria".] o povo se alegra diante de ti como quem se alegra na colheita, como quem comemora ao repartir o que ganhou na guerra.
 
-**3** Porque o jugo que pesava sobre o povo, a canga dos ombros dele e a vara do opressor, você quebrou, como no dia de Midiã.
+**3** Porque o jugo que pesava sobre o povo, a canga dos ombros dele e a vara do opressor, tu quebraste, como no dia de Midiã.^[Isso lembra a vitória de Gideão sobre os midianitas (Jz 7), alcançada com poucos soldados.]
 
-**4** Porque toda bota de soldado que pisava fazendo barulho na batalha e toda capa suja de sangue vão ser queimadas, vão virar comida para o fogo.
+**4** Porque toda bota de soldado^[A palavra hebraica para "bota" aqui é rara, vinda de outra língua: era a bota usada pelos soldados.] que pisava fazendo barulho na batalha e toda capa suja de sangue vão ser queimadas, vão virar comida para o fogo.
 
-**5** Porque um menino nasceu para nós, um filho foi dado para nós, e o governo está sobre os ombros dele. E o nome dele vai ser: Maravilhoso Conselheiro, Deus Forte, Pai Eterno, Príncipe da Paz.
+**5** Porque um menino nasceu para nós, um filho foi dado para nós, e o governo está sobre os ombros dele. E o nome dele vai ser: Maravilhoso Conselheiro, Deus Forte, Pai Eterno, Príncipe da Paz.^[Esses quatro títulos juntos formam um único nome real, como os reis do antigo Oriente recebiam ao subir ao trono.]
 
 **6** O governo dele e a paz vão crescer sem fim, sobre o trono de Davi e sobre o reino dele, que ele vem para firmar e sustentar com justiça e com o que é certo, desde agora e para sempre. O zelo do SENHOR dos Exércitos vai fazer isso.
 
@@ -392,7 +392,7 @@ status: checked
 
 **9** "Os tijolos caíram, mas vamos construir de novo com pedras bem talhadas; as figueiras bravas foram derrubadas, mas vamos plantar cedros no lugar delas."
 
-**10** Mas o SENHOR levantou contra eles os inimigos de Rezim e incentivou os adversários deles:
+**10** Mas o SENHOR levantou contra eles os inimigos de Rezim^[Os inimigos de Rezim eram provavelmente os assírios, que agora se voltavam contra Israel.] e incentivou os adversários deles:
 
 **11** a Síria, do lado leste, e os filisteus, do lado oeste; e eles devoraram Israel com a boca bem aberta. Mesmo depois de tudo isso, a ira dele não passou, e a mão dele ainda está esticada.
 
@@ -408,7 +408,7 @@ status: checked
 
 **17** Porque a maldade queima como fogo: devora espinheiros e ervas daninhas, incendeia a mata fechada da floresta, e colunas de fumaça sobem rodando.
 
-**18** Pela fúria do SENHOR dos Exércitos a terra está queimada, e o povo virou comida para o fogo; ninguém poupa nem o próprio irmão.
+**18** Pela fúria do SENHOR dos Exércitos a terra está queimada,^[A palavra hebraica aqui é rara: pode significar "queimada" ou "escurecida".] e o povo virou comida para o fogo; ninguém poupa nem o próprio irmão.
 
 **19** Cada um corta à direita, mas continua com fome; come à esquerda, mas não fica satisfeito; cada um chega a comer a carne do próprio braço.^[Outra tradução possível: "a carne do seu próximo"; traduções antigas leram "a carne dos seus filhos".]
 
@@ -456,19 +456,19 @@ status: checked
 
 **20** Naquele dia, os que restarem de Israel e os sobreviventes da casa de Jacó não vão mais se apoiar em quem os feriu. Eles vão se apoiar de verdade no SENHOR, o Santo de Israel.
 
-**21** Um pequeno grupo vai voltar, os que restarem de Jacó vão voltar para o Deus Forte.
+**21** Um pequeno grupo vai voltar, os que restarem de Jacó vão voltar para o Deus Forte.^["Um pequeno grupo vai voltar" (em hebraico, Sear-Jasube) era o nome do filho de Isaías (veja 7.3). "Deus Forte" repete o título usado em 9.5.]
 
 **22** Porque, mesmo que o povo de Israel seja como a areia do mar, só uma pequena parte vai voltar. A destruição já foi decidida, e ela é cheia de justiça.
 
 **23** Porque o Senhor DEUS dos Exércitos vai fazer acontecer, em toda a terra, a destruição que ele já decidiu.
 
-**24** Por isso o Senhor DEUS dos Exércitos diz assim: "Não tenha medo da Assíria, povo meu que mora em Sião. Ela bate em você com a vara e levanta o porrete contra você, do mesmo jeito que o Egito fez.
+**24** Por isso o Senhor DEUS dos Exércitos diz assim: "Não tenhas medo da Assíria, povo meu que mora em Sião. Ela bate em ti com a vara e levanta o porrete contra ti, do mesmo jeito que o Egito fez.
 
-**25** Porque daqui a muito pouco tempo a minha ira contra você vai terminar. Então a minha ira vai se voltar para destruir os assírios.
+**25** Porque daqui a muito pouco tempo a minha ira contra ti vai terminar. Então a minha ira vai se voltar para destruir os assírios.
 
 **26** O SENHOR dos Exércitos vai levantar o chicote contra a Assíria, como fez quando feriu Midiã na rocha de Orebe. Ele vai estender a sua vara sobre o mar e vai levantá-la, como fez no Egito.
 
-**27** Naquele dia, o peso dela vai sair dos seus ombros, e o jugo dela vai sair do seu pescoço. O jugo vai se quebrar porque você vai engordar de novo.^[O hebraico do final deste versículo é difícil. Alguns entendem "por causa do óleo", e outros mudam o texto para "diante de Rimom".]
+**27** Naquele dia, o peso dela vai sair dos teus ombros, e o jugo dela vai sair do teu pescoço. O jugo vai se quebrar porque tu vais engordar de novo.^[O hebraico do final deste versículo é difícil. Alguns entendem "por causa do óleo", e outros mudam o texto para "diante de Rimom".]
 
 **28** O inimigo vem contra Aiate, passa por Migrom, e em Micmás deixa a sua bagagem.
 
@@ -490,7 +490,7 @@ status: checked
 
 **2** O Espírito do SENHOR vai repousar sobre ele: o Espírito de sabedoria e de entendimento, o Espírito de conselho e de força, o Espírito de conhecimento e de temor ao SENHOR.
 
-**3** E ele vai ter prazer em temer ao SENHOR. Ele não vai julgar pela aparência, nem vai decidir só pelo que ouve dizer;
+**3** E ele vai ter prazer em temer ao SENHOR.^[No hebraico, literalmente "o seu cheirar será no temor do SENHOR", uma expressão que quer dizer "ter prazer nisso".] Ele não vai julgar pela aparência, nem vai decidir só pelo que ouve dizer;
 
 **4** mas ele vai julgar os pobres com justiça, e vai decidir com retidão a favor dos necessitados da terra. Ele vai ferir a terra com a palavra da sua boca; com o sopro^[A palavra hebraica pode significar "sopro", "vento" ou "espírito".] dos seus lábios ele vai matar o que faz o mal.
 
@@ -506,7 +506,7 @@ status: checked
 
 **10** Naquele dia, as nações vão procurar o descendente de Jessé, que vai estar erguido como uma bandeira para os povos. E o lugar onde ele descansa vai ser glorioso.
 
-**11** Naquele dia, o Senhor vai estender a mão outra vez, para resgatar os que restarem do seu povo, os que sobrarem da Assíria, do Egito, de Patros, de Cuxe, de Elão, de Sinear, de Hamate e das ilhas do mar.
+**11** Naquele dia, o Senhor vai estender a mão outra vez, para resgatar os que restarem do seu povo, os que sobrarem da Assíria, do Egito, de Patros, de Cuxe,^[Cuxe era a região ao sul do Egito, também chamada de Etiópia.] de Elão, de Sinear, de Hamate e das ilhas do mar.
 
 **12** Ele vai erguer uma bandeira para as nações e vai reunir os israelitas que foram levados para longe. Ele vai ajuntar o povo de Judá que está espalhado, vindo dos quatro cantos da terra.
 
@@ -520,7 +520,7 @@ status: checked
 
 ## 12
 
-**1** Naquele dia você vai dizer: "Eu dou graças a você, SENHOR! Mesmo que você estivesse irado comigo, a sua ira passou, e você me consolou.
+**1** Naquele dia você vai dizer: "Eu te dou graças, SENHOR! Mesmo que tu estivesses irado comigo, a tua ira passou, e tu me consolaste.
 
 **2** Deus é a minha salvação. Eu vou confiar e não vou ter medo. O SENHOR, sim, o SENHOR, é a minha força e o meu cântico;^[Outra tradução possível: "a minha força e a minha proteção". A palavra hebraica pode ter os dois sentidos.] ele é a minha salvação."
 
@@ -534,7 +534,7 @@ status: checked
 
 ## 13
 
-**1** Mensagem contra a Babilônia, que Isaías, filho de Amoz, recebeu em visão.
+**1** Mensagem^[No hebraico, massá: literalmente "carga", usada para uma mensagem solene contra uma nação.] contra a Babilônia, que Isaías, filho de Amoz, recebeu em visão.
 
 **2** Levantem uma bandeira no monte sem árvores, gritem para eles, acenem com a mão para que entrem pelos portões dos nobres.
 
@@ -544,7 +544,7 @@ status: checked
 
 **5** Eles vêm de uma terra distante, do fim do céu: o SENHOR e as armas da sua ira, para destruir toda a terra.
 
-**6** Gritem de dor, porque o Dia do SENHOR está perto! Ele vem trazendo destruição da parte do Todo-Poderoso.
+**6** Gritem de dor, porque o Dia do SENHOR está perto! Ele vem trazendo destruição da parte do Todo-Poderoso.^[No hebraico, há um jogo de palavras entre "destruição" (shod) e "Todo-Poderoso" (Shaddai).]
 
 **7** Por isso todas as mãos vão ficar fracas, e o coração de todos vai desanimar.
 
@@ -596,15 +596,15 @@ status: checked
 
 **8** Até os ciprestes e os cedros do Líbano se alegram por causa de você, e dizem: "Desde que você caiu, ninguém mais sobe aqui para nos cortar."
 
-**9** Lá embaixo, o mundo dos mortos se agita para receber você quando chegar. Ele acorda as sombras dos mortos para saudar você, todos os que foram líderes na terra. Ele levanta dos seus tronos todos os que foram reis das nações.
+**9** Lá embaixo, o mundo dos mortos se agita para receber você quando chegar. Ele acorda as sombras dos mortos^[No hebraico, refaim: como eram chamados os que já habitavam o mundo dos mortos.] para saudar você, todos os que foram líderes na terra. Ele levanta dos seus tronos todos os que foram reis das nações.
 
 **10** Todos eles respondem e dizem para você: "Você também ficou fraco como nós; você ficou igual a nós."
 
 **11** A sua soberba foi jogada no mundo dos mortos, junto com o som das suas harpas. Embaixo de você há uma cama de vermes, e a sua coberta são os vermes.
 
-**12** Como você caiu do céu, estrela da manhã, filho da alvorada! Você foi jogado no chão, você que derrubava as nações!
+**12** Como você caiu do céu, estrela da manhã, filho da alvorada!^[No hebraico, helel ben-shachar, "o que brilha, filho da alvorada", nome poético do planeta Vênus. A tradução latina antiga usou a palavra "Lucifer", e por isso depois esse verso passou a ser lido como se falasse do diabo.] Você foi jogado no chão, você que derrubava as nações!
 
-**13** Você dizia no seu coração: "Vou subir aos céus; vou erguer o meu trono acima das estrelas de Deus. Vou sentar no monte *onde os deuses se reúnem*, no lugar mais distante do norte.
+**13** Você dizia no seu coração: "Vou subir aos céus; vou erguer o meu trono acima das estrelas de Deus. Vou sentar no monte *onde os deuses se reúnem*, no lugar mais distante do norte.^[Esse "monte onde os deuses se reúnem, no lugar mais distante do norte" era uma ideia das religiões vizinhas de Canaã, sobre onde os deuses moravam.]
 
 **14** Vou subir mais alto do que as nuvens; vou ficar igual ao Altíssimo."
 
@@ -636,11 +636,11 @@ status: checked
 
 **28** No ano em que o rei Acaz morreu, veio esta mensagem:
 
-**29** Não fique alegre, terra dos filisteus, só porque foi quebrada a vara que batia em você. Porque da raiz da cobra vai sair uma víbora, e o fruto dela vai ser uma serpente voadora.
+**29** Não fiques alegre, terra dos filisteus, só porque foi quebrada a vara que batia em ti. Porque da raiz da cobra vai sair uma víbora, e o fruto dela vai ser uma serpente voadora.
 
-**30** Os mais pobres vão encontrar comida, e os necessitados vão descansar em segurança. Mas eu vou fazer a sua raiz morrer de fome, e o que restar de você vai ser morto.
+**30** Os mais pobres vão encontrar comida, e os necessitados vão descansar em segurança. Mas eu vou fazer a tua raiz morrer de fome, e o que restar de ti vai ser morto.
 
-**31** Chore alto, ó porta! Grite, ó cidade! Fiquem com medo, filisteus, todos vocês! Porque do norte vem uma nuvem de fumaça, e ninguém fica para trás nas suas fileiras.^[O hebraico da expressão final é incerto.]
+**31** Chora alto, ó porta! Grita, ó cidade! Fica toda com medo, ó terra dos filisteus! Porque do norte vem uma nuvem de fumaça, e ninguém fica para trás nas suas fileiras.^[O hebraico da expressão final é incerto.]
 
 **32** E o que vamos responder aos mensageiros daquela nação? Que o SENHOR fundou Sião, e nela os aflitos do povo dele encontram refúgio.
 
@@ -682,7 +682,7 @@ status: checked
 
 **8** Porque os campos de Hesbom secaram, e também as videiras de Sibma. Os senhores das nações pisaram os melhores ramos delas, que chegavam até Jazer e se perdiam pelo deserto. Os brotos delas se espalhavam e chegavam até o mar.
 
-**9** Por isso eu choro, como Jazer chora, pelas videiras de Sibma. Eu molho vocês com as minhas lágrimas, ó Hesbom e Eleale, porque acabou o grito de alegria pelos seus frutos e pela sua colheita.
+**9** Por isso eu choro, como Jazer chora, pelas videiras de Sibma. Eu molho vocês com as minhas lágrimas, ó Hesbom e Eleale, porque acabou o grito de alegria pelos seus frutos e pela sua colheita.^[No hebraico, heidad: o grito que as pessoas davam enquanto pisavam as uvas para fazer vinho.]
 
 **10** Se foram a alegria e a festa dos pomares; nas vinhas ninguém canta nem grita de alegria. Ninguém pisa mais uvas nos lagares; eu fiz parar o grito da colheita.
 
@@ -766,7 +766,7 @@ status: checked
 
 **12** Onde estão agora os seus sábios? Que eles anunciem a você, se é que sabem, o que o SENHOR dos Exércitos decidiu contra o Egito.
 
-**13** Os príncipes de Zoã se tornaram tolos, os príncipes de Mênfis se enganaram. Os líderes das tribos do Egito colocaram o povo no caminho errado.
+**13** Os príncipes de Zoã se tornaram tolos, os príncipes de Mênfis se enganaram.^[No hebraico, Mênfis aparece com o nome de Nofe.] Os líderes das tribos do Egito colocaram o povo no caminho errado.
 
 **14** O SENHOR derramou no meio deles um espírito de confusão, e eles fazem o Egito cambalear em tudo que faz, como um bêbado cambaleia no seu próprio vômito.
 
@@ -794,9 +794,9 @@ status: checked
 
 ## 20
 
-**1** No ano em que o comandante em chefe, enviado por Sargom, rei da Assíria, veio até Asdode, atacou a cidade e a conquistou,
+**1** No ano em que o comandante em chefe,^[No hebraico, Tartã: um título militar assírio, o comandante supremo, não o nome de uma pessoa.] enviado por Sargom, rei da Assíria, veio até Asdode, atacou a cidade e a conquistou,
 
-**2** naquele tempo o SENHOR falou por meio de Isaías, filho de Amoz: "Vá, tire a roupa de luto da sua cintura e tire as sandálias dos seus pés." Isaías fez assim, e andou nu^[O hebraico pode indicar nudez completa ou só a retirada da roupa de cima.] e descalço.
+**2** naquele tempo o SENHOR falou por meio de Isaías, filho de Amoz: "Vai, tira a roupa de luto da tua cintura e tira as sandálias dos teus pés." Isaías fez assim, e andou nu^[O hebraico pode indicar nudez completa ou só a retirada da roupa de cima.] e descalço.
 
 **3** Então o SENHOR disse: "Assim como o meu servo Isaías andou nu e descalço durante três anos, como sinal e aviso contra o Egito e contra Cuxe,
 
@@ -810,7 +810,7 @@ status: checked
 
 **1** Mensagem^[Hebraico massa: "carga", "mensagem pesada". É o título de vários poemas contra outras nações (21.1, 11, 13; 22.1; 23.1).] sobre o deserto perto do mar. Como um vento forte que varre o Neguebe, *vem algo* do deserto, de uma terra que dá medo.
 
-**2** Uma visão terrível me foi mostrada: o traidor trai, e o destruidor destrói. Suba, ó Elão! Cerque, ó Média! Eu faço parar todo o gemido *que ela causou*.^[Outra tradução possível: "faço parar todo o gemido dela". O hebraico não deixa claro quem causa o gemido.]
+**2** Uma visão terrível me foi mostrada: o traidor trai, e o destruidor destrói. Sobe, ó Elão! Cerca, ó Média! Eu faço parar todo o gemido *que ela causou*.^[Outra tradução possível: "faço parar todo o gemido dela". O hebraico não deixa claro quem causa o gemido.]
 
 **3** Por isso o meu corpo se enche de dor; dores me atacam como as de uma mulher que está tendo um filho. Fico transtornado demais para ouvir, cheio de medo demais para ver.
 
@@ -818,7 +818,7 @@ status: checked
 
 **5** Preparam a mesa, estendem os tapetes, comem e bebem. Levantem-se, comandantes, passem óleo nos escudos!
 
-**6** Porque foi assim que o Senhor me disse: "Vá, coloque um vigia, e que ele conte o que vir.
+**6** Porque foi assim que o Senhor me disse: "Vai, coloca um vigia, e que ele conte o que vir.
 
 **7** Quando ele vir carros de guerra com soldados a cavalo, dois a dois, gente montada em jumentos e gente montada em camelos, que preste muita atenção, atenção redobrada."
 
@@ -872,19 +872,19 @@ status: checked
 
 **14** O SENHOR dos Exércitos falou bem claro aos meus ouvidos: "Este pecado não vai ser perdoado até que vocês morram", diz o Senhor DEUS dos Exércitos.
 
-**15** Assim diz o Senhor DEUS dos Exércitos: "Vá falar com esse administrador, com Sebna, o responsável pelo palácio, e diga:
+**15** Assim diz o Senhor DEUS dos Exércitos: "Vai falar com esse administrador, com Sebna, o responsável pelo palácio, e diz:
 
-**16** 'O que você tem aqui, e quem você tem aqui, para cavar um túmulo para si mesmo, cavando o seu sepulcro no alto e talhando na rocha uma casa para você?
+**16** 'O que tu tens aqui, e quem tens aqui, para cavar um túmulo para ti mesmo, cavando o teu sepulcro no alto e talhando na rocha uma casa para ti?
 
-**17** Olhe, o SENHOR vai jogar você para longe com força, homem, e vai agarrar você com firmeza.
+**17** Olha, o SENHOR vai te jogar para longe com força, homem, e vai te agarrar com firmeza.
 
-**18** Ele vai enrolar você como uma bola e jogar você numa terra grande e vazia. Lá você vai morrer, e lá vão ficar os seus carros de guerra tão bonitos, ó vergonha da casa do seu senhor!
+**18** Ele vai te enrolar como uma bola e te jogar numa terra grande e vazia. Lá tu vais morrer, e lá vão ficar os teus carros de guerra tão bonitos, ó vergonha da casa do teu senhor!
 
-**19** Eu vou tirar você do seu cargo, e da sua posição ele vai derrubar você.'
+**19** Eu vou te tirar do teu cargo, e da tua posição ele vai te derrubar.'
 
 **20** Naquele dia eu vou chamar o meu servo Eliaquim, filho de Hilquias.
 
-**21** Vou vestir nele a sua túnica, vou apertar nele o seu cinto e vou colocar o governo de vocês nas mãos dele. Ele vai ser um pai para os moradores de Jerusalém e para a casa de Judá.
+**21** Vou vestir nele a tua túnica, vou apertar nele o teu cinto e vou colocar o teu governo nas mãos dele. Ele vai ser um pai para os moradores de Jerusalém e para a casa de Judá.
 
 **22** Vou colocar no ombro dele a chave da casa de Davi; o que ele abrir, ninguém vai fechar; o que ele fechar, ninguém vai abrir.
 
@@ -918,7 +918,7 @@ status: checked
 
 **11** Ele estendeu a mão sobre o mar e fez os reinos tremerem. O SENHOR deu ordem contra Canaã, para destruir as suas fortalezas.
 
-**12** E disse: "Você não vai voltar a festejar, ó virgem oprimida, filha de Sidom. Levante-se, vá para Chipre; mesmo lá você não vai ter descanso."
+**12** E disse: "Tu não vais voltar a festejar, ó virgem oprimida, filha de Sidom. Levanta-te, vai para Chipre; mesmo lá tu não vais ter descanso."
 
 **13** Olhem para a terra dos caldeus, esse povo que já não existe mais; a Assíria a deixou para os animais do deserto. Levantaram as suas torres de cerco, destruíram os seus palácios e a reduziram a ruínas.^[Versículo de sentido incerto no hebraico. O sentido provável é que a Babilônia, terra dos caldeus, serve de exemplo do que vai acontecer a Tiro.]
 
@@ -982,15 +982,15 @@ status: checked
 
 ## 25
 
-**1** SENHOR, você é o meu Deus; eu louvo você e exalto o seu nome, porque você fez coisas maravilhosas, planos feitos desde muito tempo atrás, com toda a fidelidade e firmeza.
+**1** SENHOR, tu és o meu Deus; eu te louvo e exalto o teu nome, porque tu fizeste coisas maravilhosas, planos feitos desde muito tempo atrás, com toda a fidelidade e firmeza.
 
-**2** Você transformou a cidade num monte de escombros, a cidade fortificada, em ruínas; a cidadela dos estrangeiros deixou de ser cidade e nunca mais vai ser reconstruída.
+**2** Tu transformaste a cidade num monte de escombros, a cidade fortificada, em ruínas; a cidadela dos estrangeiros deixou de ser cidade e nunca mais vai ser reconstruída.
 
-**3** Por isso um povo forte vai glorificar você, a cidade das nações cruéis vai temer você.
+**3** Por isso um povo forte vai te glorificar, a cidade das nações cruéis vai te temer.
 
-**4** Porque você tem sido refúgio para o fraco, refúgio para o necessitado na sua angústia, abrigo contra a tempestade e sombra contra o calor; pois o sopro^[Aqui a palavra hebraica ruach quer dizer "sopro", "fôlego".] dos cruéis é como uma tempestade contra um muro,
+**4** Porque tu tens sido refúgio para o fraco, refúgio para o necessitado na sua angústia, abrigo contra a tempestade e sombra contra o calor; pois o sopro^[Aqui a palavra hebraica ruach quer dizer "sopro", "fôlego".] dos cruéis é como uma tempestade contra um muro,
 
-**5** como o calor numa terra seca. Você acalma o barulho dos estrangeiros; como o calor diminui na sombra de uma nuvem, assim a canção dos cruéis é silenciada.
+**5** como o calor numa terra seca. Tu acalmas o barulho dos estrangeiros; como o calor diminui na sombra de uma nuvem, assim a canção dos cruéis é silenciada.
 
 **6** Neste monte, o SENHOR dos Exércitos vai preparar para todos os povos um banquete com comidas saborosas, um banquete de vinhos envelhecidos, pratos gordos e cheios de tutano, vinhos velhos e puros.
 
@@ -1012,7 +1012,7 @@ status: checked
 
 **2** Abram as portas, para que entre a nação que faz o que é justo, que continua fiel.
 
-**3** Aquele que tem a mente firme, você guarda em paz total, porque ele confia em você.
+**3** Aquele que tem a mente firme, tu guardas em paz total, porque ele confia em ti.
 
 **4** Confiem no SENHOR para sempre, porque o SENHOR, o SENHOR, é a rocha eterna.^[Em hebraico: "em Yah, YHWH". Yah é uma forma curta do nome de Deus.]
 
@@ -1020,33 +1020,33 @@ status: checked
 
 **6** Os pés a pisam: os pés dos aflitos, os passos dos pobres."
 
-**7** O caminho do justo é reto; você, que é justo, deixa liso o caminho do justo.
+**7** O caminho do justo é reto; tu, que és justo, deixas liso o caminho do justo.
 
-**8** Sim, no caminho das suas decisões, SENHOR, nós esperamos em você; o desejo do nosso coração é pelo seu nome e por lembrar de você.
+**8** Sim, no caminho das tuas decisões, SENHOR, nós esperamos em ti; o desejo do nosso coração é pelo teu nome e por lembrar de ti.
 
-**9** De noite eu desejo você com todo o meu ser; sim, de manhã o meu espírito procura você dentro de mim. Porque, quando as suas decisões chegam à terra, os moradores do mundo aprendem o que é justo.
+**9** De noite eu te desejo com todo o meu ser; sim, de manhã o meu espírito te procura dentro de mim. Porque, quando as tuas decisões chegam à terra, os moradores do mundo aprendem o que é justo.
 
 **10** Mesmo que se mostre bondade ao mau, ele não aprende o que é justo; na terra onde tudo é certo, ele age de forma errada e não vê a grandeza do SENHOR.
 
-**11** SENHOR, a sua mão está levantada, mas eles não a veem. Que eles vejam o seu cuidado pelo povo e fiquem com vergonha; sim, que o fogo guardado para os seus inimigos os consuma.
+**11** SENHOR, a tua mão está levantada, mas eles não a veem. Que eles vejam o teu cuidado pelo povo e fiquem com vergonha; sim, que o fogo guardado para os teus inimigos os consuma.
 
-**12** SENHOR, você vai dar paz para nós, pois tudo o que fizemos, foi você que fez por nós.
+**12** SENHOR, tu vais dar paz para nós, pois tudo o que fizemos, foste tu que fizeste por nós.
 
-**13** SENHOR, nosso Deus, outros senhores além de você nos dominaram, mas só a você, só ao seu nome, damos louvor.
+**13** SENHOR, nosso Deus, outros senhores além de ti nos dominaram, mas só a ti, só ao teu nome, damos louvor.
 
-**14** Os mortos não vão voltar a viver, as sombras não vão se levantar;^[Em hebraico refaim: os mortos, as sombras dos que moram no mundo dos mortos.] por isso você os castigou, os destruiu e apagou toda a lembrança deles.
+**14** Os mortos não vão voltar a viver, as sombras não vão se levantar;^[Em hebraico refaim: os mortos, as sombras dos que moram no mundo dos mortos.] por isso tu os castigaste, os destruíste e apagaste toda a lembrança deles.
 
-**15** Você fez a nação crescer, SENHOR, fez a nação crescer e se mostrou glorioso; você aumentou todas as fronteiras da terra.
+**15** Tu fizeste a nação crescer, SENHOR, fizeste a nação crescer e te mostraste glorioso; tu aumentaste todas as fronteiras da terra.
 
-**16** SENHOR, na angústia eles procuraram você; fizeram uma oração baixinha quando o seu castigo estava sobre eles.^[Os versículos 16 a 18 têm sentido incerto no hebraico. O sentido provável é: no sofrimento o povo procurou a Deus, orando bem baixo enquanto ele os disciplinava, mas não conseguiu alcançar a libertação.]
+**16** SENHOR, na angústia eles te procuraram; fizeram uma oração baixinha quando o teu castigo estava sobre eles.^[Os versículos 16 a 18 têm sentido incerto no hebraico. O sentido provável é: no sofrimento o povo procurou a Deus, orando bem baixo enquanto ele os disciplinava, mas não conseguiu alcançar a libertação.]
 
-**17** Como a mulher grávida, prestes a ter o filho, se contorce e grita de dor, assim estávamos diante de você, SENHOR.
+**17** Como a mulher grávida, prestes a ter o filho, se contorce e grita de dor, assim estávamos diante de ti, SENHOR.
 
 **18** Nós engravidamos, sentimos dores, mas demos à luz vento; não trouxemos salvação para a terra, e não nasceram novos moradores para o mundo.^[Outra tradução possível: "e os moradores do mundo não caíram". O último verbo (que literalmente quer dizer "cair") é difícil de entender; pode se referir ao nascimento de novos moradores ou à queda dos inimigos.]
 
-**19** Os seus mortos vão viver; os seus corpos vão se levantar.^[Em hebraico: "o meu corpo vai ressuscitar"; muitos leem "os seus corpos", pensando no paralelo com "os seus mortos".] Acordem e cantem de alegria, vocês que moram no pó, porque o seu orvalho é orvalho de luz, e a terra vai devolver os seus mortos.
+**19** Os teus mortos vão viver; os teus corpos vão se levantar.^[Em hebraico: "o meu corpo vai ressuscitar"; muitos leem "os teus corpos", pensando no paralelo com "os teus mortos".] Acordem e cantem de alegria, vocês que moram no pó, porque o teu orvalho é orvalho de luz, e a terra vai devolver os seus mortos.
 
-**20** Vá, meu povo, entre nos seus quartos e feche as portas atrás de você; esconda-se por um pouco de tempo, até que passe a ira.
+**20** Vai, meu povo, entra nos teus quartos e fecha as portas atrás de ti; esconde-te por um pouco de tempo, até que passe a ira.
 
 **21** Porque vejam, o SENHOR está saindo do seu lugar, para castigar os moradores da terra por causa da sua maldade; a terra vai mostrar o sangue derramado nela e não vai mais esconder os seus mortos.
 
@@ -1066,7 +1066,7 @@ status: checked
 
 **7** Será que o SENHOR feriu Israel como feriu os que o feriam? Ou o matou como matou os que o matavam?
 
-**8** Na medida certa,^[A primeira palavra do versículo tem sentido incerto no hebraico; provavelmente quer dizer "com medida", "na medida certa".] ao expulsar ela, você lutou com ela; ele a tirou dali com o seu vento forte, no dia do vento leste.
+**8** Na medida certa,^[A primeira palavra do versículo tem sentido incerto no hebraico; provavelmente quer dizer "com medida", "na medida certa".] ao expulsar ela, tu lutaste com ela; ele a tirou dali com o seu vento forte, no dia do vento leste.
 
 **9** Por isso, é assim que vai ser perdoada a maldade de Jacó, e este vai ser o resultado pleno de tirar o seu pecado: quando ele quebrar todas as pedras dos altares até virarem pó, não vão ficar de pé os postes de Aserá nem os altares de incenso.^[Aserá: postes ou árvores sagradas ligadas à adoração da deusa cananeia Aserá; os "chammanim" eram altares ou colunas de incenso.]
 
@@ -1144,13 +1144,13 @@ status: checked
 
 **2** Mas vou colocar Ariel em aperto, e vai haver choro e lamento; ela vai ser para mim como uma fornalha de altar.^[Aqui "ariel" traz a ideia da fornalha do altar: a cidade vai virar um braseiro de sangue e fogo.]
 
-**3** Vou acampar ao seu redor,^[Palavra hebraica de sentido incerto; pode significar "em círculo, ao redor" ou "como Davi".] vou cercar você com postos de guarda e vou levantar contra você obras de cerco.
+**3** Vou acampar ao teu redor,^[Palavra hebraica de sentido incerto; pode significar "em círculo, ao redor" ou "como Davi".] vou te cercar com postos de guarda e vou levantar contra ti obras de cerco.
 
-**4** Então, humilhada, você vai falar desde o chão, e da poeira vai sair abafada a sua fala; a sua voz vai ser como a de um espírito que vem da terra,^[Em hebraico ov: o espírito dos mortos que os feiticeiros diziam poder trazer.] e do pó a sua fala vai sair num sussurro.
+**4** Então, humilhada, tu vais falar desde o chão, e da poeira vai sair abafada a tua fala; a tua voz vai ser como a de um espírito que vem da terra,^[Em hebraico ov: o espírito dos mortos que os feiticeiros diziam poder trazer.] e do pó a tua fala vai sair num sussurro.
 
-**5** A multidão dos seus inimigos vai ser como poeira fina, e a multidão dos cruéis, como palha que o vento leva; e isso vai acontecer de repente, num instante.
+**5** A multidão dos teus inimigos vai ser como poeira fina, e a multidão dos cruéis, como palha que o vento leva; e isso vai acontecer de repente, num instante.
 
-**6** Da parte do SENHOR dos Exércitos você vai ser visitada com trovão, terremoto e grande estrondo, com tempestade, furacão e chama de fogo que devora.
+**6** Da parte do SENHOR dos Exércitos tu vais ser visitada com trovão, terremoto e grande estrondo, com tempestade, furacão e chama de fogo que devora.
 
 **7** Então, como um sonho, uma visão de noite, vai ser a multidão de todas as nações que guerreiam contra Ariel, todos os que a atacam, os que a cercam e a angustiam.
 
@@ -1190,7 +1190,7 @@ status: checked
 
 ## 30
 
-**1** "Ai dos filhos rebeldes!", diz o SENHOR. "Eles fazem planos que não vêm de mim. Fazem acordos, mas não é pelo meu Espírito. Assim vão juntando pecado sobre pecado.
+**1** "Ai dos filhos rebeldes!", diz o SENHOR. "Eles fazem planos que não vêm de mim. Fazem acordos,^[No hebraico, literalmente "despejam uma libação", um gesto que selava um acordo.] mas não é pelo meu Espírito. Assim vão juntando pecado sobre pecado.
 
 **2** Eles descem ao Egito sem me perguntar nada. Querem se proteger com a força do faraó; querem se esconder na sombra do Egito.
 
@@ -1200,11 +1200,11 @@ status: checked
 
 **5** todos vão ficar envergonhados por causa de um povo que não ajuda em nada; não traz proveito nem vantagem, só vergonha e humilhação.
 
-**6** Mensagem sobre os animais do Neguebe. Numa terra de aflição e angústia, de onde vêm a leoa, o leão, a víbora e a serpente que voa e queima com a mordida, eles levam as suas riquezas nas costas de jumentos e os seus tesouros nas corcovas de camelos, indo até um povo que não lhes ajuda em nada.
+**6** Mensagem sobre os animais do Neguebe. Numa terra de aflição e angústia, de onde vêm a leoa, o leão, a víbora e a serpente que voa e queima com a mordida,^[No hebraico, saraf, "o que queima": o nome dado a essa serpente por causa da mordida ardente.] eles levam as suas riquezas nas costas de jumentos e os seus tesouros nas corcovas de camelos, indo até um povo que não lhes ajuda em nada.
 
 **7** O Egito ajuda à toa, para nada. Por isso eu chamo o Egito de "Raabe^[Raabe é um apelido para o Egito, tirado do nome de um monstro do mar nas histórias antigas. A frase em hebraico é difícil de traduzir; por isso ficou "a que não faz nada".], a que não faz nada".
 
-**8** Agora vá, escreva isso numa tábua diante deles e registre num livro, para que fique como testemunho para o futuro, para sempre.
+**8** Agora vai, escreve isso numa tábua diante deles e registra num livro, para que fique como testemunho para o futuro, para sempre.
 
 **9** Porque este é um povo rebelde, filhos mentirosos, filhos que não quiseram ouvir o ensinamento do SENHOR,
 
@@ -1232,7 +1232,7 @@ status: checked
 
 **21** Quando você virar para a direita ou para a esquerda, os seus ouvidos vão escutar atrás de você uma voz que diz: "Este é o caminho, andem por ele."
 
-**22** Então você vai jogar fora as suas imagens cobertas de prata e os seus ídolos cobertos de ouro; você vai jogá-los fora como um trapo imundo e vai dizer a eles: "Saiam daqui!"
+**22** Então você vai jogar fora as suas imagens cobertas de prata e os seus ídolos cobertos de ouro; você vai jogá-los fora como um trapo imundo^[No hebraico, davah: pano usado durante a menstruação, uma imagem forte de impureza.] e vai dizer a eles: "Saiam daqui!"
 
 **23** Ele vai dar chuva para a semente que você plantar na terra, e o pão que a terra produzir vai ser farto e bom. Naquele dia o seu gado vai pastar em pastagens largas.
 
@@ -1254,7 +1254,7 @@ status: checked
 
 **32** E cada golpe do bastão de castigo^[O hebraico dessa expressão é difícil de traduzir; a ideia é a de um bastão que o SENHOR escolheu para castigar.] que o SENHOR fizer cair sobre ela vai vir ao som de tamborins e harpas; ele vai lutar contra ela de braço erguido.
 
-**33** Porque já faz muito tempo que está pronta uma fogueira grande, um lugar chamado Tofete; está pronta para o rei, funda e larga; a fogueira dela tem bastante fogo e lenha, e o sopro do SENHOR, como uma correnteza de enxofre, a acende.
+**33** Porque já faz muito tempo que está pronta uma fogueira grande, um lugar chamado Tofete;^[Tofete era um lugar de fogueiras no vale de Hinom. Em hebraico há um jogo de palavras entre "Tofete" e "fogueira" (tofte); "rei" também lembra o nome do deus Moloque, para quem ali se ofereciam sacrifícios no fogo.] está pronta para o rei, funda e larga; a fogueira dela tem bastante fogo e lenha, e o sopro do SENHOR, como uma correnteza de enxofre, a acende.
 
 ## 31
 
@@ -1322,7 +1322,7 @@ status: checked
 
 **1** Ai de você, destruidor, que ainda não foi destruído! Ai de você, traidor, que ainda não foi traído! Quando você acabar de destruir, vai ser destruído; quando acabar de trair, vai ser traído.
 
-**2** SENHOR, tenha misericórdia de nós; em ti esperamos. Seja a nossa força^[O hebraico traz "o braço deles"; muitos leem "o nosso braço", que combina melhor com o resto do versículo.] toda manhã, a nossa salvação na hora da angústia.
+**2** SENHOR, tem misericórdia de nós; em ti esperamos. Sê a nossa força^[O hebraico traz "o braço deles"; muitos leem "o nosso braço", que combina melhor com o resto do versículo.] toda manhã, a nossa salvação na hora da angústia.
 
 **3** Com o som do teu barulho, os povos fogem; quando te levantas, as nações se espalham.
 
@@ -1390,13 +1390,13 @@ status: checked
 
 **10** De dia e de noite não vai se apagar; a fumaça dela vai subir para sempre. De geração em geração ela vai ficar deserta; nunca mais ninguém vai passar por ali.
 
-**11** O pelicano e o ouriço vão tomar posse dela; a coruja e o corvo vão morar nela. Deus vai esticar sobre ela a linha de medir do vazio e o prumo da destruição.
+**11** O pelicano e o ouriço vão tomar posse dela; a coruja e o corvo vão morar nela. Deus vai esticar sobre ela a linha de medir do vazio e o prumo da destruição.^[No hebraico, são as mesmas palavras "tohu" e "bohu" de Gênesis 1.2, quando a terra estava "sem forma e vazia".]
 
 **12** Não vai haver ali nobres para proclamar um reino, e todos os príncipes dela vão ser reduzidos a nada.^[O hebraico é difícil aqui; a ideia geral é a de que não vai sobrar ninguém para governar.]
 
 **13** Nos palácios dela vão crescer espinheiros; urtigas e cardos, nas fortalezas dela. Ela vai virar morada de chacais, lugar de avestruzes.
 
-**14** As feras do deserto vão se encontrar com as hienas, e um bode selvagem vai chamar o outro; ali também a criatura da noite vai descansar e vai achar um lugar de repouso.
+**14** As feras do deserto vão se encontrar com as hienas, e um bode selvagem vai chamar o outro; ali também a criatura da noite^[No hebraico, lilit: uma criatura da noite das lendas antigas, às vezes chamada de "Lilite".] vai descansar e vai achar um lugar de repouso.
 
 **15** Ali a coruja vai fazer o ninho, vai pôr os ovos, vai chocá-los e vai juntar os filhotes debaixo da sua sombra; ali também vão se ajuntar os abutres, cada um com o seu par.
 
@@ -1442,15 +1442,15 @@ status: checked
 
 **7** E se você me disser: 'Confiamos no SENHOR, o nosso Deus', não é justamente ele cujos altares e lugares sagrados Ezequias tirou, dizendo a Judá e a Jerusalém: 'Vocês devem adorar diante deste altar'?
 
-**8** Agora, faça um trato com o meu senhor, o rei da Assíria: eu vou te dar dois mil cavalos, se você conseguir cavaleiros para montar neles!
+**8** Agora, faça um trato com o meu senhor, o rei da Assíria: eu vou dar a você dois mil cavalos, se você conseguir cavaleiros para montar neles!
 
 **9** Como, então, você poderia enfrentar um só dos menores oficiais do meu senhor? E ainda confia no Egito para conseguir carros e cavaleiros!
 
-**10** Além disso, será que eu vim atacar esta terra e destruí-la sem que o SENHOR quisesse? Foi o próprio SENHOR quem me disse: 'Ataque esta terra e destrua-a.'"
+**10** Além disso, será que eu vim atacar esta terra e destruí-la sem que o SENHOR quisesse? Foi o próprio SENHOR quem me disse: 'Sobe contra esta terra e destrói-a.'"
 
-**11** Então Eliaquim, Sebna e Joá disseram ao Rabsaqué: "Por favor, fale com os teus servos em aramaico, porque nós entendemos essa língua. Não fale conosco na língua de Judá perto do povo que está em cima do muro."
+**11** Então Eliaquim, Sebna e Joá disseram ao Rabsaqué: "Por favor, fale com os seus servos em aramaico, porque nós entendemos essa língua. Não fale conosco na língua de Judá^[Isto é, o hebraico, a língua que o povo de Jerusalém falava.] perto do povo que está em cima do muro."
 
-**12** Mas o Rabsaqué respondeu: "Será que foi só ao teu senhor e a você que o meu senhor me mandou dizer essas palavras? Não foi também aos homens que estão sentados em cima do muro, que, como vocês, vão ter que comer o próprio excremento e beber a própria urina?"
+**12** Mas o Rabsaqué respondeu: "Será que foi só ao seu senhor e a você que o meu senhor me mandou dizer essas palavras? Não foi também aos homens que estão sentados em cima do muro, que, como vocês, vão ter que comer o próprio excremento e beber a própria urina?"
 
 **13** Então o Rabsaqué ficou de pé e gritou bem alto, na língua de Judá: "Ouçam as palavras do grande rei, o rei da Assíria!
 
@@ -1480,17 +1480,17 @@ status: checked
 
 **3** Eles disseram a ele: "Assim diz Ezequias: Hoje é dia de angústia, de castigo e de humilhação; chegou a hora do parto, mas não há força para dar à luz.
 
-**4** Talvez o SENHOR, o teu Deus, ouça as palavras do Rabsaqué, que o rei da Assíria, seu senhor, mandou para insultar o Deus vivo, e o repreenda pelas palavras que o SENHOR, o teu Deus, ouviu. Por isso, faça uma oração pelos que ainda restaram e continuam vivos."
+**4** Talvez o SENHOR, o seu Deus, ouça as palavras do Rabsaqué, que o rei da Assíria, seu senhor, mandou para insultar o Deus vivo, e o repreenda pelas palavras que o SENHOR, o seu Deus, ouviu. Por isso, faça uma oração pelos que ainda restaram e continuam vivos."
 
 **5** Quando os oficiais do rei Ezequias chegaram a Isaías,
 
-**6** ele disse a eles: "Digam ao seu senhor: Assim diz o SENHOR: Não tenha medo das palavras que você ouviu, com as quais os servos do rei da Assíria falaram mal de mim.
+**6** ele disse a eles: "Digam ao seu senhor: Assim diz o SENHOR: Não tenhas medo das palavras que ouviste, com as quais os servos do rei da Assíria falaram mal de mim.
 
 **7** Vou pôr nele um espírito de um jeito que, ao ouvir um certo rumor, ele vai voltar para a sua terra, e ali eu vou fazer ele morrer à espada."
 
 **8** O Rabsaqué, ao saber que o rei da Assíria tinha saído de Laquis, voltou e o encontrou lutando contra Libna.
 
-**9** Então Senaqueribe recebeu a notícia de que Tiraca, rei de Cuxe, tinha saído para lutar contra ele. Ao ouvir isso, mandou mensageiros a Ezequias com esta mensagem:
+**9** Então Senaqueribe recebeu a notícia de que Tiraca, rei de Cuxe,^[Cuxe era a região ao sul do Egito, a antiga Núbia, também chamada de Etiópia.] tinha saído para lutar contra ele. Ao ouvir isso, mandou mensageiros a Ezequias com esta mensagem:
 
 **10** "Digam a Ezequias, rei de Judá: Não deixe que o seu Deus, em quem você confia, engane você, dizendo: 'Jerusalém não vai ser entregue nas mãos do rei da Assíria.'
 
@@ -1514,25 +1514,25 @@ status: checked
 
 **20** Agora, SENHOR, nosso Deus, salva-nos das mãos dele, para que todos os reinos da terra saibam que só tu, SENHOR, és *Deus*.^[O hebraico traz só "que só tu, SENHOR"; o texto paralelo de 2 Reis 19.19 acrescenta "és Deus", que fica subentendido aqui.]"
 
-**21** Então Isaías, filho de Amoz, mandou dizer a Ezequias: "Assim diz o SENHOR, o Deus de Israel: Porque você me pediu a respeito de Senaqueribe, rei da Assíria,
+**21** Então Isaías, filho de Amoz, mandou dizer a Ezequias: "Assim diz o SENHOR, o Deus de Israel: Porque tu me pediste a respeito de Senaqueribe, rei da Assíria,
 
-**22** esta é a palavra que o SENHOR falou contra ele: 'A virgem, filha de Sião, despreza você e zomba de você; a filha de Jerusalém balança a cabeça enquanto você foge.
+**22** esta é a palavra que o SENHOR falou contra ele: 'A virgem, filha de Sião, te despreza e zomba de ti; a filha de Jerusalém balança a cabeça enquanto tu foges.
 
-**23** A quem você insultou e blasfemou? Contra quem você levantou a voz e olhou com orgulho? Contra o Santo de Israel!
+**23** A quem tu insultaste e blasfemaste? Contra quem tu levantaste a voz e olhaste com orgulho? Contra o Santo de Israel!
 
-**24** Por meio dos seus servos você insultou o Senhor, dizendo: Com os meus muitos carros eu subi ao alto dos montes, aos lugares mais altos do Líbano. Derrubei os seus cedros mais altos, os seus melhores ciprestes. Cheguei aos seus pontos mais distantes, à sua floresta mais bonita.
+**24** Por meio dos teus servos tu insultaste o Senhor, dizendo: Com os meus muitos carros eu subi ao alto dos montes, aos lugares mais altos do Líbano. Derrubei os seus cedros mais altos, os seus melhores ciprestes. Cheguei aos seus pontos mais distantes, à sua floresta mais bonita.
 
-**25** Eu cavei poços e bebi água; com a planta dos pés sequei todos os canais do Egito.
+**25** Eu cavei poços e bebi água; com a planta dos pés sequei todos os canais do Egito.^[No hebraico, essa frase sobre secar os canais do Egito era uma forma de se gabar de ter conquistado o país.]
 
-**26** Você não ouviu? Faz muito tempo que eu determinei isso; desde os dias antigos eu planejei, e agora eu fiz acontecer, para que você reduzisse a montes de ruínas cidades fortificadas.
+**26** Tu não ouviste? Faz muito tempo que eu determinei isso; desde os dias antigos eu planejei, e agora eu fiz acontecer, para que tu reduzisses a montes de ruínas cidades fortificadas.
 
 **27** Os moradores delas, sem forças, ficaram apavorados e envergonhados. Viraram como a planta do campo e a relva verde, como o capim dos telhados, queimado^[O hebraico traz "campo"; um manuscrito antigo, de Qumran, traz "queimadura de vento", que foi a leitura escolhida aqui.] antes de crescer.
 
-**28** Mas eu sei quando você se senta, quando sai e quando entra, e como você fica furioso contra mim.
+**28** Mas eu sei quando tu te sentas, quando sais e quando entras, e como tu ficas furioso contra mim.
 
-**29** Por causa da tua fúria contra mim e da tua arrogância, que chegou aos meus ouvidos, vou pôr o meu anzol no teu nariz e o meu freio na tua boca, e vou fazer você voltar pelo caminho por onde veio.'
+**29** Por causa da tua fúria contra mim e da tua arrogância, que chegou aos meus ouvidos, vou pôr o meu anzol no teu nariz e o meu freio na tua boca, e vou te fazer voltar pelo caminho por onde vieste.'
 
-**30** E este vai ser o sinal para você, Ezequias: Este ano vocês vão comer do que crescer sozinho, e no segundo ano, do que brotar disso. Mas no terceiro ano semeiem e colham, plantem vinhas e comam o fruto delas.
+**30** E este vai ser o sinal para ti, Ezequias: Este ano vocês vão comer do que crescer sozinho, e no segundo ano, do que brotar disso. Mas no terceiro ano semeiem e colham, plantem vinhas e comam o fruto delas.
 
 **31** Os sobreviventes da casa de Judá vão lançar de novo raízes para baixo e dar fruto para cima.
 
@@ -1552,7 +1552,7 @@ status: checked
 
 ## 38
 
-**1** Naqueles dias Ezequias ficou doente e quase morreu. O profeta Isaías, filho de Amoz, foi visitá-lo e disse a ele: "Assim diz o SENHOR: Coloque a sua casa em ordem, porque você vai morrer; você não vai se recuperar."
+**1** Naqueles dias Ezequias ficou doente e quase morreu. O profeta Isaías, filho de Amoz, foi visitá-lo e disse a ele: "Assim diz o SENHOR: Põe a tua casa em ordem, porque tu vais morrer; tu não vais te recuperar."
 
 **2** Ezequias virou o rosto para a parede e orou ao SENHOR:
 
@@ -1560,9 +1560,9 @@ status: checked
 
 **4** Então a palavra do SENHOR veio a Isaías:
 
-**5** "Vá dizer a Ezequias: Assim diz o SENHOR, o Deus de Davi, teu pai: Ouvi a tua oração e vi as tuas lágrimas; vou acrescentar quinze anos à tua vida.
+**5** "Vai dizer a Ezequias: Assim diz o SENHOR, o Deus de Davi, teu pai: Ouvi a tua oração e vi as tuas lágrimas; vou acrescentar quinze anos à tua vida.
 
-**6** E eu vou livrar você e esta cidade das mãos do rei da Assíria; vou defender esta cidade.
+**6** E eu vou livrar a ti e a esta cidade das mãos do rei da Assíria; vou defender esta cidade.
 
 **7** Este é o sinal que o SENHOR vai te dar para mostrar que ele vai cumprir o que prometeu:
 
@@ -1572,13 +1572,13 @@ status: checked
 
 **10** Eu disse: No meio dos meus dias^[A expressão hebraica é incerta; talvez signifique "na tranquilidade" ou "no meio-dia" da minha vida.] eu tenho que partir; fui chamado às portas do mundo dos mortos pelo resto dos meus anos.
 
-**11** Eu disse: Não vou mais ver o SENHOR, o SENHOR na terra dos vivos; não vou mais olhar para ninguém entre os moradores deste mundo que passa.
+**11** Eu disse: Não vou mais ver o SENHOR, o SENHOR^[No hebraico, o texto repete "Yah", forma curta do nome de Deus: "não verei Yah, Yah".] na terra dos vivos; não vou mais olhar para ninguém entre os moradores deste mundo que passa.
 
 **12** A minha casa foi arrancada e tirada de mim como a tenda de um pastor. Enrolei a minha vida como um tecelão que corta o tecido do tear; do amanhecer até a noite tu me dás fim.
 
 **13** Esperei com paciência até o amanhecer, mas, como um leão, ele quebrou todos os meus ossos; do amanhecer até a noite tu me dás fim.
 
-**14** Como a andorinha, como o grou, eu piava; gemia como a pomba. Os meus olhos se cansaram de olhar para cima. Estou aflito, Senhor! Vem me socorrer.
+**14** Como a andorinha, como o grou, eu piava; gemia como a pomba. Os meus olhos se cansaram de olhar para cima. Estou aflito, Senhor! Vem me socorrer.^[No hebraico, literalmente "há opressão sobre mim; sê a minha garantia", um pedido de socorro.]
 
 **15** Mas o que posso dizer? Ele falou comigo, e ele mesmo agiu. Vou andar humildemente todos os meus anos, por causa desta amargura da minha alma.
 
@@ -1608,9 +1608,9 @@ status: checked
 
 **5** Então Isaías disse a Ezequias: "Ouça a palavra do SENHOR dos Exércitos:
 
-**6** Vai chegar o dia em que tudo o que há no seu palácio, tudo o que os seus antepassados guardaram até hoje, vai ser levado para a Babilônia. Não vai sobrar nada, diz o SENHOR.
+**6** Vai chegar o dia em que tudo o que há no teu palácio, tudo o que os teus antepassados guardaram até hoje, vai ser levado para a Babilônia. Não vai sobrar nada, diz o SENHOR.
 
-**7** E alguns dos seus próprios filhos, que vão nascer de você, serão levados e vão virar eunucos^[Outra tradução possível: "altos funcionários". A palavra hebraica usada aqui costuma designar homens que trabalhavam bem perto do rei, muitas vezes eunucos.] no palácio do rei da Babilônia."
+**7** E alguns dos teus próprios filhos, que vão nascer de ti, serão levados e vão virar eunucos^[Outra tradução possível: "altos funcionários". A palavra hebraica usada aqui costuma designar homens que trabalhavam bem perto do rei, muitas vezes eunucos.] no palácio do rei da Babilônia."
 
 **8** Ezequias respondeu a Isaías: "A palavra do SENHOR que você falou é boa." Pois pensava: "Pelo menos vai haver paz e segurança^[Hebraico: "paz e verdade", ou seja, uma paz que dura.] enquanto eu viver."
 
@@ -1620,7 +1620,7 @@ status: checked
 
 **2** Falem com carinho a Jerusalém e anunciem a ela que já cumpriu o seu tempo de sofrimento, que a sua culpa já foi paga, que ela já recebeu da mão do SENHOR o dobro do castigo por todos os seus pecados.
 
-**3** Uma voz grita: "No deserto, preparem o caminho do SENHOR; façam no lugar seco um caminho reto para o nosso Deus.
+**3** Uma voz grita: "No deserto, preparem o caminho do SENHOR; façam no lugar seco um caminho reto para o nosso Deus.^[A pontuação do texto hebraico liga "no deserto" ao que vem depois, o caminho a preparar. O Novo Testamento cita este versículo seguindo a tradução grega, ligando "no deserto" à voz que grita: "Voz do que grita no deserto: preparem o caminho do Senhor" (Mt 3.3).]
 
 **4** Todo vale vai ser levantado, todo monte e toda colina vão ser abaixados; o chão desigual vai ficar plano, e os lugares cheios de pedras vão virar uma planície.
 
@@ -1694,23 +1694,23 @@ status: checked
 
 **7** O artesão anima o ourives, e aquele que alisa com o martelo dá coragem ao que bate na bigorna, dizendo da solda: "Está boa." E prende o ídolo com pregos, para que ele não caia.
 
-**8** Mas você, ó Israel, meu servo, ó Jacó, a quem eu escolhi, descendente de Abraão, meu amigo,
+**8** Mas tu, ó Israel, meu servo, ó Jacó, a quem eu escolhi, descendente de Abraão, meu amigo,
 
-**9** você, a quem eu peguei desde os lugares mais distantes da terra e chamei desde os cantos mais afastados dela, a quem eu disse: "Você é o meu servo, eu escolhi você e não rejeitei você";
+**9** tu, a quem eu peguei desde os lugares mais distantes da terra e chamei desde os cantos mais afastados dela, a quem eu disse: "Tu és o meu servo, eu te escolhi e não te rejeitei";
 
-**10** não tenha medo, porque estou com você; não fique com medo, porque eu sou o seu Deus. Eu vou fortalecer você e ajudar você; eu vou sustentar você com a minha mão direita vitoriosa.^[Hebraico: "a mão direita da minha justiça".]
+**10** não tenhas medo, porque estou contigo; não fiques com medo, porque eu sou o teu Deus. Eu vou te fortalecer e te ajudar; eu vou te sustentar com a minha mão direita vitoriosa.^[Hebraico: "a mão direita da minha justiça".]
 
-**11** Com certeza vão ficar envergonhados e humilhados todos os que ficam com raiva de você; os que acusam você vão virar nada e vão desaparecer.
+**11** Com certeza vão ficar envergonhados e humilhados todos os que ficam com raiva de ti; os que te acusam vão virar nada e vão desaparecer.
 
-**12** Você vai procurar os seus inimigos, mas não vai encontrar. Os que guerreiam contra você vão virar nada, coisa nenhuma.
+**12** Tu vais procurar os teus inimigos, mas não vais encontrar. Os que guerreiam contra ti vão virar nada, coisa nenhuma.
 
-**13** Porque eu, o SENHOR, o seu Deus, seguro a sua mão direita e digo a você: Não tenha medo; eu vou ajudar você.
+**13** Porque eu, o SENHOR, o teu Deus, seguro a tua mão direita e te digo: Não tenhas medo; eu vou te ajudar.
 
-**14** Não tenha medo, ó verme de Jacó, ó povo de Israel,^[Hebraico "os homens de Israel"; em paralelo com "verme", muita gente entende que quer dizer "ó pequeno Israel".] porque eu mesmo vou ajudar você, diz o SENHOR, o seu Resgatador, o Santo de Israel.
+**14** Não tenhas medo, ó verme de Jacó, ó povo de Israel,^[Hebraico "os homens de Israel"; em paralelo com "verme", muita gente entende que quer dizer "ó pequeno Israel".] porque eu mesmo vou te ajudar, diz o SENHOR, o teu Resgatador, o Santo de Israel.
 
-**15** Olhem, eu faço de você um trilho de debulhar, novo e afiado, cheio de dentes. Você vai debulhar os montes e triturar eles, e vai reduzir as colinas a palha.
+**15** Olha, eu faço de ti um trilho de debulhar, novo e afiado, cheio de dentes. Tu vais debulhar os montes e triturar eles, e vais reduzir as colinas a palha.
 
-**16** Você vai jogar eles para cima, e o vento vai levar eles; um vento forte vai espalhar eles. Mas você vai se alegrar no SENHOR e vai se orgulhar do Santo de Israel.
+**16** Tu vais jogar eles para cima, e o vento vai levar eles; um vento forte vai espalhar eles. Mas tu vais te alegrar no SENHOR e vais te orgulhar do Santo de Israel.
 
 **17** Os pobres e os necessitados procuram água, mas não têm; a língua deles está seca de sede. Mas eu, o SENHOR, vou responder a eles; eu, o Deus de Israel, não vou abandonar eles.
 
@@ -1746,11 +1746,11 @@ status: checked
 
 **3** Ele não vai quebrar o caniço rachado nem vai apagar o pavio que ainda está fumegando. Com fidelidade ele vai fazer justiça.
 
-**4** Ele não vai desanimar nem vai desistir, até estabelecer a justiça na terra. As ilhas vão esperar pelo ensino dele.
+**4** Ele não vai desanimar nem vai desistir,^[No hebraico, há um jogo de palavras com o versículo 3: ele mesmo não vai se apagar como o pavio nem vai se quebrar como a cana.] até estabelecer a justiça na terra. As ilhas vão esperar pelo ensino dele.
 
 **5** Assim diz Deus, o SENHOR, que criou os céus e os abriu, que estendeu a terra e tudo o que vem dela, que dá fôlego ao povo que vive nela e espírito aos que andam nela:
 
-**6** "Eu, o SENHOR, chamei você com justiça; vou segurar a sua mão e vou guardar você. Vou fazer de você um acordo para o povo e uma luz para as nações,
+**6** "Eu, o SENHOR, te chamei com justiça; vou segurar a tua mão e te guardar. Vou fazer de ti um acordo para o povo e uma luz para as nações,
 
 **7** para abrir os olhos que estão cegos, para libertar da prisão os presos e do cárcere os que moram nas trevas.
 
@@ -1778,7 +1778,7 @@ status: checked
 
 **19** Quem é cego, senão o meu servo? E quem é surdo como o mensageiro que eu envio? Quem é cego como aquele que é dedicado a mim,^[Palavra hebraica de sentido incerto: pode significar "o dedicado", "o que está em paz comigo" ou "o recompensado".] cego como o servo do SENHOR?
 
-**20** Você vê muitas coisas, mas não guarda nada; tem os ouvidos abertos, mas não escuta nada.
+**20** Tu vês muitas coisas, mas não guardas nada; tens os ouvidos abertos, mas não escutas nada.
 
 **21** O SENHOR quis, por causa da sua justiça, engrandecer e honrar a sua lei.
 
@@ -1792,17 +1792,17 @@ status: checked
 
 ## 43
 
-**1** Mas agora assim diz o SENHOR, aquele que criou você, ó Jacó, aquele que formou você, ó Israel: Não tenha medo, porque eu resgatei você; eu chamei você pelo nome; você é meu.
+**1** Mas agora assim diz o SENHOR, aquele que te criou, ó Jacó, aquele que te formou, ó Israel: Não tenhas medo, porque eu te resgatei; eu te chamei pelo nome; tu és meu.
 
-**2** Quando você atravessar as águas, eu vou estar com você; quando você atravessar os rios, eles não vão te afundar. Quando você andar pelo fogo, você não vai se queimar; as chamas não vão te consumir.
+**2** Quando atravessares as águas, eu vou estar contigo; quando atravessares os rios, eles não vão te afundar. Quando andares pelo fogo, tu não vais te queimar; as chamas não vão te consumir.
 
-**3** Porque eu sou o SENHOR, o seu Deus, o Santo de Israel, o seu Salvador. Eu dei o Egito como resgate por você, Cuxe e Sebá no seu lugar.
+**3** Porque eu sou o SENHOR, o teu Deus, o Santo de Israel, o teu Salvador. Eu dei o Egito como resgate por ti, Cuxe^[Cuxe era a região ao sul do Egito, a antiga Núbia, muitas vezes chamada de Etiópia.] e Sebá no teu lugar.
 
-**4** Porque você é precioso e importante para mim, e porque eu amo você, vou dar homens no seu lugar e povos em troca da sua vida.
+**4** Porque tu és precioso e importante para mim, e porque eu te amo, vou dar homens no teu lugar e povos em troca da tua vida.
 
-**5** Não tenha medo, porque eu estou com você; do oriente vou trazer os seus filhos e do ocidente vou ajuntar você.
+**5** Não tenhas medo, porque eu estou contigo; do oriente vou trazer os teus filhos e do ocidente vou te ajuntar.
 
-**6** Vou dizer ao norte: "Entregue eles!", e ao sul: "Não segure eles!" Tragam os meus filhos de longe e as minhas filhas desde os lugares mais distantes da terra:
+**6** Vou dizer ao norte: "Entrega eles!", e ao sul: "Não segures eles!" Tu vais trazer os meus filhos de longe e as minhas filhas desde os lugares mais distantes da terra:
 
 **7** todos os que são chamados pelo meu nome, que eu criei para a minha glória, que eu formei e fiz.
 
@@ -1834,27 +1834,27 @@ status: checked
 
 **21** o povo que eu formei para mim, para que ele anunciasse o meu louvor.
 
-**22** Mas você não me chamou, ó Jacó; você se cansou de mim, ó Israel.
+**22** Mas tu não me chamaste, ó Jacó; tu te cansaste de mim, ó Israel.
 
-**23** Você não me trouxe ovelhas para sacrifícios totalmente queimados nem me honrou com os seus sacrifícios. Eu não sobrecarreguei você com ofertas de cereal nem cansei você pedindo incenso.
+**23** Tu não me trouxeste ovelhas para sacrifícios totalmente queimados nem me honraste com os teus sacrifícios. Eu não te sobrecarreguei com ofertas de cereal nem te cansei pedindo incenso.
 
-**24** Você não comprou para mim cana aromática com dinheiro nem me satisfez com a gordura dos seus sacrifícios. Em vez disso, você me sobrecarregou com os seus pecados e me cansou com as suas maldades.
+**24** Tu não compraste para mim cana aromática com dinheiro nem me satisfizeste com a gordura dos teus sacrifícios. Em vez disso, tu me sobrecarregaste com os teus pecados e me cansaste com as tuas maldades.
 
-**25** Sou eu, eu mesmo, quem apaga as suas transgressões por causa de mim, e não vou mais lembrar dos seus pecados.
+**25** Sou eu, eu mesmo, quem apaga as tuas transgressões por causa de mim, e não vou mais lembrar dos teus pecados.
 
-**26** Faça-me lembrar; vamos nos apresentar juntos para um julgamento; conte a sua causa para provar que você tem razão.
+**26** Faz-me lembrar; vamos nos apresentar juntos para um julgamento; conta a tua causa para provar que tu tens razão.
 
-**27** O primeiro pai de vocês pecou, e os seus porta-vozes^[Palavra hebraica que pode significar "seus intérpretes" ou "seus mediadores"; provavelmente os líderes religiosos.] se rebelaram contra mim.
+**27** O teu primeiro pai pecou, e os teus porta-vozes^[Palavra hebraica que pode significar "teus intérpretes" ou "teus mediadores"; provavelmente os líderes religiosos.] se rebelaram contra mim.
 
 **28** Por isso eu tratei como impuros os príncipes do santuário; entreguei Jacó para ser destruído^[Hebraico cherem: aquilo que é dedicado à destruição total, sem poder ser usado ou vendido.] e Israel para os insultos.
 
 ## 44
 
-**1** Mas agora escute, ó Jacó, meu servo, ó Israel, a quem escolhi.
+**1** Mas agora escuta, ó Jacó, meu servo, ó Israel, a quem escolhi.
 
-**2** Assim diz o SENHOR, aquele que fez você, que formou você ainda no ventre da sua mãe e que vai ajudar você: Não tenha medo, ó Jacó, meu servo, ó Jesurum,^[Jesurum é outro nome para Israel, carinhoso e poético, que quer dizer mais ou menos "o povo reto".] a quem escolhi.
+**2** Assim diz o SENHOR, aquele que te fez, que te formou ainda no ventre da tua mãe e que vai te ajudar: Não tenhas medo, ó Jacó, meu servo, ó Jesurum,^[Jesurum é outro nome para Israel, carinhoso e poético, que quer dizer mais ou menos "o povo reto".] a quem escolhi.
 
-**3** Porque vou derramar água sobre o chão sedento e correntes sobre a terra seca; vou derramar o meu Espírito sobre os seus descendentes e a minha bênção sobre os seus filhos.
+**3** Porque vou derramar água sobre o chão sedento e correntes sobre a terra seca; vou derramar o meu Espírito sobre os teus descendentes e a minha bênção sobre os teus filhos.
 
 **4** Eles vão brotar como o capim no meio das águas, como salgueiros perto dos riachos.
 
@@ -1864,7 +1864,7 @@ status: checked
 
 **7** Quem é como eu? Que ele fale! Que ele diga e explique tudo diante de mim, desde que eu formei o meu povo há muito tempo. Que anunciem as coisas que vão acontecer e as que ainda vão vir.^[Versículo de gramática difícil; a tradução segue o sentido mais provável.]
 
-**8** Não tremam nem tenham medo. Eu não anunciei isto para vocês, eu não disse isso há muito tempo? Vocês são as minhas testemunhas. Existe outro Deus além de mim? Não! Não há outra Rocha; eu não conheço nenhuma.
+**8** Não tremam nem tenham medo. Eu não te anunciei isto, eu não disse isso há muito tempo? Vocês são as minhas testemunhas. Existe outro Deus além de mim? Não! Não há outra Rocha; eu não conheço nenhuma.
 
 **9** Todos os que fabricam ídolos não valem nada, e as coisas que eles tanto gostam não servem para nada. As próprias testemunhas deles não veem nem entendem nada; por isso vão ficar envergonhados.
 
@@ -1890,33 +1890,33 @@ status: checked
 
 **20** Ele se alimenta de cinzas; o seu coração enganado o desvia do caminho certo. Ele não consegue salvar a si mesmo nem dizer: "Não é mentira o que eu tenho na mão direita?"
 
-**21** Lembre destas coisas, ó Jacó, porque você é meu servo, ó Israel. Eu formei você; você é meu servo. Ó Israel, eu não vou esquecer você.^[Outra tradução possível: "não se esqueça de mim". O hebraico permite as duas leituras.]
+**21** Lembra destas coisas, ó Jacó, porque tu és meu servo, ó Israel. Eu te formei; tu és meu servo. Ó Israel, eu não vou te esquecer.^[Outra tradução possível: "não te esqueças de mim". O hebraico permite as duas leituras.]
 
-**22** Eu apaguei as suas transgressões como a névoa, e os seus pecados como a neblina. Volte para mim, porque eu resgatei você.
+**22** Eu apaguei as tuas transgressões como a névoa, e os teus pecados como a neblina. Volta para mim, porque eu te resgatei.
 
 **23** Cantem de alegria, ó céus, porque o SENHOR fez isto! Gritem de alegria, ó profundezas da terra! Cantem, ó montes, ó floresta e todas as suas árvores, porque o SENHOR resgatou Jacó e mostra a sua glória em Israel.
 
-**24** Assim diz o SENHOR, o seu Resgatador, aquele que formou você ainda no ventre da sua mãe: Eu sou o SENHOR, que fiz todas as coisas, que sozinho estiquei os céus e espalhei a terra por mim mesmo.^[Segundo a leitura tradicional do texto hebraico; uma variante antiga traz "quem estava comigo?".]
+**24** Assim diz o SENHOR, o teu Resgatador, aquele que te formou ainda no ventre da tua mãe: Eu sou o SENHOR, que fiz todas as coisas, que sozinho estiquei os céus e espalhei a terra por mim mesmo.^[Segundo a leitura tradicional do texto hebraico; uma variante antiga traz "quem estava comigo?".]
 
 **25** Sou eu que desfaço os sinais dos falsos profetas e faço de bobos os adivinhos, que derrubo o conhecimento dos sábios e transformo em loucura,
 
 **26** que confirmo a palavra do meu servo^[Outra tradução possível, no plural: "dos meus servos", combinando com "os meus mensageiros".] e cumpro o conselho dos meus mensageiros, que digo a respeito de Jerusalém: "Vai ser habitada de novo", e das cidades de Judá: "Vão ser reconstruídas; vou levantar as suas ruínas",
 
-**27** que digo às profundezas: "Sequem! Eu vou secar os seus rios",
+**27** que digo à profundeza: "Seca! Eu vou secar os teus rios",
 
-**28** que digo a respeito de Ciro: "Ele é o meu pastor e vai fazer tudo o que me agrada"; ele vai dizer de Jerusalém: "Seja reconstruída", e do templo: "Sejam colocados os seus alicerces."
+**28** que digo a respeito de Ciro:^[Ciro foi o rei da Pérsia que conquistou a Babilônia e deixou os exilados voltarem para casa.] "Ele é o meu pastor e vai fazer tudo o que me agrada"; ele vai dizer de Jerusalém: "Seja reconstruída", e do templo: "Sejam colocados os seus alicerces."
 
 ## 45
 
 **1** Assim diz o SENHOR ao rei que ele escolheu,^[Hebraico mashiach, "ungido". Esse título normalmente era só do rei descendente de Davi, mas aqui é usado, de forma especial, para Ciro, o rei persa, porque Deus o escolheu para essa tarefa.] a Ciro, cuja mão direita eu seguro para subjugar nações diante dele e tirar as armas dos reis, para abrir diante dele as portas, de modo que os portões não se fechem:
 
-**2** Eu vou na frente de você e vou aplainar as montanhas;^[Segundo a leitura tradicional e um manuscrito antigo do Mar Morto; outra tradição traz "os lugares cheios de pedras".] vou quebrar as portas de bronze e vou romper as trancas de ferro.
+**2** Eu vou na frente de ti e vou aplainar as montanhas;^[Segundo a leitura tradicional e um manuscrito antigo do Mar Morto; outra tradição traz "os lugares cheios de pedras".] vou quebrar as portas de bronze e vou romper as trancas de ferro.
 
-**3** Vou dar para você os tesouros escondidos no escuro e as riquezas guardadas em segredo, para que você saiba que eu sou o SENHOR, o Deus de Israel, que chama você pelo nome.
+**3** Vou te dar os tesouros escondidos no escuro e as riquezas guardadas em segredo, para que tu saibas que eu sou o SENHOR, o Deus de Israel, que te chama pelo nome.
 
-**4** Por causa de Jacó, meu servo, e de Israel, meu escolhido, eu chamo você pelo nome e dou para você um título de honra, mesmo você não me conhecendo.
+**4** Por causa de Jacó, meu servo, e de Israel, meu escolhido, eu te chamo pelo nome e te dou um título de honra, mesmo tu não me conhecendo.
 
-**5** Eu sou o SENHOR, e não há outro; fora de mim não há Deus. Eu vou preparar você para a batalha, mesmo você não me conhecendo,
+**5** Eu sou o SENHOR, e não há outro; fora de mim não há Deus. Eu vou te preparar para a batalha, mesmo tu não me conhecendo,
 
 **6** para que, do nascente ao poente, todos saibam que não há outro além de mim. Eu sou o SENHOR, e não há outro.
 
@@ -1928,15 +1928,15 @@ status: checked
 
 **10** Ai daquele que diz ao pai: "O que você gerou?", ou à mãe: "O que você deu à luz?"
 
-**11** Assim diz o SENHOR, o Santo de Israel, aquele que formou você: Vocês me perguntam sobre as coisas que ainda vão acontecer com os meus filhos, ou me dão ordens sobre a obra das minhas mãos?^[Versículo difícil de entender; pode ser uma pergunta irônica ou uma ordem: "Perguntem-me sobre as coisas por vir".]
+**11** Assim diz o SENHOR, o Santo de Israel, aquele que te formou: Vocês me perguntam sobre as coisas que ainda vão acontecer com os meus filhos, ou me dão ordens sobre a obra das minhas mãos?^[Versículo difícil de entender; pode ser uma pergunta irônica ou uma ordem: "Perguntem-me sobre as coisas por vir".]
 
 **12** Fui eu que fiz a terra e criei os seres humanos sobre ela. As minhas próprias mãos esticaram os céus, e eu dei ordens a todas as estrelas do céu.
 
 **13** Fui eu que, com justiça, despertei ele, e eu vou aplainar todos os caminhos dele. Ele vai reconstruir a minha cidade e libertar os meus exilados, mas não por dinheiro nem por suborno, diz o SENHOR dos Exércitos.
 
-**14** Assim diz o SENHOR: Os produtos do Egito e as mercadorias de Cuxe, e aqueles sabeus, homens muito altos, vão passar para o seu lado e vão ser seus; vão caminhar atrás de você, passando acorrentados. Vão se ajoelhar diante de você e vão suplicar: "Com certeza Deus está com você, e não há nenhum outro; não há outro Deus."
+**14** Assim diz o SENHOR: Os produtos do Egito e as mercadorias de Cuxe, e aqueles sabeus, homens muito altos, vão passar para o teu lado e vão ser teus; vão caminhar atrás de ti, passando acorrentados. Vão se ajoelhar diante de ti e vão te suplicar: "Com certeza Deus está contigo, e não há nenhum outro; não há outro Deus."
 
-**15** De verdade, você é um Deus que se esconde, ó Deus de Israel, o Salvador.
+**15** De verdade, tu és um Deus que se esconde, ó Deus de Israel, o Salvador.
 
 **16** Todos vão ficar envergonhados e humilhados; os que fabricam ídolos vão sair juntos, cobertos de vergonha.
 
@@ -1988,35 +1988,35 @@ status: checked
 
 ## 47
 
-**1** Desça e sente-se no pó, ó virgem, filha da Babilônia. Sente-se no chão, sem trono, ó filha dos caldeus. Porque nunca mais vão chamar você de delicada e mimada.
+**1** Desce e senta-te no pó, ó virgem, filha da Babilônia. Senta-te no chão, sem trono, ó filha dos caldeus. Porque nunca mais vão te chamar de delicada e mimada.
 
-**2** Pegue as pedras de moinho e moa a farinha. Tire o véu, levante a saia, deixe as pernas à mostra e atravesse os rios.
+**2** Pega as pedras de moinho e mói a farinha. Tira o véu, levanta a saia, deixa as pernas à mostra e atravessa os rios.
 
-**3** A sua nudez vai ficar exposta, e a sua vergonha vai aparecer para todos verem. Vou me vingar e não vou poupar ninguém.^[Hebraico incerto aqui. Outra tradução possível: "não vou deixar ninguém interceder por você".]
+**3** A tua nudez vai ficar exposta, e a tua vergonha vai aparecer para todos verem. Vou me vingar e não vou poupar ninguém.^[Hebraico incerto aqui. Outra tradução possível: "não vou deixar ninguém interceder por ti".]
 
 **4** O nosso Resgatador, SENHOR dos Exércitos, é o seu nome, o Santo de Israel.
 
-**5** Sente-se em silêncio e entre na escuridão, ó filha dos caldeus, porque nunca mais vão chamar você de senhora dos reinos.
+**5** Senta-te em silêncio e entra na escuridão, ó filha dos caldeus, porque nunca mais vão te chamar de senhora dos reinos.
 
-**6** Fiquei irado com o meu povo, tratei a minha herança como coisa comum e os entreguei nas mãos de vocês. Vocês não tiveram compaixão deles; até com o idoso vocês foram pesados demais.
+**6** Fiquei irado com o meu povo, tratei a minha herança como coisa comum e os entreguei nas tuas mãos. Tu não tiveste compaixão deles; até com o idoso tu foste pesada demais.
 
-**7** Você disse: "Vou ser senhora para sempre." Mas você não pensou nisso com cuidado, nem se lembrou de como tudo isso ia terminar.
+**7** Tu disseste: "Vou ser senhora para sempre." Mas não pensaste nisso com cuidado, nem te lembraste de como tudo isso ia terminar.
 
-**8** Agora, então, ouça isto, você que ama os prazeres, que vive tranquila e diz no seu coração: "Eu, e mais ninguém além de mim. Nunca vou ficar viúva nem vou perder meus filhos."
+**8** Agora, então, ouve isto, tu que amas os prazeres, que vives tranquila e dizes no teu coração: "Eu, e mais ninguém além de mim. Nunca vou ficar viúva nem vou perder meus filhos."
 
-**9** Mas essas duas coisas vão vir sobre você num instante, num só dia: a perda dos filhos e a viuvez. Vão vir sobre você com toda a força, apesar das suas muitas feitiçarias e do grande poder das suas mágicas.
+**9** Mas essas duas coisas vão vir sobre ti num instante, num só dia: a perda dos filhos e a viuvez. Vão vir sobre ti com toda a força, apesar das tuas muitas feitiçarias e do grande poder das tuas mágicas.
 
-**10** Você confiou na sua maldade e disse: "Ninguém me vê." A sua sabedoria e o seu conhecimento fizeram você se desviar, e você disse no seu coração: "Eu, e mais ninguém além de mim."
+**10** Confiaste na tua maldade e disseste: "Ninguém me vê." A tua sabedoria e o teu conhecimento te fizeram desviar, e tu disseste no teu coração: "Eu, e mais ninguém além de mim."
 
-**11** Por isso vai vir sobre você uma desgraça que você não vai saber como afastar;^[Hebraico incerto aqui. Outra tradução possível: "cuja origem você não vai conhecer".] uma calamidade vai cair sobre você, e você não vai poder evitar; e de repente vai vir sobre você uma ruína que você não esperava.
+**11** Por isso vai vir sobre ti uma desgraça que tu não vais saber como afastar;^[Hebraico incerto aqui. Outra tradução possível: "cuja origem tu não vais conhecer".] uma calamidade vai cair sobre ti, e tu não vais poder evitar; e de repente vai vir sobre ti uma ruína que tu não esperavas.
 
-**12** Continue, então, com as suas mágicas e as suas muitas feitiçarias, nas quais você trabalhou tanto desde jovem. Talvez você consiga alguma vantagem, talvez você consiga assustar alguém.
+**12** Continua, então, com as tuas mágicas e as tuas muitas feitiçarias, nas quais trabalhaste tanto desde jovem. Talvez consigas alguma vantagem, talvez consigas assustar alguém.
 
-**13** Você se cansou com tantos conselhos. Que se levantem agora e salvem você os que estudam o céu, os que observam as estrelas, os que a cada lua nova anunciam o que vai acontecer com você.
+**13** Tu te cansaste com tantos conselhos. Que se levantem agora e te salvem os que estudam o céu, os que observam as estrelas, os que a cada lua nova anunciam o que vai acontecer contigo.
 
-**14** Olhem: eles são como a palha, o fogo os queima; eles não conseguem nem salvar a própria vida das chamas. Não sobra nem brasa para se aquecer, nem fogueira para se sentar perto.^[Hebraico difícil de entender no final deste versículo.]
+**14** Olha: eles são como a palha, o fogo os queima; eles não conseguem nem salvar a própria vida das chamas. Não sobra nem brasa para se aquecer, nem fogueira para se sentar perto.^[Hebraico difícil de entender no final deste versículo.]
 
-**15** Assim vão ficar para você aqueles com quem você trabalhou tanto, os seus comerciantes desde jovem. Cada um vai embora para o seu lado; não há quem salve você.
+**15** Assim vão ficar para ti aqueles com quem trabalhaste tanto, os teus comerciantes desde jovem. Cada um vai embora para o seu lado; não há quem te salve.
 
 ## 48
 
@@ -2026,23 +2026,23 @@ status: checked
 
 **3** As coisas passadas, faz muito tempo eu já as anunciei; saíram da minha boca, e eu fiz vocês ouvirem. De repente eu agi, e elas aconteceram.
 
-**4** Porque eu sabia que você é teimoso, que o seu pescoço é duro como ferro e a sua testa, dura como bronze,
+**4** Porque eu sabia que tu és teimoso, que o teu pescoço é duro como ferro e a tua testa, dura como bronze,
 
-**5** por isso eu anunciei essas coisas a você desde muito tempo; antes que acontecessem, eu fiz você ouvir, para que você não dissesse: "Foi o meu ídolo que fez isso; foi a minha imagem esculpida e a minha imagem de metal que mandaram fazer isso."
+**5** por isso eu te anunciei essas coisas desde muito tempo; antes que acontecessem, eu te fiz ouvir, para que tu não dissesses: "Foi o meu ídolo que fez isso; foi a minha imagem esculpida e a minha imagem de metal que mandaram fazer isso."
 
-**6** Você ouviu; olhe agora para tudo isto. E vocês, não vão contar? De agora em diante eu vou fazer você ouvir coisas novas, coisas escondidas que você não conhecia.
+**6** Tu ouviste; olha agora para tudo isto. E vocês, não vão contar? De agora em diante eu vou te fazer ouvir coisas novas, coisas escondidas que tu não conhecias.
 
-**7** Agora elas estão sendo criadas, não é de muito tempo atrás; antes de hoje você não tinha ouvido falar delas, para que você não diga: "Eu já sabia disso."
+**7** Agora elas estão sendo criadas, não é de muito tempo atrás; antes de hoje tu não tinhas ouvido falar delas, para que não digas: "Eu já sabia disso."
 
-**8** Você nunca ouviu nem conheceu isso; faz muito tempo que o seu ouvido não se abria. Pois eu sabia que você ia agir com muita traição e que desde que nasceu você é chamado de rebelde.
+**8** Tu nunca ouviste nem conheceste isso; faz muito tempo que o teu ouvido não se abria. Pois eu sabia que tu ias agir com muita traição e que desde que nasceste tu és chamado de rebelde.
 
-**9** Por causa do meu nome eu seguro a minha ira; por causa da minha honra eu me contenho e não elimino você.
+**9** Por causa do meu nome eu seguro a minha ira; por causa da minha honra eu me contenho e não te elimino.
 
-**10** Eu refinei você, mas não como prata; eu escolhi você na fornalha do sofrimento.^[Assim traz o Texto Massorético: "escolhi". Muitas versões antigas trazem "provei"; as duas leituras diferem por uma letra no hebraico.]
+**10** Eu te refinei, mas não como prata; eu te escolhi na fornalha do sofrimento.^[Assim traz o Texto Massorético: "escolhi". Muitas versões antigas trazem "provei"; as duas leituras diferem por uma letra no hebraico.]
 
 **11** Por causa de mim mesmo, por causa de mim mesmo eu vou agir; pois como *o meu nome* poderia ser desonrado?^[No hebraico não está claro quem faz a ação: "como seria profanado".] A minha glória eu não vou dar a outro.
 
-**12** Escute-me, ó Jacó, e você, Israel, a quem eu chamei: eu sou o mesmo; eu sou o primeiro, e eu também sou o último.
+**12** Escuta-me, ó Jacó, e tu, Israel, a quem eu chamei: eu sou o mesmo; eu sou o primeiro, e eu também sou o último.
 
 **13** A minha mão fez a terra, e a minha mão direita estendeu os céus; quando eu os chamo, todos juntos aparecem.
 
@@ -2052,11 +2052,11 @@ status: checked
 
 **16** Cheguem perto de mim e ouçam isto: desde o começo eu não falei escondido; desde o tempo em que essas coisas aconteceram, eu estava ali. E agora o Senhor DEUS me enviou, com o seu Espírito.^[A frase pode ser entendida de dois jeitos: "o Senhor DEUS me enviou, e o seu Espírito" ou "o Senhor DEUS e o seu Espírito me enviaram".]
 
-**17** Assim diz o SENHOR, o seu Resgatador, o Santo de Israel: "Eu sou o SENHOR, o seu Deus, que ensina você para o seu próprio bem, que conduz você pelo caminho que você deve seguir.
+**17** Assim diz o SENHOR, o teu Resgatador, o Santo de Israel: "Eu sou o SENHOR, o teu Deus, que te ensina para o teu próprio bem, que te conduz pelo caminho que deves seguir.
 
-**18** Se você tivesse prestado atenção nos meus mandamentos, a sua paz teria sido como um rio, e a sua justiça, como as ondas do mar.
+**18** Se tu tivesses prestado atenção nos meus mandamentos, a tua paz teria sido como um rio, e a tua justiça, como as ondas do mar.
 
-**19** A sua descendência teria sido como a areia, e os seus filhos, como os grãos de areia; o seu nome nunca seria apagado nem destruído diante de mim."
+**19** A tua descendência teria sido como a areia, e os teus filhos, como os grãos de areia; o teu nome nunca seria apagado nem destruído diante de mim."
 
 **20** Saiam da Babilônia, fujam dos caldeus! Anunciem e contem isto com gritos de alegria; espalhem essa notícia até os lugares mais distantes da terra. Digam: "O SENHOR resgatou o seu servo Jacó!"
 
@@ -2070,17 +2070,17 @@ status: checked
 
 **2** Ele fez da minha boca uma espada afiada; ele me escondeu na sombra da sua mão. Ele fez de mim uma flecha bem feita; ele me guardou na sua aljava.
 
-**3** E me disse: "Você é o meu servo, Israel, e por meio de você eu vou mostrar a minha glória."
+**3** E me disse: "Tu és o meu servo, Israel, e por meio de ti eu vou mostrar a minha glória."
 
 **4** Mas eu disse: "Trabalhei à toa; gastei as minhas forças para nada, sem nenhum resultado. Mas mesmo assim, o meu direito está com o SENHOR, e a minha recompensa, com o meu Deus."
 
 **5** E agora diz o SENHOR, aquele que me formou desde antes de eu nascer para ser o seu servo, para trazer Jacó de volta a ele e para reunir Israel a ele^[Aqui seguimos a leitura tradicional (*qere*): "para que Israel se reúna a ele". O texto escrito (*ketiv*) diz: "e para que Israel não seja arrebatado".] (pois eu tenho valor aos olhos do SENHOR, e o meu Deus tem sido a minha força);
 
-**6** ele diz: "Não basta que você seja o meu servo para restaurar as tribos de Jacó e trazer de volta os que restaram de Israel; eu vou fazer de você também luz para as nações, para que a minha salvação chegue até os lugares mais distantes da terra."
+**6** ele diz: "Não basta que tu sejas o meu servo para restaurar as tribos de Jacó e trazer de volta os que restaram de Israel; eu vou fazer de ti também luz para as nações, para que a minha salvação chegue até os lugares mais distantes da terra."
 
-**7** Assim diz o SENHOR, o Resgatador de Israel, o Santo de Israel, àquele que todos desprezam, que as nações detestam, servo dos que mandam: "Reis vão ver você e vão se levantar, e príncipes vão se prostrar, por causa do SENHOR, que é fiel, do Santo de Israel, que escolheu você."
+**7** Assim diz o SENHOR, o Resgatador de Israel, o Santo de Israel, àquele que todos desprezam, que as nações detestam, servo dos que mandam: "Reis vão te ver e vão se levantar, e príncipes vão se prostrar, por causa do SENHOR, que é fiel, do Santo de Israel, que te escolheu."
 
-**8** Assim diz o SENHOR: "No tempo certo eu respondi a você, e no dia da salvação eu ajudei você. Eu vou guardar você e fazer de você uma aliança para o povo, para restaurar a terra e repartir as heranças destruídas,
+**8** Assim diz o SENHOR: "No tempo certo eu te respondi, e no dia da salvação eu te ajudei. Eu vou te guardar e fazer de ti uma aliança para o povo, para restaurar a terra e repartir as heranças destruídas,
 
 **9** para dizer aos presos: 'Saiam!', e aos que estão na escuridão: 'Apareçam!' Eles vão se alimentar ao longo dos caminhos, e em todas as colinas sem árvores vão encontrar pasto.
 
@@ -2094,29 +2094,29 @@ status: checked
 
 **14** Mas Sião disse: "O SENHOR me abandonou; o Senhor se esqueceu de mim."
 
-**15** Será que uma mulher pode se esquecer do filho que ainda mama, e não ter compaixão do filho que ela mesma gerou? Mesmo que ela se esquecesse, eu não vou me esquecer de você.
+**15** Será que uma mulher pode se esquecer do filho que ainda mama, e não ter compaixão do filho que ela mesma gerou? Mesmo que ela se esquecesse, eu não vou me esquecer de ti.
 
-**16** Veja: eu gravei você nas palmas das minhas mãos; os seus muros estão sempre diante de mim.
+**16** Vê: eu te gravei nas palmas das minhas mãos; os teus muros estão sempre diante de mim.
 
-**17** Os seus filhos^[Outra tradução possível, seguindo os manuscritos de Qumran e a Septuaginta: "os seus construtores"; as consoantes do hebraico permitem as duas leituras.] estão com pressa de voltar; os que destruíram e arruinaram você vão embora de você.
+**17** Os teus filhos^[Outra tradução possível, seguindo os manuscritos de Qumran e a Septuaginta: "os teus construtores"; as consoantes do hebraico permitem as duas leituras.] estão com pressa de voltar; os que te destruíram e te arruinaram vão embora de ti.
 
-**18** Levante os olhos ao redor e veja: todos eles se reúnem e vêm até você. Tão certo como eu vivo, diz o SENHOR, você vai se vestir de todos eles como um enfeite e vai colocá-los em volta de si como uma noiva faz com as suas joias.
+**18** Levanta os olhos ao redor e vê: todos eles se reúnem e vêm até ti. Tão certo como eu vivo, diz o SENHOR, tu vais te vestir de todos eles como um enfeite e vais colocá-los em volta de ti como uma noiva faz com as suas joias.
 
-**19** Quanto às suas ruínas, aos seus lugares vazios e à sua terra destruída, agora vai faltar espaço para todos os seus moradores, e os que devoravam você vão estar longe.
+**19** Quanto às tuas ruínas, aos teus lugares vazios e à tua terra destruída, agora vai faltar espaço para todos os teus moradores, e os que te devoravam vão estar longe.
 
-**20** Os filhos que você achava perdidos ainda vão dizer aos seus ouvidos: "Este lugar é pequeno demais para mim; me dê espaço para eu morar."
+**20** Os filhos que tu achavas perdidos ainda vão dizer aos teus ouvidos: "Este lugar é pequeno demais para mim; me dê espaço para eu morar."
 
-**21** E você vai dizer no seu coração: "Quem gerou estes filhos para mim? Eu estava sem filhos e não podia ter filhos, eu estava no exílio e rejeitada. Quem, então, criou estes? Eu tinha ficado sozinha; estes, onde estavam?"
+**21** E tu vais dizer no teu coração: "Quem gerou estes filhos para mim? Eu estava sem filhos e não podia ter filhos, eu estava no exílio e rejeitada. Quem, então, criou estes? Eu tinha ficado sozinha; estes, onde estavam?"
 
-**22** Assim diz o Senhor DEUS: "Vejam, vou levantar a minha mão para as nações e vou erguer o meu estandarte para os povos; eles vão trazer os seus filhos nos braços, e as suas filhas vão ser carregadas nos ombros.
+**22** Assim diz o Senhor DEUS: "Vê, vou levantar a minha mão para as nações e vou erguer o meu estandarte para os povos; eles vão trazer os teus filhos nos braços, e as tuas filhas vão ser carregadas nos ombros.
 
-**23** Reis vão cuidar de vocês como pais, e as princesas deles vão cuidar de vocês como amas. Eles vão se prostrar diante de você com o rosto no chão e vão lamber o pó dos seus pés. Aí você vai saber que eu sou o SENHOR, e que os que esperam em mim não vão ficar envergonhados."
+**23** Reis vão cuidar de ti como pais, e as princesas deles vão cuidar de ti como amas. Eles vão se prostrar diante de ti com o rosto no chão e vão lamber o pó dos teus pés. Aí tu vais saber que eu sou o SENHOR, e que os que esperam em mim não vão ficar envergonhados."
 
 **24** Dá para tirar de um guerreiro o que ele tomou? Ou pode o prisioneiro de um justo^[Muitos manuscritos, inclusive os de Qumran, a Vulgata e a Peshita, trazem "de um tirano", em paralelo com o v. 25; nós seguimos o Texto Massorético, "justo".] ser libertado?
 
-**25** Mas assim diz o SENHOR: "Sim, os presos do guerreiro vão ser tirados dele, e o que o tirano tomou vai ser libertado. Eu mesmo vou lutar contra os que lutam contra você, e eu mesmo vou salvar os seus filhos.
+**25** Mas assim diz o SENHOR: "Sim, os presos do guerreiro vão ser tirados dele, e o que o tirano tomou vai ser libertado. Eu mesmo vou lutar contra os que lutam contra ti, e eu mesmo vou salvar os teus filhos.
 
-**26** Vou fazer os seus opressores comerem a própria carne, e vão ficar bêbados com o próprio sangue como se fosse vinho novo. Aí todo mundo vai saber que eu sou o SENHOR, o seu Salvador, o seu Resgatador, o Poderoso de Jacó."
+**26** Vou fazer os teus opressores comerem a própria carne, e vão ficar bêbados com o próprio sangue como se fosse vinho novo. Aí todo mundo vai saber que eu sou o SENHOR, o teu Salvador, o teu Resgatador, o Poderoso de Jacó."
 
 ## 50
 
@@ -2160,21 +2160,21 @@ status: checked
 
 **8** Pois a traça vai comê-los como a uma roupa, e o verme vai comê-los como à lã. Mas a minha justiça vai durar para sempre, e a minha salvação, para sempre.
 
-**9** Desperte, desperte, vista-se de força, ó braço do SENHOR! Desperte como nos dias antigos, nas gerações de muito tempo atrás. Não foi você que despedaçou Raabe, que atravessou o dragão com a espada?^[Raabe: aqui é o monstro do caos primordial, símbolo do mar (compare com Sl 89.11; Jó 26.12), e não a Raabe de Jericó. Em 30.7 esse mesmo nome é usado para o Egito.]
+**9** Desperta, desperta, veste-te de força, ó braço do SENHOR! Desperta como nos dias antigos, nas gerações de muito tempo atrás. Não foste tu que despedaçaste Raabe, que atravessaste o dragão com a espada?^[Raabe: aqui é o monstro do caos primordial, símbolo do mar (compare com Sl 89.11; Jó 26.12), e não a Raabe de Jericó. Em 30.7 esse mesmo nome é usado para o Egito.]
 
-**10** Não foi você que secou o mar, as águas do grande abismo, e que fez das profundezas do mar um caminho para que os resgatados passassem?
+**10** Não foste tu que secaste o mar, as águas do grande abismo, e que fizeste das profundezas do mar um caminho para que os resgatados passassem?
 
 **11** Os resgatados do SENHOR vão voltar; vão entrar em Sião com gritos de alegria, e a alegria eterna vai coroar a cabeça deles. Alegria e felicidade vão alcançá-los, e a tristeza e o choro vão fugir deles.
 
-**12** Eu, eu mesmo, sou aquele que consola vocês. Quem é você para ter medo de um homem que morre, um filho do homem que não passa de capim?
+**12** Eu, eu mesmo, sou aquele que consola vocês. Quem és tu para ter medo de um homem que morre, um filho do homem que não passa de capim?
 
-**13** E para se esquecer do SENHOR, aquele que fez você, que estendeu os céus e fez a terra? Você vive apavorado o dia inteiro por causa da fúria do opressor, quando ele se prepara para destruir. Mas onde está agora a fúria do opressor?
+**13** E para te esquecer do SENHOR, aquele que te fez, que estendeu os céus e fez a terra? Tu vives apavorado o dia inteiro por causa da fúria do opressor, quando ele se prepara para destruir. Mas onde está agora a fúria do opressor?
 
 **14** O prisioneiro acorrentado logo vai ser solto; ele não vai morrer no buraco da prisão, nem vai lhe faltar pão.
 
-**15** Pois eu sou o SENHOR, o seu Deus, que agita o mar de modo que as suas ondas rugem^[Outra tradução possível: "que acalma o mar"; o verbo hebraico permite os dois sentidos.]: SENHOR dos Exércitos é o seu nome.
+**15** Pois eu sou o SENHOR, o teu Deus, que agita o mar de modo que as suas ondas rugem^[Outra tradução possível: "que acalma o mar"; o verbo hebraico permite os dois sentidos.]: SENHOR dos Exércitos é o seu nome.
 
-**16** Pus as minhas palavras na sua boca e cobri você com a sombra da minha mão, para plantar os céus e fazer a terra, e para dizer a Sião: "Você é o meu povo."
+**16** Pus as minhas palavras na tua boca e te cobri com a sombra da minha mão, para plantar os céus e fazer a terra, e para dizer a Sião: "Tu és o meu povo."
 
 **17** Desperte, desperte! Levante-se, ó Jerusalém, você que bebeu da mão do SENHOR o copo da sua ira, que bebeu e esvaziou até o fundo o copo que faz cambalear.
 
@@ -2186,9 +2186,9 @@ status: checked
 
 **21** Portanto, ouça isto, ó aflita, bêbada, mas não de vinho.
 
-**22** Assim diz o seu Soberano, o SENHOR, o seu Deus, que defende a causa do seu povo: "Vejam, tirei da sua mão o copo que faz cambalear; o copo, o cálice da minha ira, você nunca mais vai voltar a beber.
+**22** Assim diz o teu Soberano, o SENHOR, o teu Deus, que defende a causa do seu povo: "Vê, tirei da tua mão o copo que faz cambalear; o copo, o cálice da minha ira, tu nunca mais vais voltar a beber.
 
-**23** Vou pôr esse copo nas mãos dos que atormentam você, dos que disseram a você: 'Curve-se, para que a gente passe por cima', e você fez das suas costas um chão, uma rua para os que passavam."
+**23** Vou pôr esse copo nas mãos dos que te atormentam, dos que te disseram: 'Curve-se, para que a gente passe por cima', e tu fizeste das tuas costas um chão, uma rua para os que passavam."
 
 ## 52
 
@@ -2218,7 +2218,7 @@ status: checked
 
 **13** Vejam, o meu servo vai agir com sabedoria; ele vai ser exaltado, elevado e engrandecido muito.^[Aqui começa o quarto e maior dos Cânticos do Servo (52.13-53.12). No texto hebraico o servo é uma figura sem nome; o Novo Testamento e a tradição cristã leem esta passagem como profecia de Jesus Cristo (compare com At 8.32-35; 1Pe 2.22-25). Mantemos "servo" com letra minúscula, como no original.]
 
-**14** Assim como muitos ficaram espantados ao ver ele^[No hebraico: "ao ver você"; aqui o texto muda para a segunda pessoa.] (tão desfigurada estava a aparência dele, mais do que a de qualquer homem, e a forma dele, mais do que a de qualquer ser humano),
+**14** Assim como muitos ficaram espantados ao ver ele^[No hebraico: "ao te ver"; aqui o texto muda para a segunda pessoa.] (tão desfigurada estava a aparência dele, mais do que a de qualquer homem, e a forma dele, mais do que a de qualquer ser humano),
 
 **15** assim ele vai salpicar muitas nações,^[Outra tradução possível: "assim ele vai deixar muitas nações admiradas"; o verbo hebraico aqui não é claro. A Septuaginta traz: "muitas nações vão ficar admiradas com ele".] e por causa dele os reis vão ficar calados. Pois vão ver o que nunca tinham ouvido contar e vão entender o que nunca tinham ouvido.
 
@@ -2250,39 +2250,39 @@ status: checked
 
 ## 54
 
-**1** Cante de alegria, ó mulher que não podia ter filhos, você que nunca deu à luz! Cante bem alto e grite de alegria, você que nunca teve dores de parto! Porque os filhos da mulher abandonada vão ser mais numerosos do que os filhos da que tem marido, diz o SENHOR.
+**1** Canta de alegria, ó mulher que não podia ter filhos, tu que nunca deste à luz! Canta bem alto e grita de alegria, tu que nunca tiveste dores de parto! Porque os filhos da mulher abandonada vão ser mais numerosos do que os filhos da que tem marido, diz o SENHOR.
 
-**2** Alargue o lugar da sua tenda; estiquem bem as cortinas das suas moradas, não economize. Estenda as suas cordas e firme bem as suas estacas,
+**2** Alarga o lugar da tua tenda; estiquem bem as cortinas das tuas moradas, não economizes. Estende as tuas cordas e firma bem as tuas estacas,
 
-**3** porque você vai se espalhar para a direita e para a esquerda; a sua descendência vai tomar posse das nações e vai povoar cidades que ficaram vazias.
+**3** porque tu vais te espalhar para a direita e para a esquerda; a tua descendência vai tomar posse das nações e vai povoar cidades que ficaram vazias.
 
-**4** Não tenha medo, porque você não vai ser envergonhada; não se sinta humilhada, porque você não vai ser desonrada. Você vai esquecer a vergonha da sua juventude e não vai mais se lembrar da humilhação da sua viuvez.
+**4** Não tenhas medo, porque tu não vais ser envergonhada; não te sintas humilhada, porque tu não vais ser desonrada. Tu vais esquecer a vergonha da tua juventude e não vais mais te lembrar da humilhação da tua viuvez.
 
-**5** Pois o seu Criador é o seu marido: SENHOR dos Exércitos é o seu nome. O seu Resgatador é o Santo de Israel; ele é chamado o Deus de toda a terra.
+**5** Pois o teu Criador é o teu marido: SENHOR dos Exércitos é o seu nome. O teu Resgatador é o Santo de Israel; ele é chamado o Deus de toda a terra.
 
-**6** Pois o SENHOR chamou você de volta como se você fosse uma esposa abandonada e com o espírito angustiado, como uma esposa jovem que foi rejeitada, diz o seu Deus.
+**6** Pois o SENHOR te chamou de volta como se tu fosses uma esposa abandonada e com o espírito angustiado, como uma esposa jovem que foi rejeitada, diz o teu Deus.
 
-**7** Por um breve momento eu abandonei você, mas com grande compaixão eu vou trazer você de volta.
+**7** Por um breve momento eu te abandonei, mas com grande compaixão eu vou te trazer de volta.
 
-**8** Num momento de ira, escondi o meu rosto de você por um instante; mas com bondade eterna vou ter compaixão de você, diz o SENHOR, o seu Resgatador.
+**8** Num momento de ira, escondi o meu rosto de ti por um instante; mas com bondade eterna vou ter compaixão de ti, diz o SENHOR, o teu Resgatador.
 
-**9** Pois isto para mim é como as águas de Noé:^[Alguns manuscritos trazem "como nos dias de Noé".] assim como jurei que as águas de Noé nunca mais cobririam a terra, também jurei que não vou ficar irado com você nem vou repreender você.
+**9** Pois isto para mim é como as águas de Noé:^[Alguns manuscritos trazem "como nos dias de Noé".] assim como jurei que as águas de Noé nunca mais cobririam a terra, também jurei que não vou ficar irado contigo nem vou te repreender.
 
-**10** Ainda que os montes se afastem e as colinas tremam, o meu amor fiel não vai se afastar de você, e a minha aliança de paz não vai ser abalada, diz o SENHOR, que tem compaixão de você.
+**10** Ainda que os montes se afastem e as colinas tremam, o meu amor fiel não vai se afastar de ti, e a minha aliança de paz não vai ser abalada, diz o SENHOR, que tem compaixão de ti.
 
-**11** Ó aflita, castigada pela tempestade, sem consolo! Vou colocar as suas pedras com argamassa brilhante^[Hebraico *puk*, um mineral escuro usado como cosmético; aqui, uma argamassa que brilha.] e vou pôr os seus alicerces com safiras.
+**11** Ó aflita, castigada pela tempestade, sem consolo! Vou colocar as tuas pedras com argamassa brilhante^[Hebraico *puk*, um mineral escuro usado como cosmético; aqui, uma argamassa que brilha.] e vou pôr os teus alicerces com safiras.
 
-**12** Vou fazer as suas torres de rubis, as suas portas de pedras brilhantes, e todos os seus muros de pedras preciosas.^[Os nomes das pedras no hebraico (*kadkod*, *eqdach*) não são certos.]
+**12** Vou fazer as tuas torres de rubis, as tuas portas de pedras brilhantes, e todos os teus muros de pedras preciosas.^[Os nomes das pedras no hebraico (*kadkod*, *eqdach*) não são certos.]
 
-**13** Todos os seus filhos vão ser ensinados pelo SENHOR, e grande vai ser a paz deles.
+**13** Todos os teus filhos vão ser ensinados pelo SENHOR, e grande vai ser a paz deles.
 
-**14** Você vai ser estabelecida com justiça. Vai ficar longe da opressão, porque não vai ter nada a temer, e longe do terror, porque ele não vai chegar perto de você.
+**14** Tu vais ser estabelecida com justiça. Vais ficar longe da opressão, porque não vais ter nada a temer, e longe do terror, porque ele não vai chegar perto de ti.
 
-**15** Se alguém atacar você, isso não vai vir de mim;^[Hebraico incerto aqui; o verbo pode significar "atacar" ou "se reunir contra".] quem atacar você vai cair diante de você.
+**15** Se alguém te atacar, isso não vai vir de mim;^[Hebraico incerto aqui; o verbo pode significar "atacar" ou "se reunir contra".] quem te atacar vai cair diante de ti.
 
-**16** Vejam, sou eu que crio o ferreiro que atiça as brasas no fogo e forja uma arma para o seu trabalho; e sou eu que crio o destruidor para arruinar.
+**16** Vê, sou eu que crio o ferreiro que atiça as brasas no fogo e forja uma arma para o seu trabalho; e sou eu que crio o destruidor para arruinar.
 
-**17** Nenhuma arma feita contra você vai ter sucesso, e você vai vencer qualquer acusação levantada contra você em julgamento. Esta é a herança dos servos do SENHOR, e a justiça deles vem de mim, declara o SENHOR.
+**17** Nenhuma arma feita contra ti vai ter sucesso, e tu vais vencer qualquer acusação levantada contra ti em julgamento. Esta é a herança dos servos do SENHOR, e a justiça deles vem de mim, declara o SENHOR.
 
 ## 55
 
@@ -2294,7 +2294,7 @@ status: checked
 
 **4** Vejam, eu fiz dele uma testemunha para os povos, líder e comandante das nações.
 
-**5** Vejam, você vai chamar nações que não conhece, e nações que não conhecem você vão correr para você, por causa do SENHOR, o seu Deus, o Santo de Israel, porque ele deu glória a você.
+**5** Vê, tu vais chamar nações que não conheces, e nações que não te conhecem vão correr para ti, por causa do SENHOR, o teu Deus, o Santo de Israel, porque ele te deu glória.
 
 **6** Busquem o SENHOR enquanto dá para encontrá-lo; chamem por ele enquanto ele está perto.
 
@@ -2350,21 +2350,21 @@ status: checked
 
 **5** vocês que se inflamam de desejo entre os carvalhos,^[Outra tradução possível: "que ardem de paixão pelos ídolos"; a palavra hebraica *elim* pode significar "carvalhos" (terebintos) ou "deuses/ídolos".] debaixo de toda árvore frondosa, que sacrificam crianças nos vales, embaixo das fendas das rochas?
 
-**6** As pedras lisas do riacho são a parte que cabe a você; são elas a sua sorte.^[No hebraico há um jogo de palavras entre *chalqe-nachal* ("pedras lisas do riacho") e *chelqek* ("a sua parte").] Foi para elas que você derramou ofertas de bebida e trouxe ofertas de cereal. Diante disso, será que eu vou aceitar isso calado?
+**6** As pedras lisas do riacho são a parte que cabe a ti; são elas a tua sorte.^[No hebraico há um jogo de palavras entre *chalqe-nachal* ("pedras lisas do riacho") e *chelqek* ("a tua parte").] Foi para elas que tu derramaste ofertas de bebida e trouxeste ofertas de cereal. Diante disso, será que eu vou aceitar isso calado?
 
-**7** Sobre um monte alto e elevado você preparou a sua cama, e para lá você subiu para oferecer sacrifícios.
+**7** Sobre um monte alto e elevado tu preparaste a tua cama, e para lá tu subiste para oferecer sacrifícios.
 
-**8** Atrás das portas e dos batentes você colocou os seus símbolos pagãos. Se afastando de mim, você se descobriu; você subiu e alargou a sua cama, fez acordo com aqueles cujas camas você amou, e olhou a nudez deles.^[Versículo muito difícil de entender. No final, o hebraico traz *yad*, "mão", provavelmente um eufemismo.]
+**8** Atrás das portas e dos batentes tu colocaste os teus símbolos pagãos. Afastando-te de mim, tu te descobriste; tu subiste e alargaste a tua cama, fizeste acordo com aqueles cujas camas tu amaste, e olhaste a nudez deles.^[Versículo muito difícil de entender. No final, o hebraico traz *yad*, "mão", provavelmente um eufemismo.]
 
-**9** Você foi até o rei^[Outra tradução possível: "até Moloque"; a mesma palavra hebraica pode ser lida como o título "rei" ou como o nome do deus Moloque.] com azeite e usou cada vez mais perfumes; você enviou os seus mensageiros para longe e desceu até o mundo dos mortos.
+**9** Tu foste até o rei^[Outra tradução possível: "até Moloque"; a mesma palavra hebraica pode ser lida como o título "rei" ou como o nome do deus Moloque.] com azeite e usaste cada vez mais perfumes; tu enviaste os teus mensageiros para longe e desceste até o mundo dos mortos.
 
-**10** Você se cansou com os seus muitos caminhos, mas não disse: "É inútil." Você achou força nova,^[Hebraico incerto aqui: "achou a vida da sua mão", provavelmente "achou forças renovadas".] e por isso não desanimou.
+**10** Tu te cansaste com os teus muitos caminhos, mas não disseste: "É inútil." Tu achaste força nova,^[Hebraico incerto aqui: "achaste a vida da tua mão", provavelmente "achaste forças renovadas".] e por isso não desanimaste.
 
-**11** De quem você teve medo, a quem você temeu, para me trair, para não se lembrar de mim nem se importar comigo? Não é porque eu fiquei calado, e isso já faz muito tempo,^[Hebraico incerto no final deste versículo.] que você não me teme?
+**11** De quem tu tiveste medo, a quem tu temeste, para me trair, para não te lembrar de mim nem te importar comigo? Não é porque eu fiquei calado, e isso já faz muito tempo,^[Hebraico incerto no final deste versículo.] que tu não me temes?
 
-**12** Mas eu vou mostrar a todos a sua justiça e as suas obras, e elas não vão adiantar nada para você.
+**12** Mas eu vou mostrar a todos a tua justiça e as tuas obras, e elas não vão adiantar nada para ti.
 
-**13** Quando você gritar por socorro, que a sua coleção de ídolos salve você! O vento vai levar todos eles, um sopro vai arrebatá-los. Mas quem se refugia em mim vai herdar a terra e vai possuir o meu santo monte.
+**13** Quando tu gritares por socorro, que a tua coleção de ídolos te salve! O vento vai levar todos eles, um sopro vai arrebatá-los. Mas quem se refugia em mim vai herdar a terra e vai possuir o meu santo monte.
 
 **14** E vai se dizer: "Aterrem, aterrem, preparem o caminho! Tirem os obstáculos do caminho do meu povo."
 
@@ -2384,33 +2384,33 @@ status: checked
 
 ## 58
 
-**1** Grite bem alto! Não se segure. Levante a voz como uma trombeta. Anuncie ao meu povo os seus pecados. Diga ao povo de Jacó as suas maldades.
+**1** Grita bem alto! Não te segures. Levanta a voz como uma trombeta. Anuncia ao meu povo os pecados deles. Fala ao povo de Jacó das maldades deles.
 
 **2** Dia após dia eles vêm até mim. Dizem que gostam de conhecer os meus caminhos, como se fossem um povo que faz o que é justo e não abandonou a lei do seu Deus. Pedem que eu julgue com justiça e dizem que querem estar perto de Deus.
 
-**3** "Por que jejuamos, e você não vê isso? Por que nos humilhamos, e você não repara?" Mas no dia em que vocês jejuam, cuidam só dos seus próprios interesses e exploram todos os seus trabalhadores.
+**3** "Por que jejuamos, e tu não vês isso? Por que nos humilhamos, e tu não reparas?" Mas no dia em que vocês jejuam, cuidam só dos seus próprios interesses e exploram todos os seus trabalhadores.
 
 **4** Vocês jejuam para brigar e discutir, e para bater com punhos maldosos. Jejuando desse jeito, vocês não vão fazer com que a sua voz seja ouvida lá em cima.
 
-**5** Será que é esse o jejum que eu escolhi? Um dia em que a pessoa só abaixa a cabeça? Será que é para curvar a cabeça como um junco e deitar sobre pano de saco e cinza? É isso que vocês chamam de jejum, de dia agradável ao SENHOR?
+**5** Será que é esse o jejum que eu escolhi? Um dia em que a pessoa só abaixa a cabeça? Será que é para curvar a cabeça como um junco e deitar sobre pano de saco e cinza? É isso que tu chamas de jejum, de dia agradável ao SENHOR?
 
 **6** O jejum que eu escolhi é outro: soltar as correntes da injustiça, desatar as cordas que prendem as pessoas, dar liberdade aos oprimidos e quebrar todo jugo.
 
-**7** É também repartir o seu pão com quem tem fome e receber em casa os pobres que não têm onde morar. Quando você vir alguém sem roupa, vista essa pessoa. E não vire as costas para o seu próprio parente.
+**7** É também repartir o teu pão com quem tem fome e receber em casa os pobres que não têm onde morar. Quando tu vires alguém sem roupa, veste essa pessoa. E não vires as costas para o teu próprio parente.^[No hebraico, literalmente "a tua própria carne", isto é, o teu parente.]
 
-**8** Então a sua luz vai brilhar como o sol da manhã, e a sua cura vai chegar depressa. O que é justo vai abrir o caminho diante de você, e a glória do SENHOR vai proteger você por trás.
+**8** Então a tua luz vai brilhar como o sol da manhã, e a tua cura vai chegar depressa. O que é justo vai abrir o caminho diante de ti, e a glória do SENHOR vai te proteger por trás.
 
-**9** Então você vai chamar, e o SENHOR vai responder. Você vai gritar por socorro, e ele vai dizer: "Estou aqui." Se vocês tirarem do meio de vocês o jugo que oprime, o dedo que acusa e a fala maldosa,
+**9** Então tu vais chamar, e o SENHOR vai responder. Tu vais gritar por socorro, e ele vai dizer: "Estou aqui." Se tu tirares do meio de ti o jugo que oprime, o dedo que acusa e a fala maldosa,
 
-**10** e se vocês se dedicarem de coração a quem tem fome e ajudarem quem está sofrendo, então a luz de vocês vai brilhar na escuridão, e a noite de vocês vai ficar como o meio-dia.
+**10** e se tu te dedicares de coração a quem tem fome^[No hebraico, literalmente "se tu derramares a tua alma para quem tem fome".] e ajudares quem está sofrendo, então a tua luz vai brilhar na escuridão, e a tua noite vai ficar como o meio-dia.
 
-**11** O SENHOR vai guiar você sempre. Vai satisfazer você mesmo em lugares secos^[Sentido incerto no hebraico; talvez "nos tempos de seca".] e vai dar força aos seus ossos. Você será como um jardim bem regado, como uma fonte que nunca seca.
+**11** O SENHOR vai te guiar sempre. Vai te satisfazer mesmo em lugares secos^[Sentido incerto no hebraico; talvez "nos tempos de seca".] e vai dar força aos teus ossos. Tu serás como um jardim bem regado, como uma fonte que nunca seca.
 
-**12** Os seus descendentes vão reconstruir as ruínas antigas. Você vai levantar de novo os alicerces de muitas gerações passadas. Vão chamar você de "quem conserta os muros quebrados" e "quem reconstrói as ruas para as pessoas morarem".
+**12** Os teus descendentes vão reconstruir as ruínas antigas. Tu vais levantar de novo os alicerces de muitas gerações passadas. Vão te chamar de "quem conserta os muros quebrados" e "quem reconstrói as ruas para as pessoas morarem".
 
-**13** Se vocês não desrespeitarem o sábado, se não cuidarem dos seus próprios interesses no meu dia santo, se chamarem o sábado de dia de alegria e o dia santo do SENHOR de dia honrado; se vocês o honrarem, deixando de seguir os seus próprios caminhos, de buscar interesse próprio e de falar palavras vazias,
+**13** Se tu não desrespeitares o sábado, se não cuidares dos teus próprios interesses no meu dia santo, se chamares o sábado de dia de alegria e o dia santo do SENHOR de dia honrado; se tu o honrares, deixando de seguir os teus próprios caminhos, de buscar interesse próprio e de falar palavras vazias,
 
-**14** então vocês vão se alegrar no SENHOR. Eu vou fazer vocês triunfarem sobre as alturas da terra. Vou alimentar vocês com a herança de Jacó, o seu pai. Foi a boca do SENHOR que falou.
+**14** então tu vais te alegrar no SENHOR. Eu vou te fazer triunfar sobre as alturas da terra. Vou te alimentar com a herança de Jacó, o teu pai. Foi a boca do SENHOR que falou.
 
 ## 59
 
@@ -2436,7 +2436,7 @@ status: checked
 
 **11** Todos nós rugimos como ursos e gememos tristes como pombas. Esperamos a justiça, mas ela não vem. Esperamos a salvação, mas ela está longe de nós.
 
-**12** Porque os nossos pecados se multiplicaram diante de você. As nossas maldades testemunham contra nós. Os nossos pecados estão sempre conosco, e nós conhecemos bem as nossas maldades:
+**12** Porque os nossos pecados se multiplicaram diante de ti. As nossas maldades testemunham contra nós. Os nossos pecados estão sempre conosco, e nós conhecemos bem as nossas maldades:
 
 **13** nós nos rebelamos e negamos o SENHOR. Deixamos de seguir o nosso Deus. Falamos de opressão e de rebeldia. Pensamos e falamos mentiras que vêm do coração.
 
@@ -2454,51 +2454,51 @@ status: checked
 
 **20** O Resgatador vai vir a Sião. Ele vai vir para os que em Jacó se afastarem do pecado, diz o SENHOR.
 
-**21** Quanto a mim, este é o meu acordo com eles, diz o SENHOR: o meu Espírito, que está sobre você, e as minhas palavras, que eu pus na sua boca, vão ficar na sua boca, na boca dos seus filhos e na boca dos filhos dos seus filhos, diz o SENHOR, desde agora e para sempre.
+**21** Quanto a mim, este é o meu acordo com eles, diz o SENHOR: o meu Espírito, que está sobre ti, e as minhas palavras, que eu pus na tua boca, vão ficar na tua boca, na boca dos teus filhos e na boca dos filhos dos teus filhos, diz o SENHOR, desde agora e para sempre.
 
 ## 60
 
-**1** Levante-se e brilhe! A sua luz chegou. A glória do SENHOR nasce sobre você.
+**1** Levanta-te e brilha! A tua luz chegou. A glória do SENHOR nasce sobre ti.
 
-**2** Escutem: as trevas vão cobrir a terra, e a escuridão profunda vai cobrir os povos. Mas sobre você o SENHOR vai brilhar, e a glória dele vai aparecer sobre você.
+**2** Olha: as trevas vão cobrir a terra, e a escuridão profunda vai cobrir os povos. Mas sobre ti o SENHOR vai brilhar, e a glória dele vai aparecer sobre ti.
 
-**3** As nações vão caminhar em direção à sua luz. Os reis vão caminhar em direção ao brilho do seu amanhecer.
+**3** As nações vão caminhar em direção à tua luz. Os reis vão caminhar em direção ao brilho do teu amanhecer.
 
-**4** Olhe ao redor: todos eles se reúnem e vêm até você. Os seus filhos vêm de longe. As suas filhas são trazidas no colo.
+**4** Olha ao redor: todos eles se reúnem e vêm até ti. Os teus filhos vêm de longe. As tuas filhas são trazidas no colo.
 
-**5** Então você vai ver isso e vai ficar radiante. O seu coração vai bater forte de alegria, porque as riquezas do mar vão vir para você, e a riqueza das nações vai chegar até você.
+**5** Então tu vais ver isso e vais ficar radiante. O teu coração vai bater forte de alegria, porque as riquezas do mar vão vir para ti, e a riqueza das nações vai chegar até ti.
 
-**6** Uma multidão de camelos vai cobrir a sua terra, os camelos jovens de Midiã e de Efá. Todos eles virão de Sabá, trazendo ouro e incenso, e vão anunciar os louvores do SENHOR.
+**6** Uma multidão de camelos vai cobrir a tua terra, os camelos jovens de Midiã e de Efá. Todos eles virão de Sabá, trazendo ouro e incenso, e vão anunciar os louvores do SENHOR.
 
-**7** Todos os rebanhos de Quedar vão se reunir com você. Os carneiros de Nebaiote vão servir você. Eles vão subir ao meu altar como oferta aceitável, e eu vou glorificar a casa da minha glória.
+**7** Todos os rebanhos de Quedar vão se reunir contigo. Os carneiros de Nebaiote vão te servir. Eles vão subir ao meu altar como oferta aceitável, e eu vou glorificar a casa da minha glória.
 
 **8** Quem são estes que voam como nuvens, como pombas voando para os seus ninhos?
 
-**9** As terras distantes do mar vão esperar por mim, e na frente vão vir os navios de Társis, trazendo de longe os seus filhos, com a prata e o ouro deles, para o nome do SENHOR, seu Deus, e para o Santo de Israel, porque ele glorificou você.
+**9** As terras distantes do mar vão esperar por mim, e na frente vão vir os navios de Társis, trazendo de longe os teus filhos, com a prata e o ouro deles, para o nome do SENHOR, teu Deus, e para o Santo de Israel, porque ele te glorificou.
 
-**10** Estrangeiros vão reconstruir os seus muros, e os reis deles vão servir você. Porque na minha ira eu feri você, mas na minha bondade eu tive compaixão de você.
+**10** Estrangeiros vão reconstruir os teus muros, e os reis deles vão te servir. Porque na minha ira eu te feri, mas na minha bondade eu tive compaixão de ti.
 
-**11** As suas portas vão ficar sempre abertas. Elas não vão se fechar nem de dia nem de noite, para que tragam até você a riqueza das nações, com os reis delas vindo em cortejo.
+**11** As tuas portas vão ficar sempre abertas. Elas não vão se fechar nem de dia nem de noite, para que tragam até ti a riqueza das nações, com os reis delas vindo em cortejo.
 
-**12** Porque a nação e o reino que não servirem você vão desaparecer. Essas nações serão totalmente destruídas.
+**12** Porque a nação e o reino que não te servirem vão desaparecer. Essas nações serão totalmente destruídas.
 
-**13** A glória do Líbano vai chegar até você: o cipreste, o pinheiro e o buxo,^[Não se sabe ao certo quais são essas árvores.] todos juntos, para deixar bonito o lugar do meu santuário. E eu vou honrar o lugar onde ponho os meus pés.
+**13** A glória do Líbano vai chegar até ti: o cipreste, o pinheiro e o buxo,^[Não se sabe ao certo quais são essas árvores.] todos juntos, para deixar bonito o lugar do meu santuário. E eu vou honrar o lugar onde ponho os meus pés.
 
-**14** Os filhos dos que oprimiram você virão até você, curvados. Todos os que desprezaram você vão se ajoelhar diante dos seus pés. E vão chamar você de "Cidade do SENHOR", "Sião do Santo de Israel".
+**14** Os filhos dos que te oprimiram virão até ti, curvados. Todos os que te desprezaram vão se ajoelhar diante dos teus pés. E vão te chamar de "Cidade do SENHOR", "Sião do Santo de Israel".
 
-**15** Em vez de ser abandonada e odiada, sem que ninguém passasse perto de você, eu vou fazer de você um orgulho para sempre, uma alegria de geração em geração.
+**15** Em vez de seres abandonada e odiada, sem que ninguém passasse perto de ti, eu vou fazer de ti um orgulho para sempre, uma alegria de geração em geração.
 
-**16** Você vai mamar o leite das nações. Vai ser alimentada como no peito dos reis. E vai saber que eu, o SENHOR, sou o seu Salvador, o seu Resgatador, o Poderoso de Jacó.
+**16** Tu vais mamar o leite das nações. Vais ser alimentada como no peito dos reis. E vais saber que eu, o SENHOR, sou o teu Salvador, o teu Resgatador, o Poderoso de Jacó.
 
-**17** Em vez de bronze eu vou trazer ouro. Em vez de ferro, vou trazer prata. Em vez de madeira, bronze. Em vez de pedras, ferro. Vou fazer a paz cuidar de vocês, e o que é justo vai governar vocês.
+**17** Em vez de bronze eu vou trazer ouro. Em vez de ferro, vou trazer prata. Em vez de madeira, bronze. Em vez de pedras, ferro. Vou fazer a paz cuidar de ti, e o que é justo vai te governar.
 
-**18** Nunca mais se vai ouvir falar de violência na sua terra, nem de destruição e ruína dentro das suas fronteiras. Você vai chamar os seus muros de "Salvação", e as suas portas, de "Louvor".
+**18** Nunca mais se vai ouvir falar de violência na tua terra, nem de destruição e ruína dentro das tuas fronteiras. Tu vais chamar os teus muros de "Salvação", e as tuas portas, de "Louvor".
 
-**19** O sol não vai mais ser a sua luz de dia. O brilho da lua não vai mais iluminar você. Mas o SENHOR vai ser a sua luz para sempre, e o seu Deus, a sua glória.
+**19** O sol não vai mais ser a tua luz de dia. O brilho da lua não vai mais te iluminar. Mas o SENHOR vai ser a tua luz para sempre, e o teu Deus, a tua glória.
 
-**20** O seu sol nunca mais vai se pôr, e a sua lua nunca mais vai minguar. Porque o SENHOR vai ser a sua luz para sempre, e os dias do seu luto vão chegar ao fim.
+**20** O teu sol nunca mais vai se pôr, e a tua lua nunca mais vai minguar. Porque o SENHOR vai ser a tua luz para sempre, e os dias do teu luto vão chegar ao fim.
 
-**21** E todo o seu povo será justo. Para sempre eles vão possuir a terra. Serão como um broto novo que eu plantei, obra das minhas mãos, para que eu seja glorificado.
+**21** E todo o teu povo será justo. Para sempre eles vão possuir a terra. Serão como um broto novo que eu plantei, obra das minhas mãos, para que eu seja glorificado.
 
 **22** O menor vai se tornar mil, e o mais fraco vai se tornar uma nação poderosa. Eu, o SENHOR, vou fazer isso rápido, no tempo certo.
 
@@ -2508,7 +2508,7 @@ status: checked
 
 **2** para anunciar o ano de bênção do SENHOR e o dia em que o nosso Deus vai fazer justiça, e para consolar todos os que choram;
 
-**3** para cuidar dos que choram em Sião, dando a eles um enfeite bonito na cabeça no lugar de cinza, óleo de alegria no lugar de tristeza, um manto de louvor no lugar de um espírito triste. E eles serão chamados "árvores fortes que fazem o que é justo", plantação do SENHOR, para que ele seja glorificado.
+**3** para cuidar dos que choram em Sião, dando a eles um enfeite bonito na cabeça no lugar de cinza,^[No hebraico, há um jogo de palavras: "enfeite" (pe'er) soa parecido com "cinza" (efer).] óleo de alegria no lugar de tristeza, um manto de louvor no lugar de um espírito triste. E eles serão chamados "árvores fortes que fazem o que é justo", plantação do SENHOR, para que ele seja glorificado.
 
 **4** Eles vão reconstruir as ruínas antigas. Vão levantar de novo os lugares destruídos há muito tempo. Vão renovar as cidades arruinadas, que ficaram desertas de geração em geração.
 
@@ -2516,13 +2516,13 @@ status: checked
 
 **6** Mas vocês serão chamados sacerdotes do SENHOR. Vão chamar vocês de ministros do nosso Deus. Vocês vão comer as riquezas das nações, e vão se orgulhar da glória delas.^[Sentido incerto no hebraico aqui; talvez "e vão se estabelecer com a riqueza delas".]
 
-**7** Em vez da vergonha de vocês, vão receber porção em dobro. Em vez da humilhação, vão se alegrar com a herança que vão ganhar. Por isso, na terra de vocês vão possuir o dobro, e vão ter alegria para sempre.
+**7** Em vez da vergonha de vocês, vão receber porção em dobro. Em vez da humilhação, vão se alegrar com a herança que vão ganhar. Por isso, na terra de vocês vão possuir o dobro, e vão ter alegria para sempre.^[No hebraico, este versículo muda entre falar diretamente com vocês e falar sobre eles na terceira pessoa.]
 
 **8** Porque eu, o SENHOR, amo a justiça e odeio quando roubam para depois trazer a oferta a mim.^[Alguns manuscritos e traduções antigas trazem aqui "odeio a injustiça" no lugar de "odeio o roubo".] Vou dar a eles com fidelidade a recompensa deles, e vou fazer com eles uma aliança para sempre.
 
 **9** Os filhos de vocês serão conhecidos entre as nações, e os netos de vocês, no meio dos povos. Todos os que virem vocês vão reconhecer que vocês são o povo que o SENHOR abençoou.
 
-**10** Eu me alegro muito no SENHOR, todo o meu ser exulta no meu Deus. Porque ele me vestiu com as roupas da salvação. Ele me cobriu com o manto do que é justo, como um noivo que se enfeita com uma coroa no dia do casamento, e como uma noiva que se enfeita com joias.
+**10** Eu me alegro muito no SENHOR, todo o meu ser exulta no meu Deus. Porque ele me vestiu com as roupas da salvação. Ele me cobriu com o manto do que é justo, como um noivo que se enfeita com uma coroa no dia do casamento,^[No hebraico, literalmente "como o noivo que atua como sacerdote", usando um enfeite na cabeça.] e como uma noiva que se enfeita com joias.
 
 **11** Porque, assim como a terra faz crescer as plantas, e como o jardim faz brotar o que foi plantado nele, assim o Senhor DEUS vai fazer brotar o que é justo e o louvor diante de todas as nações.
 
@@ -2534,7 +2534,7 @@ status: checked
 
 **3** Você vai ser uma coroa de glória na mão do SENHOR, e uma coroa real na mão do seu Deus.
 
-**4** Nunca mais vão chamar você de "Abandonada", nem vão chamar a sua terra de "Deserta". Mas você vai ser chamada "O Meu Prazer Está Nela", e a sua terra vai ser chamada "Casada". Porque o SENHOR se agrada de você, e a sua terra vai ser como uma esposa.
+**4** Nunca mais vão chamar você de "Abandonada", nem vão chamar a sua terra de "Deserta". Mas você vai ser chamada "O Meu Prazer Está Nela",^[No hebraico, Hefzibá, "o meu prazer está nela".] e a sua terra vai ser chamada "Casada".^[No hebraico, Beulá, "casada" ou "desposada".] Porque o SENHOR se agrada de você, e a sua terra vai ser como uma esposa.
 
 **5** Porque, assim como um jovem se casa com uma moça virgem, assim os seus filhos vão se unir a você;^[Algumas cópias antigas trazem aqui "os seus construtores" no lugar de "os seus filhos".] e, como um noivo se alegra com a noiva, assim o seu Deus vai se alegrar com você.
 
@@ -2542,7 +2542,7 @@ status: checked
 
 **7** e não deixem ele descansar, até que ele firme Jerusalém e a transforme em motivo de louvor na terra.
 
-**8** O SENHOR jurou pela sua mão direita e pelo seu braço forte: "Nunca mais vou dar o seu trigo de comida para os seus inimigos. Os estrangeiros nunca mais vão beber o vinho pelo qual você trabalhou.
+**8** O SENHOR jurou pela sua mão direita e pelo seu braço forte: "Nunca mais vou dar o teu trigo de comida para os teus inimigos. Os estrangeiros nunca mais vão beber o vinho pelo qual tu trabalhaste.
 
 **9** Mas quem colher o trigo vai comer dele e louvar o SENHOR. E quem colher as uvas vai beber o vinho no pátio do meu santuário."
 
@@ -2556,7 +2556,7 @@ status: checked
 
 **1** "Quem é este que vem de Edom, da cidade de Bozra, com roupas tingidas de vermelho? Este, com roupas cheias de grandeza, andando com toda a sua força?" "Sou eu, que falo o que é justo, e tenho poder para salvar."
 
-**2** "Por que a sua roupa está vermelha, como a roupa de quem pisa uvas no lagar?"
+**2** "Por que a tua roupa está vermelha, como a roupa de quem pisa uvas no lagar?"
 
 **3** "Eu pisei sozinho no lagar. Ninguém dos povos estava comigo. Eu os pisei com raiva e os esmaguei com furor. O sangue deles respingou nas minhas roupas, e sujou toda a minha vestimenta.
 
@@ -2580,41 +2580,41 @@ status: checked
 
 **13** aquele que os guiou pelas águas profundas, como um cavalo correndo no deserto, sem que tropeçassem?"
 
-**14** Como o gado que desce para o vale, o Espírito do SENHOR deu descanso a eles. Assim você guiou o seu povo, para fazer um nome glorioso para você.
+**14** Como o gado que desce para o vale, o Espírito do SENHOR deu descanso a eles. Assim tu guiaste o teu povo, para fazer um nome glorioso para ti.
 
-**15** Olhe dos céus e veja, da sua morada santa e gloriosa. Onde estão o seu zelo e o seu poder? Onde está a sua compaixão por mim? Parece que você segurou o seu coração.
+**15** Olha dos céus e vê, da tua morada santa e gloriosa. Onde estão o teu zelo e o teu poder? Onde está a tua compaixão por mim? Parece que tu seguraste o teu coração.
 
-**16** Porque você é o nosso Pai, mesmo que Abraão não nos conheça e Israel não nos reconheça. Você, SENHOR, é o nosso Pai. "O nosso Resgatador desde sempre", esse é o seu nome.
+**16** Porque tu és o nosso Pai, mesmo que Abraão não nos conheça e Israel não nos reconheça. Tu, SENHOR, és o nosso Pai. "O nosso Resgatador desde sempre", esse é o teu nome.
 
-**17** Por que, SENHOR, você faz a gente se desviar dos seus caminhos e endurece o nosso coração, para que a gente não tema você? Volte para nós, por amor dos seus servos, das tribos que são a sua herança.
+**17** Por que, SENHOR, tu fazes a gente se desviar dos teus caminhos e endureces o nosso coração, para que a gente não te tema? Volta para nós, por amor dos teus servos, das tribos que são a tua herança.
 
-**18** Por pouco tempo o seu povo santo teve *a terra* como herança;^[O hebraico deste versículo não diz claramente do que se trata; a frase está incompleta.] depois os nossos adversários pisaram o seu santuário.
+**18** Por pouco tempo o teu povo santo teve *a terra* como herança;^[O hebraico deste versículo não diz claramente do que se trata; a frase está incompleta.] depois os nossos adversários pisaram o teu santuário.
 
-**19** Já faz muito tempo que somos como um povo que você nunca governou, como um povo que nunca chamou pelo seu nome. Ah, se você rasgasse os céus e descesse! Diante de você até os montes tremeriam!
+**19** Já faz muito tempo que somos como um povo que tu nunca governaste, como um povo que nunca chamou pelo teu nome. Ah, se tu rasgasses os céus e descesses! Diante de ti até os montes tremeriam!
 
 ## 64
 
-**1** Assim como o fogo acende os gravetos^[O hebraico deste trecho não é claro.] e faz a água ferver, *desça* e faça o seu nome ser conhecido pelos seus adversários, para que as nações tremam diante de você!
+**1** Assim como o fogo acende os gravetos^[O hebraico deste trecho não é claro.] e faz a água ferver, *desce* e torna o teu nome conhecido pelos teus adversários, para que as nações tremam diante de ti!
 
-**2** Quando você fez coisas assustadoras que a gente não esperava, você desceu, e diante de você os montes tremeram.
+**2** Quando tu fizeste coisas assustadoras que a gente não esperava, tu desceste, e diante de ti os montes tremeram.
 
-**3** Desde os tempos antigos, ninguém nunca ouviu, ninguém nunca percebeu, e nenhum olho jamais viu outro deus além de você, que age em favor de quem espera nele.
+**3** Desde os tempos antigos, ninguém nunca ouviu, ninguém nunca percebeu, e nenhum olho jamais viu outro deus além de ti, que age em favor de quem espera nele.
 
-**4** Você vem ao encontro de quem faz com alegria o que é justo, de quem se lembra de você em tudo o que faz. Mas você se irou, porque pecamos. Há muito tempo estamos presos nos nossos pecados. Será que ainda podemos ser salvos?^[Este versículo é difícil de entender no hebraico.]
+**4** Tu vens ao encontro de quem faz com alegria o que é justo, de quem se lembra de ti em tudo o que faz. Mas tu te iraste, porque pecamos. Há muito tempo estamos presos nos nossos pecados. Será que ainda podemos ser salvos?^[Este versículo é difícil de entender no hebraico.]
 
-**5** Todos nós somos como uma pessoa impura, e todas as coisas boas e justas que fizemos são como um trapo sujo. Todos nós murchamos como uma folha, e os nossos pecados nos arrastam como o vento.
+**5** Todos nós somos como uma pessoa impura, e todas as coisas boas e justas que fizemos são como um trapo sujo.^[No hebraico, literalmente como uma roupa manchada de sangue de menstruação, uma imagem forte de impureza.] Todos nós murchamos como uma folha, e os nossos pecados nos arrastam como o vento.
 
-**6** Não há ninguém que chame pelo seu nome, ninguém que se levante para se apegar a você. Porque você escondeu de nós o seu rosto e nos entregou ao poder dos nossos próprios pecados.^[Outra tradução possível: "e nos destruiu por causa dos nossos pecados".]
+**6** Não há ninguém que chame pelo teu nome, ninguém que se levante para se apegar a ti. Porque tu escondeste de nós o teu rosto e nos entregaste ao poder dos nossos próprios pecados.^[Outra tradução possível: "e nos destruiu por causa dos nossos pecados".]
 
-**7** Mas agora, SENHOR, você é o nosso Pai. Nós somos o barro, e você é o oleiro que nos molda. Todos nós somos obra das suas mãos.
+**7** Mas agora, SENHOR, tu és o nosso Pai. Nós somos o barro, e tu és o oleiro que nos molda. Todos nós somos obra das tuas mãos.
 
-**8** Não fique irado demais, SENHOR, e não se lembre para sempre dos nossos pecados. Olhe para nós, nós pedimos: todos nós somos o seu povo.
+**8** Não fiques irado demais, SENHOR, e não te lembres para sempre dos nossos pecados. Olha para nós, nós pedimos: todos nós somos o teu povo.
 
-**9** As suas cidades santas viraram um deserto. Sião virou um deserto. Jerusalém virou uma ruína.
+**9** As tuas cidades santas viraram um deserto. Sião virou um deserto. Jerusalém virou uma ruína.
 
-**10** A nossa casa santa e gloriosa, onde os nossos pais louvavam você, foi destruída pelo fogo. E tudo o que era precioso para nós virou ruína.
+**10** A nossa casa santa e gloriosa, onde os nossos pais te louvavam, foi destruída pelo fogo. E tudo o que era precioso para nós virou ruína.
 
-**11** Diante disso, SENHOR, você ainda vai se segurar? Vai ficar calado e nos castigar mais do que devia?
+**11** Diante disso, SENHOR, tu ainda vais te segurar? Vais ficar calado e nos castigar mais do que devias?
 
 ## 65
 
@@ -2638,9 +2638,9 @@ status: checked
 
 **10** Sarom vai se tornar pasto para os rebanhos, e o vale de Acor, lugar de descanso para o gado, para o meu povo que me buscou.
 
-**11** Mas vocês, que abandonam o SENHOR, que se esquecem do meu monte santo, que põem uma mesa para o *deus* Gade, *o deus da sorte,* e enchem taças de vinho para o *deus* Meni, *o deus do destino*,
+**11** Mas vocês, que abandonam o SENHOR, que se esquecem do meu monte santo, que põem uma mesa para o *deus* Gade, *o deus da sorte,* e enchem taças de vinho para o *deus* Meni, *o deus do destino*,^[Gade e Meni eram deuses cultuados pelos povos vizinhos de Israel.]
 
-**12** eu vou destinar vocês à espada, e todos vocês vão se curvar para a matança. Porque eu chamei, e ninguém respondeu. Eu falei, e ninguém ouviu. Mas vocês fizeram o que era mau aos meus olhos e escolheram o que não me agrada."
+**12** eu vou destinar vocês à espada,^[No hebraico, há um jogo de palavras entre "Meni" (o deus do destino, v. 11) e "eu destinarei" (maniti).] e todos vocês vão se curvar para a matança. Porque eu chamei, e ninguém respondeu. Eu falei, e ninguém ouviu. Mas vocês fizeram o que era mau aos meus olhos e escolheram o que não me agrada."
 
 **13** Por isso, assim diz o Senhor DEUS: "Escutem: os meus servos vão comer, mas vocês vão passar fome. Os meus servos vão beber, mas vocês vão ter sede. Os meus servos vão se alegrar, mas vocês vão passar vergonha.
 
@@ -2648,7 +2648,7 @@ status: checked
 
 **15** Vocês vão deixar o nome de vocês como uma maldição para os meus escolhidos. O Senhor DEUS vai matar vocês, mas aos seus servos vai dar outro nome,
 
-**16** de modo que quem quiser abençoar alguém na terra vai abençoar pelo Deus da verdade, e quem jurar na terra vai jurar pelo Deus da verdade. Porque as angústias do passado serão esquecidas e vão sumir da minha vista.
+**16** de modo que quem quiser abençoar alguém na terra vai abençoar pelo Deus da verdade,^[No hebraico, literalmente "o Deus do amém", isto é, o Deus fiel e verdadeiro.] e quem jurar na terra vai jurar pelo Deus da verdade. Porque as angústias do passado serão esquecidas e vão sumir da minha vista.
 
 **17** Porque eu vou criar novos céus e uma nova terra. Ninguém mais vai lembrar das coisas passadas, elas nem vão vir à mente.
 

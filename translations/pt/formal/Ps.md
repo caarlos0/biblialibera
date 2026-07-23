@@ -32,11 +32,11 @@ status: checked
 
 **6** "Fui eu que constituí o meu rei em Sião, o meu monte santo."
 
-**7** Vou proclamar o decreto do SENHOR. Ele me disse: "Você é meu filho; eu hoje o gerei.
+**7** Vou proclamar o decreto do SENHOR. Ele me disse: "Tu és meu filho; eu hoje te gerei.
 
-**8** Peça-me, e eu lhe darei as nações como herança e os confins da terra como sua propriedade.
+**8** Pede-me, e eu te darei as nações como herança e os confins da terra como tua propriedade.
 
-**9** Você as quebrará^[Ou: "as governará", leitura da antiga tradução grega.] com cetro de ferro e as despedaçará como a um vaso de oleiro."
+**9** Tu as quebrarás^[Ou: "as governará", leitura da antiga tradução grega.] com cetro de ferro e as despedaçarás como a um vaso de oleiro."
 
 **10** Agora, pois, ó reis, sejam sensatos; aceitem a advertência, juízes da terra.
 
@@ -52,7 +52,7 @@ status: checked
 
 **3** Muitos dizem a meu respeito: "Para ele não há salvação em Deus". Selá^[Selá: termo hebraico frequente nos Salmos, de sentido incerto; provavelmente uma pausa ou indicação musical.]
 
-**4** Mas você, SENHOR, é o escudo que me protege; é a minha glória e quem levanta a minha cabeça.
+**4** Mas tu, SENHOR, és o escudo que me protege; és a minha glória e quem levanta a minha cabeça.
 
 **5** Em alta voz clamo ao SENHOR, e ele me responde do seu santo monte. Selá
 
@@ -60,7 +60,7 @@ status: checked
 
 **7** Não tenho medo das dezenas de milhares que de todos os lados se põem contra mim.
 
-**8** Levante-se, SENHOR! Salve-me, meu Deus! Pois você feriu no queixo todos os meus inimigos; quebrou os dentes dos ímpios.
+**8** Levanta-te, SENHOR! Salva-me, meu Deus! Pois tu feriste no queixo todos os meus inimigos; quebraste os dentes dos ímpios.
 
 **9** Do SENHOR vem a salvação; que a sua bênção esteja sobre o seu povo. Selá
 
@@ -68,7 +68,7 @@ status: checked
 
 **1** Ao regente do coro^[Hebraico: lamnatseach, provavelmente o responsável pela música no templo.], com instrumentos de cordas. Salmo de Davi.
 
-**2** Quando eu clamar, responda-me, ó Deus da minha justiça! Na angústia você me deu alívio; tenha compaixão de mim e ouça a minha oração.
+**2** Quando eu clamar, responde-me, ó Deus da minha justiça! Na angústia tu me deste alívio; tem compaixão de mim e ouve a minha oração.
 
 **3** Vocês, homens, até quando transformarão a minha glória em desonra? Até quando amarão o que é vão e buscarão a mentira? Selá
 
@@ -78,53 +78,53 @@ status: checked
 
 **6** Ofereçam sacrifícios de justiça e confiem no SENHOR.
 
-**7** Muitos perguntam: "Quem nos mostrará o bem?" Faça brilhar sobre nós, SENHOR, a luz do seu rosto!
+**7** Muitos perguntam: "Quem nos mostrará o bem?" Levanta sobre nós, SENHOR, a luz do teu rosto!
 
-**8** Você encheu de alegria o meu coração, alegria maior do que a deles quando o trigo e o vinho são abundantes.
+**8** Tu encheste de alegria o meu coração, alegria maior do que a deles quando o trigo e o vinho são abundantes.
 
-**9** Em paz me deito e logo adormeço, pois só você, SENHOR, me faz morar em segurança.
+**9** Em paz me deito e logo adormeço, pois só tu, SENHOR, me fazes morar em segurança.
 
 ## 5
 
 **1** Ao regente do coro, para flautas^[Hebraico: nechilot, termo de sentido incerto, talvez "flautas".]. Salmo de Davi.
 
-**2** Dê ouvidos às minhas palavras, SENHOR; considere o meu gemido.
+**2** Dá ouvidos às minhas palavras, SENHOR; considera o meu gemido.
 
-**3** Atenda à voz do meu clamor, meu Rei e meu Deus, pois é a você que eu dirijo a minha oração.
+**3** Atende à voz do meu clamor, meu Rei e meu Deus, pois é a ti que eu dirijo a minha oração.
 
-**4** SENHOR, de manhã você ouve a minha voz; de manhã apresento a você o meu pedido e fico esperando.
+**4** SENHOR, de manhã tu ouves a minha voz; de manhã apresento a ti o meu pedido e fico esperando.
 
-**5** Pois você não é um Deus que tenha prazer na maldade; o mal não pode habitar com você.
+**5** Pois tu não és um Deus que tenha prazer na maldade; o mal não pode habitar contigo.
 
-**6** Os arrogantes não podem permanecer diante dos seus olhos; você odeia todos os que praticam a iniquidade.
+**6** Os arrogantes não podem permanecer diante dos teus olhos; tu odeias todos os que praticam a iniquidade.
 
-**7** Você destrói os que falam mentira; o SENHOR detesta o homem sanguinário e enganador.
+**7** Tu destróis os que falam mentira; o SENHOR detesta o homem sanguinário e enganador.
 
-**8** Eu, porém, pela sua grande bondade leal, entrarei na sua casa; voltado para o seu santo templo, me prostrarei com temor.
+**8** Eu, porém, pela tua grande bondade leal, entrarei na tua casa; voltado para o teu santo templo, me prostrarei com temor.
 
-**9** SENHOR, guie-me na sua justiça por causa dos meus inimigos; aplaine diante de mim o seu caminho.
+**9** SENHOR, guia-me na tua justiça por causa dos meus inimigos; aplaina diante de mim o teu caminho.
 
 **10** Pois na boca deles não há nada confiável; o seu íntimo é pura destruição; a sua garganta é um túmulo aberto; com a língua, só sabem bajular.
 
-**11** Declare-os culpados, ó Deus! Que caiam por causa das suas próprias intrigas. Expulse-os pelos seus muitos crimes, pois se rebelaram contra você.
+**11** Declara-os culpados, ó Deus! Que caiam por causa das suas próprias intrigas. Expulsa-os pelos seus muitos crimes, pois se rebelaram contra ti.
 
-**12** Mas alegrem-se todos os que se refugiam em você; cantem de alegria para sempre. Estenda sobre eles a sua proteção, e exultem em você os que amam o seu nome.
+**12** Mas alegrem-se todos os que se refugiam em ti; cantem de alegria para sempre. Estende sobre eles a tua proteção, e exultem em ti os que amam o teu nome.
 
-**13** Pois você, SENHOR, abençoa o justo; como escudo, o cerca com o seu favor.
+**13** Pois tu, SENHOR, abençoas o justo; como escudo, o cercas com o teu favor.
 
 ## 6
 
 **1** Ao regente do coro, com instrumentos de cordas, sobre a seminite^[Seminite: termo musical de sentido incerto, talvez "a oitava".]. Salmo de Davi.
 
-**2** SENHOR, não me repreenda na sua ira nem me corrija no seu furor.
+**2** SENHOR, não me repreendas na tua ira nem me corrijas no teu furor.
 
-**3** Tenha compaixão de mim, SENHOR, porque estou sem forças; cure-me, SENHOR, porque os meus ossos estão abalados.
+**3** Tem compaixão de mim, SENHOR, porque estou sem forças; cura-me, SENHOR, porque os meus ossos estão abalados.
 
-**4** A minha alma está profundamente perturbada. E você, SENHOR, até quando?
+**4** A minha alma está profundamente perturbada. E tu, SENHOR, até quando?
 
-**5** Volte-se para mim, SENHOR, e livre a minha vida; salve-me por causa da sua bondade leal.
+**5** Volta-te para mim, SENHOR, e livra a minha vida; salva-me por causa da tua bondade leal.
 
-**6** Pois na morte não há lembrança de você; no Sheol^[Sheol: no Antigo Testamento, a morada dos mortos.], quem o louvará?
+**6** Pois na morte não há lembrança de ti; no Sheol^[Sheol: no Antigo Testamento, a morada dos mortos.], quem te louvará?
 
 **7** Estou exausto de tanto gemer; todas as noites inundo a minha cama de choro; encharco de lágrimas o meu leito.
 
@@ -140,7 +140,7 @@ status: checked
 
 **1** Sigaiom^[Sigaiom: termo musical de sentido incerto.] de Davi, que ele cantou ao SENHOR por causa das palavras de Cuxe, o benjamita.
 
-**2** SENHOR, meu Deus, em você me refugio; salve-me de todos os que me perseguem e livre-me,
+**2** SENHOR, meu Deus, em ti me refugio; salva-me de todos os que me perseguem e livra-me,
 
 **3** para que o inimigo não me despedace como um leão e me arraste sem que haja quem me livre.
 
@@ -150,11 +150,11 @@ status: checked
 
 **6** então que o inimigo me persiga e me alcance, que pisoteie a minha vida no chão e lance na poeira a minha honra. Selá
 
-**7** Levante-se, SENHOR, na sua ira! Erga-se contra o furor dos meus adversários. Desperte em meu favor; você já determinou o julgamento.
+**7** Levanta-te, SENHOR, na tua ira! Ergue-te contra o furor dos meus adversários. Desperta em meu favor; tu já determinaste o julgamento.
 
-**8** Que a assembleia dos povos se reúna ao seu redor, e, acima dela, retome o seu lugar nas alturas.
+**8** Que a assembleia dos povos se reúna ao teu redor, e, acima dela, retoma o teu lugar nas alturas.
 
-**9** O SENHOR julga os povos. Julgue-me, SENHOR, conforme a minha justiça, conforme a integridade que há em mim.
+**9** O SENHOR julga os povos. Julga-me, SENHOR, conforme a minha justiça, conforme a integridade que há em mim.
 
 **10** Que a maldade dos ímpios chegue ao fim, e que o justo permaneça firme, pois o Deus justo sonda mentes e corações.
 
@@ -178,39 +178,39 @@ status: checked
 
 **1** Ao regente do coro, sobre a gitite^[Gitite: termo musical de sentido incerto, talvez ligado à cidade de Gate.]. Salmo de Davi.
 
-**2** SENHOR, nosso Senhor, como é majestoso o seu nome em toda a terra! Você pôs a sua glória acima dos céus.^[Hebraico difícil; ou: "a sua glória é celebrada acima dos céus".]
+**2** SENHOR, nosso Senhor, como é majestoso o teu nome em toda a terra! Tu puseste a tua glória acima dos céus.^[Hebraico difícil; ou: "a tua glória é celebrada acima dos céus".]
 
-**3** Da boca das crianças e dos bebês você estabeleceu um baluarte^[Hebraico: oz, "força"; a antiga tradução grega traz "louvor".] por causa dos seus adversários, para fazer calar o inimigo e o vingador.
+**3** Da boca das crianças e dos bebês tu estabeleceste um baluarte^[Hebraico: oz, "força"; a antiga tradução grega traz "louvor".] por causa dos teus adversários, para fazer calar o inimigo e o vingador.
 
-**4** Quando contemplo os seus céus, obra dos seus dedos, a lua e as estrelas que você pôs no lugar,
+**4** Quando contemplo os teus céus, obra dos teus dedos, a lua e as estrelas que tu puseste no lugar,
 
-**5** o que é o homem, para que você se lembre dele? E o filho do homem, para que você cuide dele?
+**5** o que é o homem, para que te lembres dele? E o filho do homem, para que cuides dele?
 
-**6** Você o fez um pouco menor do que os seres celestiais^[Hebraico: elohim; ou: "do que Deus".] e o coroou de glória e de honra.
+**6** Tu o fizeste um pouco menor do que os seres celestiais^[Hebraico: elohim; ou: "do que Deus".] e o coroaste de glória e de honra.
 
-**7** Você lhe deu domínio sobre as obras das suas mãos; tudo pôs debaixo dos seus pés:
+**7** Tu lhe deste domínio sobre as obras das tuas mãos; tudo puseste debaixo dos seus pés:
 
 **8** todas as ovelhas e os bois, e também os animais selvagens,
 
 **9** as aves do céu e os peixes do mar, tudo o que percorre os caminhos dos mares.
 
-**10** SENHOR, nosso Senhor, como é majestoso o seu nome em toda a terra!
+**10** SENHOR, nosso Senhor, como é majestoso o teu nome em toda a terra!
 
 ## 9
 
 **1** Ao regente do coro, sobre mute-labém^[Mute-labém: termo musical de sentido incerto.]. Salmo de Davi.^[Os Salmos 9 e 10 formam juntos um poema alfabético: no hebraico, as estrofes seguem a ordem das letras do alfabeto.]
 
-**2** Louvarei ao SENHOR de todo o meu coração; contarei todas as suas maravilhas.
+**2** Louvarei ao SENHOR de todo o meu coração; contarei todas as tuas maravilhas.
 
-**3** Em você me alegrarei e exultarei; cantarei louvores ao seu nome, ó Altíssimo.
+**3** Em ti me alegrarei e exultarei; cantarei louvores ao teu nome, ó Altíssimo.
 
-**4** Quando os meus inimigos batem em retirada, tropeçam e perecem diante de você.
+**4** Quando os meus inimigos batem em retirada, tropeçam e perecem diante de ti.
 
-**5** Pois você defendeu o meu direito e a minha causa; sentou-se no trono como juiz justo.
+**5** Pois tu defendeste o meu direito e a minha causa; sentaste-te no trono como juiz justo.
 
-**6** Você repreendeu as nações e destruiu o ímpio; apagou o nome deles para todo o sempre.
+**6** Tu repreendeste as nações e destruíste o ímpio; apagaste o nome deles para todo o sempre.
 
-**7** O inimigo foi arrasado, virou ruínas para sempre; você arrancou as suas cidades, e até a lembrança delas desapareceu.
+**7** O inimigo foi arrasado, virou ruínas para sempre; tu arrancaste as cidades dele, e até a lembrança delas desapareceu.
 
 **8** Mas o SENHOR reina para sempre; para o julgamento ele firmou o seu trono.
 
@@ -218,15 +218,15 @@ status: checked
 
 **10** O SENHOR é um refúgio seguro para o oprimido, um refúgio seguro nos tempos de angústia.
 
-**11** Em você confiam os que conhecem o seu nome, pois você, SENHOR, não abandona os que o buscam.
+**11** Em ti confiam os que conhecem o teu nome, pois tu, SENHOR, não abandonas os que te buscam.
 
 **12** Cantem louvores ao SENHOR, que habita em Sião; anunciem entre os povos os seus feitos.
 
 **13** Pois aquele que pede contas do sangue derramado se lembra deles; não se esquece do clamor dos aflitos.
 
-**14** Tenha compaixão de mim, SENHOR! Veja o sofrimento que me causam os que me odeiam, você que me levanta das portas da morte,
+**14** Tem compaixão de mim, SENHOR! Vê o sofrimento que me causam os que me odeiam, tu que me levantas das portas da morte,
 
-**15** para que, junto às portas da filha de Sião, eu conte todos os seus louvores e exulte na sua salvação.
+**15** para que, junto às portas da filha de Sião, eu conte todos os teus louvores e exulte na tua salvação.
 
 **16** As nações afundaram na cova que elas mesmas fizeram; na rede que esconderam, o seu próprio pé ficou preso.
 
@@ -236,13 +236,13 @@ status: checked
 
 **19** Mas o pobre não ficará esquecido para sempre, nem perecerá para sempre a esperança dos aflitos.
 
-**20** Levante-se, SENHOR! Que o homem não prevaleça; que as nações sejam julgadas na sua presença.
+**20** Levanta-te, SENHOR! Que o homem não prevaleça; que as nações sejam julgadas na tua presença.
 
-**21** Infunda terror nelas, SENHOR; que as nações saibam que são apenas seres humanos. Selá
+**21** Infunde terror nelas, SENHOR; que as nações saibam que são apenas seres humanos. Selá
 
 ## 10
 
-**1** Por que, SENHOR, você fica longe? Por que se esconde nos tempos de angústia?
+**1** Por que, SENHOR, ficas longe? Por que te escondes nos tempos de angústia?
 
 **2** Na sua arrogância, o ímpio persegue o aflito com furor; que os ímpios caiam nas tramas que eles mesmos planejaram.^[Ou: "e o aflito é apanhado nas tramas que o ímpio planejou".]
 
@@ -250,7 +250,7 @@ status: checked
 
 **4** Na sua soberba, o ímpio não busca *a Deus*; todos os seus pensamentos são: "Deus não existe".
 
-**5** Os caminhos dele sempre prosperam; os seus juízos, SENHOR, estão altos demais, longe da vista dele; ele zomba de todos os seus adversários.
+**5** Os caminhos dele sempre prosperam; os teus juízos, SENHOR, estão altos demais, longe da vista dele; ele zomba de todos os seus adversários.
 
 **6** Ele diz no seu coração: "Nada me abalará; de geração em geração não me virá mal algum."
 
@@ -264,17 +264,17 @@ status: checked
 
 **11** Ele diz no seu coração: "Deus se esqueceu; escondeu o rosto e nunca mais verá nada."
 
-**12** Levante-se, SENHOR! Ó Deus, erga a sua mão! Não se esqueça dos aflitos.
+**12** Levanta-te, SENHOR! Ó Deus, ergue a tua mão! Não te esqueças dos aflitos.
 
-**13** Por que o ímpio despreza a Deus e diz no seu coração: "Você não vai pedir contas"?
+**13** Por que o ímpio despreza a Deus e diz no seu coração: "Tu não vais pedir contas"?
 
-**14** Mas você vê! Você observa o sofrimento e a dor, para tomá-los na sua mão. A você o indefeso se entrega; do órfão você é o socorro.
+**14** Mas tu vês! Tu observas o sofrimento e a dor, para tomá-los na tua mão. A ti o indefeso se entrega; do órfão tu és o socorro.
 
-**15** Quebre o braço do ímpio e do malvado; peça contas da maldade dele até que dela nada mais se encontre.
+**15** Quebra o braço do ímpio e do malvado; pede contas da maldade dele até que dela nada mais se encontre.
 
 **16** O SENHOR é rei para todo o sempre; da sua terra desapareceram as nações.
 
-**17** SENHOR, você ouve o desejo dos aflitos; você fortalece o coração deles e inclina para eles os seus ouvidos,
+**17** SENHOR, tu ouves o desejo dos aflitos; tu fortaleces o coração deles e inclinas para eles os teus ouvidos,
 
 **18** para fazer justiça ao órfão e ao oprimido, para que o homem, que é da terra, já não volte a espalhar terror.
 
@@ -310,7 +310,7 @@ status: checked
 
 **7** As palavras do SENHOR são palavras puras, como prata refinada em forno de barro, purificada sete vezes.
 
-**8** Você, SENHOR, os guardará; desta geração os protegerá para sempre.
+**8** Tu, SENHOR, os guardarás; desta geração os protegerás para sempre.
 
 **9** Por todos os lados andam os ímpios, quando a baixeza é exaltada entre os seres humanos.
 
@@ -318,15 +318,15 @@ status: checked
 
 **1** Ao regente do coro. Salmo de Davi.
 
-**2** Até quando, SENHOR? Você vai me esquecer para sempre? Até quando esconderá de mim o seu rosto?
+**2** Até quando, SENHOR? Vais me esquecer para sempre? Até quando esconderás de mim o teu rosto?
 
 **3** Até quando carregarei angústias na minha alma e tristeza diária no coração? Até quando o meu inimigo triunfará sobre mim?
 
-**4** Olhe para mim e responda-me, SENHOR, meu Deus! Ilumine os meus olhos, para que eu não durma o sono da morte,
+**4** Olha para mim e responde-me, SENHOR, meu Deus! Ilumina os meus olhos, para que eu não durma o sono da morte,
 
 **5** para que o meu inimigo não diga: "Eu o venci", e os meus adversários não se alegrem quando eu cair.
 
-**6** Eu, porém, confio na sua bondade leal; o meu coração exulta na sua salvação. Cantarei ao SENHOR, porque ele me tratou com bondade.
+**6** Eu, porém, confio na tua bondade leal; o meu coração exulta na tua salvação. Cantarei ao SENHOR, porque ele me tratou com bondade.
 
 ## 14
 
@@ -346,7 +346,7 @@ status: checked
 
 ## 15
 
-**1** Salmo de Davi. SENHOR, quem pode hospedar-se na sua tenda? Quem pode morar no seu santo monte?
+**1** Salmo de Davi. SENHOR, quem pode hospedar-se na tua tenda? Quem pode morar no teu santo monte?
 
 **2** Aquele que vive com integridade, pratica a justiça e fala a verdade de coração;
 
@@ -358,15 +358,15 @@ status: checked
 
 ## 16
 
-**1** Mictam^[Mictam: termo de sentido incerto que aparece no título de alguns salmos.] de Davi. Guarde-me, ó Deus, pois em você me refugio.
+**1** Mictam^[Mictam: termo de sentido incerto que aparece no título de alguns salmos.] de Davi. Guarda-me, ó Deus, pois em ti me refugio.
 
-**2** Digo ao SENHOR: "Você é o meu Senhor; não tenho bem algum além de você."
+**2** Digo ao SENHOR: "Tu és o meu Senhor; não tenho bem algum além de ti."
 
 **3** Quanto aos santos que estão na terra, eles são os nobres em quem está todo o meu prazer.
 
 **4** Multiplicam as suas dores os que correm atrás de outros deuses; não derramarei as suas ofertas de sangue, nem os meus lábios pronunciarão os seus nomes.
 
-**5** SENHOR, você é a porção da minha herança e o meu cálice; você é quem sustém a minha sorte.
+**5** SENHOR, tu és a porção da minha herança e o meu cálice; tu és quem sustém a minha sorte.
 
 **6** As divisas caíram para mim em lugares agradáveis; sim, é bela a herança que me coube.
 
@@ -376,27 +376,27 @@ status: checked
 
 **9** Por isso o meu coração se alegra e a minha alma^[Hebraico: "a minha glória".] exulta; até o meu corpo repousa seguro,
 
-**10** pois você não me abandonará no Sheol nem deixará que o seu fiel veja a cova.^[Ou: "veja a corrupção", conforme a antiga tradução grega.]
+**10** pois tu não me abandonarás no Sheol nem deixarás que o teu fiel veja a cova.^[Ou: "veja a corrupção", conforme a antiga tradução grega.]
 
-**11** Você me fará conhecer o caminho da vida; na sua presença há plenitude de alegria; à sua direita, delícias para sempre.
+**11** Tu me farás conhecer o caminho da vida; na tua presença há plenitude de alegria; à tua direita, delícias para sempre.
 
 ## 17
 
-**1** Oração de Davi. Ouça, SENHOR, a minha justa causa; atenda ao meu clamor. Dê ouvidos à minha oração, que não sai de lábios enganosos.
+**1** Oração de Davi. Ouve, SENHOR, a minha justa causa; atende ao meu clamor. Dá ouvidos à minha oração, que não sai de lábios enganosos.
 
-**2** Que da sua presença saia a sentença a meu favor; que os seus olhos vejam o que é reto.
+**2** Que da tua presença saia a sentença a meu favor; que os teus olhos vejam o que é reto.
 
-**3** Você sondou o meu coração, examinou-me durante a noite; provou-me e não achou nada de mau; decidi que a minha boca não pecaria.
+**3** Tu sondaste o meu coração, examinaste-me durante a noite; provaste-me e não achaste nada de mau; decidi que a minha boca não pecaria.
 
-**4** Quanto ao que os homens fazem, pela palavra dos seus lábios eu me guardei dos caminhos do violento.
+**4** Quanto ao que os homens fazem, pela palavra dos teus lábios eu me guardei dos caminhos do violento.
 
-**5** Os meus passos se firmaram nas suas veredas; os meus pés não vacilaram.
+**5** Os meus passos se firmaram nas tuas veredas; os meus pés não vacilaram.
 
-**6** Eu clamo a você, ó Deus, porque você me responde; incline para mim os seus ouvidos e ouça o que eu digo.
+**6** Eu clamo a ti, ó Deus, porque tu me respondes; inclina para mim os teus ouvidos e ouve o que eu digo.
 
-**7** Mostre a maravilha da sua bondade leal, você que, com a sua mão direita, salva os que se refugiam dos seus agressores.
+**7** Mostra a maravilha da tua bondade leal, tu que, com a tua mão direita, salvas os que se refugiam dos seus agressores.
 
-**8** Guarde-me como a menina dos seus olhos; esconda-me à sombra das suas asas,
+**8** Guarda-me como a menina dos teus olhos; esconde-me à sombra das tuas asas,
 
 **9** longe dos ímpios que me atacam, dos inimigos mortais que me cercam.
 
@@ -406,17 +406,17 @@ status: checked
 
 **12** Cada um é como o leão que anseia por despedaçar, como o leão novo à espreita no esconderijo.
 
-**13** Levante-se, SENHOR! Enfrente-os e derrube-os. Com a sua espada, livre a minha vida do ímpio.^[Ou: "livre a minha vida do ímpio, que é a sua espada".]
+**13** Levanta-te, SENHOR! Enfrenta-os e derruba-os. Com a tua espada, livra a minha vida do ímpio.^[Ou: "livra a minha vida do ímpio, que é a tua espada".]
 
-**14** Livre-me dos homens pela sua mão, SENHOR, dos homens deste mundo, cuja porção se esgota nesta vida. Encha o ventre deles com o que você lhes reservou; que os seus filhos se fartem, e que deixem a sobra para as suas crianças.^[O hebraico deste verso é difícil; a tradução é incerta.]
+**14** Livra-me dos homens pela tua mão, SENHOR, dos homens deste mundo, cuja porção se esgota nesta vida. Enche o ventre deles com o que tu lhes reservaste; que os seus filhos se fartem, e que deixem a sobra para as suas crianças.^[O hebraico deste verso é difícil; a tradução é incerta.]
 
-**15** Eu, porém, na justiça contemplarei o seu rosto; quando acordar, ficarei satisfeito com a sua semelhança^[Hebraico: temunah, "forma, semelhança".].
+**15** Eu, porém, na justiça contemplarei o teu rosto; quando acordar, ficarei satisfeito com a tua semelhança^[Hebraico: temunah, "forma, semelhança".].
 
 ## 18
 
 **1** Ao regente do coro. Do servo do SENHOR, de Davi, que dirigiu ao SENHOR as palavras deste cântico no dia em que o SENHOR o livrou do poder de todos os seus inimigos e da mão de Saul.
 
-**2** Ele disse: Eu o amo, SENHOR, minha força!
+**2** Ele disse: Eu te amo, SENHOR, minha força!
 
 **3** O SENHOR é a minha rocha, a minha fortaleza e o meu libertador; o meu Deus é o meu rochedo, em quem me refugio; ele é o meu escudo, a força da minha salvação,^[Hebraico: "o chifre da minha salvação", símbolo de força.] a minha torre alta.
 
@@ -444,7 +444,7 @@ status: checked
 
 **15** Atirou as suas flechas e dispersou *os inimigos*; lançou relâmpagos e os pôs em fuga.
 
-**16** Então apareceram os leitos das águas, e os fundamentos do mundo ficaram expostos por causa da sua repreensão, SENHOR, com o sopro do vento das suas narinas.
+**16** Então apareceram os leitos das águas, e os fundamentos do mundo ficaram expostos por causa da tua repreensão, SENHOR, com o sopro do vento das tuas narinas.
 
 **17** Do alto ele estendeu a mão e me segurou; tirou-me das águas profundas.
 
@@ -464,15 +464,15 @@ status: checked
 
 **25** O SENHOR me retribuiu conforme a minha justiça, conforme a pureza das minhas mãos diante dos seus olhos.
 
-**26** Com o fiel você se mostra fiel; com o homem íntegro, íntegro;
+**26** Com o fiel tu te mostras fiel; com o homem íntegro, íntegro;
 
-**27** com o puro você se mostra puro, mas com o perverso se mostra sagaz.^[Hebraico: "você se mostra tortuoso", isto é, retribui ao perverso na sua própria moeda.]
+**27** com o puro tu te mostras puro, mas com o perverso te mostras sagaz.^[Hebraico: "tu te mostras tortuoso", isto é, retribui ao perverso na sua própria moeda.]
 
-**28** Pois você salva o povo humilde, mas humilha os olhos altivos.
+**28** Pois tu salvas o povo humilde, mas humilhas os olhos altivos.
 
-**29** Você acende a minha lâmpada, SENHOR; o meu Deus ilumina as minhas trevas.
+**29** Tu acendes a minha lâmpada, SENHOR; o meu Deus ilumina as minhas trevas.
 
-**30** Com você eu ataco uma tropa; com o meu Deus salto uma muralha.
+**30** Contigo eu ataco uma tropa; com o meu Deus salto uma muralha.
 
 **31** O caminho de Deus é perfeito; a palavra do SENHOR é comprovadamente pura. Ele é escudo para todos os que nele se refugiam.
 
@@ -484,23 +484,23 @@ status: checked
 
 **35** Ele treina as minhas mãos para a batalha, de modo que os meus braços vergam um arco de bronze.
 
-**36** Você me dá o escudo da sua salvação; a sua mão direita me sustenta, e a sua bondade^[Ou: "a sua humildade".] me engrandece.
+**36** Tu me dás o escudo da tua salvação; a tua mão direita me sustenta, e a tua bondade^[Ou: "a tua humildade".] me engrandece.
 
-**37** Você alarga o caminho para os meus passos, e os meus tornozelos não vacilam.
+**37** Tu alargas o caminho para os meus passos, e os meus tornozelos não vacilam.
 
 **38** Persegui os meus inimigos e os alcancei; só voltei depois de destruí-los.
 
 **39** Eu os esmaguei, e não puderam levantar-se; caíram debaixo dos meus pés.
 
-**40** Você me revestiu de força para a batalha e fez curvar-se diante de mim os que se levantaram contra mim.
+**40** Tu me revestiste de força para a batalha e fizeste curvar-se diante de mim os que se levantaram contra mim.
 
-**41** Você fez os meus inimigos baterem em retirada diante de mim,^[Hebraico: "você me deu a nuca dos meus inimigos".] e eu destruí os que me odiavam.
+**41** Tu fizeste os meus inimigos baterem em retirada diante de mim,^[Hebraico: "tu me deste a nuca dos meus inimigos".] e eu destruí os que me odiavam.
 
 **42** Gritaram por socorro, mas não havia quem os salvasse; clamaram ao SENHOR, mas ele não respondeu.
 
 **43** Então eu os triturei como o pó que o vento espalha; joguei-os fora como a lama das ruas.
 
-**44** Você me livrou das contendas do povo e me fez chefe de nações; um povo que eu não conhecia me serve.
+**44** Tu me livraste das contendas do povo e me fizeste chefe de nações; um povo que eu não conhecia me serve.
 
 **45** Assim que me ouvem, eles me obedecem; estrangeiros se rendem a mim de má vontade.^[Hebraico: "mentem para mim", submissão fingida.]
 
@@ -510,9 +510,9 @@ status: checked
 
 **48** Ele é o Deus que executa vingança a meu favor e me sujeita os povos;
 
-**49** que me livra dos meus inimigos. Você me exalta acima dos meus adversários e me livra do homem violento.
+**49** que me livra dos meus inimigos. Tu me exaltas acima dos meus adversários e me livras do homem violento.
 
-**50** Por isso eu darei graças a você entre as nações, SENHOR, e cantarei louvores ao seu nome.
+**50** Por isso eu te darei graças entre as nações, SENHOR, e cantarei louvores ao teu nome.
 
 **51** Ele dá grandes vitórias ao seu rei e mostra bondade leal ao seu ungido, a Davi e à sua descendência para sempre.
 
@@ -540,13 +540,13 @@ status: checked
 
 **11** São mais desejáveis do que o ouro, mais do que muito ouro puro; mais doces do que o mel, do que as gotas do favo.
 
-**12** Por elas o seu servo é advertido; em guardá-las há grande recompensa.
+**12** Por elas o teu servo é advertido; em guardá-las há grande recompensa.
 
-**13** Quem pode discernir os próprios erros? Declare-me inocente das faltas ocultas.
+**13** Quem pode discernir os próprios erros? Declara-me inocente das faltas ocultas.
 
-**14** Guarde também o seu servo dos pecados de arrogância;^[Ou: "dos arrogantes".] que eles não me dominem. Então serei íntegro, inocente de grande transgressão.
+**14** Guarda também o teu servo dos pecados de arrogância;^[Ou: "dos arrogantes".] que eles não me dominem. Então serei íntegro, inocente de grande transgressão.
 
-**15** Que as palavras da minha boca e a meditação do meu coração sejam agradáveis diante de você, SENHOR, minha rocha e meu resgatador!
+**15** Que as palavras da minha boca e a meditação do meu coração sejam agradáveis diante de ti, SENHOR, minha rocha e meu resgatador!
 
 ## 20
 
@@ -568,23 +568,23 @@ status: checked
 
 **9** Eles se dobram e caem, mas nós nos levantamos e ficamos de pé.
 
-**10** SENHOR, dê a vitória! Que o Rei nos responda no dia em que clamarmos.^[Ou: "SENHOR, salve o rei! Responda-nos no dia em que clamarmos."]
+**10** SENHOR, dá a vitória! Que o Rei nos responda no dia em que clamarmos.^[Ou: "SENHOR, salva o rei! Responde-nos no dia em que clamarmos."]
 
 ## 21
 
 **1** Ao regente do coro. Salmo de Davi.
 
-**2** SENHOR, o rei se alegra na sua força; como ele exulta na sua salvação!
+**2** SENHOR, o rei se alegra na tua força; como ele exulta na tua salvação!
 
-**3** Você lhe concedeu o desejo do seu coração e não negou o pedido dos seus lábios. Selá
+**3** Tu lhe concedeste o desejo do seu coração e não negaste o pedido dos seus lábios. Selá
 
-**4** Você o recebeu com bênçãos e prosperidade e pôs na sua cabeça uma coroa de ouro puro.
+**4** Tu o recebeste com bênçãos e prosperidade e puseste na sua cabeça uma coroa de ouro puro.
 
-**5** Ele pediu vida a você, e você lhe deu longos dias, para todo o sempre.
+**5** Ele te pediu vida, e tu lhe deste longos dias, para todo o sempre.
 
-**6** Grande é a glória dele por causa da sua vitória; você o revestiu de esplendor e majestade.
+**6** Grande é a glória dele por causa da tua vitória; tu o revestiste de esplendor e majestade.
 
-**7** Você o constitui bênção para sempre e o alegra com a alegria da sua presença.
+**7** Tu o constituis bênção para sempre e o alegras com a alegria da tua presença.
 
 **8** Pois o rei confia no SENHOR; pela bondade leal do Altíssimo, ele não será abalado.
 
@@ -598,21 +598,21 @@ status: checked
 
 **13** Pois você os fará dar as costas quando apontar o seu arco contra o rosto deles.
 
-**14** Seja exaltado, SENHOR, na sua força! Cantaremos e louvaremos o seu poder.
+**14** Sê exaltado, SENHOR, na tua força! Cantaremos e louvaremos o teu poder.
 
 ## 22
 
 **1** Ao regente do coro. Segundo ayelet-hashachar.^[Provavelmente o nome de uma melodia; em hebraico, "a corça da manhã".] Salmo de Davi.
 
-**2** Deus meu, Deus meu, por que você me abandonou? Por que está longe de me salvar, longe das palavras do meu gemido?
+**2** Deus meu, Deus meu, por que me abandonaste? Por que estás longe de me salvar, longe das palavras do meu gemido?
 
-**3** Meu Deus, clamo de dia, e você não responde; clamo de noite, e não tenho sossego.
+**3** Meu Deus, clamo de dia, e tu não respondes; clamo de noite, e não tenho sossego.
 
-**4** Mas você é o Santo, entronizado sobre os louvores de Israel.
+**4** Mas tu és o Santo, entronizado sobre os louvores de Israel.
 
-**5** Em você confiaram os nossos pais; confiaram, e você os livrou.
+**5** Em ti confiaram os nossos pais; confiaram, e tu os livraste.
 
-**6** A você clamaram e escaparam; em você confiaram e não foram envergonhados.
+**6** A ti clamaram e escaparam; em ti confiaram e não foram envergonhados.
 
 **7** Mas eu sou verme, e não homem; insultado pelos homens e desprezado pelo povo.
 
@@ -620,11 +620,11 @@ status: checked
 
 **9** "Entregue-se ao SENHOR! Que ele o livre; que o salve, já que se agrada dele!"
 
-**10** Mas foi você que me tirou do ventre e me fez descansar seguro junto ao peito da minha mãe.
+**10** Mas foste tu que me tiraste do ventre e me fizeste descansar seguro junto ao peito da minha mãe.
 
-**11** A você fui entregue desde o meu nascimento; desde o ventre da minha mãe, você é o meu Deus.
+**11** A ti fui entregue desde o meu nascimento; desde o ventre da minha mãe, tu és o meu Deus.
 
-**12** Não fique longe de mim, pois a angústia está perto, e não há quem ajude.
+**12** Não fiques longe de mim, pois a angústia está perto, e não há quem ajude.
 
 **13** Muitos touros me cercam; touros fortes de Basã me rodeiam.
 
@@ -632,7 +632,7 @@ status: checked
 
 **15** Como água fui derramado, e todos os meus ossos estão desconjuntados; o meu coração tornou-se como cera, derreteu-se dentro de mim.
 
-**16** A minha força secou como um caco de barro, e a minha língua está grudada no céu da boca; você me deitou no pó da morte.
+**16** A minha força secou como um caco de barro, e a minha língua está grudada no céu da boca; tu me deitaste no pó da morte.
 
 **17** Cães me cercam; um bando de malfeitores me rodeia; traspassaram^[Assim a Septuaginta e outras versões antigas; o texto hebraico traz "como um leão".] as minhas mãos e os meus pés.
 
@@ -640,23 +640,23 @@ status: checked
 
 **19** repartem entre si as minhas roupas e lançam sortes sobre a minha túnica.
 
-**20** Mas você, SENHOR, não fique longe! Minha força, apresse-se em me socorrer!
+**20** Mas tu, SENHOR, não fiques longe! Minha força, apressa-te em me socorrer!
 
-**21** Livre a minha vida da espada; livre das patas dos cães a minha única vida.^[Hebraico: "a minha única", isto é, a vida, o único bem que resta.]
+**21** Livra a minha vida da espada; livra das patas dos cães a minha única vida.^[Hebraico: "a minha única", isto é, a vida, o único bem que resta.]
 
-**22** Salve-me da boca do leão e dos chifres dos bois selvagens. Você me respondeu!^[Ou: "e dos chifres dos bois selvagens livre-me".]
+**22** Salva-me da boca do leão e dos chifres dos bois selvagens. Tu me respondeste!^[Ou: "e dos chifres dos bois selvagens livra-me".]
 
-**23** Anunciarei o seu nome aos meus irmãos; no meio da assembleia o louvarei.
+**23** Anunciarei o teu nome aos meus irmãos; no meio da assembleia te louvarei.
 
 **24** Vocês que temem o SENHOR, louvem-no! Todos vocês, descendência de Jacó, glorifiquem-no! Tremam diante dele, todos vocês, descendência de Israel!
 
 **25** Pois ele não desprezou nem detestou a aflição do aflito, nem escondeu dele o seu rosto; quando ele clamou por socorro, ouviu.
 
-**26** De você vem o meu louvor na grande assembleia; cumprirei os meus votos diante dos que o temem.
+**26** De ti vem o meu louvor na grande assembleia; cumprirei os meus votos diante dos que te temem.
 
 **27** Os pobres comerão e ficarão satisfeitos; louvarão o SENHOR os que o buscam. Viva o coração de vocês para sempre!
 
-**28** Todos os confins da terra se lembrarão e se voltarão para o SENHOR; todas as famílias das nações se prostrarão diante de você.
+**28** Todos os confins da terra se lembrarão e se voltarão para o SENHOR; todas as famílias das nações se prostrarão diante de ti.
 
 **29** Pois do SENHOR é o reino, e ele domina sobre as nações.
 
@@ -674,9 +674,9 @@ status: checked
 
 **3** Ele restaura a minha alma; guia-me pelas veredas da justiça por amor do seu nome.
 
-**4** Mesmo que eu ande pelo vale da sombra da morte,^[Ou: "pelo vale da escuridão profunda".] não temerei mal algum, pois você está comigo; a sua vara e o seu cajado me consolam.
+**4** Mesmo que eu ande pelo vale da sombra da morte,^[Ou: "pelo vale da escuridão profunda".] não temerei mal algum, pois tu estás comigo; a tua vara e o teu cajado me consolam.
 
-**5** Você prepara uma mesa diante de mim, na presença dos meus adversários; unge a minha cabeça com óleo; o meu cálice transborda.
+**5** Tu preparas uma mesa diante de mim, na presença dos meus adversários; unges a minha cabeça com óleo; o meu cálice transborda.
 
 **6** Certamente o bem e a bondade leal me seguirão todos os dias da minha vida, e habitarei^[Hebraico: "voltarei à casa do SENHOR"; versões antigas leem "habitarei".] na casa do SENHOR por longos dias.
 
@@ -692,7 +692,7 @@ status: checked
 
 **5** Ele receberá a bênção do SENHOR e a justiça do Deus da sua salvação.
 
-**6** Esta é a geração dos que buscam o SENHOR, dos que buscam a sua face, ó Deus de Jacó.^[Conforme versões antigas; o texto hebraico traz "que buscam a tua face, Jacó".] Selá
+**6** Esta é a geração dos que buscam o SENHOR, dos que buscam a tua face, ó Deus de Jacó.^[Conforme versões antigas; o texto hebraico traz "que buscam a tua face, Jacó".] Selá
 
 **7** Levantem as suas cabeças, ó portões! Levantem-se, entradas antigas, para que entre o Rei da glória!
 
@@ -704,19 +704,19 @@ status: checked
 
 ## 25
 
-**1** De Davi.^[Salmo alfabético: no hebraico, os versos começam com as letras sucessivas do alfabeto.] A você, SENHOR, elevo a minha alma.
+**1** De Davi.^[Salmo alfabético: no hebraico, os versos começam com as letras sucessivas do alfabeto.] A ti, SENHOR, elevo a minha alma.
 
-**2** Meu Deus, em você confio; não deixe que eu seja envergonhado nem que os meus inimigos triunfem sobre mim.
+**2** Meu Deus, em ti confio; não deixes que eu seja envergonhado nem que os meus inimigos triunfem sobre mim.
 
-**3** Nenhum dos que esperam em você será envergonhado; envergonhados ficarão os que traem sem motivo.
+**3** Nenhum dos que esperam em ti será envergonhado; envergonhados ficarão os que traem sem motivo.
 
-**4** Mostre-me os seus caminhos, SENHOR; ensine-me as suas veredas.
+**4** Mostra-me os teus caminhos, SENHOR; ensina-me as tuas veredas.
 
-**5** Guie-me na sua verdade e ensine-me, pois você é o Deus da minha salvação; em você espero o dia inteiro.
+**5** Guia-me na tua verdade e ensina-me, pois tu és o Deus da minha salvação; em ti espero o dia inteiro.
 
-**6** Lembre-se, SENHOR, da sua compaixão e da sua bondade leal, pois existem desde a eternidade.
+**6** Lembra-te, SENHOR, da tua compaixão e da tua bondade leal, pois existem desde a eternidade.
 
-**7** Não se lembre dos pecados da minha juventude nem das minhas transgressões; conforme a sua bondade leal, lembre-se de mim, por causa da sua bondade, SENHOR.
+**7** Não te lembres dos pecados da minha juventude nem das minhas transgressões; conforme a tua bondade leal, lembra-te de mim, por causa da tua bondade, SENHOR.
 
 **8** Bom e reto é o SENHOR; por isso ele mostra o caminho aos pecadores.
 
@@ -724,7 +724,7 @@ status: checked
 
 **10** Todas as veredas do SENHOR são bondade leal e verdade para os que guardam a sua aliança e os seus testemunhos.
 
-**11** Por amor do seu nome, SENHOR, perdoe a minha iniquidade, pois ela é grande.
+**11** Por amor do teu nome, SENHOR, perdoa a minha iniquidade, pois ela é grande.
 
 **12** Quem é o homem que teme o SENHOR? A ele o SENHOR mostrará o caminho que deve escolher.
 
@@ -734,43 +734,43 @@ status: checked
 
 **15** Os meus olhos estão sempre voltados para o SENHOR, pois é ele que tira os meus pés da rede.
 
-**16** Volte-se para mim e tenha compaixão de mim, pois estou sozinho e aflito.
+**16** Volta-te para mim e tem compaixão de mim, pois estou sozinho e aflito.
 
-**17** As angústias do meu coração aumentaram; tire-me das minhas aflições.
+**17** As angústias do meu coração aumentaram; tira-me das minhas aflições.
 
-**18** Olhe para a minha aflição e o meu sofrimento, e perdoe todos os meus pecados.
+**18** Olha para a minha aflição e o meu sofrimento, e perdoa todos os meus pecados.
 
-**19** Veja como os meus inimigos se multiplicaram e com que ódio violento me odeiam.
+**19** Vê como os meus inimigos se multiplicaram e com que ódio violento me odeiam.
 
-**20** Guarde a minha vida e livre-me; não deixe que eu seja envergonhado, pois em você me refugio.
+**20** Guarda a minha vida e livra-me; não deixes que eu seja envergonhado, pois em ti me refugio.
 
-**21** Que a integridade e a retidão me guardem, pois em você espero.
+**21** Que a integridade e a retidão me guardem, pois em ti espero.
 
-**22** Ó Deus, resgate Israel de todas as suas angústias!
+**22** Ó Deus, resgata Israel de todas as suas angústias!
 
 ## 26
 
-**1** De Davi. Faça-me justiça, SENHOR, pois tenho andado na minha integridade e tenho confiado no SENHOR sem vacilar.
+**1** De Davi. Julga-me, SENHOR, pois tenho andado na minha integridade e tenho confiado no SENHOR sem vacilar.
 
-**2** Examine-me, SENHOR, e prove-me; refine o meu íntimo^[Hebraico: "os meus rins", tidos como sede das emoções.] e o meu coração.
+**2** Examina-me, SENHOR, e prova-me; refina o meu íntimo^[Hebraico: "os meus rins", tidos como sede das emoções.] e o meu coração.
 
-**3** Pois a sua bondade leal está diante dos meus olhos, e tenho andado na sua verdade.
+**3** Pois a tua bondade leal está diante dos meus olhos, e tenho andado na tua verdade.
 
 **4** Não me sento com homens falsos nem ando com dissimulados.
 
 **5** Odeio a companhia dos malfeitores e não me sento com os ímpios.
 
-**6** Lavo as minhas mãos na inocência e rodeio o seu altar, SENHOR,
+**6** Lavo as minhas mãos na inocência e rodeio o teu altar, SENHOR,
 
-**7** para fazer ouvir a voz de gratidão e contar todas as suas maravilhas.
+**7** para fazer ouvir a voz de gratidão e contar todas as tuas maravilhas.
 
-**8** SENHOR, eu amo a casa em que você mora, o lugar onde habita a sua glória.
+**8** SENHOR, eu amo a casa em que tu moras, o lugar onde habita a tua glória.
 
-**9** Não tire a minha vida junto com os pecadores nem me dê o fim dos homens sanguinários,
+**9** Não tires a minha vida junto com os pecadores nem me dês o fim dos homens sanguinários,
 
 **10** em cujas mãos há planos perversos e cuja mão direita está cheia de suborno.
 
-**11** Mas eu ando na minha integridade; resgate-me e tenha compaixão de mim.
+**11** Mas eu ando na minha integridade; resgata-me e tem compaixão de mim.
 
 **12** Os meus pés estão firmes em terreno plano; nas assembleias bendirei o SENHOR.
 
@@ -788,17 +788,17 @@ status: checked
 
 **6** Então a minha cabeça será exaltada acima dos inimigos que me cercam. Na sua tenda oferecerei sacrifícios com gritos de alegria; cantarei e louvarei o SENHOR.
 
-**7** Ouça, SENHOR, a minha voz quando eu clamar; tenha compaixão de mim e responda-me.
+**7** Ouve, SENHOR, a minha voz quando eu clamar; tem compaixão de mim e responde-me.
 
-**8** O meu coração me faz lembrar as suas palavras: "Busquem a minha face."^[Hebraico difícil; literalmente: "A você disse o meu coração: 'Busquem a minha face'".] A sua face, SENHOR, eu buscarei.
+**8** O meu coração me faz lembrar as tuas palavras: "Busquem a minha face."^[Hebraico difícil; literalmente: "A ti disse o meu coração: 'Busquem a minha face'".] A tua face, SENHOR, eu buscarei.
 
-**9** Não esconda de mim o seu rosto nem rejeite com ira o seu servo; você tem sido o meu socorro. Não me deixe nem me abandone, ó Deus da minha salvação!
+**9** Não escondas de mim o teu rosto nem rejeites com ira o teu servo; tu tens sido o meu socorro. Não me deixes nem me abandones, ó Deus da minha salvação!
 
 **10** Ainda que o meu pai e a minha mãe me abandonem, o SENHOR me acolherá.
 
-**11** Ensine-me, SENHOR, o seu caminho e guie-me por uma vereda plana, por causa dos meus inimigos.
+**11** Ensina-me, SENHOR, o teu caminho e guia-me por uma vereda plana, por causa dos meus inimigos.
 
-**12** Não me entregue à vontade dos meus adversários, pois testemunhas falsas se levantaram contra mim, respirando violência.
+**12** Não me entregues à vontade dos meus adversários, pois testemunhas falsas se levantaram contra mim, respirando violência.
 
 **13** Eu, porém, creio que verei a bondade do SENHOR na terra dos viventes.^[No hebraico a frase é condicional e fica em suspenso: "Se eu não cresse que veria...".]
 
@@ -806,13 +806,13 @@ status: checked
 
 ## 28
 
-**1** De Davi. A você eu clamo, SENHOR, minha Rocha; não fique surdo para mim. Se você ficar em silêncio, serei como os que descem à cova.
+**1** De Davi. A ti eu clamo, SENHOR, minha Rocha; não fiques surdo para mim. Se tu ficares em silêncio, serei como os que descem à cova.
 
-**2** Ouça a voz das minhas súplicas quando clamo a você por socorro, quando levanto as minhas mãos para o Lugar Santíssimo do seu templo.
+**2** Ouve a voz das minhas súplicas quando clamo a ti por socorro, quando levanto as minhas mãos para o Lugar Santíssimo do teu templo.
 
-**3** Não me arraste com os ímpios, com os que praticam o mal, que falam de paz com o próximo, mas têm maldade no coração.
+**3** Não me arrastes com os ímpios, com os que praticam o mal, que falam de paz com o próximo, mas têm maldade no coração.
 
-**4** Retribua a eles conforme as suas obras, conforme a maldade dos seus atos; retribua conforme o que as suas mãos fizeram; dê a eles o que merecem.
+**4** Retribui a eles conforme as suas obras, conforme a maldade dos seus atos; retribui conforme o que as suas mãos fizeram; dá a eles o que merecem.
 
 **5** Como eles não consideram os feitos do SENHOR nem a obra das suas mãos, ele os derrubará e não os reerguerá.
 
@@ -822,7 +822,7 @@ status: checked
 
 **8** O SENHOR é a força do seu povo,^[Hebraico: "a força deles"; versões antigas trazem "do seu povo".] a fortaleza que salva o seu ungido.
 
-**9** Salve o seu povo e abençoe a sua herança; apascente-os e carregue-os para sempre.
+**9** Salva o teu povo e abençoa a tua herança; apascenta-os e carrega-os para sempre.
 
 ## 29
 
@@ -852,11 +852,11 @@ status: checked
 
 **1** Salmo. Cântico para a dedicação do templo.^[Hebraico: "da casa"; pode referir-se ao templo ou ao palácio.] De Davi.
 
-**2** Eu exalto você, SENHOR, porque você me tirou das profundezas e não deixou os meus inimigos se alegrarem à minha custa.
+**2** Eu te exalto, SENHOR, porque me tiraste das profundezas e não deixaste os meus inimigos se alegrarem à minha custa.
 
-**3** SENHOR, meu Deus, clamei a você por socorro, e você me curou.
+**3** SENHOR, meu Deus, clamei a ti por socorro, e tu me curaste.
 
-**4** SENHOR, você fez a minha alma subir do Sheol; preservou a minha vida para que eu não descesse à cova.
+**4** SENHOR, tu fizeste a minha alma subir do Sheol; preservaste a minha vida para que eu não descesse à cova.
 
 **5** Cantem louvores ao SENHOR, vocês que lhe são fiéis; deem graças ao seu santo nome.^[Hebraico: "à lembrança da sua santidade".]
 
@@ -864,39 +864,39 @@ status: checked
 
 **7** Quanto a mim, eu disse na minha tranquilidade: "Jamais serei abalado."
 
-**8** SENHOR, pelo seu favor você deu firmeza à minha montanha; mas, quando escondeu o seu rosto, fiquei apavorado.
+**8** SENHOR, pelo teu favor deste firmeza à minha montanha; mas, quando escondeste o teu rosto, fiquei apavorado.
 
-**9** A você, SENHOR, eu clamo; ao Senhor dirijo a minha súplica:
+**9** A ti, SENHOR, eu clamo; ao Senhor dirijo a minha súplica:
 
-**10** "Que proveito há na minha morte^[Hebraico: "no meu sangue".], em eu descer à cova? O pó vai louvar você? Vai anunciar a sua fidelidade?
+**10** "Que proveito há na minha morte^[Hebraico: "no meu sangue".], em eu descer à cova? O pó vai te louvar? Vai anunciar a tua fidelidade?
 
-**11** Ouça, SENHOR, e tenha misericórdia de mim; SENHOR, seja o meu auxílio."
+**11** Ouve, SENHOR, e tem misericórdia de mim; SENHOR, sê o meu auxílio."
 
-**12** Você transformou o meu pranto em dança; tirou de mim o pano de saco e me vestiu de alegria,
+**12** Tu transformaste o meu pranto em dança; tiraste de mim o pano de saco e me vestiste de alegria,
 
-**13** para que o meu coração^[Hebraico: "a glória", o íntimo da pessoa.] cante louvores a você e não se cale. SENHOR, meu Deus, eu darei graças a você para sempre.
+**13** para que o meu coração^[Hebraico: "a glória", o íntimo da pessoa.] cante louvores a ti e não se cale. SENHOR, meu Deus, eu te darei graças para sempre.
 
 ## 31
 
 **1** Ao regente do coro. Salmo de Davi.
 
-**2** Em você, SENHOR, eu me refugio; nunca deixe que eu seja envergonhado; livre-me pela sua justiça.
+**2** Em ti, SENHOR, eu me refugio; nunca deixes que eu seja envergonhado; livra-me pela tua justiça.
 
-**3** Incline para mim os seus ouvidos, apresse-se em me socorrer. Seja para mim uma rocha de refúgio, uma fortaleza segura para me salvar.
+**3** Inclina para mim os teus ouvidos, apressa-te em me socorrer. Sê para mim uma rocha de refúgio, uma fortaleza segura para me salvar.
 
-**4** Pois você é a minha rocha e a minha fortaleza; por causa do seu nome, guie-me e conduza-me.
+**4** Pois tu és a minha rocha e a minha fortaleza; por causa do teu nome, tu me guiarás e me conduzirás.
 
-**5** Tire-me da rede que esconderam para mim, pois você é o meu refúgio.
+**5** Tira-me da rede que esconderam para mim, pois tu és o meu refúgio.
 
-**6** Nas suas mãos entrego o meu espírito; você me resgatou, SENHOR, Deus fiel.
+**6** Nas tuas mãos entrego o meu espírito; tu me resgataste, SENHOR, Deus fiel.
 
 **7** Odeio os que se apegam a ídolos inúteis; eu, porém, confio no SENHOR.
 
-**8** Exultarei e me alegrarei na sua bondade leal, porque você viu a minha aflição e conheceu as angústias da minha alma.
+**8** Exultarei e me alegrarei na tua bondade leal, porque viste a minha aflição e conheceste as angústias da minha alma.
 
-**9** Você não me entregou nas mãos do inimigo; firmou os meus pés em lugar espaçoso.
+**9** Tu não me entregaste nas mãos do inimigo; firmaste os meus pés em lugar espaçoso.
 
-**10** Tenha misericórdia de mim, SENHOR, pois estou angustiado; de tristeza se consomem os meus olhos, a minha alma e o meu corpo.
+**10** Tem misericórdia de mim, SENHOR, pois estou angustiado; de tristeza se consomem os meus olhos, a minha alma e o meu corpo.
 
 **11** Pois a minha vida se consome na tristeza, e os meus anos, em gemidos; a minha força fraqueja por causa da minha iniquidade^[Ou: "da minha aflição".], e os meus ossos se enfraquecem.
 
@@ -906,23 +906,23 @@ status: checked
 
 **14** Ouço os cochichos de muitos; há terror por todos os lados; conspiram juntos contra mim e tramam tirar a minha vida.
 
-**15** Mas eu confio em você, SENHOR; eu digo: "Você é o meu Deus."
+**15** Mas eu confio em ti, SENHOR; eu digo: "Tu és o meu Deus."
 
-**16** Os meus tempos estão nas suas mãos; livre-me das mãos dos meus inimigos e dos que me perseguem.
+**16** Os meus tempos estão nas tuas mãos; livra-me das mãos dos meus inimigos e dos que me perseguem.
 
-**17** Faça o seu rosto resplandecer sobre o seu servo; salve-me pela sua bondade leal.
+**17** Que o teu rosto resplandeça sobre o teu servo; salva-me pela tua bondade leal.
 
-**18** SENHOR, não deixe que eu seja envergonhado, pois clamei a você; sejam envergonhados os ímpios, sejam silenciados no Sheol.
+**18** SENHOR, não deixes que eu seja envergonhado, pois clamei a ti; sejam envergonhados os ímpios, sejam silenciados no Sheol.
 
 **19** Emudeçam os lábios mentirosos, que falam com insolência contra o justo, com orgulho e desprezo.
 
-**20** Como é grande a sua bondade, que você reservou para os que o temem e que, à vista de todos, concede aos que se refugiam em você!
+**20** Como é grande a tua bondade, que reservaste para os que te temem e que, à vista de todos, concedes aos que se refugiam em ti!
 
-**21** Você os esconde no abrigo da sua presença, longe das intrigas dos homens; no seu abrigo os guarda das línguas acusadoras.
+**21** Tu os escondes no abrigo da tua presença, longe das intrigas dos homens; no teu abrigo os guardas das línguas acusadoras.
 
 **22** Bendito seja o SENHOR, pois fez maravilhosa a sua bondade leal para comigo numa cidade sitiada.^[Ou: "fortificada".]
 
-**23** Alarmado, eu cheguei a dizer: "Fui excluído da sua vista!" Mas você ouviu a voz das minhas súplicas quando clamei a você.
+**23** Alarmado, eu cheguei a dizer: "Fui excluído da tua vista!" Mas tu ouviste a voz das minhas súplicas quando clamei a ti.
 
 **24** Amem o SENHOR, todos vocês, os seus fiéis! O SENHOR protege os leais, mas retribui com rigor a quem age com arrogância.
 
@@ -936,17 +936,17 @@ status: checked
 
 **3** Enquanto eu calava, os meus ossos se consumiam com o meu gemido o dia inteiro.
 
-**4** Pois dia e noite a sua mão pesava sobre mim; o meu vigor se transformou em sequidão de verão.^[Hebraico incerto.] Selá
+**4** Pois dia e noite a tua mão pesava sobre mim; o meu vigor se transformou em sequidão de verão.^[Hebraico incerto.] Selá
 
-**5** Confessei a você o meu pecado e não encobri a minha iniquidade. Eu disse: "Confessarei ao SENHOR as minhas transgressões", e você perdoou a culpa do meu pecado. Selá
+**5** Confessei a ti o meu pecado e não encobri a minha iniquidade. Eu disse: "Confessarei ao SENHOR as minhas transgressões", e tu perdoaste a culpa do meu pecado. Selá
 
-**6** Por isso, todo fiel ore a você no tempo em que pode ser encontrado; certamente, quando as muitas águas transbordarem, não o alcançarão.
+**6** Por isso, todo fiel ore a ti no tempo em que podes ser encontrado; certamente, quando as muitas águas transbordarem, não o alcançarão.
 
-**7** Você é o meu esconderijo; você me protege da angústia e me cerca de cânticos de livramento. Selá
+**7** Tu és o meu esconderijo; tu me proteges da angústia e me cercas de cânticos de livramento. Selá
 
-**8** "Eu instruirei você e lhe ensinarei o caminho que deve seguir; eu o aconselharei, com os meus olhos sobre você.
+**8** "Eu te instruirei e te ensinarei o caminho que deves seguir; eu te aconselharei, com os meus olhos sobre ti.
 
-**9** Não sejam como o cavalo ou a mula, que não têm entendimento, que precisam de freio e rédeas para serem dominados; do contrário, não se aproximam de você."
+**9** Não sejam como o cavalo ou a mula, que não têm entendimento, que precisam de freio e rédeas para serem dominados; do contrário, não se aproximam de ti."
 
 **10** Muitas são as dores do ímpio, mas a bondade leal cerca aquele que confia no SENHOR.
 
@@ -996,7 +996,7 @@ status: checked
 
 **21** Nele se alegra o nosso coração, pois confiamos no seu santo nome.
 
-**22** Que a sua bondade leal, SENHOR, esteja sobre nós, assim como esperamos em você.
+**22** Que a tua bondade leal, SENHOR, esteja sobre nós, assim como esperamos em ti.
 
 ## 34
 
@@ -1048,11 +1048,11 @@ status: checked
 
 ## 35
 
-**1** De Davi. Contenda, SENHOR, contra os que contendem comigo; combata os que me combatem.
+**1** De Davi. Contende, SENHOR, contra os que contendem comigo; combate os que me combatem.
 
-**2** Pegue o escudo pequeno e o grande; levante-se e venha me socorrer.
+**2** Pega o escudo pequeno e o grande; levanta-te e vem me socorrer.
 
-**3** Empunhe a lança e feche o caminho^[Ou: "empunhe a lança e o machado de guerra". Hebraico incerto.] contra os que me perseguem; diga à minha alma: "Eu sou a sua salvação."
+**3** Empunha a lança e fecha o caminho^[Ou: "empunha a lança e o machado de guerra". Hebraico incerto.] contra os que me perseguem; fala à minha alma: "Eu sou a tua salvação."
 
 **4** Sejam envergonhados e humilhados os que procuram tirar a minha vida; retrocedam e sejam confundidos os que tramam o mal contra mim.
 
@@ -1066,7 +1066,7 @@ status: checked
 
 **9** Então a minha alma exultará no SENHOR e se alegrará na sua salvação.
 
-**10** Todos os meus ossos dirão: "SENHOR, quem é como você, que livra o oprimido daquele que é mais forte do que ele, o pobre e o necessitado daquele que o rouba?"
+**10** Todos os meus ossos dirão: "SENHOR, quem é como tu, que livras o oprimido daquele que é mais forte do que ele, o pobre e o necessitado daquele que o rouba?"
 
 **11** Levantam-se testemunhas violentas; perguntam-me sobre coisas que não sei.
 
@@ -1080,29 +1080,29 @@ status: checked
 
 **16** Como ímpios que zombam num banquete^[Hebraico incerto.], rangiam os dentes contra mim.
 
-**17** Senhor, até quando você ficará olhando? Livre a minha alma da destruição que eles causam; livre dos leões a minha vida.
+**17** Senhor, até quando ficarás olhando? Livra a minha alma da destruição que eles causam; livra dos leões a minha vida.
 
-**18** Eu darei graças a você na grande assembleia; louvarei você no meio de um povo numeroso.
+**18** Eu te darei graças na grande assembleia; eu te louvarei no meio de um povo numeroso.
 
-**19** Não deixe que se alegrem à minha custa os meus inimigos traiçoeiros, nem que pisquem os olhos *com desprezo* os que me odeiam sem motivo.
+**19** Não deixes que se alegrem à minha custa os meus inimigos traiçoeiros, nem que pisquem os olhos *com desprezo* os que me odeiam sem motivo.
 
 **20** Pois não falam de paz; tramam palavras enganosas contra os que vivem tranquilos na terra.
 
 **21** Escancaram a boca contra mim e dizem: "Ah! Ah! Os nossos olhos viram!"
 
-**22** Você viu isso, SENHOR; não fique em silêncio. Senhor, não fique longe de mim.
+**22** Tu viste isso, SENHOR; não fiques em silêncio. Senhor, não fiques longe de mim.
 
-**23** Desperte e levante-se para me fazer justiça; meu Deus e meu Senhor, defenda a minha causa.
+**23** Desperta e levanta-te para me fazer justiça; meu Deus e meu Senhor, defende a minha causa.
 
-**24** Julgue-me conforme a sua justiça, SENHOR, meu Deus; não deixe que se alegrem à minha custa.
+**24** Julga-me conforme a tua justiça, SENHOR, meu Deus; não deixes que se alegrem à minha custa.
 
-**25** Não deixe que pensem: "Ah! Era isso que queríamos!" Nem que digam: "Nós o engolimos!"
+**25** Não deixes que pensem: "Ah! Era isso que queríamos!" Nem que digam: "Nós o engolimos!"
 
 **26** Sejam envergonhados e confundidos todos os que se alegram com o meu mal; vistam-se de vergonha e humilhação os que se engrandecem contra mim.
 
 **27** Cantem de alegria e regozijem-se os que desejam a minha justiça; digam sempre: "Engrandecido seja o SENHOR, que se agrada da paz do seu servo!"
 
-**28** E a minha língua proclamará a sua justiça e o seu louvor o dia inteiro.
+**28** E a minha língua proclamará a tua justiça e o teu louvor o dia inteiro.
 
 ## 36
 
@@ -1116,17 +1116,17 @@ status: checked
 
 **5** No seu leito planeja a maldade; põe-se num caminho que não é bom; não rejeita o mal.
 
-**6** SENHOR, a sua bondade leal chega até os céus; a sua fidelidade, até as nuvens.
+**6** SENHOR, a tua bondade leal chega até os céus; a tua fidelidade, até as nuvens.
 
-**7** A sua justiça é como as montanhas mais altas^[Hebraico: "os montes de Deus".]; os seus juízos são como o grande abismo. Você, SENHOR, salva tanto as pessoas como os animais.
+**7** A tua justiça é como as montanhas mais altas^[Hebraico: "os montes de Deus".]; os teus juízos são como o grande abismo. Tu, SENHOR, salvas tanto as pessoas como os animais.
 
-**8** Como é preciosa a sua bondade leal, ó Deus! Os seres humanos se refugiam à sombra das suas asas.
+**8** Como é preciosa a tua bondade leal, ó Deus! Os seres humanos se refugiam à sombra das tuas asas.
 
-**9** Eles se fartam da abundância da sua casa, e você lhes dá de beber do rio das suas delícias.
+**9** Eles se fartam da abundância da tua casa, e tu lhes dás de beber do rio das tuas delícias.
 
-**10** Pois em você está a fonte da vida; na sua luz vemos a luz.
+**10** Pois em ti está a fonte da vida; na tua luz vemos a luz.
 
-**11** Estenda a sua bondade leal aos que o conhecem, e a sua justiça aos retos de coração.
+**11** Estende a tua bondade leal aos que te conhecem, e a tua justiça aos retos de coração.
 
 **12** Que o pé dos arrogantes não me alcance, nem a mão dos ímpios me expulse.
 
@@ -1218,11 +1218,11 @@ status: checked
 
 **1** Salmo de Davi, para trazer à memória.
 
-**2** SENHOR, não me repreenda na sua ira, nem me discipline no seu furor.
+**2** SENHOR, não me repreendas na tua ira, nem me disciplines no teu furor.
 
-**3** Pois as suas flechas me atravessaram, e a sua mão desceu sobre mim.
+**3** Pois as tuas flechas me atravessaram, e a tua mão desceu sobre mim.
 
-**4** Não há parte sã na minha carne por causa da sua indignação; não há saúde nos meus ossos por causa do meu pecado.
+**4** Não há parte sã na minha carne por causa da tua indignação; não há saúde nos meus ossos por causa do meu pecado.
 
 **5** Pois as minhas iniquidades passaram por cima da minha cabeça; como carga pesada, pesam demais para mim.
 
@@ -1234,7 +1234,7 @@ status: checked
 
 **9** Estou esgotado e esmagado ao extremo; rujo por causa da agitação do meu coração.
 
-**10** Senhor, diante de você está todo o meu desejo, e o meu gemido não lhe é oculto.
+**10** Senhor, diante de ti está todo o meu desejo, e o meu gemido não te é oculto.
 
 **11** O meu coração palpita, a minha força me abandonou, e até a luz dos meus olhos já não está comigo.
 
@@ -1246,7 +1246,7 @@ status: checked
 
 **15** Tornei-me como homem que não ouve e que não tem resposta na boca.
 
-**16** Pois é em você, SENHOR, que eu espero; você me responderá, Senhor, meu Deus.
+**16** Pois é em ti, SENHOR, que eu espero; tu me responderás, Senhor, meu Deus.
 
 **17** Pois eu disse: "Que eles não se alegrem à minha custa, nem se exaltem contra mim quando o meu pé vacilar."
 
@@ -1258,9 +1258,9 @@ status: checked
 
 **21** Os que pagam o bem com o mal me acusam porque eu sigo o que é bom.
 
-**22** Não me abandone, SENHOR; meu Deus, não fique longe de mim.
+**22** Não me abandones, SENHOR; meu Deus, não fiques longe de mim.
 
-**23** Apresse-se em me socorrer, Senhor, minha salvação.
+**23** Apressa-te em me socorrer, Senhor, minha salvação.
 
 ## 39
 
@@ -1272,25 +1272,25 @@ status: checked
 
 **4** O coração me ardia no peito; enquanto eu meditava, acendeu-se um fogo. Então falei com a minha língua:
 
-**5** SENHOR, faça-me conhecer o meu fim e qual é a medida dos meus dias, para que eu saiba como sou passageiro.
+**5** SENHOR, dá-me a conhecer o meu fim e qual é a medida dos meus dias, para que eu saiba como sou passageiro.
 
-**6** Veja: você deu aos meus dias o comprimento de *alguns* palmos, e diante de você a duração da minha vida é como nada. De fato, todo ser humano, por mais firme que pareça, não passa de um sopro. Selá
+**6** Vê: tu deste aos meus dias o comprimento de *alguns* palmos, e diante de ti a duração da minha vida é como nada. De fato, todo ser humano, por mais firme que pareça, não passa de um sopro. Selá
 
 **7** De fato, o homem passa como uma sombra; agita-se, mas é sopro; acumula riquezas e não sabe quem as recolherá.
 
-**8** E agora, Senhor, o que espero? A minha esperança está em você.
+**8** E agora, Senhor, o que espero? A minha esperança está em ti.
 
-**9** Livre-me de todas as minhas transgressões; não faça de mim motivo de zombaria para o insensato.
+**9** Livra-me de todas as minhas transgressões; não faças de mim motivo de zombaria para o insensato.
 
-**10** Emudeci, não abro a boca, pois foi você que fez isso.
+**10** Emudeci, não abro a boca, pois foste tu que fizeste isso.
 
-**11** Afaste de mim o seu golpe; o peso da sua mão está me consumindo.
+**11** Afasta de mim o teu golpe; o peso da tua mão está me consumindo.
 
-**12** Quando você corrige alguém com repreensões por causa da iniquidade, desfaz como traça aquilo que ele mais preza. De fato, todo ser humano não passa de um sopro. Selá
+**12** Quando tu corriges alguém com repreensões por causa da iniquidade, desfazes como traça aquilo que ele mais preza. De fato, todo ser humano não passa de um sopro. Selá
 
-**13** Ouça a minha oração, SENHOR; dê ouvidos ao meu grito por socorro; não fique em silêncio diante das minhas lágrimas. Pois sou apenas um hóspede na sua presença, um peregrino, como todos os meus pais.
+**13** Ouve a minha oração, SENHOR; dá ouvidos ao meu grito por socorro; não fiques em silêncio diante das minhas lágrimas. Pois sou apenas um hóspede na tua presença, um peregrino, como todos os meus pais.
 
-**14** Desvie de mim o seu olhar, para que eu volte a sorrir, antes que eu me vá e deixe de existir.
+**14** Desvia de mim o teu olhar, para que eu volte a sorrir, antes que eu me vá e deixe de existir.
 
 ## 40
 
@@ -1304,31 +1304,31 @@ status: checked
 
 **5** Feliz é o homem que põe a sua confiança no SENHOR e não se volta para os arrogantes nem para os que correm atrás da mentira.
 
-**6** Quantas maravilhas você fez, SENHOR, meu Deus! Quantos planos em nosso favor! Ninguém se compara a você. Se eu quisesse anunciá-los e proclamá-los, seriam numerosos demais para contar.
+**6** Quantas maravilhas fizeste, SENHOR, meu Deus! Quantos planos em nosso favor! Ninguém se compara a ti. Se eu quisesse anunciá-los e proclamá-los, seriam numerosos demais para contar.
 
-**7** Sacrifício e oferta você não quis, mas abriu os meus ouvidos^[Hebraico: "ouvidos você cavou para mim".]; holocausto e oferta pelo pecado você não pediu.
+**7** Sacrifício e oferta não quiseste, mas abriste os meus ouvidos^[Hebraico: "ouvidos tu cavaste para mim".]; holocausto e oferta pelo pecado não pediste.
 
 **8** Então eu disse: "Aqui estou; no rolo do livro está escrito a meu respeito."
 
-**9** Fazer a sua vontade, meu Deus, é o meu prazer; a sua lei está no fundo do meu coração.
+**9** Fazer a tua vontade, meu Deus, é o meu prazer; a tua lei está no fundo do meu coração.
 
-**10** Anunciei a boa notícia da justiça na grande assembleia; não fechei os meus lábios; você sabe disso, SENHOR.
+**10** Anunciei a boa notícia da justiça na grande assembleia; não fechei os meus lábios; tu sabes disso, SENHOR.
 
-**11** Não escondi a sua justiça no meu coração; proclamei a sua fidelidade e a sua salvação; não ocultei da grande assembleia a sua bondade leal e a sua verdade.
+**11** Não escondi a tua justiça no meu coração; proclamei a tua fidelidade e a tua salvação; não ocultei da grande assembleia a tua bondade leal e a tua verdade.
 
-**12** Você, SENHOR, não me negue a sua compaixão; que a sua bondade leal e a sua verdade me guardem sempre.
+**12** Tu, SENHOR, não me negues a tua compaixão; que a tua bondade leal e a tua verdade me guardem sempre.
 
 **13** Pois males sem número me cercaram; as minhas iniquidades me alcançaram, e já não consigo enxergar; são mais numerosas do que os cabelos da minha cabeça, e o coração me faltou.
 
-**14** Agrade-se, SENHOR, de me livrar; apresse-se, SENHOR, em me socorrer.
+**14** Agrada-te, SENHOR, de me livrar; apressa-te, SENHOR, em me socorrer.
 
 **15** Sejam envergonhados e confundidos todos os que procuram tirar a minha vida; recuem e sejam humilhados os que desejam o meu mal.
 
 **16** Fiquem pasmados com a própria vergonha os que me dizem: "Ah! Ah!"
 
-**17** Mas alegrem-se e exultem em você todos os que o buscam; digam sempre os que amam a sua salvação: "Grande é o SENHOR!"
+**17** Mas alegrem-se e exultem em ti todos os que te buscam; digam sempre os que amam a tua salvação: "Grande é o SENHOR!"
 
-**18** Quanto a mim, sou pobre e necessitado, mas o Senhor cuida de mim. Você é o meu socorro e o meu libertador; meu Deus, não demore.
+**18** Quanto a mim, sou pobre e necessitado, mas o Senhor cuida de mim. Tu és o meu socorro e o meu libertador; meu Deus, não demores.
 
 ## 41
 
@@ -1336,11 +1336,11 @@ status: checked
 
 **2** Feliz é aquele que cuida do fraco; no dia do mal o SENHOR o livrará.
 
-**3** O SENHOR o guardará e o manterá vivo; ele será considerado feliz na terra. Você não o entregará à vontade dos seus inimigos.
+**3** O SENHOR o guardará e o manterá vivo; ele será considerado feliz na terra. Tu não o entregarás à vontade dos seus inimigos.
 
-**4** O SENHOR o sustentará no leito da enfermidade; na doença dele, você lhe devolve por completo a saúde.^[Hebraico: "você transformou todo o leito em que ele se deita".]
+**4** O SENHOR o sustentará no leito da enfermidade; na doença dele, tu lhe devolves por completo a saúde.^[Hebraico: "tu transformaste todo o leito em que ele se deita".]
 
-**5** Eu disse: "SENHOR, tenha compaixão de mim; cure-me, pois pequei contra você."
+**5** Eu disse: "SENHOR, tem compaixão de mim; cura-me, pois pequei contra ti."
 
 **6** Os meus inimigos falam mal de mim: "Quando ele vai morrer? Quando o seu nome vai desaparecer?"
 
@@ -1352,11 +1352,11 @@ status: checked
 
 **10** Até o meu amigo mais chegado, em quem eu confiava e que comia do meu pão, levantou contra mim o calcanhar.
 
-**11** Mas você, SENHOR, tenha compaixão de mim; levante-me, para que eu lhes retribua.
+**11** Mas tu, SENHOR, tem compaixão de mim; levanta-me, para que eu lhes retribua.
 
-**12** Nisto sei que você se agrada de mim: o meu inimigo não triunfa sobre mim.
+**12** Nisto sei que te agradas de mim: o meu inimigo não triunfa sobre mim.
 
-**13** Quanto a mim, você me sustenta na minha integridade e me põe na sua presença para sempre.
+**13** Quanto a mim, tu me sustentas na minha integridade e me pões na tua presença para sempre.
 
 **14** Bendito seja o SENHOR, o Deus de Israel, de eternidade a eternidade! Amém e amém.
 
@@ -1364,7 +1364,7 @@ status: checked
 
 **1** Ao regente do coro. Masquil dos filhos de Corá.
 
-**2** Assim como a corça suspira pelos riachos de água, a minha alma suspira por você, ó Deus.
+**2** Assim como a corça suspira pelos riachos de água, a minha alma suspira por ti, ó Deus.
 
 **3** A minha alma tem sede de Deus, do Deus vivo. Quando poderei entrar e me apresentar diante de Deus?^[Ou, com outra vocalização do hebraico: "e ver a face de Deus".]
 
@@ -1374,13 +1374,13 @@ status: checked
 
 **6** Por que você está abatida, minha alma? Por que geme dentro de mim? Espere em Deus, pois ainda o louvarei pela salvação que vem da sua presença.
 
-**7** Meu Deus, a minha alma está abatida dentro de mim; por isso me lembro de você desde a terra do Jordão, desde as alturas do Hermom, desde o monte Mizar.
+**7** Meu Deus, a minha alma está abatida dentro de mim; por isso me lembro de ti desde a terra do Jordão, desde as alturas do Hermom, desde o monte Mizar.
 
-**8** Um abismo chama outro abismo ao estrondo das suas cachoeiras; todas as suas ondas e vagalhões passaram por cima de mim.
+**8** Um abismo chama outro abismo ao estrondo das tuas cachoeiras; todas as tuas ondas e vagalhões passaram por cima de mim.
 
 **9** De dia o SENHOR concede a sua bondade leal, e de noite o seu cântico está comigo, uma oração ao Deus da minha vida.
 
-**10** Digo a Deus, minha rocha: "Por que você se esqueceu de mim? Por que tenho de andar de luto, oprimido pelo inimigo?"
+**10** Digo a Deus, minha rocha: "Por que te esqueceste de mim? Por que tenho de andar de luto, oprimido pelo inimigo?"
 
 **11** Como se esmagassem os meus ossos, os meus adversários me insultam, perguntando o dia inteiro: "Onde está o seu Deus?"
 
@@ -1388,11 +1388,11 @@ status: checked
 
 ## 43
 
-**1** Faça-me justiça, ó Deus, e defenda a minha causa contra uma nação infiel; livre-me do homem traiçoeiro e injusto.
+**1** Julga-me, ó Deus, e defende a minha causa contra uma nação infiel; livra-me do homem traiçoeiro e injusto.
 
-**2** Pois você é o Deus da minha fortaleza. Por que você me rejeitou? Por que tenho de andar de luto, oprimido pelo inimigo?
+**2** Pois tu és o Deus da minha fortaleza. Por que me rejeitaste? Por que tenho de andar de luto, oprimido pelo inimigo?
 
-**3** Envie a sua luz e a sua verdade; que elas me guiem e me conduzam ao seu santo monte, ao lugar onde você mora.
+**3** Envia a tua luz e a tua verdade; que elas me guiem e me conduzam ao teu santo monte, ao lugar onde tu moras.
 
 **4** Então irei ao altar de Deus, a Deus, a minha maior alegria, e o louvarei com a harpa, ó Deus, meu Deus.
 
@@ -1402,57 +1402,57 @@ status: checked
 
 **1** Ao regente do coro, dos filhos de Corá. Masquil.
 
-**2** Ó Deus, com os nossos ouvidos ouvimos, os nossos pais nos contaram a obra que você realizou nos dias deles, nos tempos antigos.
+**2** Ó Deus, com os nossos ouvidos ouvimos, os nossos pais nos contaram a obra que tu realizaste nos dias deles, nos tempos antigos.
 
-**3** Foi você, com a sua própria mão, que expulsou as nações e plantou os nossos pais; você arruinou os povos e os lançou fora.^[Ou: "e fez os nossos pais se espalharem", como planta que estende os ramos.]
+**3** Foste tu, com a tua própria mão, que expulsaste as nações e plantaste os nossos pais; tu arruinaste os povos e os lançaste fora.^[Ou: "e fez os nossos pais se espalharem", como planta que estende os ramos.]
 
-**4** Pois não foi pela espada que eles conquistaram a terra, nem foi o braço deles que os salvou, mas a sua mão direita, o seu braço e a luz do seu rosto, porque você os amava.
+**4** Pois não foi pela espada que eles conquistaram a terra, nem foi o braço deles que os salvou, mas a tua mão direita, o teu braço e a luz do teu rosto, porque tu os amavas.
 
-**5** Você é o meu Rei, ó Deus; ordene as vitórias de Jacó.
+**5** Tu és o meu Rei, ó Deus; ordena as vitórias de Jacó.
 
-**6** Com você repelimos os nossos adversários; pelo seu nome pisoteamos os que se levantam contra nós.
+**6** Contigo repelimos os nossos adversários; pelo teu nome pisoteamos os que se levantam contra nós.
 
 **7** Pois não confio no meu arco, nem é a minha espada que me salva.
 
-**8** Mas é você que nos salva dos nossos adversários e envergonha os que nos odeiam.
+**8** Mas és tu que nos salvas dos nossos adversários e envergonhas os que nos odeiam.
 
-**9** Em Deus nos gloriamos o dia inteiro e louvaremos o seu nome para sempre. Selá
+**9** Em Deus nos gloriamos o dia inteiro e louvaremos o teu nome para sempre. Selá
 
-**10** Mas agora você nos rejeitou e nos humilhou; já não sai com os nossos exércitos.
+**10** Mas agora tu nos rejeitaste e nos humilhaste; já não sais com os nossos exércitos.
 
-**11** Você nos fez recuar diante do adversário, e os que nos odeiam nos saquearam à vontade.
+**11** Tu nos fizeste recuar diante do adversário, e os que nos odeiam nos saquearam à vontade.
 
-**12** Você nos entregou como ovelhas para o abate e nos espalhou entre as nações.
+**12** Tu nos entregaste como ovelhas para o abate e nos espalhaste entre as nações.
 
-**13** Vendeu o seu povo por quase nada e não lucrou com o preço da venda.
+**13** Vendeste o teu povo por quase nada e não lucraste com o preço da venda.
 
-**14** Você fez de nós objeto de insulto para os nossos vizinhos, de zombaria e escárnio para os que nos rodeiam.
+**14** Tu fizeste de nós objeto de insulto para os nossos vizinhos, de zombaria e escárnio para os que nos rodeiam.
 
-**15** Fez de nós um provérbio entre as nações; os povos balançam a cabeça ao nos ver.
+**15** Fizeste de nós um provérbio entre as nações; os povos balançam a cabeça ao nos ver.
 
 **16** A minha desonra está diante de mim o dia inteiro, e a vergonha cobre o meu rosto,
 
 **17** por causa da voz de quem insulta e blasfema, por causa do inimigo vingativo.
 
-**18** Tudo isso nos sobreveio, mas não nos esquecemos de você, nem fomos infiéis à sua aliança.
+**18** Tudo isso nos sobreveio, mas não nos esquecemos de ti, nem fomos infiéis à tua aliança.
 
-**19** O nosso coração não voltou atrás, nem os nossos passos se desviaram do seu caminho,
+**19** O nosso coração não voltou atrás, nem os nossos passos se desviaram do teu caminho,
 
-**20** mas você nos esmagou no lugar dos chacais e nos cobriu com a sombra da morte.
+**20** mas tu nos esmagaste no lugar dos chacais e nos cobriste com a sombra da morte.
 
 **21** Se tivéssemos esquecido o nome do nosso Deus e estendido as mãos a um deus estranho,
 
 **22** Deus não o teria descoberto? Pois ele conhece os segredos do coração.
 
-**23** Mas é por sua causa que somos mortos o dia inteiro; somos considerados como ovelhas para o matadouro.
+**23** Mas é por tua causa que somos mortos o dia inteiro; somos considerados como ovelhas para o matadouro.
 
-**24** Desperte! Por que você dorme, Senhor? Acorde! Não nos rejeite para sempre.
+**24** Desperta! Por que dormes, Senhor? Acorda! Não nos rejeites para sempre.
 
-**25** Por que você esconde o rosto e se esquece da nossa miséria e da nossa opressão?
+**25** Por que escondes o rosto e te esqueces da nossa miséria e da nossa opressão?
 
 **26** Pois a nossa alma está prostrada no pó, e o nosso corpo está colado ao chão.
 
-**27** Levante-se para nos socorrer; resgate-nos por causa da sua bondade leal.
+**27** Levanta-te para nos socorrer; resgata-nos por causa da tua bondade leal.
 
 ## 45
 
@@ -1556,15 +1556,15 @@ status: checked
 
 **7** Ali o tremor os dominou, dores como as de mulher em trabalho de parto.
 
-**8** Com o vento oriental você despedaça os navios de Társis.
+**8** Com o vento oriental tu despedaças os navios de Társis.
 
 **9** Como tínhamos ouvido, assim vimos na cidade do SENHOR dos Exércitos, na cidade do nosso Deus: Deus a manterá firme para sempre. Selá
 
-**10** Dentro do seu templo, ó Deus, meditamos na sua bondade leal.
+**10** Dentro do teu templo, ó Deus, meditamos na tua bondade leal.
 
-**11** Como o seu nome, ó Deus, assim o seu louvor chega aos confins da terra; a sua mão direita está cheia de justiça.
+**11** Como o teu nome, ó Deus, assim o teu louvor chega aos confins da terra; a tua mão direita está cheia de justiça.
 
-**12** Alegre-se o monte Sião, exultem as cidades^[Hebraico: "as filhas de Judá", isto é, as suas cidades.] de Judá, por causa dos seus julgamentos.
+**12** Alegre-se o monte Sião, exultem as cidades^[Hebraico: "as filhas de Judá", isto é, as suas cidades.] de Judá, por causa dos teus julgamentos.
 
 **13** Rodeiem Sião, andem ao seu redor, contem as suas torres,
 
@@ -1630,35 +1630,35 @@ status: checked
 
 **6** E os céus proclamam a sua justiça, porque o próprio Deus é juiz. Selá
 
-**7** "Ouça, povo meu, e eu falarei; *ouça*, Israel, e eu testemunharei contra você: eu sou Deus, o teu Deus.
+**7** "Ouve, povo meu, e eu falarei; *ouve*, Israel, e eu testemunharei contra ti: eu sou Deus, o teu Deus.
 
-**8** Não é pelos seus sacrifícios que eu o repreendo; os seus holocaustos estão sempre diante de mim.
+**8** Não é pelos teus sacrifícios que eu te repreendo; os teus holocaustos estão sempre diante de mim.
 
-**9** Não tomarei nenhum novilho da sua casa nem bodes dos seus currais,
+**9** Não tomarei nenhum novilho da tua casa nem bodes dos teus currais,
 
 **10** porque meus são todos os animais da floresta e o gado de mil colinas.
 
 **11** Conheço todas as aves dos montes, e tudo o que se move no campo me pertence.
 
-**12** Se eu tivesse fome, não diria a você, porque o mundo é meu, e tudo o que nele existe.
+**12** Se eu tivesse fome, não te diria, porque o mundo é meu, e tudo o que nele existe.
 
 **13** Por acaso eu como carne de touros ou bebo sangue de bodes?
 
-**14** Ofereça a Deus um sacrifício de gratidão e cumpra os seus votos para com o Altíssimo;
+**14** Oferece a Deus um sacrifício de gratidão e cumpre os teus votos para com o Altíssimo;
 
-**15** então me invoque no dia da angústia; eu o livrarei, e você me glorificará."
+**15** então invoca-me no dia da angústia; eu te livrarei, e tu me glorificarás."
 
-**16** Mas ao ímpio Deus diz: "Que direito você tem de recitar os meus decretos e de ter nos lábios a minha aliança,
+**16** Mas ao ímpio Deus diz: "Que direito tens de recitar os meus decretos e de ter nos lábios a minha aliança,
 
-**17** você que odeia a correção e lança as minhas palavras para trás de si?
+**17** tu que odeias a correção e lanças as minhas palavras para trás de ti?
 
-**18** Quando você vê um ladrão, corre para se juntar a ele^[Ou: "você se agrada dele".] e faz parceria com adúlteros.
+**18** Quando vês um ladrão, corres para te juntar a ele^[Ou: "tu te agradas dele".] e fazes parceria com adúlteros.
 
-**19** Você solta a boca para o mal, e a sua língua trama enganos.
+**19** Tu soltas a boca para o mal, e a tua língua trama enganos.
 
-**20** Você se senta para falar contra o seu irmão e lança calúnia contra o filho da sua própria mãe.
+**20** Tu te sentas para falar contra o teu irmão e lanças calúnia contra o filho da tua própria mãe.
 
-**21** Você fez essas coisas, e eu me calei, e você imaginou que eu era como você. Mas agora eu o repreendo e ponho tudo diante dos seus olhos.
+**21** Tu fizeste essas coisas, e eu me calei, e tu imaginaste que eu era como tu. Mas agora eu te repreendo e ponho tudo diante dos teus olhos.
 
 **22** Entendam isso, vocês que se esquecem de Deus, para que eu não os despedace, sem que haja quem os livre.
 
@@ -1670,43 +1670,43 @@ status: checked
 
 **2** Quando o profeta Natã veio a ele, depois que Davi teve relações com Bate-Seba.
 
-**3** Tenha misericórdia de mim, ó Deus, segundo a sua bondade leal; segundo a grandeza da sua compaixão, apague as minhas transgressões.
+**3** Tem misericórdia de mim, ó Deus, segundo a tua bondade leal; segundo a grandeza da tua compaixão, apaga as minhas transgressões.
 
-**4** Lave-me completamente da minha iniquidade e purifique-me do meu pecado.
+**4** Lava-me completamente da minha iniquidade e purifica-me do meu pecado.
 
 **5** Pois eu reconheço as minhas transgressões, e o meu pecado está sempre diante de mim.
 
-**6** Contra você, só contra você, pequei e fiz o que é mau aos seus olhos, de modo que você se mostra justo quando fala e irrepreensível quando julga.
+**6** Contra ti, só contra ti, pequei e fiz o que é mau aos teus olhos, de modo que te mostras justo quando falas e irrepreensível quando julgas.
 
 **7** Eu nasci na iniquidade; em pecado a minha mãe me concebeu.
 
-**8** Você deseja a verdade no íntimo e, no oculto, me faz conhecer a sabedoria.
+**8** Tu desejas a verdade no íntimo e, no oculto, me fazes conhecer a sabedoria.
 
-**9** Purifique-me com hissopo,^[Hissopo: planta usada para aspergir o sangue e a água nos ritos de purificação.] e ficarei limpo; lave-me, e ficarei mais branco que a neve.
+**9** Purifica-me com hissopo,^[Hissopo: planta usada para aspergir o sangue e a água nos ritos de purificação.] e ficarei limpo; lava-me, e ficarei mais branco que a neve.
 
-**10** Faça-me ouvir alegria e júbilo, e exultarão os ossos que você esmagou.
+**10** Anuncia-me alegria e júbilo, e exultarão os ossos que tu esmagaste.
 
-**11** Esconda o seu rosto dos meus pecados e apague todas as minhas iniquidades.
+**11** Esconde o teu rosto dos meus pecados e apaga todas as minhas iniquidades.
 
-**12** Crie em mim um coração puro, ó Deus, e renove dentro de mim um espírito firme.
+**12** Cria em mim um coração puro, ó Deus, e renova dentro de mim um espírito firme.
 
-**13** Não me expulse da sua presença nem retire de mim o seu Santo Espírito.
+**13** Não me expulses da tua presença nem retires de mim o teu Santo Espírito.
 
-**14** Devolva-me a alegria da sua salvação e sustente-me com um espírito disposto.
+**14** Devolve-me a alegria da tua salvação e sustenta-me com um espírito disposto.
 
-**15** Então ensinarei os seus caminhos aos transgressores, e os pecadores se voltarão para você.
+**15** Então ensinarei os teus caminhos aos transgressores, e os pecadores se voltarão para ti.
 
-**16** Livre-me da culpa de sangue,^[Ou: "da morte". Hebraico: damim, "sangues".] ó Deus, Deus da minha salvação, e a minha língua cantará bem alto a sua justiça.
+**16** Livra-me da culpa de sangue,^[Ou: "da morte". Hebraico: damim, "sangues".] ó Deus, Deus da minha salvação, e a minha língua cantará bem alto a tua justiça.
 
-**17** Senhor, abra os meus lábios, e a minha boca anunciará o seu louvor.
+**17** Senhor, abre os meus lábios, e a minha boca anunciará o teu louvor.
 
-**18** Você não se agrada de sacrifício; se eu o oferecesse, você não aceitaria o holocausto.
+**18** Tu não te agradas de sacrifício; se eu o oferecesse, tu não aceitarias o holocausto.
 
-**19** Os sacrifícios que agradam a Deus são um espírito quebrantado; um coração quebrantado e contrito, ó Deus, você não desprezará.
+**19** Os sacrifícios que agradam a Deus são um espírito quebrantado; um coração quebrantado e contrito, ó Deus, tu não desprezarás.
 
-**20** Faça o bem a Sião, pela sua boa vontade; construa os muros de Jerusalém.
+**20** Trata bem a Sião, pela tua boa vontade; constrói os muros de Jerusalém.
 
-**21** Então você se agradará dos sacrifícios de justiça, dos holocaustos e das ofertas queimadas por inteiro; então serão oferecidos novilhos sobre o seu altar.
+**21** Então te agradarás dos sacrifícios de justiça, dos holocaustos e das ofertas queimadas por inteiro; então serão oferecidos novilhos sobre o teu altar.
 
 ## 52
 
@@ -1730,7 +1730,7 @@ status: checked
 
 **10** Mas eu sou como oliveira verdejante na casa de Deus; confio na bondade leal de Deus para todo o sempre.
 
-**11** Eu o louvarei para sempre pelo que você fez; na presença dos seus fiéis esperarei no seu nome, porque ele é bom.
+**11** Eu te louvarei para sempre pelo que fizeste; na presença dos teus fiéis esperarei no teu nome, porque ele é bom.
 
 ## 53
 
@@ -1754,17 +1754,17 @@ status: checked
 
 **2** Quando os zifeus foram dizer a Saul: "Davi não está escondido entre nós?"
 
-**3** Ó Deus, salve-me pelo seu nome e faça-me justiça pelo seu poder.
+**3** Ó Deus, salva-me pelo teu nome e defende a minha causa pelo teu poder.
 
-**4** Ó Deus, ouça a minha oração; dê ouvidos às palavras da minha boca.
+**4** Ó Deus, ouve a minha oração; dá ouvidos às palavras da minha boca.
 
 **5** Pois estranhos se levantaram contra mim, e homens violentos procuram tirar a minha vida; eles não têm Deus diante dos olhos. Selá
 
 **6** Mas Deus é o meu ajudador; o Senhor é quem sustenta a minha vida.
 
-**7** Ele fará o mal recair sobre os que me espreitam;^[Ou, conforme outra leitura: "Que o mal se volte contra os que me espreitam".] pela sua fidelidade, dê fim a eles.
+**7** Ele fará o mal recair sobre os que me espreitam;^[Ou, conforme outra leitura: "Que o mal se volte contra os que me espreitam".] pela tua fidelidade, dá fim a eles.
 
-**8** De livre vontade oferecerei sacrifícios a você; louvarei o seu nome, SENHOR, porque ele é bom.
+**8** De livre vontade oferecerei sacrifícios a ti; louvarei o teu nome, SENHOR, porque ele é bom.
 
 **9** Pois ele me livrou de todas as angústias, e os meus olhos viram *a derrota* dos meus inimigos.
 
@@ -1772,9 +1772,9 @@ status: checked
 
 **1** Ao regente do coro. Com instrumentos de cordas. Masquil de Davi.
 
-**2** Ó Deus, dê ouvidos à minha oração e não se esconda da minha súplica.
+**2** Ó Deus, dá ouvidos à minha oração e não te escondas da minha súplica.
 
-**3** Atenda-me e responda-me; eu ando inquieto no meu lamento e gemo,
+**3** Atende-me e responde-me; eu ando inquieto no meu lamento e gemo,
 
 **4** por causa da voz do inimigo, por causa da opressão do ímpio; pois eles despejam maldade sobre mim e com furor me hostilizam.
 
@@ -1788,7 +1788,7 @@ status: checked
 
 **9** Eu me apressaria em buscar abrigo contra o vento impetuoso e a tempestade."
 
-**10** Confunda-os, Senhor, divida as línguas deles, pois vejo violência e discórdia na cidade.
+**10** Confunde-os, Senhor, divide as línguas deles, pois vejo violência e discórdia na cidade.
 
 **11** Dia e noite elas rondam sobre os seus muros, e dentro dela há maldade e opressão.
 
@@ -1816,17 +1816,17 @@ status: checked
 
 **23** Lance sobre o SENHOR o seu fardo, e ele o sustentará; ele nunca permitirá que o justo seja abalado.
 
-**24** Mas você, ó Deus, os fará descer ao poço da destruição; homens sanguinários e enganadores não chegarão à metade dos seus dias. Eu, porém, confio em você.
+**24** Mas tu, ó Deus, os farás descer ao poço da destruição; homens sanguinários e enganadores não chegarão à metade dos seus dias. Eu, porém, confio em ti.
 
 ## 56
 
 **1** Ao regente do coro. Segundo jonate-elem-recoquim.^[Termo musical de sentido incerto; talvez "a pomba silenciosa das terras distantes".] Mictam de Davi, quando os filisteus o prenderam em Gate.
 
-**2** Tenha misericórdia de mim, ó Deus, pois os homens me perseguem para me esmagar; o dia inteiro me combatem e me oprimem.
+**2** Tem misericórdia de mim, ó Deus, pois os homens me perseguem para me esmagar; o dia inteiro me combatem e me oprimem.
 
 **3** Os que me espreitam me perseguem o dia todo; muitos são os que me combatem com arrogância.^[Ou: "ó Altíssimo". Hebraico: marom, "altura".]
 
-**4** No dia em que tenho medo, eu confio em você.
+**4** No dia em que tenho medo, eu confio em ti.
 
 **5** Em Deus, cuja palavra eu louvo, em Deus eu confio e não temo; o que pode me fazer um simples mortal?
 
@@ -1834,9 +1834,9 @@ status: checked
 
 **7** Eles conspiram, ficam à espreita e vigiam os meus passos, na esperança de tirar a minha vida.
 
-**8** Com tanta maldade, será que escaparão?^[O hebraico desta linha é incerto.] Na sua ira, ó Deus, derrube os povos.
+**8** Com tanta maldade, será que escaparão?^[O hebraico desta linha é incerto.] Na tua ira, ó Deus, derruba os povos.
 
-**9** Você tem contado as minhas andanças de fugitivo; recolha as minhas lágrimas no seu odre. Não estão elas no seu livro?
+**9** Tu tens contado as minhas andanças de fugitivo; recolhe as minhas lágrimas no teu odre. Não estão elas no teu livro?
 
 **10** Então os meus inimigos retrocederão, no dia em que eu clamar; disto eu sei: Deus está a meu favor.
 
@@ -1844,15 +1844,15 @@ status: checked
 
 **12** em Deus eu confio e não temo; o que pode me fazer o ser humano?
 
-**13** Devo cumprir, ó Deus, os votos que fiz a você; eu apresentarei ofertas de gratidão,
+**13** Devo cumprir, ó Deus, os votos que fiz a ti; eu apresentarei ofertas de gratidão,
 
-**14** porque você livrou a minha vida da morte e os meus pés do tropeço, para que eu ande diante de Deus na luz da vida.
+**14** porque livraste a minha vida da morte e os meus pés do tropeço, para que eu ande diante de Deus na luz da vida.
 
 ## 57
 
 **1** Ao regente do coro. Segundo al-tasquete.^[Termo musical; em hebraico, "não destruas".] Mictam de Davi, quando ele fugiu de Saul e entrou na caverna.
 
-**2** Tenha misericórdia de mim, ó Deus, tenha misericórdia, pois em você a minha alma se refugia; à sombra das suas asas me abrigo, até que passe a destruição.
+**2** Tem misericórdia de mim, ó Deus, tem misericórdia, pois em ti a minha alma se refugia; à sombra das tuas asas me abrigo, até que passe a destruição.
 
 **3** Clamo ao Deus Altíssimo, ao Deus que executa o seu propósito a meu favor.
 
@@ -1860,7 +1860,7 @@ status: checked
 
 **5** Estou no meio de leões, deitado entre feras que devoram homens; os dentes deles são lanças e flechas, e a sua língua é espada afiada.
 
-**6** Seja exaltado, ó Deus, acima dos céus! Esteja a sua glória sobre toda a terra!
+**6** Sê exaltado, ó Deus, acima dos céus! Esteja a tua glória sobre toda a terra!
 
 **7** Armaram uma rede para os meus passos, e a minha alma foi abatida; cavaram uma cova diante de mim, mas eles mesmos caíram nela. Selá
 
@@ -1868,11 +1868,11 @@ status: checked
 
 **9** Desperte, minha alma!^[Hebraico: "minha glória".] Despertem, lira e harpa! Eu quero acordar a alvorada.
 
-**10** Eu o louvarei entre os povos, Senhor; cantarei louvores a você entre as nações.
+**10** Eu te louvarei entre os povos, Senhor; cantarei louvores a ti entre as nações.
 
-**11** Pois a sua bondade leal chega até os céus, e a sua fidelidade, até as nuvens.
+**11** Pois a tua bondade leal chega até os céus, e a tua fidelidade, até as nuvens.
 
-**12** Seja exaltado, ó Deus, acima dos céus! Esteja a sua glória sobre toda a terra!
+**12** Sê exaltado, ó Deus, acima dos céus! Esteja a tua glória sobre toda a terra!
 
 ## 58
 
@@ -1888,7 +1888,7 @@ status: checked
 
 **6** para não ouvir a voz dos encantadores, nem do mais hábil em encantamentos.
 
-**7** Ó Deus, quebre os dentes na boca deles; arranque, SENHOR, as presas desses leões.
+**7** Ó Deus, quebra os dentes na boca deles; arranca, SENHOR, as presas desses leões.
 
 **8** Que eles se desfaçam como a água que escoa; quando apontarem as suas flechas, que elas percam a ponta.^[O hebraico desta linha é incerto.]
 
@@ -1904,39 +1904,39 @@ status: checked
 
 **1** Ao regente do coro. Segundo al-tasquete. Mictam de Davi, quando Saul mandou vigiar a sua casa para o matar.
 
-**2** Livre-me dos meus inimigos, ó meu Deus; proteja-me dos que se levantam contra mim.
+**2** Livra-me dos meus inimigos, ó meu Deus; protege-me dos que se levantam contra mim.
 
-**3** Livre-me dos que praticam a maldade e salve-me dos homens sanguinários.
+**3** Livra-me dos que praticam a maldade e salva-me dos homens sanguinários.
 
-**4** Veja: eles armam emboscadas contra a minha vida; homens ferozes conspiram contra mim, sem que haja transgressão ou pecado da minha parte, SENHOR.
+**4** Vê: eles armam emboscadas contra a minha vida; homens ferozes conspiram contra mim, sem que haja transgressão ou pecado da minha parte, SENHOR.
 
-**5** Sem que eu tenha culpa, eles correm e se posicionam. Desperte, venha ao meu encontro e veja!
+**5** Sem que eu tenha culpa, eles correm e se posicionam. Desperta, vem ao meu encontro e vê!
 
-**6** Você, SENHOR, Deus dos Exércitos, Deus de Israel, acorde para castigar todas as nações; não tenha misericórdia de nenhum desses traidores malignos. Selá
+**6** Tu, SENHOR, Deus dos Exércitos, Deus de Israel, acorda para castigar todas as nações; não tenhas misericórdia de nenhum desses traidores malignos. Selá
 
 **7** Eles voltam ao entardecer, rosnando como cães e rondando a cidade.
 
 **8** Veja o que sai da boca deles: nos seus lábios há espadas, e dizem: "Quem ouvirá?"
 
-**9** Mas você, SENHOR, ri deles; você zomba de todas as nações.
+**9** Mas tu, SENHOR, ris deles; tu zombas de todas as nações.
 
-**10** Ó minha força,^[Conforme a leitura tradicional; o texto escrito traz: "a força dele".] é por você que eu vigio, pois Deus é o meu refúgio seguro.
+**10** Ó minha força,^[Conforme a leitura tradicional; o texto escrito traz: "a força dele".] é por ti que eu vigio, pois Deus é o meu refúgio seguro.
 
 **11** O meu Deus virá ao meu encontro com a sua bondade leal; Deus me fará ver *a derrota* dos que me espreitam.
 
-**12** Não os mate, para que o meu povo não se esqueça; faça-os vagar pelo seu poder e derrube-os, ó Senhor, nosso escudo.
+**12** Não os mates, para que o meu povo não se esqueça; espalha-os pelo teu poder e derruba-os, ó Senhor, nosso escudo.
 
 **13** Pelo pecado da sua boca, pelas palavras dos seus lábios, sejam apanhados no seu próprio orgulho, pelas maldições e mentiras que proferem.
 
-**14** Consuma-os na sua ira, consuma-os até que não existam mais; então se saberá que Deus governa em Jacó até os confins da terra. Selá
+**14** Consome-os na tua ira, consome-os até que não existam mais; então se saberá que Deus governa em Jacó até os confins da terra. Selá
 
 **15** Eles voltam ao entardecer, rosnando como cães e rondando a cidade.
 
 **16** Vagueiam à procura de comida e, se não se fartam, passam a noite rosnando.^[Ou: "e passam ali a noite".]
 
-**17** Mas eu cantarei a sua força; pela manhã cantarei bem alto a sua bondade leal, pois você tem sido o meu refúgio seguro, um abrigo no dia da minha angústia.
+**17** Mas eu cantarei a tua força; pela manhã cantarei bem alto a tua bondade leal, pois tu tens sido o meu refúgio seguro, um abrigo no dia da minha angústia.
 
-**18** Ó minha força, a você cantarei louvores, pois Deus é o meu refúgio seguro, o Deus que me trata com bondade leal.
+**18** Ó minha força, a ti cantarei louvores, pois Deus é o meu refúgio seguro, o Deus que me trata com bondade leal.
 
 ## 60
 
@@ -1944,27 +1944,27 @@ status: checked
 
 **2** Quando ele lutou contra Arã-Naaraim e Arã-Zobá, e Joabe voltou e derrotou doze mil edomitas no vale do Sal.
 
-**3** Ó Deus, você nos rejeitou e rompeu as nossas defesas; você se irou; restaure-nos!
+**3** Ó Deus, tu nos rejeitaste e rompeste as nossas defesas; tu te iraste; restaura-nos!
 
-**4** Você fez a terra tremer e a fendeu; repare as suas rachaduras, porque ela está prestes a desabar.
+**4** Tu fizeste a terra tremer e a fendeste; repara as suas rachaduras, porque ela está prestes a desabar.
 
-**5** Você fez o seu povo passar por duras provas; deu-nos a beber um vinho que faz cambalear.
+**5** Tu fizeste o teu povo passar por duras provas; deste-nos a beber um vinho que faz cambalear.
 
-**6** Você deu um estandarte aos que o temem, para que fujam de diante do arco.^[Ou: "por causa da verdade". Hebraico incerto.] Selá
+**6** Tu deste um estandarte aos que te temem, para que fujam de diante do arco.^[Ou: "por causa da verdade". Hebraico incerto.] Selá
 
-**7** Para que os seus amados sejam livres, salve-nos com a sua mão direita e responda-me.
+**7** Para que os teus amados sejam livres, salva-nos com a tua mão direita e responde-me.
 
 **8** Deus falou no seu santuário:^[Ou: "na sua santidade".] "Eu triunfarei! Repartirei Siquém e medirei o vale de Sucote.
 
 **9** Gileade é meu, e meu é Manassés; Efraim é o capacete da minha cabeça, e Judá, o meu cetro.
 
-**10** Moabe é a bacia em que me lavo; sobre Edom atiro a minha sandália. Filístia, grite em triunfo contra mim!"^[Ironia. No salmo paralelo (108.10) lê-se: "sobre a Filístia gritarei em triunfo".]
+**10** Moabe é a bacia em que me lavo; sobre Edom atiro a minha sandália. Filístia, grita em triunfo contra mim!"^[Ironia. No salmo paralelo (108.10) lê-se: "sobre a Filístia gritarei em triunfo".]
 
 **11** Quem me levará à cidade fortificada? Quem me guiará até Edom?
 
-**12** Não é você, ó Deus, que nos rejeitou e já não sai, ó Deus, com os nossos exércitos?
+**12** Não és tu, ó Deus, que nos rejeitaste e já não sais, ó Deus, com os nossos exércitos?
 
-**13** Dê-nos socorro contra o adversário, pois é inútil a salvação que vem do homem.
+**13** Dá-nos socorro contra o adversário, pois é inútil a salvação que vem do homem.
 
 **14** Com Deus faremos proezas; ele pisoteará os nossos adversários.
 
@@ -1972,21 +1972,21 @@ status: checked
 
 **1** Ao regente do coro. Com instrumento de cordas. De Davi.
 
-**2** Ouça, ó Deus, o meu clamor; atenda à minha oração.
+**2** Ouve, ó Deus, o meu clamor; atende à minha oração.
 
-**3** Desde os confins da terra eu clamo a você, quando o meu coração desfalece; conduza-me à rocha que é alta demais para mim.
+**3** Desde os confins da terra eu clamo a ti, quando o meu coração desfalece; conduze-me à rocha que é alta demais para mim.
 
-**4** Pois você tem sido o meu refúgio, uma torre forte diante do inimigo.
+**4** Pois tu tens sido o meu refúgio, uma torre forte diante do inimigo.
 
-**5** Que eu habite na sua tenda para sempre e me abrigue no esconderijo das suas asas! Selá
+**5** Que eu habite na tua tenda para sempre e me abrigue no esconderijo das tuas asas! Selá
 
-**6** Pois você, ó Deus, ouviu os meus votos e me deu a herança dos que temem o seu nome.
+**6** Pois tu, ó Deus, ouviste os meus votos e me deste a herança dos que temem o teu nome.
 
-**7** Acrescente dias aos dias do rei; que os seus anos durem por muitas gerações.
+**7** Acrescenta dias aos dias do rei; que os seus anos durem por muitas gerações.
 
-**8** Que ele reine para sempre na presença de Deus! Ordene que a bondade leal e a fidelidade o protejam.
+**8** Que ele reine para sempre na presença de Deus! Ordena que a bondade leal e a fidelidade o protejam.
 
-**9** Assim cantarei louvores ao seu nome para sempre, cumprindo os meus votos dia após dia.
+**9** Assim cantarei louvores ao teu nome para sempre, cumprindo os meus votos dia após dia.
 
 ## 62
 
@@ -2014,27 +2014,27 @@ status: checked
 
 **12** Uma vez Deus falou, duas vezes eu ouvi isto: que o poder pertence a Deus.
 
-**13** E a você, Senhor, pertence a bondade leal, pois você retribui a cada um conforme as suas obras.
+**13** E a ti, Senhor, pertence a bondade leal, pois tu retribuis a cada um conforme as suas obras.
 
 ## 63
 
 **1** Salmo de Davi, quando ele estava no deserto de Judá.
 
-**2** Ó Deus, você é o meu Deus; eu o busco desde o amanhecer.^[Ou: "eu o busco intensamente".] A minha alma tem sede de você; o meu corpo anseia por você, como terra seca, exausta e sem água.
+**2** Ó Deus, tu és o meu Deus; eu te busco desde o amanhecer.^[Ou: "eu te busco intensamente".] A minha alma tem sede de ti; o meu corpo anseia por ti, como terra seca, exausta e sem água.
 
-**3** Assim eu o contemplei no santuário, para ver a sua força e a sua glória.
+**3** Assim eu te contemplei no santuário, para ver a tua força e a tua glória.
 
-**4** Porque a sua bondade leal é melhor do que a vida, os meus lábios o louvarão.
+**4** Porque a tua bondade leal é melhor do que a vida, os meus lábios te louvarão.
 
-**5** Assim eu o bendirei enquanto viver; em seu nome levantarei as minhas mãos.
+**5** Assim eu te bendirei enquanto viver; em teu nome levantarei as minhas mãos.
 
-**6** A minha alma se satisfaz como num rico banquete,^[Lit.: "como com gordura e banha".] e com lábios jubilosos a minha boca louva você.
+**6** A minha alma se satisfaz como num rico banquete,^[Lit.: "como com gordura e banha".] e com lábios jubilosos a minha boca te louva.
 
-**7** Quando me lembro de você na minha cama, medito em você nas vigílias da noite.
+**7** Quando me lembro de ti na minha cama, medito em ti nas vigílias da noite.
 
-**8** Pois você tem sido o meu socorro, e à sombra das suas asas eu canto de alegria.
+**8** Pois tu tens sido o meu socorro, e à sombra das tuas asas eu canto de alegria.
 
-**9** A minha alma se apega a você; a sua mão direita me sustenta.
+**9** A minha alma se apega a ti; a tua mão direita me sustenta.
 
 **10** Mas aqueles que procuram destruir a minha vida descerão às profundezas da terra.
 
@@ -2046,9 +2046,9 @@ status: checked
 
 **1** Ao regente do coro. Salmo de Davi.
 
-**2** Ouça, ó Deus, a minha voz na minha queixa; proteja a minha vida do terror do inimigo.
+**2** Ouve, ó Deus, a minha voz na minha queixa; protege a minha vida do terror do inimigo.
 
-**3** Esconda-me da conspiração dos malfeitores, do tumulto dos que praticam a iniquidade.
+**3** Esconde-me da conspiração dos malfeitores, do tumulto dos que praticam a iniquidade.
 
 **4** Eles afiam a língua como espada e apontam como flechas as suas palavras amargas,
 
@@ -2070,27 +2070,27 @@ status: checked
 
 **1** Ao regente do coro. Salmo de Davi. Cântico.
 
-**2** O louvor espera por você,^[Ou: "Para você o silêncio é louvor". Hebraico: dumiyyah.] ó Deus, em Sião; e a você serão cumpridos os votos.
+**2** O louvor espera por ti,^[Ou: "Para ti o silêncio é louvor". Hebraico: dumiyyah.] ó Deus, em Sião; e a ti serão cumpridos os votos.
 
-**3** Você, que ouve a oração, a você toda a humanidade virá.
+**3** Tu, que ouves a oração, a ti toda a humanidade virá.
 
-**4** Quando as iniquidades me dominam,^[Hebraico: "palavras de iniquidades prevalecem sobre mim".] você perdoa as nossas transgressões.
+**4** Quando as iniquidades me dominam,^[Hebraico: "palavras de iniquidades prevalecem sobre mim".] tu perdoas as nossas transgressões.
 
-**5** Feliz é aquele que você escolhe e faz chegar perto, para que habite nos seus átrios! Ficaremos satisfeitos com os bens da sua casa, do seu santo templo.
+**5** Feliz é aquele que tu escolhes e fazes chegar perto, para que habite nos teus átrios! Ficaremos satisfeitos com os bens da tua casa, do teu santo templo.
 
-**6** Com feitos temíveis de justiça você nos responde, ó Deus da nossa salvação, esperança de todos os confins da terra e dos mares distantes.
+**6** Com feitos temíveis de justiça tu nos respondes, ó Deus da nossa salvação, esperança de todos os confins da terra e dos mares distantes.
 
-**7** Você firma os montes com a sua força; está revestido de poder.
+**7** Tu firmas os montes com a tua força; estás revestido de poder.
 
-**8** Você acalma o bramido dos mares, o bramido das suas ondas e o tumulto dos povos.
+**8** Tu acalmas o bramido dos mares, o bramido das suas ondas e o tumulto dos povos.
 
-**9** Os que habitam nos confins da terra temem os seus sinais; você faz cantar de alegria o nascer da manhã e o cair da tarde.
+**9** Os que habitam nos confins da terra temem os teus sinais; tu fazes cantar de alegria o nascer da manhã e o cair da tarde.
 
-**10** Você visita a terra e a rega; você a enriquece em abundância. O rio de Deus está cheio de água; você prepara o trigo do povo, pois assim você preparou a terra.
+**10** Tu visitas a terra e a regas; tu a enriqueces em abundância. O rio de Deus está cheio de água; tu preparas o trigo do povo, pois assim preparaste a terra.
 
-**11** Você encharca os seus sulcos e nivela os seus torrões; com chuvas você a amolece e abençoa os seus brotos.
+**11** Tu encharcas os seus sulcos e nivelas os seus torrões; com chuvas tu a amoleces e abençoas os seus brotos.
 
-**12** Você coroa o ano com a sua bondade, e as suas veredas destilam fartura.
+**12** Tu coroas o ano com a tua bondade, e as tuas veredas destilam fartura.
 
 **13** Destilam as pastagens do deserto, e as colinas se vestem de alegria.
 
@@ -2102,9 +2102,9 @@ status: checked
 
 **2** Cantem a glória do seu nome; deem-lhe glorioso louvor.
 
-**3** Digam a Deus: "Como são temíveis as suas obras! Pela grandeza do seu poder, os seus inimigos se curvam diante de você.^[Hebraico: "fingem submissão a você".]
+**3** Digam a Deus: "Como são temíveis as tuas obras! Pela grandeza do teu poder, os teus inimigos se curvam diante de ti.^[Hebraico: "fingem submissão a ti".]
 
-**4** Toda a terra se prostra diante de você e canta louvores a você; canta louvores ao seu nome". Selá
+**4** Toda a terra se prostra diante de ti e canta louvores a ti; canta louvores ao teu nome". Selá
 
 **5** Venham e vejam as obras de Deus: temíveis são os seus feitos em favor dos filhos dos homens.
 
@@ -2116,17 +2116,17 @@ status: checked
 
 **9** Ele preservou a nossa vida e não deixou que os nossos pés vacilassem.
 
-**10** Pois você nos provou, ó Deus; refinou-nos como se refina a prata.
+**10** Pois tu nos provaste, ó Deus; refinaste-nos como se refina a prata.
 
-**11** Você nos fez cair na rede; pôs um fardo pesado sobre os nossos lombos.
+**11** Tu nos fizeste cair na rede; puseste um fardo pesado sobre os nossos lombos.
 
-**12** Você fez homens cavalgarem sobre a nossa cabeça; passamos pelo fogo e pela água, mas você nos trouxe para a fartura.^[Ou: "para um lugar espaçoso".]
+**12** Tu fizeste homens cavalgarem sobre a nossa cabeça; passamos pelo fogo e pela água, mas tu nos trouxeste para a fartura.^[Ou: "para um lugar espaçoso".]
 
-**13** Entrarei na sua casa com holocaustos; cumprirei os votos que fiz a você,
+**13** Entrarei na tua casa com holocaustos; cumprirei os votos que fiz a ti,
 
 **14** votos que os meus lábios pronunciaram e a minha boca falou quando eu estava aflito.
 
-**15** Oferecerei a você holocaustos de animais cevados, com a fumaça de carneiros; prepararei bois e bodes. Selá
+**15** Oferecerei a ti holocaustos de animais cevados, com a fumaça de carneiros; prepararei bois e bodes. Selá
 
 **16** Venham, ouçam, todos vocês que temem a Deus, e eu contarei o que ele fez por mim.
 
@@ -2144,13 +2144,13 @@ status: checked
 
 **2** Que Deus tenha compaixão de nós e nos abençoe; que ele faça resplandecer o seu rosto sobre nós.^[Hebraico: "conosco".] Selá
 
-**3** Para que se conheça na terra o seu caminho, e em todas as nações a sua salvação.
+**3** Para que se conheça na terra o teu caminho, e em todas as nações a tua salvação.
 
-**4** Que os povos louvem você, ó Deus; que todos os povos louvem você!
+**4** Que os povos te louvem, ó Deus; que todos os povos te louvem!
 
-**5** Que as nações se alegrem e cantem de alegria, pois você julga os povos com retidão e guia as nações na terra. Selá
+**5** Que as nações se alegrem e cantem de alegria, pois tu julgas os povos com retidão e guias as nações na terra. Selá
 
-**6** Que os povos louvem você, ó Deus; que todos os povos louvem você!
+**6** Que os povos te louvem, ó Deus; que todos os povos te louvem!
 
 **7** A terra deu o seu fruto; Deus, o nosso Deus, nos abençoa.
 
@@ -2162,7 +2162,7 @@ status: checked
 
 **2** Que Deus se levante, e sejam dispersos os seus inimigos; fujam de diante dele os que o odeiam.
 
-**3** Como se dissipa a fumaça, você os dissipará; como a cera se derrete diante do fogo, assim pereçam os ímpios diante de Deus.
+**3** Como se dissipa a fumaça, tu os dissiparás; como a cera se derrete diante do fogo, assim pereçam os ímpios diante de Deus.
 
 **4** Mas que os justos se alegrem e exultem diante de Deus; que se regozijem com alegria.
 
@@ -2172,13 +2172,13 @@ status: checked
 
 **7** Deus faz o solitário morar em família; tira os prisioneiros e os leva à prosperidade,^[Ou: "com cânticos". Hebraico incerto.] mas os rebeldes habitam em terra seca.
 
-**8** Ó Deus, quando você saiu à frente do seu povo, quando avançou pelo deserto, Selá
+**8** Ó Deus, quando saíste à frente do teu povo, quando avançaste pelo deserto, Selá
 
 **9** a terra tremeu, e os céus gotejaram diante de Deus, o Deus do Sinai,^[Hebraico: "este Sinai".] diante de Deus, o Deus de Israel.
 
-**10** Você derramou chuva abundante, ó Deus; a sua herança estava exausta, e você a restaurou.
+**10** Tu derramaste chuva abundante, ó Deus; a tua herança estava exausta, e tu a restauraste.
 
-**11** A sua comunidade^[Hebraico: "os seus viventes"; ou "o seu rebanho".] se estabeleceu nela; na sua bondade, ó Deus, você proveu para o pobre.
+**11** A tua comunidade^[Hebraico: "os teus viventes"; ou "o teu rebanho".] se estabeleceu nela; na tua bondade, ó Deus, proveste para o pobre.
 
 **12** O Senhor dá a palavra; grande é a multidão das mulheres que anunciam a boa notícia:
 
@@ -2194,7 +2194,7 @@ status: checked
 
 **18** Os carros de Deus são incontáveis, milhares de milhares; o Senhor está entre eles, como no Sinai, no santuário.^[Hebraico: "o Senhor entre eles, Sinai no santuário".]
 
-**19** Você subiu ao alto levando cativos; recebeu homens como tributo,^[Ou: "recebeu dons entre os homens".] até mesmo rebeldes, para que ali habitasse o SENHOR Deus.
+**19** Tu subiste ao alto levando cativos; recebeste homens como tributo,^[Ou: "recebeste dons entre os homens".] até mesmo rebeldes, para que ali habitasse o SENHOR Deus.
 
 **20** Bendito seja o Senhor, que dia após dia carrega os nossos fardos; Deus é a nossa salvação. Selá
 
@@ -2204,9 +2204,9 @@ status: checked
 
 **23** O Senhor disse: "De Basã eu os trarei de volta; eu os trarei de volta das profundezas do mar,
 
-**24** para que você banhe^[Conforme versões antigas; o hebraico traz: "esmague".] os pés no sangue dos inimigos, e a língua dos seus cães tenha deles a sua porção."
+**24** para que banhes^[Conforme versões antigas; o hebraico traz: "esmagues".] os pés no sangue dos inimigos, e a língua dos teus cães tenha deles a sua porção."
 
-**25** Viram o seu cortejo, ó Deus, o cortejo do meu Deus, do meu Rei, no santuário:
+**25** Viram o teu cortejo, ó Deus, o cortejo do meu Deus, do meu Rei, no santuário:
 
 **26** à frente vão os cantores, atrás os músicos de cordas, no meio as moças tocando tamborins.
 
@@ -2214,11 +2214,11 @@ status: checked
 
 **28** Ali está Benjamim, o mais jovem, à frente deles;^[Hebraico incerto; ou: "dominando-os".] os príncipes de Judá com a sua multidão, os príncipes de Zebulom e os príncipes de Naftali.
 
-**29** O seu Deus ordenou que você fosse forte. Mostre a sua força, ó Deus, você que já agiu em nosso favor!
+**29** O seu Deus ordenou que você fosse forte. Mostra a tua força, ó Deus, tu que já agiste em nosso favor!
 
-**30** Por causa do seu templo em Jerusalém, reis trarão presentes a você.
+**30** Por causa do teu templo em Jerusalém, reis trarão presentes a ti.
 
-**31** Repreenda a fera dos juncos, a manada de touros entre os bezerros dos povos, que se prostram trazendo barras de prata.^[O hebraico deste verso é de sentido incerto.] Disperse os povos que se deleitam na guerra.
+**31** Repreende a fera dos juncos, a manada de touros entre os bezerros dos povos, que se prostram trazendo barras de prata.^[O hebraico deste verso é de sentido incerto.] Dispersa os povos que se deleitam na guerra.
 
 **32** Embaixadores^[Hebraico incerto: chashmanim.] virão do Egito; Cuxe correrá a estender as mãos para Deus.
 
@@ -2228,13 +2228,13 @@ status: checked
 
 **35** Reconheçam o poder de Deus! A sua majestade está sobre Israel, e o seu poder, nas nuvens.
 
-**36** Você é temível, ó Deus, no seu santuário;^[Hebraico: "nos seus santuários".] o Deus de Israel é quem dá força e poder ao povo. Bendito seja Deus!
+**36** Tu és temível, ó Deus, no teu santuário;^[Hebraico: "nos teus santuários".] o Deus de Israel é quem dá força e poder ao povo. Bendito seja Deus!
 
 ## 69
 
 **1** Ao regente do coro, sobre sosanim. De Davi.
 
-**2** Salve-me, ó Deus, pois as águas subiram até o meu pescoço.^[Hebraico: nefesh, "garganta" ou "vida".]
+**2** Salva-me, ó Deus, pois as águas subiram até o meu pescoço.^[Hebraico: nefesh, "garganta" ou "vida".]
 
 **3** Afundo em lama profunda, onde não há onde firmar o pé; entrei em águas profundas, e a correnteza me arrasta.
 
@@ -2242,15 +2242,15 @@ status: checked
 
 **5** Mais numerosos que os cabelos da minha cabeça são os que me odeiam sem motivo; muitos são os que querem me destruir, os meus inimigos traiçoeiros.^[Hebraico: "inimigos por falsidade".] Terei de devolver o que não roubei?
 
-**6** Ó Deus, você conhece a minha insensatez, e as minhas culpas não estão escondidas de você.
+**6** Ó Deus, tu conheces a minha insensatez, e as minhas culpas não estão escondidas de ti.
 
-**7** Que os que esperam em você, Senhor DEUS dos Exércitos, não sejam envergonhados por minha causa; que os que buscam você, ó Deus de Israel, não sejam humilhados por minha causa.
+**7** Que os que esperam em ti, Senhor DEUS dos Exércitos, não sejam envergonhados por minha causa; que os que te buscam, ó Deus de Israel, não sejam humilhados por minha causa.
 
-**8** Pois por sua causa tenho suportado insultos, e a vergonha cobre o meu rosto.
+**8** Pois por tua causa tenho suportado insultos, e a vergonha cobre o meu rosto.
 
 **9** Tornei-me um estranho para os meus irmãos, um estrangeiro para os filhos da minha mãe.
 
-**10** Pois o zelo pela sua casa me consumiu, e os insultos dos que insultam você caíram sobre mim.
+**10** Pois o zelo pela tua casa me consumiu, e os insultos dos que te insultam caíram sobre mim.
 
 **11** Chorei e jejuei,^[Hebraico: "chorei, em jejum, a minha alma".] e isso se tornou insulto para mim.
 
@@ -2258,19 +2258,19 @@ status: checked
 
 **13** Falam de mim os que se sentam à porta da cidade, e sou a canção dos bêbados.^[Hebraico: "dos que bebem bebida forte".]
 
-**14** Mas eu dirijo a minha oração a você, SENHOR, no tempo favorável; ó Deus, pela grandeza da sua bondade leal, responda-me com a fidelidade da sua salvação.
+**14** Mas eu dirijo a minha oração a ti, SENHOR, no tempo favorável; ó Deus, pela grandeza da tua bondade leal, responde-me com a fidelidade da tua salvação.
 
-**15** Tire-me da lama, para que eu não afunde; livre-me dos que me odeiam e das águas profundas.
+**15** Tira-me da lama, para que eu não afunde; livra-me dos que me odeiam e das águas profundas.
 
 **16** Que a correnteza das águas não me arraste, nem o abismo me engula, nem a cova feche sobre mim a sua boca.
 
-**17** Responda-me, SENHOR, pois a sua bondade leal é boa; segundo a grandeza da sua compaixão, volte-se para mim.
+**17** Responde-me, SENHOR, pois a tua bondade leal é boa; segundo a grandeza da tua compaixão, volta-te para mim.
 
-**18** Não esconda o seu rosto do seu servo; responda-me depressa, pois estou aflito.
+**18** Não escondas o teu rosto do teu servo; responde-me depressa, pois estou aflito.
 
-**19** Aproxime-se de mim e resgate-me; liberte-me por causa dos meus inimigos.
+**19** Aproxima-te de mim e resgata-me; liberta-me por causa dos meus inimigos.
 
-**20** Você conhece o meu insulto, a minha vergonha e a minha humilhação; todos os meus adversários estão diante de você.
+**20** Tu conheces o meu insulto, a minha vergonha e a minha humilhação; todos os meus adversários estão diante de ti.
 
 **21** O insulto partiu o meu coração, e desfaleci; esperei por compaixão, e não houve; por consoladores, e não os encontrei.
 
@@ -2278,19 +2278,19 @@ status: checked
 
 **23** Que a mesa deles se torne diante deles uma armadilha, e a própria segurança,^[Ou: "e para os seus aliados".] um laço.
 
-**24** Que os olhos deles escureçam para não verem, e faça os seus lombos vacilarem para sempre.
+**24** Que os olhos deles escureçam para não verem, e que os seus lombos vacilem para sempre.
 
-**25** Derrame sobre eles a sua indignação, e que o ardor da sua ira os alcance.
+**25** Derrama sobre eles a tua indignação, e que o ardor da tua ira os alcance.
 
 **26** Que o acampamento deles fique deserto e não haja quem habite nas suas tendas.
 
-**27** Pois perseguem aquele a quem você feriu e comentam a dor daqueles que você atingiu.
+**27** Pois perseguem aquele a quem tu feriste e comentam a dor daqueles que tu atingiste.
 
-**28** Acrescente culpa à culpa deles, e que não tenham parte na sua justiça.
+**28** Acrescenta culpa à culpa deles, e que não tenham parte na tua justiça.
 
 **29** Que sejam apagados do livro da vida e não sejam inscritos com os justos.
 
-**30** Mas eu estou aflito e sofrendo; que a sua salvação, ó Deus, me ponha em lugar seguro.
+**30** Mas eu estou aflito e sofrendo; que a tua salvação, ó Deus, me ponha em lugar seguro.
 
 **31** Louvarei o nome de Deus com cântico e o engrandecerei com ação de graças.
 
@@ -2310,77 +2310,77 @@ status: checked
 
 **1** Ao regente do coro. De Davi. Para fazer lembrar.^[Hebraico: lehazkir, talvez ligado à oferta memorial.]
 
-**2** Ó Deus, apresse-se em me livrar! SENHOR, apresse-se em me socorrer!
+**2** Ó Deus, apressa-te em me livrar! SENHOR, apressa-te em me socorrer!
 
 **3** Sejam envergonhados e humilhados os que procuram tirar a minha vida; retrocedam e sejam desonrados os que desejam o meu mal.
 
 **4** Voltem atrás por causa da sua vergonha os que dizem: "Ah! Ah!"
 
-**5** Alegrem-se e regozijem-se em você todos os que buscam você; digam sempre os que amam a sua salvação: "Deus é grande!"
+**5** Alegrem-se e regozijem-se em ti todos os que te buscam; digam sempre os que amam a tua salvação: "Deus é grande!"
 
-**6** Mas eu sou pobre e necessitado; ó Deus, apresse-se por mim! Você é o meu socorro e o meu libertador; SENHOR, não demore!
+**6** Mas eu sou pobre e necessitado; ó Deus, apressa-te por mim! Tu és o meu socorro e o meu libertador; SENHOR, não demores!
 
 ## 71
 
-**1** Em você, SENHOR, me refugio; que eu nunca seja envergonhado.
+**1** Em ti, SENHOR, me refugio; que eu nunca seja envergonhado.
 
-**2** Pela sua justiça, livre-me e resgate-me; incline para mim os seus ouvidos e salve-me.
+**2** Pela tua justiça, livra-me e resgata-me; inclina para mim os teus ouvidos e salva-me.
 
-**3** Seja para mim uma rocha de refúgio, onde eu sempre possa entrar; você ordenou a minha salvação, pois você é a minha rocha e a minha fortaleza.
+**3** Sê para mim uma rocha de refúgio, onde eu sempre possa entrar; tu ordenaste a minha salvação, pois tu és a minha rocha e a minha fortaleza.
 
-**4** Meu Deus, livre-me da mão do ímpio, das garras do injusto e do cruel.
+**4** Meu Deus, livra-me da mão do ímpio, das garras do injusto e do cruel.
 
-**5** Pois você é a minha esperança, Senhor DEUS, a minha confiança desde a minha juventude.
+**5** Pois tu és a minha esperança, Senhor DEUS, a minha confiança desde a minha juventude.
 
-**6** Em você me apoiei desde o ventre; foi você que me tirou^[Hebraico incerto: gozi.] das entranhas da minha mãe. Você será sempre o motivo do meu louvor.
+**6** Em ti me apoiei desde o ventre; foste tu que me tiraste^[Hebraico incerto: gozi.] das entranhas da minha mãe. Tu serás sempre o motivo do meu louvor.
 
-**7** Para muitos me tornei um motivo de espanto,^[Ou: "um sinal".] mas você é o meu refúgio forte.
+**7** Para muitos me tornei um motivo de espanto,^[Ou: "um sinal".] mas tu és o meu refúgio forte.
 
-**8** A minha boca está cheia do seu louvor e da sua glória o dia todo.
+**8** A minha boca está cheia do teu louvor e da tua glória o dia todo.
 
-**9** Não me rejeite no tempo da velhice; quando as minhas forças se acabarem, não me abandone.
+**9** Não me rejeites no tempo da velhice; quando as minhas forças se acabarem, não me abandones.
 
 **10** Pois os meus inimigos falam contra mim, e os que espreitam a minha vida conspiram juntos,
 
 **11** dizendo: "Deus o abandonou; persigam-no e prendam-no, pois não há quem o livre."
 
-**12** Ó Deus, não fique longe de mim; meu Deus, apresse-se em me socorrer.
+**12** Ó Deus, não fiques longe de mim; meu Deus, apressa-te em me socorrer.
 
 **13** Que os meus acusadores sejam envergonhados e consumidos; que os que procuram o meu mal se cubram de insulto e desonra.
 
-**14** Mas eu esperarei sempre e cada vez mais o louvarei.
+**14** Mas eu esperarei sempre e cada vez mais te louvarei.
 
-**15** A minha boca contará a sua justiça e a sua salvação o dia todo, embora eu não saiba enumerá-las.
+**15** A minha boca contará a tua justiça e a tua salvação o dia todo, embora eu não saiba enumerá-las.
 
-**16** Virei proclamar os feitos poderosos do Senhor DEUS; farei lembrar a sua justiça, somente a sua.
+**16** Virei proclamar os feitos poderosos do Senhor DEUS; farei lembrar a tua justiça, somente a tua.
 
-**17** Ó Deus, você me ensinou desde a minha juventude, e até hoje anuncio as suas maravilhas.
+**17** Ó Deus, tu me ensinaste desde a minha juventude, e até hoje anuncio as tuas maravilhas.
 
-**18** Mesmo na velhice, quando eu tiver cabelos brancos, não me abandone, ó Deus, até que eu anuncie o seu poder^[Hebraico: "o seu braço".] a esta geração, e a sua força a todos os que hão de vir.
+**18** Mesmo na velhice, quando eu tiver cabelos brancos, não me abandones, ó Deus, até que eu anuncie o teu poder^[Hebraico: "o teu braço".] a esta geração, e a tua força a todos os que hão de vir.
 
-**19** A sua justiça, ó Deus, chega até as alturas. Você fez grandes coisas; ó Deus, quem é como você?
+**19** A tua justiça, ó Deus, chega até as alturas. Tu fizeste grandes coisas; ó Deus, quem é como tu?
 
-**20** Você, que me fez ver muitas angústias e males, me fará viver de novo e das profundezas da terra me fará subir outra vez.
+**20** Tu, que me fizeste ver muitas angústias e males, me farás viver de novo e das profundezas da terra me farás subir outra vez.
 
-**21** Você aumentará a minha honra e voltará a me consolar.
+**21** Tu aumentarás a minha honra e voltarás a me consolar.
 
-**22** Eu também louvarei você com a harpa, pela sua fidelidade, meu Deus; cantarei louvores a você com a lira, ó Santo de Israel.
+**22** Eu também te louvarei com a harpa, pela tua fidelidade, meu Deus; cantarei louvores a ti com a lira, ó Santo de Israel.
 
-**23** Os meus lábios gritarão de alegria quando eu cantar louvores a você, e também a minha alma, que você resgatou.
+**23** Os meus lábios gritarão de alegria quando eu cantar louvores a ti, e também a minha alma, que tu resgataste.
 
-**24** A minha língua também falará da sua justiça o dia todo, pois foram envergonhados e humilhados os que procuravam o meu mal.
+**24** A minha língua também falará da tua justiça o dia todo, pois foram envergonhados e humilhados os que procuravam o meu mal.
 
 ## 72
 
-**1** De Salomão.^[Ou: "Para Salomão".] Ó Deus, dê ao rei os seus juízos, e a sua justiça ao filho do rei.
+**1** De Salomão.^[Ou: "Para Salomão".] Ó Deus, dá ao rei os teus juízos, e a tua justiça ao filho do rei.
 
-**2** Que ele julgue o seu povo com justiça, e os seus pobres com retidão.
+**2** Que ele julgue o teu povo com justiça, e os teus pobres com retidão.
 
 **3** Que os montes tragam paz^[Ou: "prosperidade". Hebraico: shalom.] ao povo, e as colinas, justiça.
 
 **4** Que ele faça justiça aos pobres do povo, salve os filhos dos necessitados e esmague o opressor.
 
-**5** Que temam você^[Na Septuaginta: "Que ele viva".] enquanto durar o sol, e diante da lua, por todas as gerações.
+**5** Que te temam^[Na Septuaginta: "Que ele viva".] enquanto durar o sol, e diante da lua, por todas as gerações.
 
 **6** Que ele desça como chuva sobre o campo ceifado, como aguaceiros que regam a terra.
 
@@ -2442,87 +2442,87 @@ status: checked
 
 **14** pois fui afligido o dia inteiro e castigado a cada manhã.
 
-**15** Se eu dissesse: "Falarei como eles", teria traído a geração dos seus filhos.
+**15** Se eu dissesse: "Falarei como eles", teria traído a geração dos teus filhos.
 
 **16** Quando refleti para entender isso, pareceu-me tarefa muito penosa,
 
 **17** até que entrei no santuário de Deus e compreendi o destino deles.
 
-**18** Certamente você os coloca em terreno escorregadio e os faz cair na destruição.
+**18** Certamente tu os colocas em terreno escorregadio e os fazes cair na destruição.
 
 **19** Como são destruídos de repente, arrebatados, consumidos pelo terror!
 
-**20** Como um sonho quando se acorda, assim, Senhor, quando você se levantar,^[Ou: "na cidade".] desprezará a imagem deles.
+**20** Como um sonho quando se acorda, assim, Senhor, quando te levantares,^[Ou: "na cidade".] desprezarás a imagem deles.
 
 **21** Quando o meu coração estava amargurado e eu me sentia ferido no íntimo,
 
-**22** eu era insensato e nada entendia; era como um animal diante de você.
+**22** eu era insensato e nada entendia; era como um animal diante de ti.
 
-**23** Contudo, eu estou sempre com você; você me segura pela mão direita.
+**23** Contudo, eu estou sempre contigo; tu me seguras pela mão direita.
 
-**24** Você me guia com o seu conselho e depois me receberá na glória.^[Ou: "com honra".]
+**24** Tu me guias com o teu conselho e depois me receberás na glória.^[Ou: "com honra".]
 
-**25** Quem mais tenho no céu? Estando com você, nada desejo na terra.
+**25** Quem mais tenho no céu? Estando contigo, nada desejo na terra.
 
 **26** O meu corpo e o meu coração podem desfalecer, mas Deus é a rocha do meu coração e a minha herança para sempre.
 
-**27** Pois os que se afastam de você perecerão; você destrói todos os que lhe são infiéis.^[Hebraico: "todos os que se prostituem, afastando-se de você".]
+**27** Pois os que se afastam de ti perecerão; tu destróis todos os que te são infiéis.^[Hebraico: "todos os que se prostituem, afastando-se de ti".]
 
 **28** Quanto a mim, bom é estar perto de Deus; fiz do Senhor DEUS o meu refúgio, para proclamar todas as suas obras.
 
 ## 74
 
-**1** Maskil de Asafe. Por que, ó Deus, você nos rejeitou para sempre? Por que a sua ira fumega contra as ovelhas do seu pasto?
+**1** Maskil de Asafe. Por que, ó Deus, nos rejeitaste para sempre? Por que a tua ira fumega contra as ovelhas do teu pasto?
 
-**2** Lembre-se da comunidade que você adquiriu desde a antiguidade, da tribo que você resgatou para ser a sua herança, do monte Sião, onde você habitou.
+**2** Lembra-te da comunidade que adquiriste desde a antiguidade, da tribo que resgataste para ser a tua herança, do monte Sião, onde habitaste.
 
-**3** Dirija os seus passos a estas ruínas sem fim; o inimigo devastou tudo no santuário.
+**3** Dirige os teus passos a estas ruínas sem fim; o inimigo devastou tudo no santuário.
 
-**4** Os seus adversários rugiram no lugar das suas assembleias; levantaram as suas próprias insígnias como sinais.
+**4** Os teus adversários rugiram no lugar das tuas assembleias; levantaram as suas próprias insígnias como sinais.
 
 **5** Pareciam homens brandindo machados num bosque cerrado;^[O hebraico deste verso é obscuro.]
 
 **6** quebraram todos os entalhes a golpes de machado e martelo.
 
-**7** Puseram fogo no seu santuário; profanaram, derrubando por terra, a morada do seu nome.
+**7** Puseram fogo no teu santuário; profanaram, derrubando por terra, a morada do teu nome.
 
 **8** Disseram no coração: "Vamos destruí-los por completo!" Queimaram todos os lugares de culto a Deus na terra.
 
 **9** Já não vemos os nossos sinais; não há mais profeta, e não há entre nós quem saiba até quando.
 
-**10** Até quando, ó Deus, o adversário zombará? O inimigo desprezará o seu nome para sempre?
+**10** Até quando, ó Deus, o adversário zombará? O inimigo desprezará o teu nome para sempre?
 
-**11** Por que você retém a sua mão, a sua destra? Tire-a do seu peito e destrua-os!
+**11** Por que reténs a tua mão, a tua destra? Tira-a do teu peito e destrói-os!
 
 **12** Mas Deus é o meu Rei desde a antiguidade; ele realiza atos de salvação no meio da terra.
 
-**13** Você dividiu o mar com o seu poder; quebrou as cabeças dos monstros marinhos sobre as águas.
+**13** Tu dividiste o mar com o teu poder; quebraste as cabeças dos monstros marinhos sobre as águas.
 
-**14** Você esmagou as cabeças do Leviatã^[Leviatã: monstro marinho do imaginário antigo.] e o deu como alimento às criaturas do deserto.^[Ou: "ao povo do deserto".]
+**14** Tu esmagaste as cabeças do Leviatã^[Leviatã: monstro marinho do imaginário antigo.] e o deste como alimento às criaturas do deserto.^[Ou: "ao povo do deserto".]
 
-**15** Você abriu fontes e riachos; secou rios perenes.
+**15** Tu abriste fontes e riachos; secaste rios perenes.
 
-**16** Seu é o dia, sua também é a noite; você pôs no lugar o luzeiro^[Provavelmente a lua.] e o sol.
+**16** Teu é o dia, tua também é a noite; tu puseste no lugar o luzeiro^[Provavelmente a lua.] e o sol.
 
-**17** Você fixou todos os limites da terra; verão e inverno, você os formou.
+**17** Tu fixaste todos os limites da terra; verão e inverno, tu os formaste.
 
-**18** Lembre-se disto: o inimigo zombou do SENHOR, um povo insensato desprezou o seu nome.
+**18** Lembra-te disto: o inimigo zombou do SENHOR, um povo insensato desprezou o teu nome.
 
-**19** Não entregue às feras a vida da sua pombinha; não esqueça para sempre a vida dos seus aflitos.
+**19** Não entregues às feras a vida da tua pombinha; não esqueças para sempre a vida dos teus aflitos.
 
-**20** Considere a *sua* aliança, pois os lugares escuros da terra estão cheios de moradas de violência.
+**20** Considera a *tua* aliança, pois os lugares escuros da terra estão cheios de moradas de violência.
 
-**21** Que o oprimido não volte humilhado; que o aflito e o necessitado louvem o seu nome.
+**21** Que o oprimido não volte humilhado; que o aflito e o necessitado louvem o teu nome.
 
-**22** Levante-se, ó Deus, e defenda a sua causa; lembre-se de como o insensato zomba de você o dia inteiro.
+**22** Levanta-te, ó Deus, e defende a tua causa; lembra-te de como o insensato zomba de ti o dia inteiro.
 
-**23** Não esqueça a gritaria dos seus adversários, o tumulto sempre crescente dos que se levantam contra você.
+**23** Não esqueças a gritaria dos teus adversários, o tumulto sempre crescente dos que se levantam contra ti.
 
 ## 75
 
 **1** Ao regente do coro. Segundo al-tashchet. Salmo de Asafe. Cântico.
 
-**2** Damos graças a você, ó Deus; damos graças, pois o seu nome está perto, e as pessoas anunciam as suas maravilhas.
+**2** Damos graças a ti, ó Deus; damos graças, pois o teu nome está perto, e as pessoas anunciam as tuas maravilhas.
 
 **3** "Quando eu determinar o tempo certo, julgarei com retidão.
 
@@ -2552,19 +2552,19 @@ status: checked
 
 **4** Ali ele quebrou as flechas flamejantes, o escudo, a espada e as armas de guerra. Selá
 
-**5** Você é resplandecente e majestoso, mais do que os montes cheios de despojos.^[Ou, conforme a Septuaginta: "do que os montes eternos".]
+**5** Tu és resplandecente e majestoso, mais do que os montes cheios de despojos.^[Ou, conforme a Septuaginta: "do que os montes eternos".]
 
 **6** Os valentes de coração foram despojados, caíram no seu último sono; nenhum dos guerreiros pôde erguer as mãos.
 
-**7** Diante da sua repreensão, ó Deus de Jacó, carros e cavalos caíram em torpor.
+**7** Diante da tua repreensão, ó Deus de Jacó, carros e cavalos caíram em torpor.
 
-**8** Você, somente você, é temível. Quem pode permanecer diante de você quando se acende a sua ira?
+**8** Tu, somente tu, és temível. Quem pode permanecer diante de ti quando se acende a tua ira?
 
-**9** Do céu você fez ouvir a sentença; a terra temeu e ficou em silêncio,
+**9** Do céu fizeste ouvir a sentença; a terra temeu e ficou em silêncio,
 
 **10** quando Deus se levantou para julgar, para salvar todos os humildes da terra. Selá
 
-**11** Até a fúria dos homens acabará louvando você, e você se cingirá com o que restar dessa fúria.^[Hebraico difícil. Ou: "os que escaparem da fúria festejarão você".]
+**11** Até a fúria dos homens acabará te louvando, e tu te cingirás com o que restar dessa fúria.^[Hebraico difícil. Ou: "os que escaparem da fúria te festejarão".]
 
 **12** Façam votos ao SENHOR, o Deus de vocês, e cumpram-nos; que todos os que estão ao redor dele tragam presentes àquele que deve ser temido.
 
@@ -2580,7 +2580,7 @@ status: checked
 
 **4** Lembro-me de Deus e gemo; medito, e o meu espírito desfalece. Selá
 
-**5** Você não me deixa fechar os olhos; estou tão perturbado que não consigo falar.
+**5** Tu não me deixas fechar os olhos; estou tão perturbado que não consigo falar.
 
 **6** Penso nos dias antigos, nos anos de tempos passados.
 
@@ -2598,21 +2598,21 @@ status: checked
 
 **13** Meditarei em todas as suas obras e refletirei nos seus feitos.
 
-**14** Ó Deus, o seu caminho é santo.^[Ou: "o seu caminho passa pelo santuário".] Que deus é grande como o nosso Deus?
+**14** Ó Deus, o teu caminho é santo.^[Ou: "o teu caminho passa pelo santuário".] Que deus é grande como o nosso Deus?
 
-**15** Você é o Deus que faz maravilhas; entre os povos você manifestou o seu poder.
+**15** Tu és o Deus que faz maravilhas; entre os povos manifestaste o teu poder.
 
-**16** Com o seu braço você resgatou o seu povo, os filhos de Jacó e de José. Selá
+**16** Com o teu braço resgataste o teu povo, os filhos de Jacó e de José. Selá
 
-**17** As águas o viram, ó Deus, as águas o viram e se contorceram; até os abismos tremeram.
+**17** As águas te viram, ó Deus, as águas te viram e se contorceram; até os abismos tremeram.
 
-**18** As nuvens derramaram água, os céus trovejaram, e as suas flechas cruzaram de um lado para outro.
+**18** As nuvens derramaram água, os céus trovejaram, e as tuas flechas cruzaram de um lado para outro.
 
-**19** O estrondo do seu trovão ecoou no redemoinho; os relâmpagos iluminaram o mundo; a terra tremeu e estremeceu.
+**19** O estrondo do teu trovão ecoou no redemoinho; os relâmpagos iluminaram o mundo; a terra tremeu e estremeceu.
 
-**20** O seu caminho passou pelo mar, a sua vereda pelas muitas águas, mas as suas pegadas ninguém viu.
+**20** O teu caminho passou pelo mar, a tua vereda pelas muitas águas, mas as tuas pegadas ninguém viu.
 
-**21** Você conduziu o seu povo como um rebanho, pela mão de Moisés e de Arão.
+**21** Conduziste o teu povo como um rebanho, pela mão de Moisés e de Arão.
 
 ## 78
 
@@ -2762,73 +2762,73 @@ status: checked
 
 ## 79
 
-**1** Salmo de Asafe. Ó Deus, as nações invadiram a sua herança, profanaram o seu santo templo e reduziram Jerusalém a ruínas.
+**1** Salmo de Asafe. Ó Deus, as nações invadiram a tua herança, profanaram o teu santo templo e reduziram Jerusalém a ruínas.
 
-**2** Deram os cadáveres dos seus servos como comida às aves do céu, e a carne dos seus fiéis, aos animais da terra.
+**2** Deram os cadáveres dos teus servos como comida às aves do céu, e a carne dos teus fiéis, aos animais da terra.
 
 **3** Derramaram o sangue deles como água ao redor de Jerusalém, e não houve quem os sepultasse.
 
 **4** Tornamo-nos objeto de zombaria para os nossos vizinhos, motivo de riso e escárnio para os que nos rodeiam.
 
-**5** Até quando, SENHOR? Você ficará irado para sempre? Até quando o seu ciúme queimará como fogo?
+**5** Até quando, SENHOR? Ficarás irado para sempre? Até quando o teu ciúme queimará como fogo?
 
-**6** Derrame a sua ira sobre as nações que não o conhecem, sobre os reinos que não invocam o seu nome,
+**6** Derrama a tua ira sobre as nações que não te conhecem, sobre os reinos que não invocam o teu nome,
 
 **7** pois devoraram Jacó e devastaram a sua morada.
 
-**8** Não lembre contra nós as iniquidades dos nossos antepassados; venha depressa ao nosso encontro a sua misericórdia, pois estamos muito abatidos.
+**8** Não lembres contra nós as iniquidades dos nossos antepassados; venha depressa ao nosso encontro a tua misericórdia, pois estamos muito abatidos.
 
-**9** Ajude-nos, ó Deus da nossa salvação, para a glória do seu nome; livre-nos e perdoe os nossos pecados, por causa do seu nome.
+**9** Ajuda-nos, ó Deus da nossa salvação, para a glória do teu nome; livra-nos e perdoa os nossos pecados, por causa do teu nome.
 
-**10** Por que as nações haveriam de dizer: "Onde está o Deus deles?" Que se conheça entre as nações, diante dos nossos olhos, a vingança pelo sangue derramado dos seus servos.
+**10** Por que as nações haveriam de dizer: "Onde está o Deus deles?" Que se conheça entre as nações, diante dos nossos olhos, a vingança pelo sangue derramado dos teus servos.
 
-**11** Chegue à sua presença o gemido dos prisioneiros; conforme a grandeza do seu braço, preserve os condenados à morte.
+**11** Chegue à tua presença o gemido dos prisioneiros; conforme a grandeza do teu braço, preserva os condenados à morte.
 
-**12** Devolva sete vezes ao peito dos nossos vizinhos o insulto com que eles insultaram você, Senhor.
+**12** Devolve sete vezes ao peito dos nossos vizinhos o insulto com que eles te insultaram, Senhor.
 
-**13** E nós, seu povo e ovelhas do seu pasto, daremos graças a você para sempre; de geração em geração contaremos os seus louvores.
+**13** E nós, teu povo e ovelhas do teu pasto, daremos graças a ti para sempre; de geração em geração contaremos os teus louvores.
 
 ## 80
 
 **1** Ao regente do coro, sobre sosanim. Testemunho. Salmo de Asafe.
 
-**2** Pastor de Israel, escute, você que conduz José como um rebanho; você, que tem o seu trono sobre os querubins, resplandeça!
+**2** Pastor de Israel, escuta, tu que conduzes José como um rebanho; tu, que tens o teu trono sobre os querubins, resplandece!
 
-**3** Diante de Efraim, Benjamim e Manassés, desperte o seu poder e venha nos salvar!
+**3** Diante de Efraim, Benjamim e Manassés, desperta o teu poder e vem nos salvar!
 
-**4** Ó Deus, restaure-nos! Faça resplandecer o seu rosto, e seremos salvos.
+**4** Ó Deus, restaura-nos! Faz resplandecer o teu rosto, e seremos salvos.
 
-**5** SENHOR, Deus dos Exércitos, até quando a sua ira fumegará contra a oração do seu povo?
+**5** SENHOR, Deus dos Exércitos, até quando a tua ira fumegará contra a oração do teu povo?
 
-**6** Você lhes deu a comer pão de lágrimas e lhes deu a beber lágrimas em grande medida.
+**6** Tu lhes deste a comer pão de lágrimas e lhes deste a beber lágrimas em grande medida.
 
-**7** Você fez de nós motivo de disputa para os nossos vizinhos, e os nossos inimigos zombam de nós.
+**7** Tu fizeste de nós motivo de disputa para os nossos vizinhos, e os nossos inimigos zombam de nós.
 
-**8** Ó Deus dos Exércitos, restaure-nos! Faça resplandecer o seu rosto, e seremos salvos.
+**8** Ó Deus dos Exércitos, restaura-nos! Faz resplandecer o teu rosto, e seremos salvos.
 
-**9** Você trouxe uma videira do Egito; expulsou nações e a plantou.
+**9** Tu trouxeste uma videira do Egito; expulsaste nações e a plantaste.
 
-**10** Você limpou o terreno diante dela; ela lançou raízes e encheu a terra.
+**10** Tu limpaste o terreno diante dela; ela lançou raízes e encheu a terra.
 
 **11** Os montes foram cobertos pela sua sombra, e os cedros de Deus^[Isto é, os cedros mais majestosos.] pelos seus ramos.
 
 **12** Ela estendeu os seus ramos até o mar, e os seus brotos até o Rio.^[O Eufrates.]
 
-**13** Por que você derrubou os seus muros, de modo que todos os que passam pelo caminho colhem os seus frutos?
+**13** Por que derrubaste os seus muros, de modo que todos os que passam pelo caminho colhem os seus frutos?
 
 **14** O javali da floresta a devasta, e os animais do campo se alimentam dela.
 
-**15** Ó Deus dos Exércitos, volte, por favor! Olhe dos céus e veja; cuide desta videira,
+**15** Ó Deus dos Exércitos, volta, por favor! Olha dos céus e vê; cuida desta videira,
 
-**16** da cepa que a sua mão direita plantou, do filho^[Ou: "do rebento".] que você fortaleceu para si.
+**16** da cepa que a tua mão direita plantou, do filho^[Ou: "do rebento".] que fortaleceste para ti.
 
-**17** Ela foi queimada no fogo e cortada; que eles pereçam diante da repreensão do seu rosto!
+**17** Ela foi queimada no fogo e cortada; que eles pereçam diante da repreensão do teu rosto!
 
-**18** Que a sua mão esteja sobre o homem da sua direita, sobre o filho do homem que você fortaleceu para si.
+**18** Que a tua mão esteja sobre o homem da tua direita, sobre o filho do homem que fortaleceste para ti.
 
-**19** Assim não nos afastaremos de você. Dê-nos vida, e invocaremos o seu nome.
+**19** Assim não nos afastaremos de ti. Dá-nos vida, e invocaremos o teu nome.
 
-**20** SENHOR, Deus dos Exércitos, restaure-nos! Faça resplandecer o seu rosto, e seremos salvos.
+**20** SENHOR, Deus dos Exércitos, restaura-nos! Faz resplandecer o teu rosto, e seremos salvos.
 
 ## 81
 
@@ -2846,13 +2846,13 @@ status: checked
 
 **7** "Tirei o peso dos ombros dele; as suas mãos ficaram livres dos cestos.
 
-**8** Na angústia você clamou, e eu o livrei; do esconderijo do trovão eu respondi; junto às águas de Meribá eu o provei. Selá
+**8** Na angústia clamaste, e eu te livrei; do esconderijo do trovão eu te respondi; junto às águas de Meribá eu te provei. Selá
 
-**9** Escute, povo meu, e eu o advertirei. Israel, se você me escutasse!
+**9** Escuta, povo meu, e eu te advertirei. Israel, se tu me escutasses!
 
-**10** Não haja no meio de você deus estranho; não se prostre diante de deus estrangeiro.
+**10** Não haja no meio de ti deus estranho; não te prostres diante de deus estrangeiro.
 
-**11** Eu sou o SENHOR, o teu Deus, que te fiz subir da terra do Egito. Abra bem a boca, e eu a encherei.
+**11** Eu sou o SENHOR, o teu Deus, que te fiz subir da terra do Egito. Abre bem a boca, e eu a encherei.
 
 **12** Mas o meu povo não escutou a minha voz; Israel não me quis.
 
@@ -2864,7 +2864,7 @@ status: checked
 
 **16** Os que odeiam o SENHOR se curvariam diante dele, e o castigo deles^[Ou: "e a sorte de Israel".] duraria para sempre.
 
-**17** Eu o alimentaria^[Hebraico: "Ele o alimentou".] com o melhor do trigo; com mel da rocha eu o saciaria."
+**17** Eu te alimentaria^[Hebraico: "Ele o alimentou".] com o melhor do trigo; com mel da rocha eu te saciaria."
 
 ## 82
 
@@ -2882,21 +2882,21 @@ status: checked
 
 **7** Contudo, vocês morrerão como qualquer homem; cairão como qualquer um dos príncipes."
 
-**8** Levante-se, ó Deus, julgue a terra! Pois todas as nações lhe pertencem por herança.
+**8** Levanta-te, ó Deus, julga a terra! Pois todas as nações te pertencem por herança.
 
 ## 83
 
 **1** Cântico. Salmo de Asafe.
 
-**2** Ó Deus, não fique em silêncio; não se cale, não fique quieto, ó Deus!
+**2** Ó Deus, não fiques em silêncio; não te cales, não fiques quieto, ó Deus!
 
-**3** Veja: os seus inimigos se agitam, e os que odeiam você levantam a cabeça.
+**3** Vê: os teus inimigos se agitam, e os que te odeiam levantam a cabeça.
 
-**4** Contra o seu povo tramam astutamente e conspiram contra os seus protegidos.
+**4** Contra o teu povo tramam astutamente e conspiram contra os teus protegidos.
 
 **5** Dizem: "Venham, vamos eliminá-los como nação, para que o nome de Israel nunca mais seja lembrado."
 
-**6** Eles conspiram de comum acordo; contra você fazem aliança:
+**6** Eles conspiram de comum acordo; contra ti fazem aliança:
 
 **7** as tendas de Edom e os ismaelitas, Moabe e os hagarenos,
 
@@ -2904,71 +2904,71 @@ status: checked
 
 **9** Até a Assíria se juntou a eles, para dar força aos filhos de Ló. Selá
 
-**10** Faça com eles como fez com Midiã, como com Sísera e Jabim no rio Quisom,
+**10** Faz com eles como fizeste com Midiã, como com Sísera e Jabim no rio Quisom,
 
 **11** que foram destruídos em En-Dor e viraram esterco para a terra.
 
-**12** Trate os seus nobres como Orebe e Zeebe, e todos os seus príncipes como Zeba e Zalmuna,
+**12** Trata os seus nobres como Orebe e Zeebe, e todos os seus príncipes como Zeba e Zalmuna,
 
 **13** que disseram: "Vamos tomar posse das pastagens de Deus."
 
-**14** Meu Deus, faça deles como a erva seca que rola no vento,^[Ou: "como um redemoinho de poeira".] como a palha diante do vento.
+**14** Meu Deus, faz deles como a erva seca que rola no vento,^[Ou: "como um redemoinho de poeira".] como a palha diante do vento.
 
 **15** Como o fogo que queima a floresta, como a chama que incendeia os montes,
 
-**16** assim persiga-os com a sua tempestade e apavore-os com o seu vendaval.
+**16** assim persegue-os com a tua tempestade e apavora-os com o teu vendaval.
 
-**17** Cubra o rosto deles de vergonha, para que busquem o seu nome, SENHOR.
+**17** Cobre o rosto deles de vergonha, para que busquem o teu nome, SENHOR.
 
 **18** Sejam envergonhados e apavorados para sempre; sejam humilhados e pereçam.
 
-**19** E saibam que só você, cujo nome é SENHOR, é o Altíssimo sobre toda a terra.
+**19** E saibam que só tu, cujo nome é SENHOR, és o Altíssimo sobre toda a terra.
 
 ## 84
 
 **1** Ao regente do coro, sobre a gitite. Salmo dos filhos de Corá.
 
-**2** Como são amadas as suas moradas, SENHOR dos Exércitos!
+**2** Como são amadas as tuas moradas, SENHOR dos Exércitos!
 
 **3** A minha alma anseia e desfalece pelos átrios do SENHOR; o meu coração e a minha carne cantam de alegria ao Deus vivo.
 
-**4** Até o pardal encontra casa, e a andorinha, ninho para si, onde põe os seus filhotes, junto aos seus altares, SENHOR dos Exércitos, meu Rei e meu Deus!
+**4** Até o pardal encontra casa, e a andorinha, ninho para si, onde põe os seus filhotes, junto aos teus altares, SENHOR dos Exércitos, meu Rei e meu Deus!
 
-**5** Felizes são os que habitam na sua casa; louvam você continuamente. Selá
+**5** Felizes são os que habitam na tua casa; eles te louvam continuamente. Selá
 
-**6** Feliz é o homem cuja força está em você, em cujo coração estão os caminhos da peregrinação.^[Hebraico: "em cujo coração estão as estradas"; provavelmente os caminhos que levam ao templo, em Sião.]
+**6** Feliz é o homem cuja força está em ti, em cujo coração estão os caminhos da peregrinação.^[Hebraico: "em cujo coração estão as estradas"; provavelmente os caminhos que levam ao templo, em Sião.]
 
 **7** Ao passarem pelo vale do Bacá,^[Ou: "vale do Choro".] fazem dele um lugar de fontes; também a chuva do outono o cobre de bênçãos.^[Ou: "de açudes".]
 
 **8** Vão indo de força em força, até cada um se apresentar diante de Deus em Sião.
 
-**9** SENHOR, Deus dos Exércitos, escute a minha oração; incline os ouvidos, ó Deus de Jacó! Selá
+**9** SENHOR, Deus dos Exércitos, escuta a minha oração; inclina os ouvidos, ó Deus de Jacó! Selá
 
-**10** Olhe, ó Deus, para o nosso escudo;^[Isto é, o rei.] contemple o rosto do seu ungido.
+**10** Olha, ó Deus, para o nosso escudo;^[Isto é, o rei.] contempla o rosto do teu ungido.
 
-**11** Melhor é um dia nos seus átrios do que mil *em outro lugar*. Prefiro ficar à porta da casa do meu Deus a morar nas tendas da impiedade.
+**11** Melhor é um dia nos teus átrios do que mil *em outro lugar*. Prefiro ficar à porta da casa do meu Deus a morar nas tendas da impiedade.
 
 **12** Porque o SENHOR Deus é sol e escudo; o SENHOR dá graça e glória. Nenhum bem ele nega aos que andam em integridade.
 
-**13** SENHOR dos Exércitos, feliz é o homem que confia em você!
+**13** SENHOR dos Exércitos, feliz é o homem que confia em ti!
 
 ## 85
 
 **1** Ao regente do coro. Salmo dos filhos de Corá.
 
-**2** SENHOR, você mostrou favor à sua terra; restaurou a sorte de Jacó.^[Ou: "trouxe de volta os cativos de Jacó".]
+**2** SENHOR, mostraste favor à tua terra; restauraste a sorte de Jacó.^[Ou: "trouxeste de volta os cativos de Jacó".]
 
-**3** Você perdoou a culpa do seu povo; cobriu todos os seus pecados. Selá
+**3** Perdoaste a culpa do teu povo; cobriste todos os seus pecados. Selá
 
-**4** Você retirou todo o seu furor; afastou-se do ardor da sua ira.
+**4** Retiraste todo o teu furor; afastaste-te do ardor da tua ira.
 
-**5** Restaure-nos, ó Deus da nossa salvação; desfaça a sua indignação contra nós.
+**5** Restaura-nos, ó Deus da nossa salvação; desfaz a tua indignação contra nós.
 
-**6** Você ficará irado conosco para sempre? Prolongará a sua ira de geração em geração?
+**6** Ficarás irado conosco para sempre? Prolongarás a tua ira de geração em geração?
 
-**7** Não voltará a nos dar vida, para que o seu povo se alegre em você?
+**7** Não voltarás a nos dar vida, para que o teu povo se alegre em ti?
 
-**8** Mostre-nos, SENHOR, a sua bondade leal e conceda-nos a sua salvação.
+**8** Mostra-nos, SENHOR, a tua bondade leal e concede-nos a tua salvação.
 
 **9** Escutarei o que Deus, o SENHOR, vai dizer: ele fala de paz ao seu povo e aos seus fiéis; que eles não voltem à insensatez.
 
@@ -2984,39 +2984,39 @@ status: checked
 
 ## 86
 
-**1** Oração de Davi. Incline os seus ouvidos, SENHOR, e responda-me, porque sou pobre e necessitado.
+**1** Oração de Davi. Inclina os teus ouvidos, SENHOR, e responde-me, porque sou pobre e necessitado.
 
-**2** Guarde a minha vida, pois sou fiel a você. Salve o seu servo que confia em você; você é o meu Deus.
+**2** Guarda a minha vida, pois sou fiel a ti. Salva o teu servo que confia em ti; tu és o meu Deus.
 
-**3** Tenha misericórdia de mim, Senhor, pois clamo a você o dia inteiro.
+**3** Tem misericórdia de mim, Senhor, pois clamo a ti o dia inteiro.
 
-**4** Alegre a alma do seu servo, pois a você, Senhor, elevo a minha alma.
+**4** Alegra a alma do teu servo, pois a ti, Senhor, elevo a minha alma.
 
-**5** Porque você, Senhor, é bom e perdoador, rico em bondade leal para com todos os que o invocam.
+**5** Porque tu, Senhor, és bom e perdoador, rico em bondade leal para com todos os que te invocam.
 
-**6** Escute, SENHOR, a minha oração; atente para a voz das minhas súplicas.
+**6** Escuta, SENHOR, a minha oração; atenta para a voz das minhas súplicas.
 
-**7** No dia da minha angústia clamarei a você, porque você me responde.
+**7** No dia da minha angústia clamarei a ti, porque tu me respondes.
 
-**8** Não há ninguém como você entre os deuses, Senhor, e nada se compara às suas obras.
+**8** Não há ninguém como tu entre os deuses, Senhor, e nada se compara às tuas obras.
 
-**9** Todas as nações que você fez virão adorar diante de você, Senhor, e darão glória ao seu nome.
+**9** Todas as nações que fizeste virão adorar diante de ti, Senhor, e darão glória ao teu nome.
 
-**10** Pois você é grande e faz maravilhas; só você é Deus.
+**10** Pois tu és grande e fazes maravilhas; só tu és Deus.
 
-**11** Ensine-me, SENHOR, o seu caminho, e andarei na sua verdade; una o meu coração para temer o seu nome.
+**11** Ensina-me, SENHOR, o teu caminho, e andarei na tua verdade; une o meu coração para temer o teu nome.
 
-**12** Eu o louvarei, Senhor, meu Deus, de todo o coração, e glorificarei o seu nome para sempre.
+**12** Eu te louvarei, Senhor, meu Deus, de todo o coração, e glorificarei o teu nome para sempre.
 
-**13** Pois grande é a sua bondade leal para comigo: você livrou a minha alma das profundezas do Sheol.
+**13** Pois grande é a tua bondade leal para comigo: livraste a minha alma das profundezas do Sheol.
 
-**14** Ó Deus, homens arrogantes se levantaram contra mim; um bando de violentos procura tirar a minha vida. Eles não colocam você diante dos seus olhos.
+**14** Ó Deus, homens arrogantes se levantaram contra mim; um bando de violentos procura tirar a minha vida. Eles não te colocam diante dos seus olhos.
 
-**15** Mas você, Senhor, é Deus compassivo e cheio de graça, lento para a ira e rico em bondade leal e fidelidade.
+**15** Mas tu, Senhor, és Deus compassivo e cheio de graça, lento para a ira e rico em bondade leal e fidelidade.
 
-**16** Volte-se para mim e tenha misericórdia de mim. Dê a sua força ao seu servo e salve o filho da sua serva.
+**16** Volta-te para mim e tem misericórdia de mim. Dá a tua força ao teu servo e salva o filho da tua serva.
 
-**17** Dê-me um sinal da sua bondade, para que os que me odeiam o vejam e fiquem envergonhados; porque você, SENHOR, me ajudou e me consolou.
+**17** Dá-me um sinal da tua bondade, para que os que me odeiam o vejam e fiquem envergonhados; porque tu, SENHOR, me ajudaste e me consolaste.
 
 ## 87
 
@@ -3038,41 +3038,41 @@ status: checked
 
 **1** Cântico. Salmo dos filhos de Corá. Ao regente do coro, sobre mahalath-leannoth.^[Termo musical de sentido incerto.] Masquil de Hemã, o ezraíta.
 
-**2** SENHOR, Deus da minha salvação, clamo de dia e de noite diante de você.
+**2** SENHOR, Deus da minha salvação, clamo de dia e de noite diante de ti.
 
-**3** Chegue a minha oração à sua presença; incline os seus ouvidos ao meu clamor.
+**3** Chegue a minha oração à tua presença; inclina os teus ouvidos ao meu clamor.
 
 **4** Pois a minha alma está farta de males, e a minha vida se aproxima do Sheol.
 
 **5** Já sou contado entre os que descem à cova; tornei-me como um homem sem força.
 
-**6** Fui abandonado^[Hebraico: "Estou livre".] entre os mortos, como os cadáveres que jazem na sepultura, dos quais você já não se lembra, e que foram cortados da sua mão.
+**6** Fui abandonado^[Hebraico: "Estou livre".] entre os mortos, como os cadáveres que jazem na sepultura, dos quais já não te lembras, e que foram cortados da tua mão.
 
-**7** Você me colocou na cova mais profunda, em lugares escuros, nas profundezas.
+**7** Tu me colocaste na cova mais profunda, em lugares escuros, nas profundezas.
 
-**8** O seu furor pesa sobre mim; com todas as suas ondas você me afligiu. Selá
+**8** O teu furor pesa sobre mim; com todas as tuas ondas me afligiste. Selá
 
-**9** Você afastou de mim os meus conhecidos e me tornou repugnante para eles. Estou preso e não posso sair;
+**9** Afastaste de mim os meus conhecidos e me tornaste repugnante para eles. Estou preso e não posso sair;
 
-**10** os meus olhos definham de tanto sofrimento. Clamo a você, SENHOR, todos os dias; estendo a você as minhas mãos.
+**10** os meus olhos definham de tanto sofrimento. Clamo a ti, SENHOR, todos os dias; estendo a ti as minhas mãos.
 
-**11** Acaso você fará maravilhas pelos mortos? Ou as sombras^[Hebraico: refaim, os habitantes do mundo dos mortos.] se levantarão para louvá-lo? Selá
+**11** Acaso farás maravilhas pelos mortos? Ou as sombras^[Hebraico: refaim, os habitantes do mundo dos mortos.] se levantarão para te louvar? Selá
 
-**12** Será que a sua bondade leal é anunciada na sepultura, ou a sua fidelidade no Abadom?^[Isto é, o lugar da destruição.]
+**12** Será que a tua bondade leal é anunciada na sepultura, ou a tua fidelidade no Abadom?^[Isto é, o lugar da destruição.]
 
-**13** Acaso as suas maravilhas são conhecidas nas trevas, e a sua justiça na terra do esquecimento?
+**13** Acaso as tuas maravilhas são conhecidas nas trevas, e a tua justiça na terra do esquecimento?
 
-**14** Mas eu, SENHOR, clamo a você; de manhã a minha oração se apresenta diante de você.
+**14** Mas eu, SENHOR, clamo a ti; de manhã a minha oração se apresenta diante de ti.
 
-**15** Por que, SENHOR, você rejeita a minha alma e esconde de mim o seu rosto?
+**15** Por que, SENHOR, rejeitas a minha alma e escondes de mim o teu rosto?
 
-**16** Aflito estou e à beira da morte desde a juventude; suporto os seus terrores e estou desesperado.^[O sentido do hebraico é incerto.]
+**16** Aflito estou e à beira da morte desde a juventude; suporto os teus terrores e estou desesperado.^[O sentido do hebraico é incerto.]
 
-**17** O ardor da sua ira passou sobre mim; os seus terrores me destruíram.
+**17** O ardor da tua ira passou sobre mim; os teus terrores me destruíram.
 
 **18** Cercam-me como águas o dia inteiro; envolvem-me todos de uma vez.
 
-**19** Você afastou de mim amigo e companheiro; a escuridão é a minha única companheira.^[Hebraico: "os meus conhecidos são trevas".]
+**19** Afastaste de mim amigo e companheiro; a escuridão é a minha única companheira.^[Hebraico: "os meus conhecidos são trevas".]
 
 ## 89
 
@@ -3080,41 +3080,41 @@ status: checked
 
 **2** Cantarei para sempre a bondade leal do SENHOR; com a minha boca anunciarei a sua fidelidade a todas as gerações.
 
-**3** Pois eu disse: "A bondade leal está edificada para sempre; nos céus você firmou a sua fidelidade."
+**3** Pois eu disse: "A bondade leal está edificada para sempre; nos céus firmaste a tua fidelidade."
 
-**4** *Você disse:* "Fiz aliança com o meu escolhido; jurei a Davi, meu servo:
+**4** *Tu disseste:* "Fiz aliança com o meu escolhido; jurei a Davi, meu servo:
 
-**5** 'Firmarei a sua descendência para sempre e estabelecerei o seu trono por todas as gerações.'" Selá
+**5** 'Firmarei a tua descendência para sempre e estabelecerei o teu trono por todas as gerações.'" Selá
 
-**6** Os céus louvam as suas maravilhas, SENHOR, e também a sua fidelidade na assembleia dos santos.^[Isto é, os seres celestiais.]
+**6** Os céus louvam as tuas maravilhas, SENHOR, e também a tua fidelidade na assembleia dos santos.^[Isto é, os seres celestiais.]
 
 **7** Pois quem nas nuvens se compara ao SENHOR? Quem entre os seres celestiais^[Hebraico: "entre os filhos dos deuses".] é semelhante ao SENHOR?
 
 **8** Deus é temível no conselho dos santos, grande e terrível acima de todos os que o rodeiam.
 
-**9** SENHOR, Deus dos Exércitos, quem é poderoso como você, SENHOR? A sua fidelidade o envolve.
+**9** SENHOR, Deus dos Exércitos, quem é poderoso como tu, SENHOR? A tua fidelidade te envolve.
 
-**10** Você domina a fúria do mar; quando as suas ondas se levantam, você as acalma.
+**10** Tu dominas a fúria do mar; quando as suas ondas se levantam, tu as acalmas.
 
-**11** Você esmagou Raabe^[Nome de um monstro do mar, símbolo do caos.] como um cadáver; com o seu braço forte espalhou os seus inimigos.
+**11** Tu esmagaste Raabe^[Nome de um monstro do mar, símbolo do caos.] como um cadáver; com o teu braço forte espalhaste os teus inimigos.
 
-**12** Seus são os céus, sua também é a terra; o mundo e tudo o que ele contém, você os fundou.
+**12** Teus são os céus, tua também é a terra; o mundo e tudo o que ele contém, tu os fundaste.
 
-**13** O norte e o sul, você os criou; o Tabor e o Hermom cantam de alegria ao seu nome.
+**13** O norte e o sul, tu os criaste; o Tabor e o Hermom cantam de alegria ao teu nome.
 
-**14** Seu braço é poderoso; forte é a sua mão, exaltada a sua direita.
+**14** Teu braço é poderoso; forte é a tua mão, exaltada a tua direita.
 
-**15** Justiça e direito são o fundamento do seu trono; a bondade leal e a fidelidade vão adiante de você.
+**15** Justiça e direito são o fundamento do teu trono; a bondade leal e a fidelidade vão adiante de ti.
 
-**16** Feliz é o povo que sabe aclamá-lo, que anda, SENHOR, na luz do seu rosto.
+**16** Feliz é o povo que sabe aclamar-te, que anda, SENHOR, na luz do teu rosto.
 
-**17** No seu nome se alegram o dia inteiro e na sua justiça são exaltados.
+**17** No teu nome se alegram o dia inteiro e na tua justiça são exaltados.
 
-**18** Pois você é a glória da força deles, e pelo seu favor a nossa força^[Hebraico: "o nosso chifre", símbolo de força.] é exaltada.
+**18** Pois tu és a glória da força deles, e pelo teu favor a nossa força^[Hebraico: "o nosso chifre", símbolo de força.] é exaltada.
 
 **19** Sim, o nosso escudo pertence ao SENHOR, e o nosso rei, ao Santo de Israel.
 
-**20** Certa vez você falou em visão aos seus fiéis e disse: "Dei ajuda a um valente;^[Ou, com pequena alteração do hebraico: "Coloquei uma coroa sobre um valente".] exaltei um escolhido dentre o povo.
+**20** Certa vez falaste em visão aos teus fiéis e disseste: "Dei ajuda a um valente;^[Ou, com pequena alteração do hebraico: "Coloquei uma coroa sobre um valente".] exaltei um escolhido dentre o povo.
 
 **21** Encontrei Davi, meu servo; com o meu óleo santo o ungi.
 
@@ -3128,7 +3128,7 @@ status: checked
 
 **26** Porei a mão dele sobre o mar, e a sua direita sobre os rios.
 
-**27** Ele me invocará: 'Você é meu Pai, meu Deus, a Rocha da minha salvação.'
+**27** Ele me invocará: 'Tu és meu Pai, meu Deus, a Rocha da minha salvação.'
 
 **28** Também eu o farei meu primogênito, o mais elevado dos reis da terra.
 
@@ -3152,71 +3152,71 @@ status: checked
 
 **38** como a lua, ficará firme para sempre, testemunha fiel no céu.^[Ou: "e a testemunha no céu é fiel".]" Selá
 
-**39** Mas você rejeitou e desprezou; você se indignou contra o seu ungido.
+**39** Mas tu rejeitaste e desprezaste; indignaste-te contra o teu ungido.
 
-**40** Você anulou a aliança com o seu servo; profanou a sua coroa, lançando-a ao chão.
+**40** Anulaste a aliança com o teu servo; profanaste a sua coroa, lançando-a ao chão.
 
-**41** Derrubou todos os seus muros; reduziu as suas fortalezas a ruínas.
+**41** Derrubaste todos os seus muros; reduziste as suas fortalezas a ruínas.
 
 **42** Todos os que passam pelo caminho o saqueiam; ele se tornou objeto de zombaria para os seus vizinhos.
 
-**43** Você exaltou a mão direita dos seus adversários; alegrou todos os seus inimigos.
+**43** Exaltaste a mão direita dos seus adversários; alegraste todos os seus inimigos.
 
-**44** Você fez recuar o fio da sua espada e não o susteve na batalha.
+**44** Fizeste recuar o fio da sua espada e não o sustiveste na batalha.
 
-**45** Você pôs fim ao seu esplendor^[O sentido do hebraico é incerto.] e derrubou por terra o seu trono.
+**45** Puseste fim ao seu esplendor^[O sentido do hebraico é incerto.] e derrubaste por terra o seu trono.
 
-**46** Encurtou os dias da sua juventude; você o cobriu de vergonha. Selá
+**46** Encurtaste os dias da sua juventude; tu o cobriste de vergonha. Selá
 
-**47** Até quando, SENHOR? Você se esconderá para sempre? Até quando a sua ira arderá como fogo?
+**47** Até quando, SENHOR? Tu te esconderás para sempre? Até quando a tua ira arderá como fogo?
 
-**48** Lembre-se de como é breve a minha vida. Será que você criou em vão todos os seres humanos?
+**48** Lembra-te de como é breve a minha vida. Será que criaste em vão todos os seres humanos?
 
 **49** Que homem viverá sem ver a morte? Quem livrará a sua alma do poder do Sheol? Selá
 
-**50** Onde estão, Senhor, os seus atos de bondade leal de outrora, que você jurou a Davi na sua fidelidade?
+**50** Onde estão, Senhor, os teus atos de bondade leal de outrora, que juraste a Davi na tua fidelidade?
 
-**51** Lembre-se, Senhor, da afronta feita aos seus servos: carrego no peito a zombaria de todos os muitos povos,^[O hebraico deste verso é difícil.]
+**51** Lembra-te, Senhor, da afronta feita aos teus servos: carrego no peito a zombaria de todos os muitos povos,^[O hebraico deste verso é difícil.]
 
-**52** com a qual, SENHOR, os seus inimigos zombam, com a qual zombam de cada passo do seu ungido.
+**52** com a qual, SENHOR, os teus inimigos zombam, com a qual zombam de cada passo do teu ungido.
 
 **53** Bendito seja o SENHOR para sempre! Amém e amém.
 
 ## 90
 
-**1** Oração de Moisés, homem de Deus. Senhor, você tem sido a nossa morada^[Ou: "o nosso refúgio".] de geração em geração.
+**1** Oração de Moisés, homem de Deus. Senhor, tu tens sido a nossa morada^[Ou: "o nosso refúgio".] de geração em geração.
 
-**2** Antes que os montes nascessem e você formasse a terra e o mundo, de eternidade a eternidade você é Deus.
+**2** Antes que os montes nascessem e tu formasses a terra e o mundo, de eternidade a eternidade tu és Deus.
 
-**3** Você faz o ser humano voltar ao pó e diz: "Voltem, filhos do homem!"
+**3** Tu fazes o ser humano voltar ao pó e dizes: "Voltem, filhos do homem!"
 
-**4** Pois mil anos, aos seus olhos, são como o dia de ontem que passou, como uma vigília da noite.
+**4** Pois mil anos, aos teus olhos, são como o dia de ontem que passou, como uma vigília da noite.
 
-**5** Você os arrasta como uma enxurrada; são como um sono.^[Hebraico difícil; ou: "Você põe fim à vida deles; são como um sono".] De manhã são como a erva que brota:
+**5** Tu os arrastas como uma enxurrada; são como um sono.^[Hebraico difícil; ou: "Tu pões fim à vida deles; são como um sono".] De manhã são como a erva que brota:
 
 **6** de manhã floresce e cresce; à tarde murcha e seca.
 
-**7** Pois somos consumidos pela sua ira e assustados pelo seu furor.
+**7** Pois somos consumidos pela tua ira e assustados pelo teu furor.
 
-**8** Você pôs diante de si as nossas culpas; os nossos *pecados* ocultos, à luz da sua presença.
+**8** Puseste diante de ti as nossas culpas; os nossos *pecados* ocultos, à luz da tua presença.
 
-**9** Todos os nossos dias passam sob a sua indignação; acabamos os nossos anos como um suspiro.
+**9** Todos os nossos dias passam sob a tua indignação; acabamos os nossos anos como um suspiro.
 
 **10** Os dias da nossa vida chegam a setenta anos, ou a oitenta para os mais fortes; e o melhor deles é canseira e sofrimento, pois tudo passa depressa, e nós voamos.
 
-**11** Quem conhece a força da sua ira e o seu furor, conforme o temor que lhe é devido?
+**11** Quem conhece a força da tua ira e o teu furor, conforme o temor que te é devido?
 
-**12** Ensine-nos a contar os nossos dias, para que alcancemos um coração sábio.
+**12** Ensina-nos a contar os nossos dias, para que alcancemos um coração sábio.
 
-**13** Volte, SENHOR! Até quando? Tenha compaixão dos seus servos.
+**13** Volta, SENHOR! Até quando? Tem compaixão dos teus servos.
 
-**14** Sacie-nos pela manhã com a sua bondade leal, e cantaremos de alegria e nos alegraremos todos os nossos dias.
+**14** Sacia-nos pela manhã com a tua bondade leal, e cantaremos de alegria e nos alegraremos todos os nossos dias.
 
-**15** Alegre-nos por tantos dias quantos aqueles em que você nos afligiu, por tantos anos quantos aqueles em que vimos a desgraça.
+**15** Alegra-nos por tantos dias quantos aqueles em que nos afligiste, por tantos anos quantos aqueles em que vimos a desgraça.
 
-**16** Que a sua obra se manifeste aos seus servos, e o seu esplendor, aos filhos deles.
+**16** Que a tua obra se manifeste aos teus servos, e o teu esplendor, aos filhos deles.
 
-**17** Que o favor do Senhor, nosso Deus, esteja sobre nós. Confirme sobre nós a obra das nossas mãos; sim, confirme a obra das nossas mãos.
+**17** Que o favor do Senhor, nosso Deus, esteja sobre nós. Confirma sobre nós a obra das nossas mãos; sim, confirma a obra das nossas mãos.
 
 ## 91
 
@@ -3236,7 +3236,7 @@ status: checked
 
 **8** Você só olhará com os seus olhos e verá o castigo dos ímpios.
 
-**9** Porque você fez do SENHOR o seu refúgio,^[Hebraico: "Porque você, SENHOR, é o meu refúgio". A frase muda de falante.] do Altíssimo, a sua morada,
+**9** Porque você fez do SENHOR o seu refúgio,^[Hebraico: "Porque tu, SENHOR, és o meu refúgio". A frase muda de falante.] do Altíssimo, a sua morada,
 
 **10** nenhum mal o alcançará, nenhuma praga chegará à sua tenda.
 
@@ -3256,25 +3256,25 @@ status: checked
 
 **1** Salmo. Cântico para o dia de sábado.
 
-**2** Como é bom dar graças ao SENHOR e cantar louvores ao seu nome, ó Altíssimo,
+**2** Como é bom dar graças ao SENHOR e cantar louvores ao teu nome, ó Altíssimo,
 
-**3** anunciar de manhã a sua bondade leal, e a sua fidelidade durante as noites,
+**3** anunciar de manhã a tua bondade leal, e a tua fidelidade durante as noites,
 
 **4** com o instrumento de dez cordas e com a harpa, ao som da lira.
 
-**5** Pois você me alegrou, SENHOR, com os seus feitos; canto de alegria pelas obras das suas mãos.
+**5** Pois tu me alegraste, SENHOR, com os teus feitos; canto de alegria pelas obras das tuas mãos.
 
-**6** Como são grandes as suas obras, SENHOR! Como são profundos os seus pensamentos!
+**6** Como são grandes as tuas obras, SENHOR! Como são profundos os teus pensamentos!
 
 **7** O homem insensato não sabe, e o tolo não entende isto:
 
 **8** ainda que os ímpios brotem como a erva e todos os malfeitores floresçam, serão destruídos para sempre.
 
-**9** Mas você, SENHOR, é exaltado eternamente.
+**9** Mas tu, SENHOR, és exaltado eternamente.
 
-**10** Pois os seus inimigos, SENHOR, os seus inimigos perecerão; todos os malfeitores serão dispersos.
+**10** Pois os teus inimigos, SENHOR, os teus inimigos perecerão; todos os malfeitores serão dispersos.
 
-**11** Você exaltou o meu chifre^[O chifre é símbolo de força.] como o do boi selvagem; fui ungido com óleo novo.
+**11** Exaltaste o meu chifre^[O chifre é símbolo de força.] como o do boi selvagem; fui ungido com óleo novo.
 
 **12** Os meus olhos veem a derrota dos que me espreitam; os meus ouvidos ouvem a queda dos maus que se levantam contra mim.
 
@@ -3290,25 +3290,25 @@ status: checked
 
 **1** O SENHOR reina! Vestiu-se de majestade; o SENHOR se vestiu e se revestiu de poder. O mundo está firme e não se abalará.
 
-**2** O seu trono está firmado desde a antiguidade; você existe desde a eternidade.
+**2** O teu trono está firmado desde a antiguidade; tu existes desde a eternidade.
 
 **3** Os rios levantaram, SENHOR, os rios levantaram a sua voz; os rios levantam o seu bramido.
 
 **4** Mais do que o estrondo de muitas águas, mais poderoso do que as ondas do mar, poderoso é o SENHOR nas alturas.
 
-**5** Os seus testemunhos são totalmente dignos de confiança. A santidade convém à sua casa, SENHOR, por todo o sempre.
+**5** Os teus testemunhos são totalmente dignos de confiança. A santidade convém à tua casa, SENHOR, por todo o sempre.
 
 ## 94
 
-**1** SENHOR, Deus vingador, Deus vingador, resplandeça!
+**1** SENHOR, Deus vingador, Deus vingador, resplandece!
 
-**2** Levante-se, juiz da terra; retribua aos orgulhosos o que eles merecem.
+**2** Levanta-te, juiz da terra; retribui aos orgulhosos o que eles merecem.
 
 **3** Até quando os ímpios, SENHOR, até quando os ímpios vão exultar?
 
 **4** Eles despejam palavras arrogantes; todos os malfeitores se vangloriam.
 
-**5** Esmagam o seu povo, SENHOR, e oprimem a sua herança.
+**5** Esmagam o teu povo, SENHOR, e oprimem a tua herança.
 
 **6** Matam a viúva e o estrangeiro e assassinam os órfãos,
 
@@ -3322,7 +3322,7 @@ status: checked
 
 **11** O SENHOR conhece os pensamentos do homem; sabe que eles são um sopro.
 
-**12** Feliz é o homem que você disciplina, SENHOR, e a quem você ensina a sua lei,
+**12** Feliz é o homem que tu disciplinas, SENHOR, e a quem ensinas a tua lei,
 
 **13** para lhe dar descanso nos dias maus, até que se abra a cova para o ímpio.
 
@@ -3334,11 +3334,11 @@ status: checked
 
 **17** Se o SENHOR não fosse o meu socorro, bem depressa eu habitaria no silêncio *da morte*.
 
-**18** Quando eu disse: "O meu pé escorrega", a sua bondade leal, SENHOR, me sustentou.
+**18** Quando eu disse: "O meu pé escorrega", a tua bondade leal, SENHOR, me sustentou.
 
-**19** Quando as preocupações se multiplicavam dentro de mim, o seu consolo alegrava a minha alma.
+**19** Quando as preocupações se multiplicavam dentro de mim, o teu consolo alegrava a minha alma.
 
-**20** Pode aliar-se a você um trono corrupto,^[Hebraico: "trono de destruição".] que forja opressão por meio de leis?
+**20** Pode aliar-se a ti um trono corrupto,^[Hebraico: "trono de destruição".] que forja opressão por meio de leis?
 
 **21** Eles se ajuntam contra a vida do justo e condenam sangue inocente.
 
@@ -3414,9 +3414,9 @@ status: checked
 
 **7** Sejam envergonhados todos os que servem imagens, os que se gloriam em ídolos. Prostrem-se diante dele todos os deuses!^[Ou: "Todos os deuses se prostram diante dele".]
 
-**8** Sião ouve e se alegra, e as cidades de Judá^[Hebraico: "as filhas de Judá".] exultam por causa dos seus julgamentos, SENHOR.
+**8** Sião ouve e se alegra, e as cidades de Judá^[Hebraico: "as filhas de Judá".] exultam por causa dos teus julgamentos, SENHOR.
 
-**9** Pois você, SENHOR, é o Altíssimo sobre toda a terra; você é exaltado muito acima de todos os deuses.
+**9** Pois tu, SENHOR, és o Altíssimo sobre toda a terra; tu és exaltado muito acima de todos os deuses.
 
 **10** Vocês que amam o SENHOR, odeiem o mal! Ele guarda a vida dos seus fiéis; ele os livra da mão dos ímpios.
 
@@ -3450,9 +3450,9 @@ status: checked
 
 **2** O SENHOR é grande em Sião; ele é exaltado acima de todos os povos.
 
-**3** Louvem o seu nome grande e temível. Ele é santo!
+**3** Louvem o teu nome grande e temível. Ele é santo!
 
-**4** Você é um Rei poderoso que ama o direito. Você estabeleceu a equidade; você realizou em Jacó o direito e a justiça.
+**4** Tu és um Rei poderoso que ama o direito. Tu estabeleceste a equidade; realizaste em Jacó o direito e a justiça.
 
 **5** Exaltem o SENHOR, nosso Deus, e prostrem-se diante do estrado dos seus pés. Ele é santo!
 
@@ -3460,7 +3460,7 @@ status: checked
 
 **7** Na coluna de nuvem ele lhes falava; eles guardaram os seus testemunhos e o estatuto que ele lhes deu.
 
-**8** SENHOR, nosso Deus, você mesmo lhes respondeu; você foi para eles um Deus que perdoa, mas que puniu as suas más ações.
+**8** SENHOR, nosso Deus, tu mesmo lhes respondeste; foste para eles um Deus que perdoa, mas que puniu as suas más ações.
 
 **9** Exaltem o SENHOR, nosso Deus, e prostrem-se diante do seu santo monte, pois o SENHOR, nosso Deus, é santo.
 
@@ -3478,9 +3478,9 @@ status: checked
 
 ## 101
 
-**1** De Davi. Salmo. Cantarei a bondade leal e o direito; a você, SENHOR, cantarei louvores.
+**1** De Davi. Salmo. Cantarei a bondade leal e o direito; a ti, SENHOR, cantarei louvores.
 
-**2** Agirei com sabedoria no caminho íntegro. Quando você virá a mim? Andarei com integridade de coração dentro da minha casa.
+**2** Agirei com sabedoria no caminho íntegro. Quando virás a mim? Andarei com integridade de coração dentro da minha casa.
 
 **3** Não porei diante dos meus olhos coisa alguma que seja vil. Odeio a conduta dos infiéis; ela não se apegará a mim.
 
@@ -3498,9 +3498,9 @@ status: checked
 
 **1** Oração do aflito, quando desfalece e derrama o seu lamento diante do SENHOR.
 
-**2** SENHOR, ouça a minha oração; que o meu clamor chegue até você.
+**2** SENHOR, ouve a minha oração; que o meu clamor chegue até ti.
 
-**3** Não esconda de mim o seu rosto no dia da minha angústia. Incline para mim os seus ouvidos; no dia em que eu clamar, responda-me depressa.
+**3** Não escondas de mim o teu rosto no dia da minha angústia. Inclina para mim os teus ouvidos; no dia em que eu clamar, responde-me depressa.
 
 **4** Pois os meus dias se desfazem como fumaça, e os meus ossos queimam como brasas.
 
@@ -3516,15 +3516,15 @@ status: checked
 
 **10** Cinza é o pão que eu como, e às lágrimas misturo a minha bebida,
 
-**11** por causa da sua indignação e da sua ira, pois você me levantou e me lançou fora.
+**11** por causa da tua indignação e da tua ira, pois me levantaste e me lançaste fora.
 
 **12** Os meus dias são como a sombra que se alonga, e eu me seco como a erva.
 
-**13** Mas você, SENHOR, reina para sempre, e a lembrança do seu nome permanece de geração em geração.
+**13** Mas tu, SENHOR, reinas para sempre, e a lembrança do teu nome permanece de geração em geração.
 
-**14** Você se levantará e terá compaixão de Sião, pois é tempo de favorecê-la; o tempo determinado chegou.
+**14** Tu te levantarás e terás compaixão de Sião, pois é tempo de favorecê-la; o tempo determinado chegou.
 
-**15** Pois os seus servos amam as pedras dela e têm compaixão até do seu pó.
+**15** Pois os teus servos amam as pedras dela e têm compaixão até do seu pó.
 
 **16** As nações temerão o nome do SENHOR, e todos os reis da terra, a sua glória.
 
@@ -3544,15 +3544,15 @@ status: checked
 
 **24** No meio do caminho ele abateu a minha força e encurtou os meus dias.
 
-**25** Eu digo: "Meu Deus, não me leve no meio dos meus dias!" Os seus anos atravessam todas as gerações.
+**25** Eu digo: "Meu Deus, não me leves no meio dos meus dias!" Os teus anos atravessam todas as gerações.
 
-**26** No princípio você lançou os fundamentos da terra, e os céus são obra das suas mãos.
+**26** No princípio lançaste os fundamentos da terra, e os céus são obra das tuas mãos.
 
-**27** Eles perecerão, mas você permanece; todos eles envelhecerão como uma roupa. Como uma veste você os trocará, e eles passarão.
+**27** Eles perecerão, mas tu permaneces; todos eles envelhecerão como uma roupa. Como uma veste tu os trocarás, e eles passarão.
 
-**28** Mas você é o mesmo, e os seus anos jamais terão fim.
+**28** Mas tu és o mesmo, e os teus anos jamais terão fim.
 
-**29** Os filhos dos seus servos habitarão em segurança, e a descendência deles se firmará diante de você.
+**29** Os filhos dos teus servos habitarão em segurança, e a descendência deles se firmará diante de ti.
 
 ## 103
 
@@ -3602,33 +3602,33 @@ status: checked
 
 ## 104
 
-**1** Bendiga ao SENHOR, minha alma! SENHOR, meu Deus, você é muito grande; está vestido de esplendor e majestade.
+**1** Bendiga ao SENHOR, minha alma! SENHOR, meu Deus, tu és muito grande; estás vestido de esplendor e majestade.
 
-**2** Você se cobre de luz como de um manto e estende os céus como uma tenda.
+**2** Tu te cobres de luz como de um manto e estendes os céus como uma tenda.
 
-**3** Você firma sobre as águas as vigas dos seus altos aposentos; faz das nuvens o seu carro e caminha sobre as asas do vento.
+**3** Tu firmas sobre as águas as vigas dos teus altos aposentos; fazes das nuvens o teu carro e caminhas sobre as asas do vento.
 
-**4** Você faz dos ventos os seus mensageiros^[Ou: "faz dos seus anjos ventos"; cf. Hb 1.7.] e das chamas de fogo os seus servidores.
+**4** Tu fazes dos ventos os teus mensageiros^[Ou: "fazes dos teus anjos ventos"; cf. Hb 1.7.] e das chamas de fogo os teus servidores.
 
-**5** Você firmou a terra sobre os seus fundamentos, para que jamais se abale.
+**5** Firmaste a terra sobre os seus fundamentos, para que jamais se abale.
 
-**6** Você a cobriu com o abismo como com uma veste; as águas ficaram acima dos montes.
+**6** Tu a cobriste com o abismo como com uma veste; as águas ficaram acima dos montes.
 
-**7** Diante da sua repreensão, elas fugiram; ao som do seu trovão, bateram em retirada.
+**7** Diante da tua repreensão, elas fugiram; ao som do teu trovão, bateram em retirada.
 
-**8** Subiram os montes e desceram aos vales,^[Ou: "os montes se ergueram e os vales desceram".] até o lugar que você lhes havia designado.
+**8** Subiram os montes e desceram aos vales,^[Ou: "os montes se ergueram e os vales desceram".] até o lugar que tu lhes havias designado.
 
-**9** Você pôs um limite que elas não podem ultrapassar; nunca mais voltarão a cobrir a terra.
+**9** Puseste um limite que elas não podem ultrapassar; nunca mais voltarão a cobrir a terra.
 
-**10** Você faz as fontes jorrarem nos vales, e elas correm entre os montes;
+**10** Tu fazes as fontes jorrarem nos vales, e elas correm entre os montes;
 
 **11** dão de beber a todos os animais do campo, e os jumentos selvagens saciam a sede.
 
 **12** Junto delas as aves do céu fazem morada e cantam entre os ramos.
 
-**13** Do alto dos seus aposentos você rega os montes; com o fruto das suas obras a terra se farta.
+**13** Do alto dos teus aposentos regas os montes; com o fruto das tuas obras a terra se farta.
 
-**14** Você faz crescer o capim para o gado e as plantas que o homem cultiva, para tirar da terra o seu alimento:
+**14** Tu fazes crescer o capim para o gado e as plantas que o homem cultiva, para tirar da terra o seu alimento:
 
 **15** o vinho, que alegra o coração do homem, o azeite, que faz o seu rosto brilhar, e o pão, que sustenta o seu coração.
 
@@ -3640,7 +3640,7 @@ status: checked
 
 **19** Ele fez a lua para marcar as estações, e o sol sabe a hora de se pôr.
 
-**20** Você traz as trevas, e cai a noite, quando rondam todos os animais da floresta.
+**20** Tu trazes as trevas, e cai a noite, quando rondam todos os animais da floresta.
 
 **21** Os leões novos rugem pela presa, buscando de Deus o seu alimento.
 
@@ -3648,19 +3648,19 @@ status: checked
 
 **23** Então o homem sai para o seu trabalho, para a sua lida até o entardecer.
 
-**24** Como são muitas as suas obras, SENHOR! Todas elas você fez com sabedoria; a terra está cheia das suas criaturas.
+**24** Como são muitas as tuas obras, SENHOR! Todas elas fizeste com sabedoria; a terra está cheia das tuas criaturas.
 
 **25** Eis o mar, grande e vasto, onde fervilham seres sem número, animais pequenos e grandes.
 
-**26** Por ele navegam os navios, e o Leviatã,^[Grande criatura marinha; ver Jó 41.] que você formou para nele brincar.^[Ou: "para brincar com ele".]
+**26** Por ele navegam os navios, e o Leviatã,^[Grande criatura marinha; ver Jó 41.] que formaste para nele brincar.^[Ou: "para brincar com ele".]
 
-**27** Todos eles esperam que você lhes dê o alimento no tempo certo.
+**27** Todos eles esperam que tu lhes dês o alimento no tempo certo.
 
-**28** Você lhes dá, e eles recolhem; você abre a mão, e eles se fartam de coisas boas.
+**28** Tu lhes dás, e eles recolhem; abres a mão, e eles se fartam de coisas boas.
 
-**29** Você esconde o rosto, e eles se apavoram; você lhes retira o fôlego, e eles morrem e voltam ao pó.
+**29** Escondes o rosto, e eles se apavoram; tu lhes retiras o fôlego, e eles morrem e voltam ao pó.
 
-**30** Você envia o seu Espírito,^[Ou: "o seu sopro".] e eles são criados; assim você renova a face da terra.
+**30** Envias o teu Espírito,^[Ou: "o teu sopro".] e eles são criados; assim renovas a face da terra.
 
 **31** Que a glória do SENHOR dure para sempre! Que o SENHOR se alegre nas suas obras!
 
@@ -3694,7 +3694,7 @@ status: checked
 
 **10** que confirmou a Jacó como estatuto, a Israel como aliança eterna,
 
-**11** dizendo: "A você darei a terra de Canaã, a porção da herança de vocês."
+**11** dizendo: "A ti darei a terra de Canaã, a porção da herança de vocês."
 
 **12** Quando eram poucos em número, um punhado de estrangeiros na terra,
 
@@ -3772,13 +3772,13 @@ status: checked
 
 **3** Felizes os que guardam o direito, os que praticam a justiça em todo tempo!
 
-**4** Lembre-se de mim, SENHOR, quando favorecer o seu povo; venha em meu auxílio com a sua salvação,
+**4** Lembra-te de mim, SENHOR, quando favoreceres o teu povo; vem em meu auxílio com a tua salvação,
 
-**5** para que eu veja o bem dos seus escolhidos, me alegre com a alegria da sua nação e me glorie com a sua herança.
+**5** para que eu veja o bem dos teus escolhidos, me alegre com a alegria da tua nação e me glorie com a tua herança.
 
 **6** Pecamos com os nossos antepassados; cometemos iniquidade, agimos como ímpios.
 
-**7** No Egito, os nossos antepassados não compreenderam as suas maravilhas; não se lembraram da multidão das suas bondades leais e se rebelaram junto ao mar, o mar Vermelho.^[Hebraico: yam suf, "mar dos Juncos"; também nos v. 9 e 22.]
+**7** No Egito, os nossos antepassados não compreenderam as tuas maravilhas; não se lembraram da multidão das tuas bondades leais e se rebelaram junto ao mar, o mar Vermelho.^[Hebraico: yam suf, "mar dos Juncos"; também nos v. 9 e 22.]
 
 **8** Mas ele os salvou por causa do seu nome, para tornar conhecido o seu poder.
 
@@ -3858,7 +3858,7 @@ status: checked
 
 **46** E fez com que todos os que os mantinham cativos tivessem compaixão deles.
 
-**47** Salve-nos, SENHOR, nosso Deus, e reúna-nos dentre as nações, para que demos graças ao seu santo nome e nos gloriemos no seu louvor.
+**47** Salva-nos, SENHOR, nosso Deus, e reúne-nos dentre as nações, para que demos graças ao teu santo nome e nos gloriemos no teu louvor.
 
 **48** Bendito seja o SENHOR, o Deus de Israel, de eternidade a eternidade! E todo o povo diga: "Amém!" Aleluia!
 
@@ -3958,13 +3958,13 @@ status: checked
 
 **3** Despertem, harpa e lira! Eu despertarei a alvorada.
 
-**4** Eu darei graças a você entre os povos, SENHOR; cantarei louvores a você entre as nações.
+**4** Eu te darei graças entre os povos, SENHOR; cantarei louvores a ti entre as nações.
 
-**5** Pois a sua bondade leal é mais alta que os céus, e a sua fidelidade chega até as nuvens.
+**5** Pois a tua bondade leal é mais alta que os céus, e a tua fidelidade chega até as nuvens.
 
-**6** Seja exaltado, ó Deus, acima dos céus! Esteja a sua glória sobre toda a terra!
+**6** Sê exaltado, ó Deus, acima dos céus! Esteja a tua glória sobre toda a terra!
 
-**7** Para que os seus amados sejam livres, salve-nos com a sua mão direita e me responda.
+**7** Para que os teus amados sejam livres, salva-nos com a tua mão direita e responde-me.
 
 **8** Deus falou no seu santuário:^[Ou: "na sua santidade".] "Exultarei! Repartirei Siquém e medirei o vale de Sucote.
 
@@ -3974,15 +3974,15 @@ status: checked
 
 **11** Quem me levará à cidade fortificada? Quem me guiará até Edom?
 
-**12** Não foi você, ó Deus, que nos rejeitou? Você já não sai, ó Deus, com os nossos exércitos.
+**12** Não foste tu, ó Deus, que nos rejeitaste? Tu já não sais, ó Deus, com os nossos exércitos.
 
-**13** Dê-nos socorro contra o adversário, pois é inútil o socorro humano.
+**13** Dá-nos socorro contra o adversário, pois é inútil o socorro humano.
 
 **14** Com Deus faremos proezas; ele pisoteará os nossos adversários.
 
 ## 109
 
-**1** Ao regente do coro. Salmo de Davi. Deus do meu louvor, não fique em silêncio,
+**1** Ao regente do coro. Salmo de Davi. Deus do meu louvor, não fiques em silêncio,
 
 **2** pois a boca do ímpio e a boca enganosa se abriram contra mim; falaram de mim com língua mentirosa.
 
@@ -3992,7 +3992,7 @@ status: checked
 
 **5** Retribuíram-me o bem com o mal, e o meu amor, com ódio.
 
-**6** Designe contra ele um ímpio, e que um acusador esteja à sua direita.^[Alguns entendem que os versículos 6 a 19 citam as maldições dos inimigos contra o salmista.]
+**6** Designa contra ele um ímpio, e que um acusador esteja à sua direita.^[Alguns entendem que os versículos 6 a 19 citam as maldições dos inimigos contra o salmista.]
 
 **7** Quando for julgado, saia condenado, e a sua oração se torne pecado.
 
@@ -4022,7 +4022,7 @@ status: checked
 
 **20** Seja esta, da parte do SENHOR, a paga dos meus acusadores, dos que falam mal contra a minha vida.
 
-**21** Mas você, SENHOR, meu Senhor, aja em meu favor por causa do seu nome; livre-me, pois a sua bondade leal é boa.
+**21** Mas tu, SENHOR, meu Senhor, age em meu favor por causa do teu nome; livra-me, pois a tua bondade leal é boa.
 
 **22** Pois sou aflito e necessitado, e o meu coração está ferido dentro de mim.
 
@@ -4032,11 +4032,11 @@ status: checked
 
 **25** Tornei-me objeto de zombaria para eles; quando me veem, meneiam a cabeça.
 
-**26** Ajude-me, SENHOR, meu Deus; salve-me segundo a sua bondade leal.
+**26** Ajuda-me, SENHOR, meu Deus; salva-me segundo a tua bondade leal.
 
-**27** E saibam eles que isto é obra da sua mão, que foi você, SENHOR, quem o fez.
+**27** E saibam eles que isto é obra da tua mão, que foste tu, SENHOR, quem o fez.
 
-**28** Eles amaldiçoam, mas você abençoa; levantam-se e são envergonhados, mas o seu servo se alegra.
+**28** Eles amaldiçoam, mas tu abençoas; levantam-se e são envergonhados, mas o teu servo se alegra.
 
 **29** Vistam-se de desonra os meus acusadores; cubram-se da própria vergonha como de um manto.
 
@@ -4046,13 +4046,13 @@ status: checked
 
 ## 110
 
-**1** Salmo de Davi. O SENHOR declara ao meu senhor: "Sente-se à minha direita, até que eu faça dos seus inimigos um estrado para os seus pés."
+**1** Salmo de Davi. O SENHOR declara ao meu senhor: "Senta-te à minha direita, até que eu faça dos teus inimigos um estrado para os teus pés."
 
-**2** O SENHOR estenderá desde Sião o cetro do seu poder: "Domine no meio dos seus inimigos!"
+**2** O SENHOR estenderá desde Sião o cetro do seu poder: "Domina no meio dos teus inimigos!"
 
-**3** O seu povo se apresentará voluntariamente no dia do seu poder. Em esplendor santo, desde o seio da aurora, a você pertence o orvalho da sua juventude.^[O texto hebraico deste versículo é obscuro; a tradução é incerta. Versões antigas trazem: "desde o seio da aurora eu gerei você".]
+**3** O seu povo se apresentará voluntariamente no dia do seu poder. Em esplendor santo, desde o seio da aurora, a você pertence o orvalho da sua juventude.^[O texto hebraico deste versículo é obscuro; a tradução é incerta. Versões antigas trazem: "desde o seio da aurora eu te gerei".]
 
-**4** O SENHOR jurou e não se arrependerá: "Você é sacerdote para sempre, segundo a ordem de Melquisedeque."
+**4** O SENHOR jurou e não se arrependerá: "Tu és sacerdote para sempre, segundo a ordem de Melquisedeque."
 
 **5** O Senhor está à sua direita; esmagará reis no dia da sua ira.
 
@@ -4144,7 +4144,7 @@ status: checked
 
 ## 115
 
-**1** Não a nós, SENHOR, não a nós, mas ao seu nome dê glória, por causa da sua bondade leal e da sua fidelidade.
+**1** Não a nós, SENHOR, não a nós, mas ao teu nome dá glória, por causa da tua bondade leal e da tua fidelidade.
 
 **2** Por que diriam as nações: "Onde está o Deus deles?"
 
@@ -4188,7 +4188,7 @@ status: checked
 
 **3** As cordas da morte me envolveram, as angústias do Sheol me alcançaram; encontrei aflição e tristeza.
 
-**4** Então invoquei o nome do SENHOR: "SENHOR, eu suplico, livre a minha vida!"
+**4** Então invoquei o nome do SENHOR: "SENHOR, eu suplico, livra a minha vida!"
 
 **5** O SENHOR é misericordioso e justo; o nosso Deus é compassivo.
 
@@ -4196,7 +4196,7 @@ status: checked
 
 **7** Volte, minha alma, ao seu descanso, pois o SENHOR foi generoso com você.
 
-**8** Sim, você livrou a minha vida da morte, os meus olhos das lágrimas, os meus pés do tropeço.
+**8** Sim, tu livraste a minha vida da morte, os meus olhos das lágrimas, os meus pés do tropeço.
 
 **9** Andarei na presença do SENHOR na terra dos viventes.
 
@@ -4212,9 +4212,9 @@ status: checked
 
 **15** Preciosa aos olhos do SENHOR é a morte dos seus fiéis.
 
-**16** SENHOR, eu sou de fato o seu servo; sou seu servo, filho da sua serva. Você soltou as minhas correntes.
+**16** SENHOR, eu sou de fato o teu servo; sou teu servo, filho da tua serva. Tu soltaste as minhas correntes.
 
-**17** A você oferecerei sacrifício de gratidão e invocarei o nome do SENHOR.
+**17** A ti oferecerei sacrifício de gratidão e invocarei o nome do SENHOR.
 
 **18** Cumprirei os meus votos ao SENHOR na presença de todo o seu povo,
 
@@ -4268,7 +4268,7 @@ status: checked
 
 **20** Esta é a porta do SENHOR; por ela entrarão os justos.
 
-**21** Eu lhe darei graças porque você me respondeu e se tornou a minha salvação.
+**21** Eu te darei graças porque me respondeste e te tornaste a minha salvação.
 
 **22** A pedra que os construtores rejeitaram tornou-se a pedra angular.
 
@@ -4276,13 +4276,13 @@ status: checked
 
 **24** Este é o dia que o SENHOR fez; alegremo-nos e exultemos nele.
 
-**25** Ah, SENHOR, salve-nos!^[Hebraico: hoshia-na, expressão de onde vem "Hosana".] Ah, SENHOR, dê-nos prosperidade!
+**25** Ah, SENHOR, salva-nos!^[Hebraico: hoshia-na, expressão de onde vem "Hosana".] Ah, SENHOR, dá-nos prosperidade!
 
 **26** Bendito o que vem em nome do SENHOR! Da casa do SENHOR nós abençoamos vocês.
 
 **27** O SENHOR é Deus, e ele fez brilhar sobre nós a sua luz. Amarrem com cordas o sacrifício da festa, até as pontas do altar.^[O hebraico deste versículo é difícil. Ou: "Comecem a festa com ramos, até as pontas do altar."]
 
-**28** Você é o meu Deus, e eu lhe darei graças; você é o meu Deus, e eu o exaltarei.
+**28** Tu és o meu Deus, e eu te darei graças; tu és o meu Deus, e eu te exaltarei.
 
 **29** Deem graças ao SENHOR, porque ele é bom; a sua bondade leal dura para sempre.
 
@@ -4294,357 +4294,357 @@ status: checked
 
 **3** Eles não praticam injustiça; andam nos caminhos dele.
 
-**4** Você ordenou os seus preceitos, para que sejam guardados plenamente.
+**4** Tu ordenaste os teus preceitos, para que sejam guardados plenamente.
 
-**5** Quem dera os meus caminhos fossem firmes em guardar os seus decretos!
+**5** Quem dera os meus caminhos fossem firmes em guardar os teus decretos!
 
-**6** Então eu não seria envergonhado, ao considerar todos os seus mandamentos.
+**6** Então eu não seria envergonhado, ao considerar todos os teus mandamentos.
 
-**7** Eu o louvarei com retidão de coração, quando aprender os seus justos juízos.
+**7** Eu te louvarei com retidão de coração, quando aprender os teus justos juízos.
 
-**8** Guardarei os seus decretos; não me abandone de todo.
+**8** Guardarei os teus decretos; não me abandones de todo.
 
-**9** Como pode o jovem manter puro o seu caminho? Guardando-o conforme a sua palavra.
+**9** Como pode o jovem manter puro o seu caminho? Guardando-o conforme a tua palavra.
 
-**10** De todo o coração eu o busco; não deixe que eu me desvie dos seus mandamentos.
+**10** De todo o coração eu te busco; não deixes que eu me desvie dos teus mandamentos.
 
-**11** Guardei a sua palavra no meu coração, para não pecar contra você.
+**11** Guardei a tua palavra no meu coração, para não pecar contra ti.
 
-**12** Bendito é você, SENHOR; ensine-me os seus decretos.
+**12** Bendito és tu, SENHOR; ensina-me os teus decretos.
 
-**13** Com os meus lábios recontei todos os juízos da sua boca.
+**13** Com os meus lábios recontei todos os juízos da tua boca.
 
-**14** Alegro-me no caminho dos seus testemunhos como em toda riqueza.
+**14** Alegro-me no caminho dos teus testemunhos como em toda riqueza.
 
-**15** Meditarei nos seus preceitos e considerarei os seus caminhos.
+**15** Meditarei nos teus preceitos e considerarei os teus caminhos.
 
-**16** Terei prazer nos seus decretos; não esquecerei a sua palavra.
+**16** Terei prazer nos teus decretos; não esquecerei a tua palavra.
 
-**17** Faça o bem ao seu servo, e viverei e guardarei a sua palavra.
+**17** Trata com bondade o teu servo, e viverei e guardarei a tua palavra.
 
-**18** Abra os meus olhos, para que eu veja as maravilhas da sua lei.
+**18** Abre os meus olhos, para que eu veja as maravilhas da tua lei.
 
-**19** Sou estrangeiro na terra; não esconda de mim os seus mandamentos.
+**19** Sou estrangeiro na terra; não escondas de mim os teus mandamentos.
 
-**20** A minha alma se consome de desejo pelos seus juízos, em todo tempo.
+**20** A minha alma se consome de desejo pelos teus juízos, em todo tempo.
 
-**21** Você repreende os soberbos, os malditos, que se desviam dos seus mandamentos.
+**21** Tu repreendes os soberbos, os malditos, que se desviam dos teus mandamentos.
 
-**22** Afaste de mim o insulto e o desprezo, pois guardo os seus testemunhos.
+**22** Afasta de mim o insulto e o desprezo, pois guardo os teus testemunhos.
 
-**23** Ainda que príncipes se assentem e falem contra mim, o seu servo medita nos seus decretos.
+**23** Ainda que príncipes se assentem e falem contra mim, o teu servo medita nos teus decretos.
 
-**24** Os seus testemunhos são o meu prazer, os meus conselheiros.
+**24** Os teus testemunhos são o meu prazer, os meus conselheiros.
 
-**25** A minha alma está apegada ao pó; dê-me vida conforme a sua palavra.
+**25** A minha alma está apegada ao pó; dá-me vida conforme a tua palavra.
 
-**26** Contei os meus caminhos, e você me respondeu; ensine-me os seus decretos.
+**26** Contei os meus caminhos, e tu me respondeste; ensina-me os teus decretos.
 
-**27** Faça-me entender o caminho dos seus preceitos, e meditarei nas suas maravilhas.
+**27** Dá-me entendimento do caminho dos teus preceitos, e meditarei nas tuas maravilhas.
 
-**28** A minha alma se desfaz de tristeza; fortaleça-me conforme a sua palavra.
+**28** A minha alma se desfaz de tristeza; fortalece-me conforme a tua palavra.
 
-**29** Afaste de mim o caminho da mentira e conceda-me, por graça, a sua lei.
+**29** Afasta de mim o caminho da mentira e concede-me, por graça, a tua lei.
 
-**30** Escolhi o caminho da fidelidade; pus diante de mim os seus juízos.
+**30** Escolhi o caminho da fidelidade; pus diante de mim os teus juízos.
 
-**31** Apego-me aos seus testemunhos, SENHOR; não me deixe passar vergonha.
+**31** Apego-me aos teus testemunhos, SENHOR; não me deixes passar vergonha.
 
-**32** Correrei pelo caminho dos seus mandamentos, pois você alarga o meu coração.
+**32** Correrei pelo caminho dos teus mandamentos, pois tu alargas o meu coração.
 
-**33** Ensine-me, SENHOR, o caminho dos seus decretos, e eu o seguirei até o fim.^[Ou: "e em guardá-lo terei recompensa".]
+**33** Ensina-me, SENHOR, o caminho dos teus decretos, e eu o seguirei até o fim.^[Ou: "e em guardá-lo terei recompensa".]
 
-**34** Dê-me entendimento, e guardarei a sua lei e a observarei de todo o coração.
+**34** Dá-me entendimento, e guardarei a tua lei e a observarei de todo o coração.
 
-**35** Guie-me pela vereda dos seus mandamentos, pois nela tenho prazer.
+**35** Guia-me pela vereda dos teus mandamentos, pois nela tenho prazer.
 
-**36** Incline o meu coração aos seus testemunhos, e não à ganância.
+**36** Inclina o meu coração aos teus testemunhos, e não à ganância.
 
-**37** Desvie os meus olhos de olharem para o que é vão; dê-me vida nos seus caminhos.
+**37** Desvia os meus olhos de olharem para o que é vão; dá-me vida nos teus caminhos.
 
-**38** Cumpra ao seu servo a sua promessa,^[Ou: "a sua palavra". Hebraico: imrah.] dada aos que o temem.
+**38** Cumpre ao teu servo a tua promessa,^[Ou: "a tua palavra". Hebraico: imrah.] dada aos que te temem.
 
-**39** Afaste de mim o insulto que temo, pois os seus juízos são bons.
+**39** Afasta de mim o insulto que temo, pois os teus juízos são bons.
 
-**40** Veja como tenho desejado os seus preceitos; dê-me vida pela sua justiça.
+**40** Vê como tenho desejado os teus preceitos; dá-me vida pela tua justiça.
 
-**41** Que a sua bondade leal venha sobre mim, SENHOR, e a sua salvação, conforme a sua promessa.
+**41** Que a tua bondade leal venha sobre mim, SENHOR, e a tua salvação, conforme a tua promessa.
 
-**42** Assim responderei ao que me insulta, pois confio na sua palavra.
+**42** Assim responderei ao que me insulta, pois confio na tua palavra.
 
-**43** Não tire de vez da minha boca a palavra da verdade, pois nos seus juízos ponho a esperança.
+**43** Não tires de vez da minha boca a palavra da verdade, pois nos teus juízos ponho a esperança.
 
-**44** Guardarei a sua lei continuamente, para todo o sempre.
+**44** Guardarei a tua lei continuamente, para todo o sempre.
 
-**45** Andarei em liberdade, pois busco os seus preceitos.
+**45** Andarei em liberdade, pois busco os teus preceitos.
 
-**46** Falarei dos seus testemunhos diante de reis e não me envergonharei.
+**46** Falarei dos teus testemunhos diante de reis e não me envergonharei.
 
-**47** Terei prazer nos seus mandamentos, que eu amo.
+**47** Terei prazer nos teus mandamentos, que eu amo.
 
-**48** Levantarei as minhas mãos aos seus mandamentos, que amo, e meditarei nos seus decretos.
+**48** Levantarei as minhas mãos aos teus mandamentos, que amo, e meditarei nos teus decretos.
 
-**49** Lembre-se da palavra dada ao seu servo, pela qual você me fez ter esperança.
+**49** Lembra-te da palavra dada ao teu servo, pela qual me fizeste ter esperança.
 
-**50** Este é o meu consolo na minha aflição: a sua promessa me dá vida.
+**50** Este é o meu consolo na minha aflição: a tua promessa me dá vida.
 
-**51** Os soberbos zombam de mim sem medida, mas eu não me desvio da sua lei.
+**51** Os soberbos zombam de mim sem medida, mas eu não me desvio da tua lei.
 
-**52** Lembro-me dos seus juízos de outrora, SENHOR, e neles encontro consolo.
+**52** Lembro-me dos teus juízos de outrora, SENHOR, e neles encontro consolo.
 
-**53** Indignação ardente se apodera de mim por causa dos ímpios, que abandonam a sua lei.
+**53** Indignação ardente se apodera de mim por causa dos ímpios, que abandonam a tua lei.
 
-**54** Os seus decretos são as minhas canções na casa da minha peregrinação.
+**54** Os teus decretos são as minhas canções na casa da minha peregrinação.
 
-**55** De noite lembro o seu nome, SENHOR, e guardo a sua lei.
+**55** De noite lembro o teu nome, SENHOR, e guardo a tua lei.
 
-**56** Isto me pertence: guardar os seus preceitos.
+**56** Isto me pertence: guardar os teus preceitos.
 
-**57** Você é a minha porção, SENHOR; prometi guardar as suas palavras.
+**57** Tu és a minha porção, SENHOR; prometi guardar as tuas palavras.
 
-**58** Busco o seu favor de todo o coração; tenha compaixão de mim, conforme a sua promessa.
+**58** Busco o teu favor de todo o coração; tem compaixão de mim, conforme a tua promessa.
 
-**59** Refleti sobre os meus caminhos e voltei os meus pés para os seus testemunhos.
+**59** Refleti sobre os meus caminhos e voltei os meus pés para os teus testemunhos.
 
-**60** Apressei-me, e não me detive, em guardar os seus mandamentos.
+**60** Apressei-me, e não me detive, em guardar os teus mandamentos.
 
-**61** As cordas dos ímpios me enlaçaram, mas não esqueci a sua lei.
+**61** As cordas dos ímpios me enlaçaram, mas não esqueci a tua lei.
 
-**62** À meia-noite me levanto para dar graças a você pelos seus justos juízos.
+**62** À meia-noite me levanto para te dar graças pelos teus justos juízos.
 
-**63** Sou companheiro de todos os que o temem e dos que guardam os seus preceitos.
+**63** Sou companheiro de todos os que te temem e dos que guardam os teus preceitos.
 
-**64** A terra está cheia da sua bondade leal, SENHOR; ensine-me os seus decretos.
+**64** A terra está cheia da tua bondade leal, SENHOR; ensina-me os teus decretos.
 
-**65** Você fez o bem ao seu servo, SENHOR, conforme a sua palavra.
+**65** Tu fizeste o bem ao teu servo, SENHOR, conforme a tua palavra.
 
-**66** Ensine-me bom juízo e conhecimento, pois creio nos seus mandamentos.
+**66** Ensina-me bom juízo e conhecimento, pois creio nos teus mandamentos.
 
-**67** Antes de ser afligido, eu andava errado; mas agora guardo a sua palavra.
+**67** Antes de ser afligido, eu andava errado; mas agora guardo a tua palavra.
 
-**68** Você é bom e faz o bem; ensine-me os seus decretos.
+**68** Tu és bom e fazes o bem; ensina-me os teus decretos.
 
-**69** Os soberbos me cobrem de mentiras, mas eu guardo de todo o coração os seus preceitos.
+**69** Os soberbos me cobrem de mentiras, mas eu guardo de todo o coração os teus preceitos.
 
-**70** O coração deles é insensível como gordura, mas eu tenho prazer na sua lei.
+**70** O coração deles é insensível como gordura, mas eu tenho prazer na tua lei.
 
-**71** Foi bom para mim ter sido afligido, para que eu aprendesse os seus decretos.
+**71** Foi bom para mim ter sido afligido, para que eu aprendesse os teus decretos.
 
-**72** Melhor para mim é a lei da sua boca do que milhares de peças de ouro e prata.
+**72** Melhor para mim é a lei da tua boca do que milhares de peças de ouro e prata.
 
-**73** As suas mãos me fizeram e me formaram; dê-me entendimento, para que eu aprenda os seus mandamentos.
+**73** As tuas mãos me fizeram e me formaram; dá-me entendimento, para que eu aprenda os teus mandamentos.
 
-**74** Os que o temem me verão e se alegrarão, pois espero na sua palavra.
+**74** Os que te temem me verão e se alegrarão, pois espero na tua palavra.
 
-**75** Sei, SENHOR, que os seus juízos são justos e que na sua fidelidade você me afligiu.
+**75** Sei, SENHOR, que os teus juízos são justos e que na tua fidelidade me afligiste.
 
-**76** Que a sua bondade leal me console, conforme a promessa feita ao seu servo.
+**76** Que a tua bondade leal me console, conforme a promessa feita ao teu servo.
 
-**77** Que a sua compaixão venha sobre mim, para que eu viva, pois a sua lei é o meu prazer.
+**77** Que a tua compaixão venha sobre mim, para que eu viva, pois a tua lei é o meu prazer.
 
-**78** Sejam envergonhados os soberbos, pois com mentira me prejudicam; eu, porém, medito nos seus preceitos.
+**78** Sejam envergonhados os soberbos, pois com mentira me prejudicam; eu, porém, medito nos teus preceitos.
 
-**79** Voltem-se para mim os que o temem, os que conhecem os seus testemunhos.
+**79** Voltem-se para mim os que te temem, os que conhecem os teus testemunhos.
 
-**80** Seja o meu coração íntegro nos seus decretos, para que eu não seja envergonhado.
+**80** Seja o meu coração íntegro nos teus decretos, para que eu não seja envergonhado.
 
-**81** A minha alma desfalece esperando a sua salvação; na sua palavra ponho a esperança.
+**81** A minha alma desfalece esperando a tua salvação; na tua palavra ponho a esperança.
 
-**82** Os meus olhos se consomem esperando a sua promessa, e pergunto: "Quando você me consolará?"
+**82** Os meus olhos se consomem esperando a tua promessa, e pergunto: "Quando me consolarás?"
 
-**83** Ainda que eu esteja como um odre na fumaça, não esqueço os seus decretos.
+**83** Ainda que eu esteja como um odre na fumaça, não esqueço os teus decretos.
 
-**84** Quantos são os dias do seu servo? Quando você julgará os que me perseguem?
+**84** Quantos são os dias do teu servo? Quando julgarás os que me perseguem?
 
-**85** Os soberbos cavaram covas para mim, contrariando a sua lei.
+**85** Os soberbos cavaram covas para mim, contrariando a tua lei.
 
-**86** Todos os seus mandamentos são fiéis; com mentira me perseguem; socorra-me!
+**86** Todos os teus mandamentos são fiéis; com mentira me perseguem; socorre-me!
 
-**87** Quase acabaram comigo na terra, mas eu não abandonei os seus preceitos.
+**87** Quase acabaram comigo na terra, mas eu não abandonei os teus preceitos.
 
-**88** Dê-me vida conforme a sua bondade leal, e guardarei o testemunho da sua boca.
+**88** Dá-me vida conforme a tua bondade leal, e guardarei o testemunho da tua boca.
 
-**89** Para sempre, SENHOR, a sua palavra permanece firme nos céus.
+**89** Para sempre, SENHOR, a tua palavra permanece firme nos céus.
 
-**90** A sua fidelidade dura de geração em geração; você firmou a terra, e ela permanece.
+**90** A tua fidelidade dura de geração em geração; tu firmaste a terra, e ela permanece.
 
-**91** Conforme os seus juízos, tudo subsiste até hoje, pois todas as coisas estão a seu serviço.
+**91** Conforme os teus juízos, tudo subsiste até hoje, pois todas as coisas estão a teu serviço.
 
-**92** Se a sua lei não fosse o meu prazer, eu teria perecido na minha aflição.
+**92** Se a tua lei não fosse o meu prazer, eu teria perecido na minha aflição.
 
-**93** Jamais esquecerei os seus preceitos, pois por meio deles você me dá vida.
+**93** Jamais esquecerei os teus preceitos, pois por meio deles tu me dás vida.
 
-**94** Eu sou seu; salve-me, pois busco os seus preceitos.
+**94** Eu sou teu; salva-me, pois busco os teus preceitos.
 
-**95** Os ímpios me esperam para me destruir, mas eu considero os seus testemunhos.
+**95** Os ímpios me esperam para me destruir, mas eu considero os teus testemunhos.
 
-**96** Vi que toda perfeição tem limite, mas o seu mandamento é imensamente amplo.
+**96** Vi que toda perfeição tem limite, mas o teu mandamento é imensamente amplo.
 
-**97** Como amo a sua lei! Ela é a minha meditação o dia inteiro.
+**97** Como amo a tua lei! Ela é a minha meditação o dia inteiro.
 
-**98** Os seus mandamentos me fazem mais sábio do que os meus inimigos, pois estão sempre comigo.
+**98** Os teus mandamentos me fazem mais sábio do que os meus inimigos, pois estão sempre comigo.
 
-**99** Tenho mais entendimento do que todos os meus mestres, pois os seus testemunhos são a minha meditação.
+**99** Tenho mais entendimento do que todos os meus mestres, pois os teus testemunhos são a minha meditação.
 
-**100** Compreendo mais do que os anciãos, pois guardo os seus preceitos.
+**100** Compreendo mais do que os anciãos, pois guardo os teus preceitos.
 
-**101** De todo caminho mau desvio os meus pés, para guardar a sua palavra.
+**101** De todo caminho mau desvio os meus pés, para guardar a tua palavra.
 
-**102** Não me aparto dos seus juízos, pois é você quem me ensina.
+**102** Não me aparto dos teus juízos, pois és tu quem me ensina.
 
-**103** Como são doces ao meu paladar as suas palavras! Mais do que o mel à minha boca.
+**103** Como são doces ao meu paladar as tuas palavras! Mais do que o mel à minha boca.
 
-**104** Pelos seus preceitos ganho entendimento; por isso odeio todo caminho de mentira.
+**104** Pelos teus preceitos ganho entendimento; por isso odeio todo caminho de mentira.
 
-**105** Lâmpada para os meus pés é a sua palavra e luz para o meu caminho.
+**105** Lâmpada para os meus pés é a tua palavra e luz para o meu caminho.
 
-**106** Jurei e confirmei: guardarei os seus justos juízos.
+**106** Jurei e confirmei: guardarei os teus justos juízos.
 
-**107** Estou aflito demais; dê-me vida, SENHOR, conforme a sua palavra.
+**107** Estou aflito demais; dá-me vida, SENHOR, conforme a tua palavra.
 
-**108** Aceite, SENHOR, as ofertas voluntárias da minha boca e ensine-me os seus juízos.
+**108** Aceita, SENHOR, as ofertas voluntárias da minha boca e ensina-me os teus juízos.
 
-**109** A minha vida está continuamente na minha mão,^[Isto é, em constante perigo.] mas não esqueço a sua lei.
+**109** A minha vida está continuamente na minha mão,^[Isto é, em constante perigo.] mas não esqueço a tua lei.
 
-**110** Os ímpios armam laço para mim, mas não me desvio dos seus preceitos.
+**110** Os ímpios armam laço para mim, mas não me desvio dos teus preceitos.
 
-**111** Os seus testemunhos são a minha herança para sempre, pois são a alegria do meu coração.
+**111** Os teus testemunhos são a minha herança para sempre, pois são a alegria do meu coração.
 
-**112** Inclino o meu coração a cumprir os seus decretos, para sempre, até o fim.
+**112** Inclino o meu coração a cumprir os teus decretos, para sempre, até o fim.
 
-**113** Odeio os homens de coração dividido, mas amo a sua lei.
+**113** Odeio os homens de coração dividido, mas amo a tua lei.
 
-**114** Você é o meu abrigo e o meu escudo; na sua palavra ponho a esperança.
+**114** Tu és o meu abrigo e o meu escudo; na tua palavra ponho a esperança.
 
 **115** Afastem-se de mim, malfeitores, para que eu guarde os mandamentos do meu Deus.
 
-**116** Sustente-me conforme a sua promessa, e viverei; não deixe que a minha esperança se torne vergonha.
+**116** Sustenta-me conforme a tua promessa, e viverei; não deixes que a minha esperança se torne vergonha.
 
-**117** Ampare-me, e serei salvo, e sempre atentarei para os seus decretos.
+**117** Ampara-me, e serei salvo, e sempre atentarei para os teus decretos.
 
-**118** Você rejeita todos os que se desviam dos seus decretos, pois a astúcia deles é mentira.
+**118** Tu rejeitas todos os que se desviam dos teus decretos, pois a astúcia deles é mentira.
 
-**119** Como escória você remove todos os ímpios da terra; por isso amo os seus testemunhos.
+**119** Como escória tu removes todos os ímpios da terra; por isso amo os teus testemunhos.
 
-**120** A minha carne se arrepia de pavor de você, e temo os seus juízos.
+**120** A minha carne se arrepia de pavor de ti, e temo os teus juízos.
 
-**121** Tenho praticado o juízo e a justiça; não me entregue aos meus opressores.
+**121** Tenho praticado o juízo e a justiça; não me entregues aos meus opressores.
 
-**122** Seja fiador do bem do seu servo; não deixe que os soberbos me oprimam.
+**122** Sê fiador do bem do teu servo; não deixes que os soberbos me oprimam.
 
-**123** Os meus olhos se consomem esperando a sua salvação e a promessa da sua justiça.
+**123** Os meus olhos se consomem esperando a tua salvação e a promessa da tua justiça.
 
-**124** Trate o seu servo conforme a sua bondade leal e ensine-me os seus decretos.
+**124** Trata o teu servo conforme a tua bondade leal e ensina-me os teus decretos.
 
-**125** Eu sou seu servo; dê-me entendimento, para que eu conheça os seus testemunhos.
+**125** Eu sou teu servo; dá-me entendimento, para que eu conheça os teus testemunhos.
 
-**126** É tempo de agir, SENHOR, pois violaram a sua lei.
+**126** É tempo de agir, SENHOR, pois violaram a tua lei.
 
-**127** Por isso amo os seus mandamentos mais do que o ouro, mais do que o ouro puro.
+**127** Por isso amo os teus mandamentos mais do que o ouro, mais do que o ouro puro.
 
-**128** Por isso considero retos todos os seus preceitos^[Hebraico difícil; literalmente: "todos os preceitos de tudo".] e odeio todo caminho de mentira.
+**128** Por isso considero retos todos os teus preceitos^[Hebraico difícil; literalmente: "todos os preceitos de tudo".] e odeio todo caminho de mentira.
 
-**129** Maravilhosos são os seus testemunhos; por isso a minha alma os guarda.
+**129** Maravilhosos são os teus testemunhos; por isso a minha alma os guarda.
 
-**130** A explicação das suas palavras ilumina e dá entendimento aos simples.
+**130** A explicação das tuas palavras ilumina e dá entendimento aos simples.
 
-**131** Abro a minha boca e suspiro, ansioso pelos seus mandamentos.
+**131** Abro a minha boca e suspiro, ansioso pelos teus mandamentos.
 
-**132** Volte-se para mim e tenha compaixão de mim, como é justo para com os que amam o seu nome.
+**132** Volta-te para mim e tem compaixão de mim, como é justo para com os que amam o teu nome.
 
-**133** Firme os meus passos na sua palavra e não deixe que nenhuma iniquidade me domine.
+**133** Firma os meus passos na tua palavra e não deixes que nenhuma iniquidade me domine.
 
-**134** Livre-me da opressão dos homens, e guardarei os seus preceitos.
+**134** Livra-me da opressão dos homens, e guardarei os teus preceitos.
 
-**135** Faça o seu rosto resplandecer sobre o seu servo e ensine-me os seus decretos.
+**135** Que o teu rosto resplandeça sobre o teu servo, e ensina-me os teus decretos.
 
-**136** Rios de água correm dos meus olhos, porque não se guarda a sua lei.
+**136** Rios de água correm dos meus olhos, porque não se guarda a tua lei.
 
-**137** Justo é você, SENHOR, e retos são os seus juízos.
+**137** Justo és tu, SENHOR, e retos são os teus juízos.
 
-**138** Os testemunhos que você ordenou são justos e inteiramente fiéis.
+**138** Os testemunhos que tu ordenaste são justos e inteiramente fiéis.
 
-**139** O meu zelo me consome, porque os meus adversários esquecem as suas palavras.
+**139** O meu zelo me consome, porque os meus adversários esquecem as tuas palavras.
 
-**140** A sua palavra é plenamente provada, e o seu servo a ama.
+**140** A tua palavra é plenamente provada, e o teu servo a ama.
 
-**141** Sou pequeno e desprezado, mas não esqueço os seus preceitos.
+**141** Sou pequeno e desprezado, mas não esqueço os teus preceitos.
 
-**142** A sua justiça é justiça eterna, e a sua lei é a verdade.
+**142** A tua justiça é justiça eterna, e a tua lei é a verdade.
 
-**143** Angústia e aperto me alcançaram, mas os seus mandamentos são o meu prazer.
+**143** Angústia e aperto me alcançaram, mas os teus mandamentos são o meu prazer.
 
-**144** Os seus testemunhos são justos para sempre; dê-me entendimento, e viverei.
+**144** Os teus testemunhos são justos para sempre; dá-me entendimento, e viverei.
 
-**145** Clamo de todo o coração; responda-me, SENHOR! Guardarei os seus decretos.
+**145** Clamo de todo o coração; responde-me, SENHOR! Guardarei os teus decretos.
 
-**146** Clamo a você; salve-me, e guardarei os seus testemunhos.
+**146** Clamo a ti; salva-me, e guardarei os teus testemunhos.
 
-**147** Antecipo-me ao amanhecer e clamo por socorro; na sua palavra ponho a esperança.
+**147** Antecipo-me ao amanhecer e clamo por socorro; na tua palavra ponho a esperança.
 
-**148** Os meus olhos se antecipam às vigílias da noite, para meditar na sua palavra.
+**148** Os meus olhos se antecipam às vigílias da noite, para meditar na tua palavra.
 
-**149** Ouça a minha voz, conforme a sua bondade leal; SENHOR, dê-me vida conforme os seus juízos.
+**149** Ouve a minha voz, conforme a tua bondade leal; SENHOR, dá-me vida conforme os teus juízos.
 
-**150** Aproximam-se os que me perseguem com maldade; eles estão longe da sua lei.
+**150** Aproximam-se os que me perseguem com maldade; eles estão longe da tua lei.
 
-**151** Você está perto, SENHOR, e todos os seus mandamentos são verdade.
+**151** Tu estás perto, SENHOR, e todos os teus mandamentos são verdade.
 
-**152** Desde a antiguidade sei, pelos seus testemunhos, que você os estabeleceu para sempre.
+**152** Desde a antiguidade sei, pelos teus testemunhos, que tu os estabeleceste para sempre.
 
-**153** Veja a minha aflição e livre-me, pois não esqueço a sua lei.
+**153** Vê a minha aflição e livra-me, pois não esqueço a tua lei.
 
-**154** Defenda a minha causa e resgate-me; dê-me vida conforme a sua promessa.
+**154** Defende a minha causa e resgata-me; dá-me vida conforme a tua promessa.
 
-**155** A salvação está longe dos ímpios, pois eles não buscam os seus decretos.
+**155** A salvação está longe dos ímpios, pois eles não buscam os teus decretos.
 
-**156** Grande é a sua compaixão, SENHOR; dê-me vida conforme os seus juízos.
+**156** Grande é a tua compaixão, SENHOR; dá-me vida conforme os teus juízos.
 
-**157** Muitos são os meus perseguidores e adversários, mas não me desvio dos seus testemunhos.
+**157** Muitos são os meus perseguidores e adversários, mas não me desvio dos teus testemunhos.
 
-**158** Vejo os infiéis e sinto repugnância, porque não guardam a sua palavra.
+**158** Vejo os infiéis e sinto repugnância, porque não guardam a tua palavra.
 
-**159** Veja como amo os seus preceitos; SENHOR, dê-me vida conforme a sua bondade leal.
+**159** Vê como amo os teus preceitos; SENHOR, dá-me vida conforme a tua bondade leal.
 
-**160** A soma da sua palavra é a verdade, e todos os seus justos juízos duram para sempre.
+**160** A soma da tua palavra é a verdade, e todos os teus justos juízos duram para sempre.
 
-**161** Príncipes me perseguem sem motivo, mas é diante da sua palavra que o meu coração treme.
+**161** Príncipes me perseguem sem motivo, mas é diante da tua palavra que o meu coração treme.
 
-**162** Alegro-me na sua palavra como quem encontra um grande despojo.
+**162** Alegro-me na tua palavra como quem encontra um grande despojo.
 
-**163** Odeio e abomino a mentira, mas amo a sua lei.
+**163** Odeio e abomino a mentira, mas amo a tua lei.
 
-**164** Sete vezes ao dia eu o louvo pelos seus justos juízos.
+**164** Sete vezes ao dia eu te louvo pelos teus justos juízos.
 
-**165** Grande paz têm os que amam a sua lei; para eles não há tropeço.
+**165** Grande paz têm os que amam a tua lei; para eles não há tropeço.
 
-**166** Espero na sua salvação, SENHOR, e pratico os seus mandamentos.
+**166** Espero na tua salvação, SENHOR, e pratico os teus mandamentos.
 
-**167** A minha alma guarda os seus testemunhos, e eu os amo muito.
+**167** A minha alma guarda os teus testemunhos, e eu os amo muito.
 
-**168** Guardo os seus preceitos e os seus testemunhos, pois todos os meus caminhos estão diante de você.
+**168** Guardo os teus preceitos e os teus testemunhos, pois todos os meus caminhos estão diante de ti.
 
-**169** Que o meu clamor chegue diante de você, SENHOR; dê-me entendimento conforme a sua palavra.
+**169** Que o meu clamor chegue diante de ti, SENHOR; dá-me entendimento conforme a tua palavra.
 
-**170** Que a minha súplica chegue diante de você; livre-me conforme a sua promessa.
+**170** Que a minha súplica chegue diante de ti; livra-me conforme a tua promessa.
 
-**171** Os meus lábios transbordarão de louvor, porque você me ensina os seus decretos.
+**171** Os meus lábios transbordarão de louvor, porque tu me ensinas os teus decretos.
 
-**172** A minha língua cantará a sua palavra, pois todos os seus mandamentos são justos.
+**172** A minha língua cantará a tua palavra, pois todos os teus mandamentos são justos.
 
-**173** Que a sua mão esteja pronta para me socorrer, pois escolhi os seus preceitos.
+**173** Que a tua mão esteja pronta para me socorrer, pois escolhi os teus preceitos.
 
-**174** Desejo a sua salvação, SENHOR, e a sua lei é o meu prazer.
+**174** Desejo a tua salvação, SENHOR, e a tua lei é o meu prazer.
 
-**175** Que a minha alma viva e o louve, e que os seus juízos me socorram.
+**175** Que a minha alma viva e te louve, e que os teus juízos me socorram.
 
-**176** Ando perdido como ovelha desgarrada; procure o seu servo, pois não esqueço os seus mandamentos.
+**176** Ando perdido como ovelha desgarrada; procura o teu servo, pois não esqueço os teus mandamentos.
 
 ## 120
 
 **1** Cântico de peregrinação.^[No hebraico: "cântico das subidas".] Na minha angústia clamei ao SENHOR, e ele me respondeu.
 
-**2** SENHOR, livre a minha alma dos lábios mentirosos, da língua enganosa.
+**2** SENHOR, livra a minha alma dos lábios mentirosos, da língua enganosa.
 
 **3** O que será dado a você, e o que mais será acrescentado a você, língua enganosa?
 
@@ -4696,11 +4696,11 @@ status: checked
 
 ## 123
 
-**1** Cântico de peregrinação. A você levanto os meus olhos, você que está entronizado nos céus.
+**1** Cântico de peregrinação. A ti levanto os meus olhos, tu que estás entronizado nos céus.
 
 **2** Como os olhos dos servos se voltam para a mão dos seus senhores, e os olhos da serva para a mão da sua senhora, assim os nossos olhos se voltam para o SENHOR, nosso Deus, até que ele tenha misericórdia de nós.
 
-**3** Tenha misericórdia de nós, SENHOR, tenha misericórdia de nós, porque já estamos fartos de desprezo.
+**3** Tem misericórdia de nós, SENHOR, tem misericórdia de nós, porque já estamos fartos de desprezo.
 
 **4** A nossa alma já está farta demais da zombaria dos que vivem tranquilos e do desprezo dos arrogantes.
 
@@ -4730,7 +4730,7 @@ status: checked
 
 **3** O cetro dos ímpios não permanecerá sobre a porção dos justos, para que os justos não estendam as mãos para a injustiça.
 
-**4** SENHOR, faça o bem aos bons e aos retos de coração.
+**4** SENHOR, trata com bondade os bons e os retos de coração.
 
 **5** Mas os que se desviam para caminhos tortuosos, o SENHOR os levará embora com os que praticam a injustiça. Paz sobre Israel!
 
@@ -4742,7 +4742,7 @@ status: checked
 
 **3** Sim, o SENHOR fez grandes coisas por nós, e por isso estamos alegres.
 
-**4** Restaure a nossa sorte, SENHOR, como as torrentes no Neguebe.
+**4** Restaura a nossa sorte, SENHOR, como as torrentes no Neguebe.
 
 **5** Os que semeiam com lágrimas colherão com cantos de alegria.
 
@@ -4794,13 +4794,13 @@ status: checked
 
 ## 130
 
-**1** Cântico de peregrinação. Das profundezas clamo a você, SENHOR.
+**1** Cântico de peregrinação. Das profundezas clamo a ti, SENHOR.
 
-**2** Senhor, escute a minha voz! Que os seus ouvidos estejam atentos à voz das minhas súplicas.
+**2** Senhor, escuta a minha voz! Que os teus ouvidos estejam atentos à voz das minhas súplicas.
 
-**3** Se você, SENHOR, levasse em conta as iniquidades, quem poderia subsistir, Senhor?
+**3** Se tu, SENHOR, levasses em conta as iniquidades, quem poderia subsistir, Senhor?
 
-**4** Mas com você está o perdão, para que você seja temido.
+**4** Mas contigo está o perdão, para que sejas temido.
 
 **5** Eu espero no SENHOR; a minha alma espera, e na sua palavra eu ponho a minha esperança.
 
@@ -4820,7 +4820,7 @@ status: checked
 
 ## 132
 
-**1** Cântico de peregrinação. Lembre-se, SENHOR, de Davi e de toda a aflição que ele passou.
+**1** Cântico de peregrinação. Lembra-te, SENHOR, de Davi e de toda a aflição que ele passou.
 
 **2** Ele jurou ao SENHOR e fez voto ao Poderoso de Jacó:
 
@@ -4834,15 +4834,15 @@ status: checked
 
 **7** Entremos na sua habitação; prostremo-nos diante do estrado dos seus pés.
 
-**8** Levante-se, SENHOR, e venha para o seu lugar de descanso, você e a arca do seu poder.
+**8** Levanta-te, SENHOR, e vem para o teu lugar de descanso, tu e a arca do teu poder.
 
-**9** Que os seus sacerdotes se vistam de justiça, e os seus fiéis cantem de alegria.
+**9** Que os teus sacerdotes se vistam de justiça, e os teus fiéis cantem de alegria.
 
-**10** Por amor de Davi, seu servo, não rejeite o seu ungido.
+**10** Por amor de Davi, teu servo, não rejeites o teu ungido.
 
-**11** O SENHOR fez a Davi um juramento firme, do qual não voltará atrás: "Colocarei no seu trono um descendente seu.^[Hebraico: "do fruto do seu ventre".]
+**11** O SENHOR fez a Davi um juramento firme, do qual não voltará atrás: "Colocarei no teu trono um descendente teu.^[Hebraico: "do fruto do teu ventre".]
 
-**12** Se os seus filhos guardarem a minha aliança e os testemunhos que eu lhes ensinar, também os filhos deles se assentarão no seu trono para sempre."
+**12** Se os teus filhos guardarem a minha aliança e os testemunhos que eu lhes ensinar, também os filhos deles se assentarão no teu trono para sempre."
 
 **13** Porque o SENHOR escolheu Sião, desejou-a para sua morada:
 
@@ -4898,7 +4898,7 @@ status: checked
 
 **12** e deu a terra deles como herança, como herança a Israel, seu povo.
 
-**13** SENHOR, o seu nome permanece para sempre; SENHOR, a sua fama dura de geração em geração.
+**13** SENHOR, o teu nome permanece para sempre; SENHOR, a tua fama dura de geração em geração.
 
 **14** Porque o SENHOR fará justiça ao seu povo e terá compaixão dos seus servos.
 
@@ -4984,7 +4984,7 @@ status: checked
 
 **6** Que a minha língua se apegue ao céu da boca, se eu não me lembrar de você, se eu não puser Jerusalém acima da minha maior alegria.
 
-**7** Lembre-se, SENHOR, dos filhos de Edom no dia *da queda* de Jerusalém, quando diziam: "Arrasem! Arrasem até os alicerces!"
+**7** Lembra-te, SENHOR, dos filhos de Edom no dia *da queda* de Jerusalém, quando diziam: "Arrasem! Arrasem até os alicerces!"
 
 **8** Filha da Babilônia, destinada à destruição,^[Hebraico: "a devastada".] feliz é aquele que retribuir a você o mal que você nos fez.
 
@@ -4992,91 +4992,91 @@ status: checked
 
 ## 138
 
-**1** De Davi. Eu darei graças a você de todo o coração; diante dos deuses^[Ou: "dos seres celestiais". Hebraico: elohim.] cantarei louvores a você.
+**1** De Davi. Eu te darei graças de todo o coração; diante dos deuses^[Ou: "dos seres celestiais". Hebraico: elohim.] cantarei louvores a ti.
 
-**2** Prostro-me em direção ao seu santo templo e dou graças ao seu nome, por causa da sua bondade leal e da sua fidelidade, porque você engrandeceu a sua palavra acima de todo o seu nome.^[Ou: "engrandeceu o seu nome e a sua palavra acima de tudo". O hebraico é difícil.]
+**2** Prostro-me em direção ao teu santo templo e dou graças ao teu nome, por causa da tua bondade leal e da tua fidelidade, porque engrandeceste a tua palavra acima de todo o teu nome.^[Ou: "engrandeceste o teu nome e a tua palavra acima de tudo". O hebraico é difícil.]
 
-**3** No dia em que clamei, você me respondeu e aumentou a força da minha alma.
+**3** No dia em que clamei, tu me respondeste e aumentaste a força da minha alma.
 
-**4** Todos os reis da terra darão graças a você, SENHOR, quando ouvirem as palavras da sua boca.
+**4** Todos os reis da terra te darão graças, SENHOR, quando ouvirem as palavras da tua boca.
 
 **5** Eles cantarão sobre os caminhos do SENHOR, porque a glória do SENHOR é grande.
 
 **6** O SENHOR é elevado, mas vê o humilde; e de longe reconhece o arrogante.
 
-**7** Se eu andar em meio à angústia, você me preserva a vida; contra a ira dos meus inimigos você estende a sua mão, e a sua mão direita me salva.
+**7** Se eu andar em meio à angústia, tu me preservas a vida; contra a ira dos meus inimigos estendes a tua mão, e a tua mão direita me salva.
 
-**8** O SENHOR cumprirá o seu propósito para mim. SENHOR, a sua bondade leal dura para sempre; não abandone as obras das suas mãos.
+**8** O SENHOR cumprirá o seu propósito para mim. SENHOR, a tua bondade leal dura para sempre; não abandones as obras das tuas mãos.
 
 ## 139
 
-**1** Ao regente do coro. Salmo de Davi. SENHOR, você me sondou e me conhece.
+**1** Ao regente do coro. Salmo de Davi. SENHOR, tu me sondaste e me conheces.
 
-**2** Você sabe quando me sento e quando me levanto; de longe percebe os meus pensamentos.
+**2** Tu sabes quando me sento e quando me levanto; de longe percebes os meus pensamentos.
 
-**3** Você esquadrinha o meu caminhar e o meu repouso; conhece bem todos os meus caminhos.
+**3** Tu esquadrinhas o meu caminhar e o meu repouso; conheces bem todos os meus caminhos.
 
-**4** Ainda a palavra não chegou à minha língua, e você, SENHOR, já a conhece por completo.
+**4** Ainda a palavra não chegou à minha língua, e tu, SENHOR, já a conheces por completo.
 
-**5** Por trás e pela frente você me cerca e põe sobre mim a sua mão.
+**5** Por trás e pela frente tu me cercas e pões sobre mim a tua mão.
 
 **6** Conhecimento assim é maravilhoso demais para mim; é tão elevado que não consigo alcançá-lo.
 
-**7** Para onde eu iria, longe do seu Espírito? Para onde fugiria da sua presença?
+**7** Para onde eu iria, longe do teu Espírito? Para onde fugiria da tua presença?
 
-**8** Se eu subir aos céus, você está ali; se eu fizer a minha cama no Sheol, ali está você.
+**8** Se eu subir aos céus, tu estás ali; se eu fizer a minha cama no Sheol, ali estás tu.
 
 **9** Se eu tomar as asas da alvorada e for habitar na extremidade do mar,
 
-**10** mesmo ali a sua mão me guiará, e a sua mão direita me sustentará.
+**10** mesmo ali a tua mão me guiará, e a tua mão direita me sustentará.
 
 **11** Se eu disser: "Certamente as trevas me encobrirão,^[Ou: "me esmagarão".] e a luz ao meu redor se tornará noite",
 
-**12** nem as trevas serão escuras para você; a noite brilhará como o dia, porque para você as trevas são como a luz.
+**12** nem as trevas serão escuras para ti; a noite brilhará como o dia, porque para ti as trevas são como a luz.
 
-**13** Foi você que criou o meu íntimo,^[Hebraico: "os meus rins", sede das emoções no pensamento hebraico.] que me teceu no ventre da minha mãe.
+**13** Foste tu que criaste o meu íntimo,^[Hebraico: "os meus rins", sede das emoções no pensamento hebraico.] que me teceste no ventre da minha mãe.
 
-**14** Eu dou graças a você, porque fui feito de modo assombroso e maravilhoso.^[Ou: "porque você é assombroso e maravilhoso". O hebraico é incerto.] As suas obras são maravilhosas, e a minha alma o sabe muito bem.
+**14** Eu te dou graças, porque fui feito de modo assombroso e maravilhoso.^[Ou: "porque tu és assombroso e maravilhoso". O hebraico é incerto.] As tuas obras são maravilhosas, e a minha alma o sabe muito bem.
 
-**15** Os meus ossos não estavam escondidos de você quando em segredo fui feito, tecido nas profundezas da terra.
+**15** Os meus ossos não estavam escondidos de ti quando em segredo fui feito, tecido nas profundezas da terra.
 
-**16** Os seus olhos viram o meu embrião; no seu livro foram escritos todos os dias que para mim foram formados, quando ainda nenhum deles existia.^[O hebraico deste versículo é de difícil interpretação.]
+**16** Os teus olhos viram o meu embrião; no teu livro foram escritos todos os dias que para mim foram formados, quando ainda nenhum deles existia.^[O hebraico deste versículo é de difícil interpretação.]
 
-**17** Como são preciosos para mim os seus pensamentos, ó Deus! Como é imensa a soma deles!
+**17** Como são preciosos para mim os teus pensamentos, ó Deus! Como é imensa a soma deles!
 
-**18** Se eu os contasse, seriam mais numerosos do que a areia. Quando acordo, ainda estou com você.
+**18** Se eu os contasse, seriam mais numerosos do que a areia. Quando acordo, ainda estou contigo.
 
-**19** Ah, se você matasse o ímpio, ó Deus! Afastem-se de mim, homens sanguinários,
+**19** Ah, se tu matasses o ímpio, ó Deus! Afastem-se de mim, homens sanguinários,
 
-**20** que falam de você com maldade; os seus adversários usam o seu nome para a mentira.^[O hebraico deste versículo é obscuro.]
+**20** que falam de ti com maldade; os teus adversários usam o teu nome para a mentira.^[O hebraico deste versículo é obscuro.]
 
-**21** Acaso não odeio, SENHOR, os que odeiam você? Não detesto os que se levantam contra você?
+**21** Acaso não odeio, SENHOR, os que te odeiam? Não detesto os que se levantam contra ti?
 
 **22** Eu os odeio com ódio total; tornaram-se meus próprios inimigos.
 
-**23** Sonde-me, ó Deus, e conheça o meu coração; prove-me e conheça as minhas inquietações.
+**23** Sonda-me, ó Deus, e conhece o meu coração; prova-me e conhece as minhas inquietações.
 
-**24** Veja se há em mim algum caminho que leva à dor^[Ou: "algum caminho de idolatria".] e guie-me pelo caminho eterno.
+**24** Vê se há em mim algum caminho que leva à dor^[Ou: "algum caminho de idolatria".] e guia-me pelo caminho eterno.
 
 ## 140
 
 **1** Ao regente do coro. Salmo de Davi.
 
-**2** Livre-me, SENHOR, do homem mau; proteja-me do homem violento.
+**2** Livra-me, SENHOR, do homem mau; protege-me do homem violento.
 
 **3** Eles planejam o mal no coração e provocam guerras todos os dias.
 
 **4** Afiam a língua como a serpente; veneno de víbora está sob os seus lábios. Selá
 
-**5** Guarde-me, SENHOR, das mãos do ímpio; proteja-me do homem violento, dos que planejam derrubar os meus passos.
+**5** Guarda-me, SENHOR, das mãos do ímpio; protege-me do homem violento, dos que planejam derrubar os meus passos.
 
 **6** Os arrogantes esconderam uma armadilha para mim; estenderam cordas como uma rede à beira do caminho e armaram laços para mim. Selá
 
-**7** Eu digo ao SENHOR: "Você é o meu Deus." Escute, SENHOR, a voz das minhas súplicas.
+**7** Eu digo ao SENHOR: "Tu és o meu Deus." Escuta, SENHOR, a voz das minhas súplicas.
 
-**8** SENHOR, meu Senhor, força da minha salvação, você protege a minha cabeça no dia da batalha.
+**8** SENHOR, meu Senhor, força da minha salvação, tu proteges a minha cabeça no dia da batalha.
 
-**9** Não conceda, SENHOR, os desejos do ímpio; não deixe que os seus planos prosperem, para que não se exaltem. Selá
+**9** Não concedas, SENHOR, os desejos do ímpio; não deixes que os seus planos prosperem, para que não se exaltem. Selá
 
 **10** Que a cabeça dos que me cercam seja coberta pela maldade dos seus próprios lábios.
 
@@ -5090,13 +5090,13 @@ status: checked
 
 ## 141
 
-**1** Salmo de Davi. SENHOR, eu clamo a você: apresse-se em me socorrer! Escute a minha voz quando eu clamar a você.
+**1** Salmo de Davi. SENHOR, eu clamo a ti: apressa-te em me socorrer! Escuta a minha voz quando eu clamar a ti.
 
-**2** Que a minha oração suba à sua presença como incenso, e o levantar das minhas mãos seja como a oferta da tarde.
+**2** Que a minha oração suba à tua presença como incenso, e o levantar das minhas mãos seja como a oferta da tarde.
 
-**3** Ponha, SENHOR, uma guarda na minha boca; vigie a porta dos meus lábios.
+**3** Põe, SENHOR, uma guarda na minha boca; vigia a porta dos meus lábios.
 
-**4** Não deixe o meu coração se inclinar para o mal, para cometer ações perversas na companhia de homens que praticam a injustiça; que eu não prove das suas iguarias.
+**4** Não deixes o meu coração se inclinar para o mal, para cometer ações perversas na companhia de homens que praticam a injustiça; que eu não prove das suas iguarias.
 
 **5** Que o justo me fira, isso é bondade leal; que ele me repreenda, isso é óleo sobre a cabeça; a minha cabeça não o recusará. Mas a minha oração continua contra as maldades deles.^[O texto hebraico dos versículos 5 a 7 é de difícil interpretação.]
 
@@ -5104,9 +5104,9 @@ status: checked
 
 **7** Como quando se lavra e se revolve a terra, assim os nossos ossos foram espalhados à entrada do Sheol.
 
-**8** Mas os meus olhos se voltam para você, SENHOR, meu Senhor; em você me refugio; não entregue a minha vida à morte.
+**8** Mas os meus olhos se voltam para ti, SENHOR, meu Senhor; em ti me refugio; não entregues a minha vida à morte.
 
-**9** Guarde-me da armadilha que prepararam para mim, dos laços dos que praticam a injustiça.
+**9** Guarda-me da armadilha que prepararam para mim, dos laços dos que praticam a injustiça.
 
 **10** Que os ímpios caiam nas suas próprias redes, enquanto eu escapo em segurança.
 
@@ -5118,41 +5118,41 @@ status: checked
 
 **3** Derramo diante dele a minha queixa; diante dele conto a minha angústia.
 
-**4** Quando dentro de mim desfalece o meu espírito, você conhece o meu caminho. Na vereda por onde ando esconderam uma armadilha para mim.
+**4** Quando dentro de mim desfalece o meu espírito, tu conheces o meu caminho. Na vereda por onde ando esconderam uma armadilha para mim.
 
-**5** Olhe para a direita e veja: ninguém me reconhece. Não me restou refúgio; ninguém se importa com a minha vida.
+**5** Olha para a direita e vê: ninguém me reconhece. Não me restou refúgio; ninguém se importa com a minha vida.
 
-**6** Clamo a você, SENHOR, e digo: "Você é o meu refúgio, a minha porção na terra dos viventes."
+**6** Clamo a ti, SENHOR, e digo: "Tu és o meu refúgio, a minha porção na terra dos viventes."
 
-**7** Atenda ao meu clamor, porque estou muito abatido. Livre-me dos meus perseguidores, porque são mais fortes do que eu.
+**7** Atende ao meu clamor, porque estou muito abatido. Livra-me dos meus perseguidores, porque são mais fortes do que eu.
 
-**8** Tire-me da prisão, para que eu dê graças ao seu nome. Os justos se reunirão ao meu redor,^[Ou: "os justos me coroarão".] quando você me tratar com bondade.
+**8** Tira-me da prisão, para que eu dê graças ao teu nome. Os justos se reunirão ao meu redor,^[Ou: "os justos me coroarão".] quando tu me tratares com bondade.
 
 ## 143
 
-**1** Salmo de Davi. SENHOR, ouça a minha oração, dê ouvidos às minhas súplicas! Responda-me por sua fidelidade, por sua justiça.
+**1** Salmo de Davi. SENHOR, ouve a minha oração, dá ouvidos às minhas súplicas! Responde-me por tua fidelidade, por tua justiça.
 
-**2** Não entre em juízo com o seu servo, pois nenhum ser vivo é justo diante de você.
+**2** Não entres em juízo com o teu servo, pois nenhum ser vivo é justo diante de ti.
 
 **3** O inimigo perseguiu a minha alma, esmagou contra o chão a minha vida; ele me fez morar nas trevas, como os que morreram há muito tempo.
 
 **4** O meu espírito desfalece em mim; dentro de mim o meu coração está atônito.
 
-**5** Lembro-me dos dias de outrora, medito em todas as suas obras, reflito no que as suas mãos fizeram.
+**5** Lembro-me dos dias de outrora, medito em todas as tuas obras, reflito no que as tuas mãos fizeram.
 
-**6** Estendo as minhas mãos a você; a minha alma *tem sede* de você, como terra sedenta. Selá
+**6** Estendo as minhas mãos a ti; a minha alma *tem sede* de ti, como terra sedenta. Selá
 
-**7** Responda-me depressa, SENHOR; o meu espírito desfalece. Não esconda de mim o seu rosto, para que eu não me torne como os que descem à cova.
+**7** Responde-me depressa, SENHOR; o meu espírito desfalece. Não escondas de mim o teu rosto, para que eu não me torne como os que descem à cova.
 
-**8** Faça-me ouvir da sua bondade leal pela manhã, pois em você confio. Mostre-me o caminho que devo seguir, pois a você elevo a minha alma.
+**8** Que eu ouça da tua bondade leal pela manhã, pois em ti confio. Mostra-me o caminho que devo seguir, pois a ti elevo a minha alma.
 
-**9** Livre-me dos meus inimigos, SENHOR; em você me abrigo.^[Hebraico incerto; literalmente "para junto de você eu cobri", entendido como buscar refúgio.]
+**9** Livra-me dos meus inimigos, SENHOR; em ti me abrigo.^[Hebraico incerto; literalmente "para junto de ti eu cobri", entendido como buscar refúgio.]
 
-**10** Ensine-me a fazer a sua vontade, pois você é o meu Deus. Que o seu bom Espírito me conduza por terra plana.^[Ou: "O seu Espírito é bom; conduza-me por terra plana."]
+**10** Ensina-me a fazer a tua vontade, pois tu és o meu Deus. Que o teu bom Espírito me conduza por terra plana.^[Ou: "O teu Espírito é bom; que ele me conduza por terra plana."]
 
-**11** Por amor do seu nome, SENHOR, preserve a minha vida; por sua justiça, tire a minha alma da angústia.
+**11** Por amor do teu nome, SENHOR, preserva a minha vida; por tua justiça, tira a minha alma da angústia.
 
-**12** Por sua bondade leal, extermine os meus inimigos e destrua todos os que oprimem a minha alma, pois eu sou seu servo.
+**12** Por tua bondade leal, extermina os meus inimigos e destrói todos os que oprimem a minha alma, pois eu sou teu servo.
 
 ## 144
 
@@ -5160,23 +5160,23 @@ status: checked
 
 **2** Ele é a minha bondade leal^[Isto é, aquele que me trata com bondade leal.] e a minha fortaleza, o meu refúgio seguro e o meu libertador, o meu escudo, em quem me abrigo, aquele que submete o meu povo a mim.^[Alguns manuscritos e versões antigas dizem: "os povos".]
 
-**3** SENHOR, o que é o ser humano para que você se importe com ele? O que é o filho do homem para que você pense nele?
+**3** SENHOR, o que é o ser humano para que te importes com ele? O que é o filho do homem para que penses nele?
 
 **4** O ser humano é semelhante a um sopro; os seus dias são como a sombra que passa.
 
-**5** SENHOR, incline os seus céus e desça; toque nos montes, e eles fumegarão.
+**5** SENHOR, inclina os teus céus e desce; toca nos montes, e eles fumegarão.
 
-**6** Lance relâmpagos e disperse os inimigos; envie as suas flechas e os ponha em debandada.
+**6** Lança relâmpagos e dispersa os inimigos; envia as tuas flechas e coloca-os em debandada.
 
-**7** Estenda as suas mãos desde o alto; resgate-me e livre-me das muitas águas, da mão dos estrangeiros,
+**7** Estende as tuas mãos desde o alto; resgata-me e livra-me das muitas águas, da mão dos estrangeiros,
 
 **8** cuja boca fala mentira e cuja mão direita é mão direita de falsidade.^[Isto é, a mão levantada para jurar em falso.]
 
-**9** Ó Deus, cantarei a você um cântico novo; com a lira de dez cordas tocarei louvores a você.
+**9** Ó Deus, cantarei a ti um cântico novo; com a lira de dez cordas tocarei louvores a ti.
 
-**10** Você é aquele que dá vitória aos reis, que livra Davi, o seu servo, da espada maligna.
+**10** Tu és aquele que dá vitória aos reis, que livra Davi, o teu servo, da espada maligna.
 
-**11** Resgate-me e livre-me da mão dos estrangeiros, cuja boca fala mentira e cuja mão direita é mão direita de falsidade.
+**11** Resgata-me e livra-me da mão dos estrangeiros, cuja boca fala mentira e cuja mão direita é mão direita de falsidade.
 
 **12** Que os nossos filhos, na sua juventude, sejam como plantas bem desenvolvidas, e as nossas filhas, como colunas esculpidas em estilo de palácio.
 
@@ -5188,37 +5188,37 @@ status: checked
 
 ## 145
 
-**1** Louvor. De Davi.^[Salmo alfabético: no hebraico, cada versículo começa com uma letra sucessiva do alfabeto.] Eu o exaltarei, meu Deus e Rei, e bendirei o seu nome para todo o sempre.
+**1** Louvor. De Davi.^[Salmo alfabético: no hebraico, cada versículo começa com uma letra sucessiva do alfabeto.] Eu te exaltarei, meu Deus e Rei, e bendirei o teu nome para todo o sempre.
 
-**2** Todos os dias bendirei você e louvarei o seu nome para todo o sempre.
+**2** Todos os dias te bendirei e louvarei o teu nome para todo o sempre.
 
 **3** Grande é o SENHOR e digno de todo louvor; a sua grandeza é insondável.
 
-**4** Uma geração louvará à outra as suas obras e anunciará os seus feitos poderosos.
+**4** Uma geração louvará à outra as tuas obras e anunciará os teus feitos poderosos.
 
-**5** Falarei do glorioso esplendor da sua majestade e meditarei nas suas obras maravilhosas.
+**5** Falarei do glorioso esplendor da tua majestade e meditarei nas tuas obras maravilhosas.
 
-**6** Falarão do poder dos seus atos temíveis, e eu contarei a sua grandeza.
+**6** Falarão do poder dos teus atos temíveis, e eu contarei a tua grandeza.
 
-**7** Proclamarão a lembrança da sua grande bondade e celebrarão com cânticos a sua justiça.
+**7** Proclamarão a lembrança da tua grande bondade e celebrarão com cânticos a tua justiça.
 
 **8** O SENHOR é misericordioso e compassivo, paciente e grande em bondade leal.
 
 **9** O SENHOR é bom para todos; a sua compaixão alcança todas as suas obras.
 
-**10** Todas as suas obras darão graças a você, SENHOR, e os seus fiéis bendirão você.
+**10** Todas as tuas obras te darão graças, SENHOR, e os teus fiéis te bendirão.
 
-**11** Falarão da glória do seu reino e anunciarão o seu poder,
+**11** Falarão da glória do teu reino e anunciarão o teu poder,
 
 **12** para dar a conhecer aos seres humanos os seus feitos poderosos e o glorioso esplendor do seu reino.
 
-**13** O seu reino é um reino de todos os séculos, e o seu domínio permanece por todas as gerações.^[Falta aqui, no texto hebraico tradicional, a linha da letra nun deste salmo alfabético; um manuscrito hebraico e versões antigas trazem: "O SENHOR é fiel em todas as suas palavras e bondoso em todas as suas obras".]
+**13** O teu reino é um reino de todos os séculos, e o teu domínio permanece por todas as gerações.^[Falta aqui, no texto hebraico tradicional, a linha da letra nun deste salmo alfabético; um manuscrito hebraico e versões antigas trazem: "O SENHOR é fiel em todas as suas palavras e bondoso em todas as suas obras".]
 
 **14** O SENHOR sustém todos os que caem e levanta todos os que estão abatidos.
 
-**15** Os olhos de todos esperam em você, e você lhes dá o alimento no tempo certo.
+**15** Os olhos de todos esperam em ti, e tu lhes dás o alimento no tempo certo.
 
-**16** Você abre a sua mão e satisfaz o desejo de todo ser vivo.
+**16** Tu abres a tua mão e satisfazes o desejo de todo ser vivo.
 
 **17** O SENHOR é justo em todos os seus caminhos e bondoso em todas as suas obras.
 

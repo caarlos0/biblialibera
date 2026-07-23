@@ -68,7 +68,7 @@ status: checked
 
 **5** Eles lhe responderam: "Em Belém da Judeia, porque assim está escrito por meio do profeta:
 
-**6** 'E você, Belém, terra de Judá, de modo nenhum é a menor entre as principais *cidades* de Judá, porque de você sairá um líder que apascentará o meu povo, Israel.'"^[Grego, literalmente: "entre os governantes de Judá"; as cidades são personificadas nos seus chefes.]
+**6** 'E tu, Belém, terra de Judá, de modo nenhum és a menor entre as principais *cidades* de Judá, porque de ti sairá um líder que apascentará o meu povo, Israel.'"^[Grego, literalmente: "entre os governantes de Judá"; as cidades são personificadas nos seus chefes.]
 
 **7** Então Herodes chamou os magos em segredo e apurou com eles o tempo exato em que a estrela tinha aparecido.
 
@@ -154,13 +154,13 @@ status: checked
 
 **6** e lhe disse: "Se você é Filho de Deus, jogue-se daqui para baixo, porque está escrito: 'Ele dará ordens aos seus anjos a seu respeito, e eles o levarão nas mãos, para que você não tropece em alguma pedra.'"
 
-**7** Jesus lhe disse: "Também está escrito: 'Não ponha à prova o Senhor, seu Deus.'"
+**7** Jesus lhe disse: "Também está escrito: 'Não porás à prova o Senhor, teu Deus.'"
 
 **8** O diabo o levou ainda a um monte muito alto, mostrou-lhe todos os reinos do mundo e a sua glória
 
 **9** e lhe disse: "Tudo isso eu darei a você, se você se prostrar e me adorar."
 
-**10** Então Jesus lhe disse: "Vá embora, Satanás! Porque está escrito: 'Adore o Senhor, seu Deus, e só a ele preste culto.'"
+**10** Então Jesus lhe disse: "Vá embora, Satanás! Porque está escrito: 'Adorarás o Senhor, teu Deus, e só a ele prestarás culto.'"
 
 **11** Então o diabo o deixou; e eis que anjos se aproximaram e o serviam.
 
@@ -308,15 +308,15 @@ status: checked
 
 **8** Não sejam como eles, pois o Pai de vocês sabe do que vocês precisam antes que vocês peçam a ele.
 
-**9** Portanto, orem assim: Pai nosso, que está nos céus, santificado seja o seu nome;
+**9** Portanto, orem assim: Pai nosso, que estás nos céus, santificado seja o teu nome;
 
-**10** venha o seu Reino; seja feita a sua vontade, assim na terra como no céu.
+**10** venha o teu Reino; seja feita a tua vontade, assim na terra como no céu.
 
-**11** Dê-nos hoje o nosso pão de cada dia;^[Ou: "o nosso pão para o dia que vem". Grego: epiousios, palavra rara, de sentido incerto.]
+**11** Dá-nos hoje o nosso pão de cada dia;^[Ou: "o nosso pão para o dia que vem". Grego: epiousios, palavra rara, de sentido incerto.]
 
-**12** perdoe as nossas dívidas, assim como nós também perdoamos aos nossos devedores;
+**12** perdoa as nossas dívidas, assim como nós também perdoamos aos nossos devedores;
 
-**13** e não nos leve à tentação,^[Ou: "à provação".] mas livre-nos do mal.^[Ou: "do Maligno". Alguns manuscritos acrescentam: "pois seu é o Reino, o poder e a glória para sempre. Amém."]
+**13** e não nos leves à tentação,^[Ou: "à provação".] mas livra-nos do mal.^[Ou: "do Maligno". Alguns manuscritos acrescentam: "pois teu é o Reino, o poder e a glória para sempre. Amém."]
 
 **14** Pois, se vocês perdoarem aos homens as suas ofensas, o Pai celestial de vocês também os perdoará;
 
@@ -674,7 +674,7 @@ status: checked
 
 **9** Mas então para que saíram? Para ver um profeta? Sim, eu lhes digo, e mais que profeta.
 
-**10** Este é aquele de quem está escrito: 'Eis que envio o meu mensageiro adiante de você; ele preparará o seu caminho diante de você.'
+**10** Este é aquele de quem está escrito: 'Eis que envio o meu mensageiro adiante de ti; ele preparará o teu caminho diante de ti.'
 
 **11** Em verdade lhes digo: entre os nascidos de mulher, não surgiu ninguém maior do que João Batista; mas o menor no Reino dos céus é maior do que ele.
 
@@ -704,9 +704,9 @@ status: checked
 
 **24** Contudo, eu lhes digo que será mais suportável para a terra de Sodoma, no dia do juízo, do que para você."
 
-**25** Naquela ocasião, Jesus disse: "Eu louvo você, Pai, Senhor do céu e da terra, porque você escondeu estas coisas dos sábios e entendidos e as revelou aos pequeninos.
+**25** Naquela ocasião, Jesus disse: "Eu te louvo, Pai, Senhor do céu e da terra, porque tu escondeste estas coisas dos sábios e entendidos e as revelaste aos pequeninos.
 
-**26** Sim, Pai, porque assim foi do seu agrado.
+**26** Sim, Pai, porque assim foi do teu agrado.
 
 **27** Todas as coisas me foram entregues pelo meu Pai. Ninguém conhece o Filho, senão o Pai; e ninguém conhece o Pai, senão o Filho e aquele a quem o Filho o quiser revelar.
 
@@ -1308,9 +1308,9 @@ status: checked
 
 **17** Jesus lhe disse: "Por que você me pergunta sobre o que é bom? Um só é o bom. Mas, se você quer entrar na vida, guarde os mandamentos."
 
-**18** Ele perguntou: "Quais?" Jesus respondeu: "'Não mate, não cometa adultério, não roube, não dê falso testemunho,
+**18** Ele perguntou: "Quais?" Jesus respondeu: "'Não matarás, não cometerás adultério, não roubarás, não darás falso testemunho,
 
-**19** honre seu pai e sua mãe' e 'Ame o seu próximo como a si mesmo'."
+**19** honra teu pai e tua mãe' e 'Amarás o teu próximo como a ti mesmo'."
 
 **20** O jovem lhe disse: "Tudo isso eu tenho guardado. O que ainda me falta?"
 
@@ -1414,7 +1414,7 @@ status: checked
 
 **4** Isso aconteceu para que se cumprisse o que foi dito por meio do profeta:
 
-**5** "Digam à filha de Sião: Eis que o seu Rei vem a você, humilde^[Ou: "manso".] e montado numa jumenta e num jumentinho, filhote de animal de carga."
+**5** "Digam à filha de Sião: Eis que o teu Rei vem a ti, humilde^[Ou: "manso".] e montado numa jumenta e num jumentinho, filhote de animal de carga."
 
 **6** Os discípulos foram e fizeram como Jesus lhes tinha ordenado:
 
@@ -1436,7 +1436,7 @@ status: checked
 
 **15** Mas os chefes dos sacerdotes e os escribas, vendo as maravilhas que ele fazia e os meninos que gritavam no templo: "Hosana ao Filho de Davi", ficaram indignados
 
-**16** e lhe perguntaram: "Você está ouvindo o que eles dizem?" Jesus respondeu: "Sim. Vocês nunca leram: 'Da boca de crianças pequenas e de bebês de peito você preparou louvor'?"
+**16** e lhe perguntaram: "Você está ouvindo o que eles dizem?" Jesus respondeu: "Sim. Vocês nunca leram: 'Da boca de crianças pequenas e de bebês de peito tu preparaste louvor'?"
 
 **17** E, deixando-os, saiu da cidade para Betânia, e ali passou a noite.
 
@@ -1572,7 +1572,7 @@ status: checked
 
 **36** "Mestre, qual é o grande mandamento da Lei?"
 
-**37** Jesus lhe respondeu: "Ame o Senhor, seu Deus, de todo o seu coração, de toda a sua alma e de todo o seu entendimento.
+**37** Jesus lhe respondeu: "Amarás o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de todo o teu entendimento.
 
 **38** Este é o grande e primeiro mandamento.
 
@@ -1586,7 +1586,7 @@ status: checked
 
 **43** Ele lhes disse: "Como, então, Davi, falando pelo Espírito, o chama de Senhor, dizendo:
 
-**44** 'O Senhor disse ao meu Senhor: Sente-se à minha direita, até que eu ponha os seus inimigos debaixo dos seus pés'?
+**44** 'O Senhor disse ao meu Senhor: Senta-te à minha direita, até que eu ponha os teus inimigos debaixo dos teus pés'?
 
 **45** Se, portanto, Davi o chama de Senhor, como ele é seu filho?"
 
@@ -1946,13 +1946,13 @@ status: checked
 
 **38** Então lhes disse: "A minha alma está profundamente triste, numa tristeza mortal. Fiquem aqui e vigiem comigo."
 
-**39** Indo um pouco adiante, prostrou-se com o rosto em terra e orava: "Meu Pai, se é possível, que este cálice passe longe de mim; contudo, não seja como eu quero, mas como você quer."
+**39** Indo um pouco adiante, prostrou-se com o rosto em terra e orava: "Meu Pai, se é possível, que este cálice passe longe de mim; contudo, não seja como eu quero, mas como tu queres."
 
 **40** Depois voltou aos discípulos e os encontrou dormindo, e disse a Pedro: "Então vocês não conseguiram vigiar comigo uma só hora?
 
 **41** Vigiem e orem, para que não entrem em tentação. O espírito está pronto, mas a carne é fraca."
 
-**42** Afastando-se de novo, pela segunda vez, orou: "Meu Pai, se este cálice não pode passar sem que eu o beba, seja feita a sua vontade."
+**42** Afastando-se de novo, pela segunda vez, orou: "Meu Pai, se este cálice não pode passar sem que eu o beba, seja feita a tua vontade."
 
 **43** Voltando, encontrou-os outra vez dormindo, pois os olhos deles estavam pesados.
 
@@ -2112,7 +2112,7 @@ status: checked
 
 **45** Desde a hora sexta até a hora nona,^[Do meio-dia às três da tarde.] houve trevas sobre toda a terra.
 
-**46** Por volta da hora nona, Jesus clamou em alta voz: "Eli, Eli, lemá sabactâni?", isto é: "Meu Deus, meu Deus, por que você me abandonou?"
+**46** Por volta da hora nona, Jesus clamou em alta voz: "Eli, Eli, lemá sabactâni?", isto é: "Meu Deus, meu Deus, por que tu me abandonaste?"
 
 **47** Alguns dos que estavam ali, ouvindo, diziam: "Ele está chamando Elias."
 

@@ -14,6 +14,11 @@ do próprio arquivo Markdown (`status`, e para revisados `reviewed-by` e
 idioma: ao mudar o estágio de um arquivo, atualize o bloco de metadados e a
 linha correspondente aqui, com a data (AAAA-MM-DD) nas observações.
 
+Correções transversais de 2026-07-23, aplicadas a todos os livros das duas
+tabelas: regra do tu na 2ª pessoa do singular envolvendo Deus (guia de
+estilo; log em `decisions/2026-07-23-tu-com-deus.md`) e sync retroativo das
+notas do formal para o simple (`decisions/2026-07-23-sync-notas-simple.md`).
+
 ## Antigo Testamento
 
 | Livro | formal | simple | Observações |

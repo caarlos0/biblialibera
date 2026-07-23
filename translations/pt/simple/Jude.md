@@ -20,9 +20,9 @@ status: checked
 
 **7** Lembrem também de Sodoma e Gomorra e das cidades vizinhas. Como esses anjos, os moradores delas se entregaram à imoralidade sexual e correram atrás de relações fora da ordem natural.^[No grego, literalmente: "foram atrás de outra carne".] Por isso eles sofrem o castigo do fogo eterno e ficam como aviso para todos.
 
-**8** Mesmo assim, essas pessoas fazem igual. Por causa das suas visões, elas sujam o próprio corpo, rejeitam a autoridade e falam mal dos seres gloriosos.
+**8** Mesmo assim, essas pessoas fazem igual. Por causa das suas visões, elas sujam o próprio corpo, rejeitam a autoridade e falam mal dos seres gloriosos^[No grego, a palavra usada é "glórias"; provavelmente fala de seres angélicos.].
 
-**9** Nem o arcanjo Miguel fez uma coisa dessas. Quando ele estava discutindo com o Diabo sobre o corpo de Moisés, não teve coragem de condenar o Diabo com insultos. Ele só disse: "Que o Senhor repreenda você!"
+**9** Nem o arcanjo Miguel fez uma coisa dessas. Quando ele estava discutindo com o Diabo sobre o corpo de Moisés, não teve coragem de condenar o Diabo com insultos. Ele só disse: "Que o Senhor repreenda você!"^[Essa história vem de um livro judaico antigo chamado Assunção de Moisés.]
 
 **10** Mas essas pessoas falam mal de tudo o que não conhecem. E as coisas que elas entendem por instinto, como os animais sem razão, são justamente as coisas que as destroem.
 
@@ -34,7 +34,7 @@ status: checked
 
 **14** Enoque, o sétimo na linha da família desde Adão, também profetizou sobre essas pessoas. Ele disse: "Vejam! O Senhor veio com milhares e milhares dos seus santos,
 
-**15** para julgar todos. Ele veio para condenar todos os que não respeitam a Deus, por causa de todas as coisas más que fizeram e por causa de todas as palavras duras que esses pecadores falaram contra ele."
+**15** para julgar todos. Ele veio para condenar todos os que não respeitam a Deus, por causa de todas as coisas más que fizeram e por causa de todas as palavras duras que esses pecadores falaram contra ele."^[Essa citação vem do livro de 1 Enoque 1.9, um livro judaico antigo.]
 
 **16** Essas pessoas vivem reclamando e estão sempre descontentes. Elas seguem os seus próprios desejos. Falam com muito orgulho e arrogância, e bajulam os outros para conseguir alguma vantagem.
 

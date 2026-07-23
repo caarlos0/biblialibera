@@ -224,13 +224,13 @@ status: checked
 
 **28** Simeão o tomou nos braços e bendisse a Deus, dizendo:
 
-**29** "Agora, Soberano, você despede em paz o seu servo, segundo a sua palavra,
+**29** "Agora, Soberano, tu despedes em paz o teu servo, segundo a tua palavra,
 
-**30** porque os meus olhos viram a sua salvação,
+**30** porque os meus olhos viram a tua salvação,
 
-**31** que você preparou diante de todos os povos:
+**31** que tu preparaste diante de todos os povos:
 
-**32** luz para revelação aos gentios e glória do seu povo Israel."
+**32** luz para revelação aos gentios e glória do teu povo Israel."
 
 **33** O pai e a mãe do menino estavam admirados com o que se dizia a respeito dele.
 
@@ -316,7 +316,7 @@ status: checked
 
 **21** Quando todo o povo estava sendo batizado, Jesus também foi batizado; e, enquanto ele orava, o céu se abriu,
 
-**22** e o Espírito Santo desceu sobre ele em forma corpórea, como pomba; e veio uma voz do céu: "Você é o meu Filho amado; em você me alegro."
+**22** e o Espírito Santo desceu sobre ele em forma corpórea, como pomba; e veio uma voz do céu: "Tu és o meu Filho amado; em ti me alegro."
 
 **23** Jesus, ao começar *o seu ministério*, tinha cerca de trinta anos e era, como se pensava, filho de José, filho de Eli,
 
@@ -366,7 +366,7 @@ status: checked
 
 **7** Portanto, se você se prostrar diante de mim, tudo será seu."
 
-**8** Jesus lhe respondeu: "Está escrito: 'Adore o Senhor, seu Deus, e só a ele preste culto.'"^[Deuteronômio 6.13.]
+**8** Jesus lhe respondeu: "Está escrito: 'Adora o Senhor, teu Deus, e só a ele presta culto.'"^[Deuteronômio 6.13.]
 
 **9** O diabo o levou então a Jerusalém, colocou-o na parte mais alta do templo^[Grego: pterygion, "pequena asa", provavelmente a beirada mais elevada do templo.] e lhe disse: "Se você é Filho de Deus, jogue-se daqui para baixo,
 
@@ -374,7 +374,7 @@ status: checked
 
 **11** e: 'Eles o levarão nas mãos, para que você não tropece em alguma pedra.'"^[Salmo 91.11-12.]
 
-**12** Jesus lhe respondeu: "Foi dito: 'Não ponha à prova o Senhor, seu Deus.'"^[Deuteronômio 6.16.]
+**12** Jesus lhe respondeu: "Foi dito: 'Não ponhas à prova o Senhor, teu Deus.'"^[Deuteronômio 6.16.]
 
 **13** Tendo terminado toda tentação, o diabo se afastou dele até o momento oportuno.
 
@@ -674,7 +674,7 @@ status: checked
 
 **26** Mas então o que saíram para ver? Um profeta? Sim, eu lhes digo, e mais que profeta.
 
-**27** Este é aquele de quem está escrito: 'Eis que envio o meu mensageiro adiante de você; ele preparará o seu caminho diante de você.'^[Malaquias 3.1.]
+**27** Este é aquele de quem está escrito: 'Eis que envio o meu mensageiro adiante de ti; ele preparará o teu caminho diante de ti.'^[Malaquias 3.1.]
 
 **28** Eu digo a vocês: entre os nascidos de mulher, ninguém é maior do que João; mas o menor no Reino de Deus é maior do que ele."
 
@@ -1004,7 +1004,7 @@ status: checked
 
 **20** Contudo, não se alegrem porque os espíritos se submetem a vocês; alegrem-se, sim, porque os seus nomes estão escritos nos céus."
 
-**21** Naquela mesma hora, Jesus exultou no Espírito Santo e disse: "Eu louvo você, Pai, Senhor do céu e da terra, porque você escondeu estas coisas dos sábios e entendidos e as revelou aos pequeninos. Sim, Pai, porque assim foi do seu agrado.
+**21** Naquela mesma hora, Jesus exultou no Espírito Santo e disse: "Eu te louvo, Pai, Senhor do céu e da terra, porque tu escondeste estas coisas dos sábios e entendidos e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado.
 
 **22** Todas as coisas me foram entregues pelo meu Pai. Ninguém sabe quem é o Filho, senão o Pai; nem quem é o Pai, senão o Filho e aquele a quem o Filho o quiser revelar."
 
@@ -1016,7 +1016,7 @@ status: checked
 
 **26** Jesus lhe disse: "O que está escrito na Lei? Como você lê?"
 
-**27** Ele respondeu: "'Ame o Senhor, seu Deus, de todo o seu coração, de toda a sua alma, de todas as suas forças e de todo o seu entendimento'^[Deuteronômio 6.5.] e 'ame o seu próximo como a si mesmo'.^[Levítico 19.18.]"
+**27** Ele respondeu: "'Ama o Senhor, teu Deus, de todo o teu coração, de toda a tua alma, de todas as tuas forças e de todo o teu entendimento'^[Deuteronômio 6.5.] e 'ama o teu próximo como a ti mesmo'.^[Levítico 19.18.]"
 
 **28** Jesus lhe disse: "Você respondeu corretamente. Faça isso e viverá."
 
@@ -1052,11 +1052,11 @@ status: checked
 
 **1** Aconteceu que, estando *Jesus* orando em certo lugar, quando terminou, um dos seus discípulos lhe disse: "Senhor, ensine-nos a orar, como também João ensinou os seus discípulos."
 
-**2** Ele lhes disse: "Quando vocês orarem, digam: Pai, santificado seja o seu nome; venha o seu Reino;^[Lucas traz a forma breve da oração; muitos manuscritos e o texto tradicional a completam com as frases de Mateus 6.9-13 ("Pai nosso, que está nos céus", "seja feita a sua vontade, assim na terra como no céu").]
+**2** Ele lhes disse: "Quando vocês orarem, digam: Pai, santificado seja o teu nome; venha o teu Reino;^[Lucas traz a forma breve da oração; muitos manuscritos e o texto tradicional a completam com as frases de Mateus 6.9-13 ("Pai nosso, que estás nos céus", "seja feita a tua vontade, assim na terra como no céu").]
 
-**3** dê-nos a cada dia o nosso pão de cada dia;^[Ou: "o nosso pão para o dia que vem". Grego: epiousios, palavra rara, de sentido incerto.]
+**3** dá-nos a cada dia o nosso pão de cada dia;^[Ou: "o nosso pão para o dia que vem". Grego: epiousios, palavra rara, de sentido incerto.]
 
-**4** e perdoe os nossos pecados, pois nós também perdoamos a todo aquele que nos deve; e não nos leve à tentação."^[Ou: "à provação". Muitos manuscritos acrescentam: "mas livre-nos do mal".]
+**4** e perdoa os nossos pecados, pois nós também perdoamos a todo aquele que nos deve; e não nos leves à tentação."^[Ou: "à provação". Muitos manuscritos acrescentam: "mas livra-nos do mal".]
 
 **5** E lhes disse: "Qual de vocês terá um amigo e irá procurá-lo à meia-noite para lhe dizer: 'Amigo, empreste-me três pães,
 
@@ -1648,11 +1648,11 @@ status: checked
 
 **10** "Dois homens subiram ao templo para orar; um era fariseu, e o outro, cobrador de impostos.
 
-**11** O fariseu, de pé, orava assim consigo mesmo:^[Ou: "orava isto a respeito de si mesmo".] 'Ó Deus, eu agradeço a você porque não sou como o resto dos homens, ladrões, injustos, adúlteros, nem como este cobrador de impostos.
+**11** O fariseu, de pé, orava assim consigo mesmo:^[Ou: "orava isto a respeito de si mesmo".] 'Ó Deus, eu te agradeço porque não sou como o resto dos homens, ladrões, injustos, adúlteros, nem como este cobrador de impostos.
 
 **12** Jejuo duas vezes por semana e dou o dízimo de tudo o que ganho.'
 
-**13** O cobrador de impostos, porém, ficou a distância e não queria nem erguer os olhos ao céu, mas batia no peito, dizendo: 'Ó Deus, tenha misericórdia de mim, que sou pecador!'^[Grego: hilastheti moi, "sê propício a mim", verbo ligado ao sacrifício de expiação.]
+**13** O cobrador de impostos, porém, ficou a distância e não queria nem erguer os olhos ao céu, mas batia no peito, dizendo: 'Ó Deus, tem misericórdia de mim, que sou pecador!'^[Grego: hilastheti moi, "sê propício a mim", verbo ligado ao sacrifício de expiação.]
 
 **14** Eu digo a vocês: este desceu justificado para a sua casa, e não aquele; porque todo aquele que se exalta será humilhado, e quem se humilha será exaltado."
 
@@ -1896,9 +1896,9 @@ status: checked
 
 **41** Então ele lhes disse: "Como dizem que o Cristo é filho de Davi?
 
-**42** Pois o próprio Davi diz no livro dos Salmos: 'O Senhor disse ao meu Senhor: sente-se à minha direita,
+**42** Pois o próprio Davi diz no livro dos Salmos: 'O Senhor disse ao meu Senhor: senta-te à minha direita,
 
-**43** até que eu ponha os seus inimigos como estrado dos seus pés.'
+**43** até que eu ponha os teus inimigos como estrado dos teus pés.'
 
 **44** Davi, portanto, o chama de Senhor; como, então, ele é seu filho?"
 
@@ -2070,7 +2070,7 @@ status: checked
 
 **41** Ele se afastou deles à distância de um tiro de pedra e, ajoelhado, orava:
 
-**42** "Pai, se você quer, afaste de mim este cálice; contudo, não seja feita a minha vontade, mas a sua."
+**42** "Pai, se tu queres, afasta de mim este cálice; contudo, não seja feita a minha vontade, mas a tua."
 
 **43** Então um anjo do céu lhe apareceu e o fortalecia.^[Os versículos 43 e 44 estão ausentes de vários manuscritos antigos importantes.]
 
@@ -2196,7 +2196,7 @@ status: checked
 
 **33** Quando chegaram ao lugar chamado Caveira, ali o crucificaram, e também os criminosos, um à direita e outro à esquerda.
 
-**34** Jesus dizia: "Pai, perdoe a eles, porque não sabem o que fazem."^[Esta frase está ausente de vários manuscritos antigos importantes.] E, repartindo as vestes dele, lançaram sortes.
+**34** Jesus dizia: "Pai, perdoa a eles, porque não sabem o que fazem."^[Esta frase está ausente de vários manuscritos antigos importantes.] E, repartindo as vestes dele, lançaram sortes.
 
 **35** O povo estava ali, observando. As autoridades zombavam, dizendo: "Salvou os outros; salve a si mesmo, se ele é o Cristo de Deus, o escolhido."
 
@@ -2220,7 +2220,7 @@ status: checked
 
 **45** pois o sol se escureceu^[Grego: tendo faltado o sol; alguns entendem "tendo-se eclipsado o sol".]; e a cortina do templo se rasgou pelo meio.
 
-**46** Jesus clamou em alta voz: "Pai, nas suas mãos entrego o meu espírito."^[Citação do Salmo 31.6.] Dito isso, expirou.
+**46** Jesus clamou em alta voz: "Pai, nas tuas mãos entrego o meu espírito."^[Citação do Salmo 31.6.] Dito isso, expirou.
 
 **47** O centurião^[Oficial romano que comandava cem soldados.], vendo o que havia acontecido, glorificava a Deus, dizendo: "De fato, este homem era justo."
 

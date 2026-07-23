@@ -8,7 +8,7 @@ status: checked
 
 **1** Este é o começo da boa notícia de Jesus Cristo, o Filho de Deus^[Algumas cópias antigas não têm as palavras "Filho de Deus".].
 
-**2** No livro do profeta Isaías está escrito: "Vou enviar o meu mensageiro na sua frente. Ele vai preparar o seu caminho."
+**2** No livro do profeta Isaías^[Este versículo na verdade junta trechos de Êxodo 23.20 e Malaquias 3.1; já o versículo 3 é que vem mesmo de Isaías 40.3.] está escrito: "Vou enviar o meu mensageiro na tua frente. Ele vai preparar o teu caminho."
 
 **3** "Alguém grita no deserto: 'Preparem o caminho do Senhor! Façam caminhos retos para ele!'"
 
@@ -26,7 +26,7 @@ status: checked
 
 **10** Logo que saiu da água, Jesus viu o céu se rasgando e o Espírito descendo sobre ele como uma pomba.
 
-**11** E do céu veio uma voz: "Você é o meu Filho amado. Em você está a minha alegria."
+**11** E do céu veio uma voz: "Tu és o meu Filho amado. Em ti está a minha alegria."
 
 **12** Logo depois, o Espírito levou Jesus para o deserto.
 
@@ -84,7 +84,7 @@ status: checked
 
 **39** E Jesus andou por toda a Galileia. Pregava nas sinagogas e expulsava os demônios.
 
-**40** Um homem com lepra veio até Jesus. Ficou de joelhos e pediu: "Se você quiser, pode me deixar limpo da minha doença."
+**40** Um homem com lepra^[No grego, essa palavra podia indicar vários tipos de doença de pele, não só a lepra como a conhecemos hoje.] veio até Jesus. Ficou de joelhos e pediu: "Se você quiser, pode me deixar limpo da minha doença."
 
 **41** Jesus ficou com muita pena dele^[Algumas cópias antigas dizem que Jesus ficou indignado.]. Estendeu a mão, tocou nele e disse: "Quero. Fique limpo!"
 
@@ -190,7 +190,7 @@ status: checked
 
 **17** Tiago e o seu irmão João, filhos de Zebedeu. A esses dois deu o nome de Boanerges, que quer dizer "filhos do trovão".
 
-**18** E também André, Filipe, Bartolomeu, Mateus, Tomé, Tiago, filho de Alfeu, Tadeu e Simão, o cananeu;
+**18** E também André, Filipe, Bartolomeu, Mateus, Tomé, Tiago, filho de Alfeu, Tadeu e Simão, o cananeu^[No aramaico, "cananeu" quer dizer "zeloso"; a palavra não tem nada a ver com as cidades de Caná ou Canaã.];
 
 **19** e Judas Iscariotes, aquele que traiu Jesus.
 
@@ -250,7 +250,7 @@ status: checked
 
 **11** Jesus respondeu: "A vocês Deus deu o segredo do Reino de Deus. Mas, para os de fora, tudo é dito por meio de parábolas,
 
-**12** para que 'eles olhem e olhem, mas não vejam; escutem e escutem, mas não entendam; para que não voltem para Deus e não sejam perdoados'."
+**12** para que 'eles olhem e olhem, mas não vejam; escutem e escutem, mas não entendam; para que não voltem para Deus e não sejam perdoados'."^[Essa citação vem de Isaías 6.9-10.]
 
 **13** Depois Jesus disse: "Vocês não entendem esta parábola? Então como vão entender todas as outras?
 
@@ -268,7 +268,7 @@ status: checked
 
 **20** Mas outras pessoas são como a terra boa. Elas ouvem a mensagem, a aceitam e produzem fruto: umas trinta, outras sessenta e outras cem vezes mais."
 
-**21** Jesus também disse: "Por acaso alguém traz uma lamparina para colocá-la debaixo de uma vasilha ou debaixo da cama? Não é para colocá-la num lugar alto?
+**21** Jesus também disse: "Por acaso alguém traz uma lamparina para colocá-la debaixo de uma vasilha^[No grego, essa vasilha se chamava módio, um recipiente para medir grãos, de uns 8,7 litros.] ou debaixo da cama? Não é para colocá-la num lugar alto?
 
 **22** Pois tudo o que está escondido vai aparecer, e tudo o que está em segredo vai ser conhecido.
 
@@ -378,7 +378,7 @@ status: checked
 
 **33** A mulher sabia o que tinha acontecido com ela. Com medo e tremendo, ela veio, se ajoelhou diante de Jesus e contou toda a verdade.
 
-**34** Jesus disse a ela: "Filha, a sua fé curou você. Vá em paz. Você está livre do seu sofrimento."
+**34** Jesus disse a ela: "Filha, a sua fé curou você.^[No grego, a mesma palavra usada aqui pode significar tanto "curou" quanto "salvou".] Vá em paz. Você está livre do seu sofrimento."
 
 **35** Jesus ainda estava falando quando chegaram algumas pessoas da casa do chefe da sinagoga. Elas disseram: "A sua filha morreu. Para que incomodar mais o Mestre?"
 
@@ -532,7 +532,7 @@ status: checked
 
 **9** E Jesus continuou: "Vocês sabem muito bem como pôr de lado o mandamento de Deus para seguir os costumes de vocês.
 
-**10** Moisés disse: 'Honre o seu pai e a sua mãe' e também 'Quem amaldiçoar o pai ou a mãe deve ser condenado à morte'.
+**10** Moisés disse: 'Honra o teu pai e a tua mãe' e também 'Quem amaldiçoar o pai ou a mãe deve ser condenado à morte'.
 
 **11** Mas vocês ensinam que uma pessoa pode dizer ao pai ou à mãe: 'Aquilo que eu podia dar para ajudar vocês é Corbã', quer dizer, uma oferta dedicada a Deus.
 
@@ -554,7 +554,7 @@ status: checked
 
 **21** Pois é de dentro do coração das pessoas que vêm os maus pensamentos, os pecados sexuais, os roubos, os assassinatos,
 
-**22** os adultérios, a ganância, as maldades, o engano, a falta de vergonha, a inveja, a calúnia, o orgulho e a falta de juízo.
+**22** os adultérios, a ganância, as maldades, o engano, a falta de vergonha, a inveja^[No grego, a palavra usada é literalmente "olho mau".], a calúnia, o orgulho e a falta de juízo.
 
 **23** Todas essas coisas más vêm de dentro da pessoa e a tornam impura."
 
@@ -610,7 +610,7 @@ status: checked
 
 **11** Os fariseus chegaram e começaram a discutir com Jesus. Para pôr Jesus à prova, pediram a ele um sinal vindo do céu.
 
-**12** Jesus suspirou fundo e disse: "Por que as pessoas de hoje pedem um sinal? Eu afirmo a vocês: nenhum sinal será dado a elas."
+**12** Jesus suspirou fundo e disse: "Por que as pessoas de hoje pedem um sinal? Eu afirmo a vocês: nenhum sinal será dado a elas."^[No grego, a frase é literalmente "se um sinal for dado a esta geração"; era um jeito hebraico de jurar que queria dizer um "não" bem forte.]
 
 **13** Então Jesus os deixou, entrou de novo no barco e foi para o outro lado do mar.
 
@@ -644,7 +644,7 @@ status: checked
 
 **28** Eles responderam: "Alguns dizem que você é João Batista. Outros dizem que é Elias. E outros, que é um dos profetas."
 
-**29** Então Jesus perguntou: "E vocês, quem dizem que eu sou?" Pedro respondeu: "Você é o Cristo."
+**29** Então Jesus perguntou: "E vocês, quem dizem que eu sou?" Pedro respondeu: "Você é o Cristo."^["Cristo" vem do grego, e "Messias" vem do hebraico; as duas palavras significam "Ungido", o rei que Deus prometeu mandar.]
 
 **30** Mas Jesus ordenou que eles não falassem dele a ninguém.
 
@@ -674,7 +674,7 @@ status: checked
 
 **4** Então Elias e Moisés apareceram, e os dois ficaram conversando com Jesus.
 
-**5** Pedro disse a Jesus: "Mestre, é bom estarmos aqui! Vamos fazer três barracas: uma para você, uma para Moisés e uma para Elias."
+**5** Pedro disse a Jesus: "Mestre^[No hebraico, os discípulos chamavam Jesus de "Rabi", que quer dizer "Mestre".], é bom estarmos aqui! Vamos fazer três barracas: uma para você, uma para Moisés e uma para Elias."
 
 **6** Pedro não sabia o que dizer, pois eles estavam com muito medo.
 
@@ -800,7 +800,7 @@ status: checked
 
 **18** Jesus respondeu: "Por que você me chama de bom? Só Deus é bom, e mais ninguém.
 
-**19** Você conhece os mandamentos: não mate, não cometa adultério, não roube, não minta para acusar ninguém, não tome dos outros o que é deles, respeite o seu pai e a sua mãe."
+**19** Você conhece os mandamentos: não mates, não cometas adultério, não roubes, não mintas para acusar ninguém, não tomes dos outros o que é deles, respeita o teu pai e a tua mãe."
 
 **20** O homem disse: "Mestre, eu obedeço a tudo isso desde jovem."
 
@@ -864,7 +864,7 @@ status: checked
 
 **50** O cego jogou a capa para o lado, deu um pulo e foi até Jesus.
 
-**51** Jesus perguntou: "O que você quer que eu faça por você?" O cego respondeu: "Mestre, eu quero ver de novo!"
+**51** Jesus perguntou: "O que você quer que eu faça por você?" O cego respondeu: "Mestre^[No aramaico, ele disse "Rabôni", que quer dizer "meu mestre".], eu quero ver de novo!"
 
 **52** Jesus disse: "Vá, a sua fé salvou^[Outra tradução possível: "curou".] você." Logo o cego voltou a ver e foi seguindo Jesus pelo caminho.
 
@@ -964,7 +964,7 @@ status: checked
 
 **14** Eles chegaram e disseram: "Mestre, sabemos que você é honesto e não procura agradar ninguém, pois não olha a aparência das pessoas, mas ensina de verdade o caminho de Deus. Diga: é certo pagar imposto ao imperador romano ou não? Devemos pagar ou não?"
 
-**15** Mas Jesus percebeu o fingimento deles e disse: "Por que vocês estão tentando me pegar? Tragam uma moeda de prata para eu ver."
+**15** Mas Jesus percebeu o fingimento deles e disse: "Por que vocês estão tentando me pegar? Tragam uma moeda de prata^[Essa moeda de prata romana valia o salário de um dia de trabalho.] para eu ver."
 
 **16** Eles trouxeram a moeda, e Jesus perguntou: "De quem são este rosto e este nome gravados aqui?" Responderam: "Do imperador."
 
@@ -992,9 +992,9 @@ status: checked
 
 **28** Um mestre da Lei ouviu a discussão e viu que Jesus tinha respondido bem aos saduceus. Então chegou perto e perguntou: "Qual é o mandamento mais importante de todos?"
 
-**29** Jesus respondeu: "O mais importante é este: 'Escute, Israel! O Senhor, nosso Deus, é o único Senhor.
+**29** Jesus respondeu: "O mais importante é este: 'Ouve, Israel! O Senhor, nosso Deus, é o único Senhor.
 
-**30** Ame o Senhor, seu Deus, com todo o seu coração, com toda a sua vida, com todo o seu entendimento e com todas as suas forças.'
+**30** Ama o Senhor, teu Deus, com todo o teu coração, com toda a tua vida, com todo o teu entendimento e com todas as tuas forças.'
 
 **31** O segundo é este: 'Ame o seu próximo como você ama a si mesmo.' Não existe mandamento mais importante do que esses dois."
 
@@ -1006,7 +1006,7 @@ status: checked
 
 **35** Enquanto ensinava no templo, Jesus perguntou: "Como os mestres da Lei podem dizer que o Messias é filho de Davi?
 
-**36** O próprio Davi, guiado pelo Espírito Santo, disse: 'O Senhor disse ao meu Senhor: sente-se à minha direita, até que eu ponha os seus inimigos debaixo dos seus pés.'
+**36** O próprio Davi, guiado pelo Espírito Santo, disse: 'O Senhor disse ao meu Senhor: senta-te à minha direita, até que eu ponha os teus inimigos debaixo dos teus pés.'
 
 **37** O próprio Davi o chama de Senhor. Então, como o Messias pode ser filho de Davi?" E uma grande multidão ouvia Jesus com prazer.
 
@@ -1018,7 +1018,7 @@ status: checked
 
 **41** Jesus sentou-se em frente à caixa das ofertas do templo e ficou olhando o povo colocar dinheiro nela. Muitos ricos colocavam muito dinheiro.
 
-**42** Então chegou uma viúva pobre e colocou duas moedinhas que valiam quase nada.
+**42** Então chegou uma viúva pobre e colocou duas moedinhas que valiam quase nada.^[No original, eram duas moedinhas chamadas "leptos", as de menor valor que existiam; juntas, davam um "quadrante", uma moedinha romana de cobre, uma fração mínima do salário de um dia.]
 
 **43** Jesus chamou os discípulos e disse: "Eu afirmo a vocês: essa viúva pobre colocou na caixa das ofertas mais do que todos os outros.
 
@@ -1052,7 +1052,7 @@ status: checked
 
 **13** Todos vão odiar vocês por causa do meu nome. Mas quem ficar firme até o fim será salvo.
 
-**14** Vocês vão ver 'a coisa horrível que causa destruição' parada no lugar onde não deve estar (quem lê, procure entender). Quando isso acontecer, quem estiver na Judeia deve fugir para os montes.
+**14** Vocês vão ver 'a coisa horrível que causa destruição'^[Essa expressão vem do livro de Daniel (Dn 9.27; 11.31; 12.11).] parada no lugar onde não deve estar (quem lê, procure entender). Quando isso acontecer, quem estiver na Judeia deve fugir para os montes.
 
 **15** Quem estiver no terraço da casa não deve descer nem entrar para pegar nada lá de dentro.
 
@@ -1064,7 +1064,7 @@ status: checked
 
 **19** Porque naqueles dias vai haver um sofrimento tão grande como nunca houve, desde o começo do mundo, que Deus criou, até agora. E nunca mais vai haver igual.
 
-**20** Se o Senhor não tivesse encurtado aqueles dias, ninguém escaparia com vida. Mas, por causa dos seus escolhidos, ele encurtou aqueles dias.
+**20** Se o Senhor não tivesse encurtado aqueles dias, ninguém escaparia com vida.^[No grego, a frase é literalmente "nenhuma carne seria salva".] Mas, por causa dos seus escolhidos, ele encurtou aqueles dias.
 
 **21** Então, se alguém disser a vocês: 'Olhe, o Cristo está aqui!' ou 'Olhe, ele está ali!', não acreditem.
 
@@ -1154,7 +1154,7 @@ status: checked
 
 **26** Depois cantaram um hino e saíram para o monte das Oliveiras.
 
-**27** Jesus disse a eles: "Todos vocês vão me abandonar. Porque está escrito nas Escrituras: 'Vou ferir o pastor, e as ovelhas vão se espalhar.'
+**27** Jesus disse a eles: "Todos vocês vão me abandonar.^[No grego, a frase é "todos vocês vão se escandalizar", ou seja, vão tropeçar na fé.] Porque está escrito nas Escrituras: 'Vou ferir o pastor, e as ovelhas vão se espalhar.'
 
 **28** Mas, depois que eu ressuscitar, vou adiante de vocês para a Galileia."
 
@@ -1172,7 +1172,7 @@ status: checked
 
 **35** Jesus foi um pouco mais adiante, se jogou no chão e orava, pedindo que, se fosse possível, aquela hora passasse longe dele.
 
-**36** Ele dizia: "Aba,^[Aba quer dizer "pai" na língua aramaica, que Jesus falava.] Pai, tudo é possível para você. Tira de mim este cálice *de sofrimento*. Mas que não seja feito o que eu quero, e sim o que você quer."
+**36** Ele dizia: "Aba,^[Aba quer dizer "pai" na língua aramaica, que Jesus falava.] Pai, tudo é possível para ti. Tira de mim este cálice *de sofrimento*. Mas que não seja feito o que eu quero, e sim o que tu queres."
 
 **37** Depois voltou e encontrou os três dormindo. Então disse a Pedro: "Simão, você está dormindo? Você não conseguiu vigiar nem uma hora?
 
@@ -1190,7 +1190,7 @@ status: checked
 
 **44** O traidor tinha combinado um sinal com eles. Ele disse: "Aquele que eu beijar é ele. Prendam esse homem e levem bem guardado."
 
-**45** Quando Judas chegou, foi logo até Jesus e disse: "Mestre!" E o beijou.
+**45** Quando Judas chegou, foi logo até Jesus e disse: "Mestre!"^[No hebraico, ele disse "Rabi", que quer dizer "mestre".] E o beijou.
 
 **46** Então agarraram Jesus e o prenderam.
 
@@ -1210,7 +1210,7 @@ status: checked
 
 **54** Pedro seguiu Jesus de longe, até entrar no pátio da casa do Grande Sacerdote. Ficou sentado com os guardas, se esquentando perto do fogo.
 
-**55** Os chefes dos sacerdotes e todo o Conselho Superior procuravam uma prova contra Jesus para poder matá-lo, mas não encontravam nada.
+**55** Os chefes dos sacerdotes e todo o Conselho Superior^[Esse conselho era chamado de Sinédrio, o tribunal mais importante do povo judeu.] procuravam uma prova contra Jesus para poder matá-lo, mas não encontravam nada.
 
 **56** Muitos contavam mentiras contra Jesus, mas as histórias deles não combinavam umas com as outras.
 
@@ -1224,7 +1224,7 @@ status: checked
 
 **61** Mas Jesus ficou calado. Não respondeu nada. O Grande Sacerdote perguntou de novo: "Você é o Cristo, o Filho do *Deus* Bendito?"
 
-**62** Jesus respondeu: "Sou eu. E vocês vão ver o Filho do Homem sentado ao lado direito do Deus Poderoso e vindo com as nuvens do céu."
+**62** Jesus respondeu: "Sou eu. E vocês vão ver o Filho do Homem sentado ao lado direito do Deus Poderoso^[No grego, é literalmente "do Poder", um jeito respeitoso de falar de Deus sem dizer o nome dele direto.] e vindo com as nuvens do céu."
 
 **63** Então o Grande Sacerdote rasgou as próprias roupas e disse: "Para que precisamos de mais testemunhas?
 
@@ -1312,7 +1312,7 @@ status: checked
 
 **33** Ao meio-dia, toda a terra ficou escura, e a escuridão durou até as três horas da tarde.
 
-**34** Às três horas da tarde, Jesus gritou bem alto: "Eloí, Eloí, lamá sabactâni?", que quer dizer: "Meu Deus, meu Deus, por que você me abandonou?"
+**34** Às três horas da tarde, Jesus gritou bem alto: "Eloí, Eloí, lamá sabactâni?", que quer dizer: "Meu Deus, meu Deus, por que me abandonaste?"
 
 **35** Alguns dos que estavam ali ouviram e disseram: "Escutem! Ele está chamando *o profeta* Elias."
 

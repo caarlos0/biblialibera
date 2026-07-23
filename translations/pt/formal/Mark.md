@@ -8,7 +8,7 @@ status: checked
 
 **1** Princípio do evangelho de Jesus Cristo, Filho de Deus^[Alguns manuscritos antigos não trazem "Filho de Deus".].
 
-**2** Como está escrito no profeta Isaías^[A citação do versículo 2 combina Êxodo 23.20 e Malaquias 3.1; o versículo 3 cita Isaías 40.3.]: "Eis que envio o meu mensageiro adiante de você; ele preparará o seu caminho";
+**2** Como está escrito no profeta Isaías^[A citação do versículo 2 combina Êxodo 23.20 e Malaquias 3.1; o versículo 3 cita Isaías 40.3.]: "Eis que envio o meu mensageiro adiante de ti; ele preparará o teu caminho";
 
 **3** "voz de um que clama no deserto: 'Preparem o caminho do Senhor, endireitem as suas veredas'",
 
@@ -26,7 +26,7 @@ status: checked
 
 **10** Imediatamente, ao sair da água, viu os céus se rasgando e o Espírito descendo sobre ele como pomba.
 
-**11** E veio uma voz dos céus: "Você é o meu Filho amado; em você me alegro."
+**11** E veio uma voz dos céus: "Tu és o meu Filho amado; em ti me alegro."
 
 **12** Imediatamente o Espírito o impeliu para o deserto.
 
@@ -532,7 +532,7 @@ status: checked
 
 **9** E dizia-lhes: "Vocês sabem muito bem anular o mandamento de Deus para guardar a sua própria tradição.
 
-**10** Pois Moisés disse: 'Honre o seu pai e a sua mãe' e 'Quem amaldiçoar o pai ou a mãe seja punido com a morte'.
+**10** Pois Moisés disse: 'Honra o teu pai e a tua mãe' e 'Quem amaldiçoar o pai ou a mãe seja punido com a morte'.
 
 **11** Mas vocês dizem que, se alguém declarar ao pai ou à mãe: 'Aquilo com que eu poderia ajudar vocês é Corbã', isto é, uma oferta dedicada a Deus,
 
@@ -800,7 +800,7 @@ status: checked
 
 **18** Jesus lhe disse: "Por que você me chama de bom? Ninguém é bom, senão um só, que é Deus.
 
-**19** Você conhece os mandamentos: 'Não mate, não cometa adultério, não roube, não dê falso testemunho, não defraude ninguém, honre seu pai e sua mãe.'"
+**19** Você conhece os mandamentos: 'Não mates, não cometas adultério, não roubes, não dês falso testemunho, não defraudes ninguém, honra teu pai e tua mãe.'"
 
 **20** Ele lhe disse: "Mestre, tudo isso tenho observado desde a minha juventude."
 
@@ -992,9 +992,9 @@ status: checked
 
 **28** Um dos escribas aproximou-se, ouviu a discussão e, percebendo que Jesus tinha respondido bem, perguntou-lhe: "Qual é o primeiro de todos os mandamentos?"
 
-**29** Jesus respondeu: "O primeiro é: 'Escute, Israel: o Senhor, nosso Deus, é o único Senhor;
+**29** Jesus respondeu: "O primeiro é: 'Ouve, Israel: o Senhor, nosso Deus, é o único Senhor;
 
-**30** ame o Senhor, seu Deus, de todo o seu coração, de toda a sua alma, de todo o seu entendimento e de todas as suas forças.'
+**30** ama o Senhor, teu Deus, de todo o teu coração, de toda a tua alma, de todo o teu entendimento e de todas as tuas forças.'
 
 **31** O segundo é este: 'Ame o seu próximo como a si mesmo.' Não existe outro mandamento maior do que estes."
 
@@ -1006,7 +1006,7 @@ status: checked
 
 **35** Enquanto ensinava no templo, Jesus perguntou: "Como os escribas dizem que o Cristo é filho de Davi?
 
-**36** O próprio Davi disse, pelo Espírito Santo: 'O Senhor disse ao meu Senhor: sente-se à minha direita, até que eu ponha os seus inimigos debaixo dos seus pés.'
+**36** O próprio Davi disse, pelo Espírito Santo: 'O Senhor disse ao meu Senhor: senta-te à minha direita, até que eu ponha os teus inimigos debaixo dos teus pés.'
 
 **37** O próprio Davi o chama de Senhor; como, então, ele é seu filho?" E a grande multidão o ouvia com prazer.
 
@@ -1172,7 +1172,7 @@ status: checked
 
 **35** Indo um pouco adiante, prostrava-se em terra e orava para que, se possível, aquela hora passasse longe dele.
 
-**36** E dizia: "Aba,^[Aba: "pai" em aramaico, a língua materna de Jesus.] Pai, tudo é possível para você. Afaste de mim este cálice; contudo, não seja o que eu quero, mas o que você quer."
+**36** E dizia: "Aba,^[Aba: "pai" em aramaico, a língua materna de Jesus.] Pai, tudo é possível para ti. Afasta de mim este cálice; contudo, não seja o que eu quero, mas o que tu queres."
 
 **37** Então voltou e os encontrou dormindo, e disse a Pedro: "Simão, você está dormindo? Não conseguiu vigiar uma só hora?
 
@@ -1312,7 +1312,7 @@ status: checked
 
 **33** Ao chegar a hora sexta, houve trevas sobre toda a terra até a hora nona.^[Do meio-dia às três da tarde.]
 
-**34** Na hora nona, Jesus bradou em alta voz: "Eloí, Eloí, lamá sabactâni?", que traduzido é: "Meu Deus, meu Deus, por que você me abandonou?"
+**34** Na hora nona, Jesus bradou em alta voz: "Eloí, Eloí, lamá sabactâni?", que traduzido é: "Meu Deus, meu Deus, por que me abandonaste?"
 
 **35** Alguns dos que estavam ali, ouvindo, diziam: "Vejam, ele está chamando Elias."
 

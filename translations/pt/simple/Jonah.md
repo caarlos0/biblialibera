@@ -8,7 +8,7 @@ status: checked
 
 **1** O SENHOR^[Hebraico: YHWH, o nome pessoal de Deus. Nas traduções da Bíblia, costuma ser escrito como SENHOR, em letras maiúsculas.] falou com Jonas, filho de Amitai. Ele disse:
 
-**2** "Levante-se e vá até Nínive, a grande cidade. Fale contra ela, porque a maldade do seu povo já chegou até mim."
+**2** "Levanta-te e vai até Nínive, a grande cidade. Fala contra ela, porque a maldade do seu povo já chegou até mim."
 
 **3** Mas Jonas se levantou para fugir para longe do SENHOR. Ele queria ir para Társis. Desceu até a cidade de Jope, achou um navio que ia para Társis, pagou a passagem e embarcou. Assim, foi com os outros para Társis, para fugir do SENHOR.
 
@@ -32,7 +32,7 @@ status: checked
 
 **13** Os homens tentaram remar de volta para a terra, mas não conseguiram, porque o mar estava cada vez mais agitado contra eles.
 
-**14** Então gritaram pedindo ajuda ao SENHOR: "Ah, SENHOR! Por favor, não nos deixe morrer por causa da vida deste homem. Não nos considere culpados de matar um inocente. Você, SENHOR, fez o que quis."
+**14** Então gritaram pedindo ajuda ao SENHOR: "Ah, SENHOR! Por favor, não nos deixes morrer por causa da vida deste homem. Não nos consideres culpados de matar um inocente. Tu, SENHOR, fizeste o que quiseste."
 
 **15** Depois pegaram Jonas e o jogaram no mar. E o mar parou de se agitar.
 
@@ -44,21 +44,21 @@ status: checked
 
 **2** De dentro do peixe, Jonas orou ao SENHOR, o seu Deus.
 
-**3** Ele disse: "Na minha aflição, chamei o SENHOR, e ele me respondeu. Do fundo do mundo dos mortos gritei por socorro, e você ouviu a minha voz.
+**3** Ele disse: "Na minha aflição, chamei o SENHOR, e ele me respondeu. Do fundo do mundo dos mortos^[No hebraico, esse lugar se chama Sheol: era assim que os hebreus chamavam o lugar dos mortos.] gritei por socorro, e tu ouviste a minha voz.
 
-**4** Você me jogou nas profundezas, bem no meio do mar, e a correnteza me cercou. Todas as suas ondas e vagas passaram por cima de mim.
+**4** Tu me jogaste nas profundezas, bem no meio do mar, e a correnteza me cercou. Todas as tuas ondas e vagas passaram por cima de mim.
 
-**5** Eu pensei: 'Você me expulsou da sua presença. Mas ainda vou ver de novo o seu santo templo.'^[Ou, como pergunta: "Será que ainda vou ver de novo o seu santo templo?"]
+**5** Eu pensei: 'Tu me expulsaste da tua presença. Mas ainda vou ver de novo o teu santo templo.'^[Ou, como pergunta: "Será que ainda vou ver de novo o teu santo templo?"]
 
 **6** A água chegou até o meu pescoço,^[No hebraico, a palavra usada aqui (nefesh) quer dizer "pescoço" e também "vida": a água quase tirou a vida de Jonas.] o abismo me cercou, e algas se enrolaram na minha cabeça.
 
-**7** Desci até as raízes das montanhas; a terra se fechou sobre mim como uma prisão para sempre. Mas você, SENHOR, meu Deus, tirou a minha vida da cova.
+**7** Desci até as raízes das montanhas; a terra se fechou sobre mim como uma prisão para sempre. Mas tu, SENHOR, meu Deus, tiraste a minha vida da cova.
 
-**8** Quando eu estava perdendo as forças, lembrei do SENHOR, e a minha oração chegou até você, no seu santo templo.
+**8** Quando eu estava perdendo as forças, lembrei do SENHOR, e a minha oração chegou até ti, no teu santo templo.
 
 **9** Quem adora ídolos que não valem nada abandona o amor fiel que Deus lhe daria.^[Outra tradução possível: "abandona o seu próprio amor fiel".]
 
-**10** Mas eu, com gratidão, vou oferecer um sacrifício a você. Vou cumprir a promessa que fiz. A salvação vem do SENHOR!"
+**10** Mas eu, com gratidão, vou oferecer um sacrifício a ti. Vou cumprir a promessa que fiz. A salvação vem do SENHOR!"
 
 **11** Então o SENHOR falou com o peixe, e o peixe vomitou Jonas na terra seca.
 
@@ -66,11 +66,11 @@ status: checked
 
 **1** O SENHOR falou com Jonas outra vez. Ele disse:
 
-**2** "Levante-se e vá até Nínive, a grande cidade. Anuncie a ela a mensagem que eu vou lhe dar."
+**2** "Levanta-te e vai até Nínive, a grande cidade. Anuncia a ela a mensagem que eu vou te dar."
 
-**3** Jonas se levantou e foi para Nínive, como o SENHOR tinha mandado. Nínive era uma cidade enorme: levava três dias para atravessá-la.
+**3** Jonas se levantou e foi para Nínive, como o SENHOR tinha mandado. Nínive era uma cidade enorme^[No hebraico, o texto diz literalmente "grande para Deus", um jeito hebraico de dizer "muito grande", "imensa".]: levava três dias para atravessá-la.
 
-**4** Jonas entrou na cidade e caminhou por ela o dia inteiro. Ele anunciava: "Daqui a quarenta dias, Nínive vai ser destruída!"
+**4** Jonas entrou na cidade e caminhou por ela o dia inteiro. Ele anunciava: "Daqui a quarenta dias, Nínive vai ser destruída!"^[No hebraico, o verbo usado aqui pode significar tanto "ser destruída" como "ser transformada". Há aqui uma ironia: no fim, Nínive realmente muda, mas pelo arrependimento, não pela destruição.]
 
 **5** O povo de Nínive acreditou em Deus. Eles decidiram fazer jejum, e todos, do mais importante ao mais simples, vestiram roupa de luto.
 
@@ -82,17 +82,17 @@ status: checked
 
 **9** Talvez Deus mude de ideia, deixe de lado a sua raiva forte e não nos destrua. Quem sabe?"
 
-**10** Deus viu o que eles fizeram e viu que deixaram o mau caminho. Então mudou de ideia e não trouxe sobre eles a desgraça que tinha dito que traria.
+**10** Deus viu o que eles fizeram e viu que deixaram o mau caminho. Então mudou de ideia e não trouxe sobre eles a desgraça que tinha dito que traria.^[No hebraico, a mesma palavra (ra'ah) é usada tanto para o "mau caminho" do povo quanto para a "desgraça" que Deus tinha dito que traria. Quando o povo deixou o seu mal, Deus também deixou de lado o mal que preparava para eles.]
 
 ## 4
 
-**1** Mas Jonas ficou muito contrariado com isso e com muita raiva.
+**1** Mas Jonas ficou muito contrariado com isso e com muita raiva.^[No hebraico, o texto diz literalmente que isso "foi um grande mal para Jonas": é a mesma palavra usada antes para a "desgraça" que Nínive não sofreu. Aqui ela descreve o desgosto de Jonas.]
 
-**2** Ele orou ao SENHOR e disse: "Ah, SENHOR! Não foi isto que eu disse quando ainda estava na minha terra? Foi por isso que fugi logo para Társis. Eu sabia que você é um Deus bondoso e cheio de amor. Você é paciente, cheio de amor fiel, e desiste de trazer a desgraça.
+**2** Ele orou ao SENHOR e disse: "Ah, SENHOR! Não foi isto que eu disse quando ainda estava na minha terra? Foi por isso que fugi logo para Társis. Eu sabia que tu és um Deus bondoso e cheio de amor. Tu és paciente, cheio de amor fiel, e desistes de trazer a desgraça.
 
-**3** Agora, SENHOR, é melhor eu morrer do que viver. Por isso, tire a minha vida."
+**3** Agora, SENHOR, é melhor eu morrer do que viver. Por isso, toma a minha vida."
 
-**4** O SENHOR perguntou: "Você tem razão de ficar com raiva?"
+**4** O SENHOR perguntou: "Tu tens razão de ficar com raiva?"
 
 **5** Jonas saiu da cidade e sentou-se num lugar a leste dela. Ali fez uma cabana e sentou-se debaixo dela, na sombra, para ver o que ia acontecer com a cidade.
 
@@ -102,8 +102,8 @@ status: checked
 
 **8** Quando o sol nasceu, Deus mandou um vento quente do leste.^[A palavra hebraica que descreve esse vento tem sentido incerto; provavelmente quer dizer "abrasador".] O sol batia na cabeça de Jonas, e ele quase desmaiou. Então Jonas desejou a morte e disse: "É melhor eu morrer do que viver."
 
-**9** Mas Deus perguntou a Jonas: "Você tem razão de ficar com raiva por causa da planta?" Ele respondeu: "Tenho, sim! Tenho tanta raiva que quero morrer."
+**9** Mas Deus perguntou a Jonas: "Tu tens razão de ficar com raiva por causa da planta?" Ele respondeu: "Tenho, sim! Tenho tanta raiva que quero morrer."
 
-**10** Então o SENHOR disse: "Você teve pena de uma planta, e nem trabalhou nem cuidou dela. Ela nasceu numa noite e morreu na outra.
+**10** Então o SENHOR disse: "Tu tiveste pena de uma planta, e nem trabalhaste nem cuidaste dela. Ela nasceu numa noite e morreu na outra.
 
 **11** E eu não vou ter pena de Nínive, a grande cidade? Nela vivem mais de cento e vinte mil pessoas que nem sabem distinguir a mão direita da esquerda, e ainda há muitos animais."

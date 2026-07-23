@@ -70,19 +70,19 @@ status: checked
 
 ## 2
 
-**1** Assim ficaram prontos o céu, a terra e tudo o que existe neles.
+**1** Assim ficaram prontos o céu, a terra e tudo o que existe neles.^[No hebraico, o texto fala do "exército" do céu e da terra: tudo o que existe neles, os astros no céu e os seres vivos na terra.]
 
 **2** No sétimo dia, Deus terminou o trabalho que tinha feito. E nesse dia descansou de todo o seu trabalho.
 
 **3** Deus abençoou o sétimo dia e o separou como um dia santo. Pois nesse dia ele descansou de todo o trabalho que tinha feito na criação.
 
-**4** Esta é a história do céu e da terra, de quando foram criados, no dia em que o SENHOR^[SENHOR, escrito em letras maiúsculas, traduz YHWH, o nome próprio de Deus em hebraico.] Deus fez a terra e o céu.
+**4** Esta é a história^[No hebraico, "história" aqui é a palavra toledot, que quer dizer "gerações" ou "descendência".] do céu e da terra, de quando foram criados, no dia em que o SENHOR^[SENHOR, escrito em letras maiúsculas, traduz YHWH, o nome próprio de Deus em hebraico.] Deus fez a terra e o céu.
 
 **5** Ainda não havia nenhum arbusto na terra, e nenhuma planta tinha brotado no campo. Pois o SENHOR Deus ainda não tinha mandado chuva sobre a terra, e não havia ninguém para cultivar o chão.
 
 **6** Mas da terra subia um vapor,^[Outra tradução possível: "uma nascente". Não se sabe ao certo o sentido da palavra hebraica.] que molhava todo o chão.
 
-**7** Então o SENHOR Deus formou o homem do pó da terra. Soprou no nariz dele o sopro da vida, e o homem se tornou um ser vivo.
+**7** Então o SENHOR Deus formou o homem do pó da terra.^[No hebraico há um jogo de palavras: "homem" se diz adam, e "terra" se diz adamah; por isso dizer que ele veio "da terra" tem um som especial no original.] Soprou no nariz dele o sopro da vida, e o homem se tornou um ser vivo.
 
 **8** O SENHOR Deus plantou um jardim no Éden, no lado leste. E colocou ali o homem que tinha formado.
 
@@ -100,9 +100,9 @@ status: checked
 
 **15** O SENHOR Deus pegou o homem e o colocou no jardim do Éden, para cultivar o jardim e cuidar dele.
 
-**16** E o SENHOR Deus deu esta ordem ao homem: "Você pode comer à vontade *do fruto* de todas as árvores do jardim.
+**16** E o SENHOR Deus deu esta ordem ao homem: "Tu podes comer à vontade *do fruto* de todas as árvores do jardim.
 
-**17** Mas não coma da árvore do conhecimento do bem e do mal. No dia em que você comer dela, com certeza morrerá."
+**17** Mas não comas da árvore do conhecimento do bem e do mal. No dia em que comeres dela, com certeza morrerás."
 
 **18** Depois o SENHOR Deus disse: "Não é bom que o homem viva sozinho. Vou fazer para ele alguém que o ajude e que combine com ele."
 
@@ -114,7 +114,7 @@ status: checked
 
 **22** Da costela que tinha tirado do homem, o SENHOR Deus formou uma mulher. E a levou ao homem.
 
-**23** Então o homem disse: "Agora sim! Esta é osso dos meus ossos e carne da minha carne. Ela vai ser chamada de mulher, porque foi tirada do homem."
+**23** Então o homem disse: "Agora sim! Esta é osso dos meus ossos e carne da minha carne. Ela vai ser chamada de mulher, porque foi tirada do homem.^[No hebraico há um jogo de palavras: "mulher" se diz ishah, e "homem" se diz ish; as duas palavras soam parecidas.]"
 
 **24** Por isso o homem deixa o seu pai e a sua mãe e se une à sua mulher, e os dois se tornam um só corpo.
 
@@ -122,7 +122,7 @@ status: checked
 
 ## 3
 
-**1** A serpente era o animal mais esperto de todos os animais que o SENHOR Deus tinha feito. Ela perguntou à mulher: "É verdade que Deus disse que vocês não podem comer de nenhuma árvore do jardim?"
+**1** A serpente era o animal mais esperto^[No hebraico há um jogo de palavras: a palavra para "esperto" (arum) soa parecida com a palavra para "nu" (arumim), usada em 2.25 para descrever Adão e Eva.] de todos os animais que o SENHOR Deus tinha feito. Ela perguntou à mulher: "É verdade que Deus disse que vocês não podem comer de nenhuma árvore do jardim?"
 
 **2** A mulher respondeu à serpente: "Nós podemos comer das frutas das árvores do jardim.
 
@@ -138,29 +138,29 @@ status: checked
 
 **8** Na hora do dia em que sopra o vento, eles ouviram a voz do SENHOR Deus, que andava pelo jardim. Então o homem e a sua mulher se esconderam do SENHOR Deus no meio das árvores do jardim.
 
-**9** Mas o SENHOR Deus chamou o homem e perguntou: "Onde você está?"
+**9** Mas o SENHOR Deus chamou o homem e perguntou: "Onde estás?"
 
-**10** O homem respondeu: "Eu ouvi a sua voz no jardim e fiquei com medo, porque estava nu. Por isso me escondi."
+**10** O homem respondeu: "Eu ouvi a tua voz no jardim e fiquei com medo, porque estava nu. Por isso me escondi."
 
-**11** Deus perguntou: "E quem disse a você que estava nu? Você comeu da árvore que eu mandei não comer?"
+**11** Deus perguntou: "E quem te disse que estavas nu? Tu comeste da árvore que eu mandei não comer?"
 
-**12** O homem respondeu: "A mulher que você me deu como companheira me deu da fruta da árvore, e eu comi."
+**12** O homem respondeu: "A mulher que tu me deste como companheira me deu da fruta da árvore, e eu comi."
 
-**13** Então o SENHOR Deus perguntou à mulher: "O que é isso que você fez?" A mulher respondeu: "A serpente me enganou, e eu comi."
+**13** Então o SENHOR Deus perguntou à mulher: "O que é isso que tu fizeste?" A mulher respondeu: "A serpente me enganou, e eu comi."
 
-**14** Então o SENHOR Deus disse à serpente: "Por causa do que você fez, você é maldita entre todos os animais de criação e todos os animais selvagens. Você vai andar se arrastando sobre o seu ventre e vai comer pó todos os dias da sua vida.
+**14** Então o SENHOR Deus disse à serpente: "Por causa do que fizeste, tu és maldita entre todos os animais de criação e todos os animais selvagens. Tu vais andar se arrastando sobre o teu ventre e vais comer pó todos os dias da tua vida.
 
-**15** Vou pôr inimizade entre você e a mulher, e entre a descendência de você e a descendência dela. Ele vai ferir a sua cabeça, e você vai ferir o calcanhar dele."^[No hebraico, "descendência" é a palavra "semente", e o pronome é singular: "ele".]
+**15** Vou pôr inimizade entre ti e a mulher, e entre a tua descendência e a descendência dela. Ele vai ferir a tua cabeça, e tu vais ferir o calcanhar dele."^[No hebraico, "descendência" é a palavra "semente", e o pronome é singular: "ele".]
 
-**16** À mulher ele disse: "Vou aumentar muito o seu sofrimento na gravidez. Com dor você vai dar à luz os seus filhos. O seu desejo vai ser para o seu marido, e ele vai dominar você."
+**16** À mulher ele disse: "Vou aumentar muito o teu sofrimento na gravidez. Com dor vais dar à luz os teus filhos. O teu desejo vai ser para o teu marido, e ele vai te dominar."
 
-**17** E ao homem Deus disse: "Você deu ouvidos à sua mulher e comeu da árvore que eu tinha proibido. Por causa disso, o chão é maldito. Com muito sofrimento você vai tirar dele o seu alimento, todos os dias da sua vida.
+**17** E ao homem Deus disse: "Tu deste ouvidos à tua mulher e comeste da árvore que eu tinha proibido. Por causa disso, o chão é maldito. Com muito sofrimento vais tirar dele o teu alimento, todos os dias da tua vida.
 
-**18** O chão vai dar espinhos e ervas ruins, e você vai comer das plantas do campo.
+**18** O chão vai dar espinhos e ervas ruins, e tu vais comer das plantas do campo.
 
-**19** Você vai comer o seu pão com o suor do seu rosto, até voltar ao chão, pois dele você foi tirado. Você é pó e vai voltar ao pó."
+**19** Vais comer o teu pão com o suor do teu rosto, até voltares ao chão, pois dele foste tirado. Tu és pó e vais voltar ao pó."
 
-**20** O homem deu à sua mulher o nome de Eva, porque ela foi a mãe de todos os que vivem.
+**20** O homem deu à sua mulher o nome de Eva, porque ela foi a mãe de todos os que vivem.^[No hebraico, o nome Eva (Chavah) soa parecido com a palavra "vivente" (chai).]
 
 **21** O SENHOR Deus fez roupas de couro para o homem e a sua mulher e os vestiu.
 
@@ -182,27 +182,27 @@ status: checked
 
 **5** mas não olhou com agrado para Caim e para a sua oferta. Caim ficou furioso e andava de cabeça baixa.
 
-**6** Então o SENHOR disse a Caim: "Por que você está furioso? Por que anda de cabeça baixa?
+**6** Então o SENHOR disse a Caim: "Por que estás furioso? Por que andas de cabeça baixa?
 
-**7** Se você fizer o bem, não vai ser aceito?^[O texto hebraico deste versículo é difícil de entender.] Mas, se não fizer o bem, o pecado está na sua porta, como um animal pronto para atacar. Ele quer dominar você, mas você deve vencê-lo."
+**7** Se fizeres o bem, não vais ser aceito?^[O texto hebraico deste versículo é difícil de entender.] Mas, se não fizeres o bem, o pecado está na tua porta, como um animal pronto para atacar.^[No hebraico, a imagem é a de um animal agachado à espera, pronto para atacar; a frase original é difícil de traduzir com certeza.] Ele quer te dominar, mas tu deves vencê-lo."
 
 **8** Caim falou com o seu irmão Abel.^[Alguns textos antigos acrescentam aqui: "Vamos até o campo".] E, quando os dois estavam no campo, Caim atacou o seu irmão Abel e o matou.
 
-**9** O SENHOR perguntou a Caim: "Onde está Abel, o seu irmão?" Caim respondeu: "Não sei. Por acaso eu sou o guardião do meu irmão?"
+**9** O SENHOR perguntou a Caim: "Onde está Abel, o teu irmão?" Caim respondeu: "Não sei. Por acaso eu sou o guardião do meu irmão?"
 
-**10** Então o SENHOR disse: "O que foi que você fez? O sangue do seu irmão está gritando para mim desde o chão.
+**10** Então o SENHOR disse: "O que foi que fizeste? O sangue do teu irmão está gritando para mim desde o chão.
 
-**11** Por isso agora você é maldito e expulso deste chão, que abriu a boca para receber da sua mão o sangue do seu irmão.
+**11** Por isso agora tu és maldito e expulso deste chão, que abriu a boca para receber da tua mão o sangue do teu irmão.
 
-**12** Quando você cultivar a terra, ela não vai mais produzir para você. Você vai viver fugindo e vagando pelo mundo."
+**12** Quando cultivares a terra, ela não vai mais produzir para ti. Vais viver fugindo e vagando pelo mundo."
 
 **13** Caim disse ao SENHOR: "O meu castigo é pesado demais.^[Outra tradução possível: "A minha culpa é grande demais para ser perdoada".] Eu não consigo suportar.
 
-**14** Veja! Hoje você está me expulsando desta terra. Vou ficar longe da sua presença, fugindo e vagando pelo mundo. E qualquer pessoa que me encontrar vai me matar."
+**14** Vê! Hoje tu estás me expulsando desta terra. Vou ficar longe da tua presença, fugindo e vagando pelo mundo. E qualquer pessoa que me encontrar vai me matar."
 
 **15** Mas o SENHOR respondeu: "Por isso, se alguém matar Caim, será castigado sete vezes." E o SENHOR pôs um sinal em Caim, para que ninguém que o encontrasse o matasse.
 
-**16** Então Caim saiu da presença do SENHOR e foi morar na terra de Node, no lado leste do Éden.
+**16** Então Caim saiu da presença do SENHOR e foi morar na terra de Node,^[No hebraico, Node soa como a palavra "errante" (nad), a mesma usada no versículo 12.] no lado leste do Éden.
 
 **17** Caim teve relações com a sua mulher. Ela ficou grávida e deu à luz Enoque. Caim estava construindo uma cidade e deu a ela o nome do seu filho Enoque.
 
@@ -220,15 +220,15 @@ status: checked
 
 **24** Se quem matar Caim será castigado sete vezes, quem matar Lameque será castigado setenta e sete vezes."
 
-**25** Adão teve relações de novo com a sua mulher. Ela deu à luz um filho e pôs nele o nome de Sete, dizendo: "Deus me deu outro filho no lugar de Abel, que Caim matou."
+**25** Adão teve relações de novo com a sua mulher. Ela deu à luz um filho e pôs nele o nome de Sete,^[No hebraico, Sete (Shet) soa como a palavra "deu" (shat).] dizendo: "Deus me deu outro filho no lugar de Abel, que Caim matou."
 
 **26** Sete também teve um filho e deu a ele o nome de Enos. Foi nesse tempo que as pessoas começaram a orar chamando pelo nome do SENHOR.
 
 ## 5
 
-**1** Este é o livro da história de Adão. Quando Deus criou o ser humano, ele o fez parecido com Deus.
+**1** Este é o livro da história^[No hebraico, "história" aqui é a palavra toledot, a mesma de 2.4.] de Adão. Quando Deus criou o ser humano, ele o fez parecido com Deus.
 
-**2** Deus os criou homem e mulher. Ele os abençoou e os chamou de "seres humanos" no dia em que foram criados.
+**2** Deus os criou homem e mulher. Ele os abençoou e os chamou de "seres humanos"^[No hebraico, "ser humano" é a palavra adam, o mesmo nome dado a Adão.] no dia em que foram criados.
 
 **3** Adão tinha cento e trinta anos quando teve um filho parecido com ele, a sua imagem. E pôs nele o nome de Sete.
 
@@ -282,7 +282,7 @@ status: checked
 
 **28** Lameque tinha cento e oitenta e dois anos quando teve um filho.
 
-**29** Ele pôs no menino o nome de Noé e disse: "Este filho vai nos consolar do nosso trabalho e do cansaço das nossas mãos, nesta terra que o SENHOR amaldiçoou."
+**29** Ele pôs no menino o nome de Noé^[No hebraico, Noé (Noach) soa como a palavra "consolar" (nicham).] e disse: "Este filho vai nos consolar do nosso trabalho e do cansaço das nossas mãos, nesta terra que o SENHOR amaldiçoou."
 
 **30** Depois do nascimento de Noé, Lameque viveu mais quinhentos e noventa e cinco anos e teve outros filhos e filhas.
 
@@ -318,31 +318,31 @@ status: checked
 
 **13** Então Deus disse a Noé: "Resolvi acabar com todos os seres vivos, pois a terra está cheia de violência por causa deles. Vou destruí-los junto com a terra.
 
-**14** Faça para você uma arca de madeira de gófer.^[Não se sabe que árvore é essa.] Faça divisórias dentro dela e passe piche por dentro e por fora.
+**14** Farás para ti uma arca de madeira de gófer.^[Não se sabe que árvore é essa.] Farás divisórias dentro dela e passarás piche por dentro e por fora.
 
-**15** Faça a arca assim: ela vai ter cento e trinta e cinco metros de comprimento, vinte e dois metros e meio de largura e treze metros e meio de altura.
+**15** Farás a arca assim: ela vai ter cento e trinta e cinco metros de comprimento, vinte e dois metros e meio de largura e treze metros e meio de altura.^[No hebraico, as medidas originais são em côvados: trezentos côvados de comprimento, cinquenta de largura e trinta de altura. Cada côvado media cerca de 45 centímetros.]
 
-**16** Faça na arca uma abertura para entrar luz,^[Não se sabe ao certo o sentido da palavra hebraica. Outra tradução: "um teto".] deixando meio metro entre ela e o teto. Ponha a porta na lateral da arca e construa três andares: um embaixo, um no meio e um em cima.
+**16** Farás na arca uma abertura para entrar luz,^[Não se sabe ao certo o sentido da palavra hebraica. Outra tradução: "um teto".] deixando meio metro entre ela e o teto. Porás a porta na lateral da arca e construirás três andares: um embaixo, um no meio e um em cima.
 
 **17** Eu vou mandar o dilúvio, águas sobre a terra, para destruir tudo o que tem fôlego de vida debaixo do céu. Tudo o que existe na terra vai morrer.
 
-**18** Mas com você eu vou fazer a minha aliança. Você vai entrar na arca com os seus filhos, a sua mulher e as mulheres dos seus filhos.
+**18** Mas contigo eu vou fazer a minha aliança. Tu vais entrar na arca com os teus filhos, a tua mulher e as mulheres dos teus filhos.
 
-**19** Leve para dentro da arca um casal de cada tipo de ser vivo, macho e fêmea, para que fiquem vivos com você.
+**19** Leva para dentro da arca um casal de cada tipo de ser vivo, macho e fêmea, para que fiquem vivos contigo.
 
-**20** De cada espécie de ave, de cada espécie de animal e de cada espécie de bicho que se arrasta pelo chão, um casal virá até você para continuar vivo.
+**20** De cada espécie de ave, de cada espécie de animal e de cada espécie de bicho que se arrasta pelo chão, um casal virá até ti para continuar vivo.
 
-**21** E você, junte e guarde todo tipo de comida, para alimentar você e os animais."
+**21** E tu, junta e guarda todo tipo de comida, para alimentar a ti e aos animais."
 
 **22** E Noé fez tudo exatamente como Deus tinha ordenado.
 
 ## 7
 
-**1** Então o SENHOR disse a Noé: "Entre na arca, você e toda a sua família. Pois eu vi que você é justo diante de mim nesta geração.
+**1** Então o SENHOR disse a Noé: "Entra na arca, tu e toda a tua família. Pois eu vi que tu és justo diante de mim nesta geração.
 
-**2** De todo animal puro, leve com você sete casais^[Outra tradução possível: "sete de cada".], o macho e a fêmea. Dos animais impuros, leve um casal, o macho e a fêmea.
+**2** De todo animal puro, leva contigo sete casais^[Outra tradução possível: "sete de cada".], o macho e a fêmea. Dos animais impuros, leva um casal, o macho e a fêmea.
 
-**3** Das aves do céu, leve também sete casais, macho e fêmea. Assim essas espécies vão continuar vivas em toda a terra.
+**3** Das aves do céu, leva também sete casais, macho e fêmea. Assim essas espécies vão continuar vivas em toda a terra.
 
 **4** Daqui a sete dias, vou fazer chover sobre a terra durante quarenta dias e quarenta noites. Vou apagar da terra todos os seres que eu fiz."
 
@@ -418,15 +418,15 @@ status: checked
 
 **15** Então Deus disse a Noé:
 
-**16** "Saia da arca com a sua mulher, os seus filhos e as mulheres dos seus filhos.
+**16** "Sai da arca com a tua mulher, os teus filhos e as mulheres dos teus filhos.
 
-**17** Faça sair também todos os animais que estão com você: as aves, os animais e os bichos que se arrastam pelo chão. Que eles se espalhem pela terra, tenham filhotes e se multipliquem."
+**17** Farás sair também todos os animais que estão contigo: as aves, os animais e os bichos que se arrastam pelo chão. Que eles se espalhem pela terra, tenham filhotes e se multipliquem."
 
 **18** Noé saiu da arca com os seus filhos, a sua mulher e as mulheres dos seus filhos.
 
 **19** Também saíram da arca todos os animais, os bichos que se arrastam e as aves, cada grupo com os da sua espécie.
 
-**20** Então Noé construiu um altar para o SENHOR. Pegou animais e aves puros, de todo tipo, e os ofereceu em sacrifício, queimando-os por completo sobre o altar.
+**20** Então Noé construiu um altar para o SENHOR. Pegou animais e aves puros, de todo tipo, e os ofereceu em sacrifício, queimando-os por completo sobre o altar.^[No hebraico, esse tipo de oferta se chama holocausto: um sacrifício totalmente queimado sobre o altar.]
 
 **21** O SENHOR sentiu o cheiro agradável do sacrifício e disse consigo mesmo: "Nunca mais vou amaldiçoar a terra por causa do ser humano, pois o coração humano é inclinado para o mal desde a juventude. Nunca mais vou destruir todos os seres vivos como fiz agora.
 
@@ -440,7 +440,7 @@ status: checked
 
 **3** Tudo o que se move e tem vida vai servir de comida para vocês. Assim como dei as plantas verdes, agora eu dou tudo a vocês.
 
-**4** Só não comam carne que ainda tem o sangue dentro, porque o sangue é a vida.
+**4** Só não comam carne que ainda tem o sangue dentro, porque o sangue é a vida.^[No hebraico, a frase diz literalmente "carne com a sua vida, o seu sangue", ligando sangue e vida.]
 
 **5** Eu vou pedir contas do sangue de vocês, que é a vida de vocês. Vou pedir contas a todo animal. E vou pedir contas a cada pessoa pela vida do seu irmão.
 
@@ -458,7 +458,7 @@ status: checked
 
 **12** E Deus disse: "Este é o sinal da aliança que estou fazendo com vocês e com todos os seres vivos, para todas as gerações:
 
-**13** eu pus o meu arco-íris nas nuvens. Ele vai ser o sinal da aliança entre mim e a terra.
+**13** eu pus o meu arco-íris^[No hebraico, a palavra usada aqui, keshet, significa tanto "arco" (a arma) quanto "arco-íris".] nas nuvens. Ele vai ser o sinal da aliança entre mim e a terra.
 
 **14** Quando eu trouxer nuvens sobre a terra e o arco-íris aparecer nelas,
 
@@ -486,7 +486,7 @@ status: checked
 
 **26** E disse mais: "Bendito seja o SENHOR, o Deus de Sem! E que Canaã seja escravo dele.
 
-**27** Que Deus dê muito espaço a Jafé, e que Jafé more nas tendas de Sem. E que Canaã seja escravo dele."
+**27** Que Deus dê muito espaço a Jafé,^[No hebraico há um jogo de palavras: "dar espaço" (yaft) soa como o nome Jafé (Yefet).] e que Jafé more nas tendas de Sem. E que Canaã seja escravo dele."
 
 **28** Depois do dilúvio, Noé viveu mais trezentos e cinquenta anos.
 
@@ -542,7 +542,7 @@ status: checked
 
 **24** Arfaxade foi o pai de Salá, e Salá foi o pai de Éber.
 
-**25** Éber teve dois filhos. Um se chamava Pelegue, porque no tempo dele a terra foi dividida. O irmão dele se chamava Joctã.
+**25** Éber teve dois filhos. Um se chamava Pelegue,^[No hebraico, Pelegue soa como a palavra para "divisão".] porque no tempo dele a terra foi dividida. O irmão dele se chamava Joctã.
 
 **26** Joctã foi o pai de Almodá, Selefe, Hazarmavé, Jerá,
 
@@ -576,7 +576,7 @@ status: checked
 
 **8** Assim o SENHOR os espalhou dali para toda a terra. E eles pararam de construir a cidade.
 
-**9** Por isso a cidade foi chamada de Babel, porque ali o SENHOR confundiu a língua do mundo inteiro. E dali o SENHOR espalhou as pessoas por toda a terra.
+**9** Por isso a cidade foi chamada de Babel,^[No hebraico, Babel soa como a palavra balal, que quer dizer "confundir".] porque ali o SENHOR confundiu a língua do mundo inteiro. E dali o SENHOR espalhou as pessoas por toda a terra.
 
 **10** Esta é a história de Sem. Dois anos depois do dilúvio, Sem tinha cem anos quando nasceu o seu filho Arfaxade.
 
@@ -626,11 +626,11 @@ status: checked
 
 ## 12
 
-**1** O SENHOR disse a Abrão: "Saia da sua terra, do meio dos seus parentes e da casa do seu pai. Vá para a terra que eu vou mostrar a você.
+**1** O SENHOR disse a Abrão: "Sai da tua terra, do meio dos teus parentes e da casa do teu pai. Vai para a terra que eu vou te mostrar.
 
-**2** Farei de você um grande povo. Vou abençoar você e tornar o seu nome famoso. E você será uma bênção.
+**2** Farei de ti um grande povo. Vou te abençoar e tornar o teu nome famoso. E tu serás uma bênção.
 
-**3** Vou abençoar os que abençoarem você e vou amaldiçoar quem amaldiçoar você. Por meio de você, todas as famílias da terra serão abençoadas^[Outra tradução possível: "vão se abençoar".]."
+**3** Vou abençoar os que te abençoarem e vou amaldiçoar quem te amaldiçoar. Por meio de ti, todas as famílias da terra serão abençoadas^[Outra tradução possível: "vão se abençoar".]."
 
 **4** Abrão partiu, como o SENHOR tinha dito. E Ló foi com ele. Abrão tinha setenta e cinco anos quando saiu de Harã.
 
@@ -638,7 +638,7 @@ status: checked
 
 **6** Abrão atravessou aquela terra até a cidade de Siquém, até a grande árvore de Moré^[Outra tradução possível: "o carvalho de Moré".]. Naquele tempo, os cananeus moravam na terra.
 
-**7** O SENHOR apareceu a Abrão e disse: "Vou dar esta terra aos seus descendentes". Ali Abrão construiu um altar para o SENHOR, que tinha aparecido a ele.
+**7** O SENHOR apareceu a Abrão e disse: "Vou dar esta terra aos teus descendentes". Ali Abrão construiu um altar para o SENHOR, que tinha aparecido a ele.
 
 **8** Dali Abrão foi para as montanhas que ficam a leste de Betel e armou a sua tenda. Betel ficava a oeste, e a cidade de Ai, a leste. Ali ele construiu um altar para o SENHOR e adorou o SENHOR, chamando o seu nome.
 
@@ -694,15 +694,15 @@ status: checked
 
 **13** Os homens de Sodoma eram maus e pecavam muito contra o SENHOR.
 
-**14** Depois que Ló se separou de Abrão, o SENHOR disse a Abrão: "Do lugar onde você está, olhe bem para o norte, para o sul, para o leste e para o oeste.
+**14** Depois que Ló se separou de Abrão, o SENHOR disse a Abrão: "Do lugar onde estás, olha bem para o norte, para o sul, para o leste e para o oeste.
 
-**15** Toda a terra que você está vendo, eu vou dar a você e aos seus descendentes para sempre.
+**15** Toda a terra que estás vendo, eu vou dar a ti e aos teus descendentes para sempre.
 
-**16** Vou fazer os seus descendentes tão numerosos como o pó da terra. Se alguém puder contar o pó da terra, então poderá contar também os seus descendentes.
+**16** Vou fazer os teus descendentes tão numerosos como o pó da terra. Se alguém puder contar o pó da terra, então poderá contar também os teus descendentes.
 
-**17** Levante-se e ande por toda essa terra, de ponta a ponta, porque eu vou dá-la a você."
+**17** Levanta-te e anda por toda essa terra, de ponta a ponta, porque eu vou dá-la a ti."
 
-**18** Então Abrão mudou o seu acampamento. Foi morar perto das grandes árvores de Manre, em Hebrom. Ali ele construiu um altar para o SENHOR.
+**18** Então Abrão mudou o seu acampamento. Foi morar perto das grandes árvores de Manre,^[Outra tradução possível: "terebintos de Manre".] em Hebrom. Ali ele construiu um altar para o SENHOR.
 
 ## 14
 
@@ -734,7 +734,7 @@ status: checked
 
 **14** Quando Abrão soube que o seu sobrinho tinha sido levado prisioneiro, reuniu os seus homens treinados, nascidos na sua casa. Eram trezentos e dezoito. E perseguiu os inimigos até Dã.
 
-**15** De noite, Abrão dividiu os seus homens, atacou os inimigos e os venceu. Ele os perseguiu até Hobá, que fica ao norte de Damasco.
+**15** De noite, Abrão dividiu os seus homens, atacou os inimigos e os venceu. Ele os perseguiu até Hobá, que fica ao norte^[No hebraico, "norte" está escrito como "à esquerda" (a direção era indicada olhando para o nascer do sol).] de Damasco.
 
 **16** Abrão recuperou tudo o que tinha sido levado. Trouxe de volta também o seu sobrinho Ló com os seus bens, junto com as mulheres e o resto do povo.
 
@@ -756,23 +756,23 @@ status: checked
 
 ## 15
 
-**1** Depois dessas coisas, o SENHOR falou com Abrão numa visão: "Não tenha medo, Abrão. Eu sou o seu escudo. A sua recompensa vai ser muito grande."^[Outra tradução possível: "Eu sou o seu escudo e a sua enorme recompensa."]
+**1** Depois dessas coisas, o SENHOR falou com Abrão numa visão: "Não tenhas medo, Abrão. Eu sou o teu escudo. A tua recompensa vai ser muito grande."^[Outra tradução possível: "Eu sou o teu escudo e a tua enorme recompensa."]
 
-**2** Abrão respondeu: "Senhor DEUS, o que você vai me dar? Eu continuo sem filhos, e quem vai herdar a minha casa^[O texto hebraico desta frase é difícil de entender.] é Eliézer, de Damasco."
+**2** Abrão respondeu: "Senhor DEUS, o que vais me dar? Eu continuo sem filhos, e quem vai herdar a minha casa^[O texto hebraico desta frase é difícil de entender.] é Eliézer, de Damasco."
 
-**3** E Abrão continuou: "Você não me deu filhos. Por isso um servo nascido na minha casa vai ser o meu herdeiro."
+**3** E Abrão continuou: "Tu não me deste filhos. Por isso um servo nascido na minha casa vai ser o meu herdeiro."
 
-**4** Então o SENHOR lhe disse: "Não é ele que vai ser o seu herdeiro. O seu herdeiro vai ser um filho do seu próprio sangue."
+**4** Então o SENHOR lhe disse: "Não é ele que vai ser o teu herdeiro. O teu herdeiro vai ser um filho do teu próprio sangue."
 
-**5** O SENHOR levou Abrão para fora e disse: "Olhe para o céu e conte as estrelas, se é que você consegue contar." E acrescentou: "Assim vão ser os seus descendentes."
+**5** O SENHOR levou Abrão para fora e disse: "Olha para o céu e conta as estrelas, se é que consegues contar." E acrescentou: "Assim vão ser os teus descendentes."
 
 **6** Abrão creu no SENHOR, e por isso o SENHOR o aceitou como justo.
 
-**7** O SENHOR disse ainda: "Eu sou o SENHOR. Fui eu que tirei você de Ur dos caldeus, para dar esta terra a você como herança."
+**7** O SENHOR disse ainda: "Eu sou o SENHOR. Fui eu que te tirei de Ur dos caldeus, para te dar esta terra como herança."
 
 **8** Abrão perguntou: "Senhor DEUS, como posso ter certeza de que vou receber esta terra?"
 
-**9** O SENHOR respondeu: "Traga uma novilha, uma cabra e um carneiro, cada um de três anos, e também uma rolinha e um pombinho."
+**9** O SENHOR respondeu: "Pega uma novilha, uma cabra e um carneiro, cada um de três anos, e também uma rolinha e um pombinho."
 
 **10** Abrão trouxe todos esses animais, cortou cada um pelo meio e pôs as metades uma de frente para a outra. Mas não cortou as aves.
 
@@ -780,17 +780,17 @@ status: checked
 
 **12** Quando o sol estava se pondo, Abrão caiu num sono profundo. De repente, um grande medo e uma escuridão enorme tomaram conta dele.
 
-**13** Então o SENHOR disse a Abrão: "Fique sabendo disto: os seus descendentes vão morar como estrangeiros numa terra que não é deles. Ali vão ser escravos e vão ser maltratados durante quatrocentos anos.
+**13** Então o SENHOR disse a Abrão: "Fica sabendo disto: os teus descendentes vão morar como estrangeiros numa terra que não é deles. Ali vão ser escravos e vão ser maltratados durante quatrocentos anos.
 
 **14** Mas eu vou julgar a nação que vai escravizá-los. Depois disso, eles vão sair de lá levando grandes riquezas.
 
-**15** Você vai se juntar aos seus antepassados em paz e vai ser sepultado depois de uma boa velhice.
+**15** Tu vais te juntar aos teus antepassados em paz e vais ser sepultado depois de uma boa velhice.
 
-**16** Os seus descendentes vão voltar para cá na quarta geração, porque a maldade dos amorreus ainda não chegou ao limite."
+**16** Os teus descendentes vão voltar para cá na quarta geração, porque a maldade dos amorreus ainda não chegou ao limite."
 
 **17** O sol se pôs, e escureceu. Então apareceram um fogareiro soltando fumaça e uma tocha de fogo, que passaram entre os pedaços dos animais.
 
-**18** Naquele dia o SENHOR fez uma aliança com Abrão. Ele disse: "Eu dou esta terra aos seus descendentes, desde o rio do Egito até o grande rio, o rio Eufrates.
+**18** Naquele dia o SENHOR fez uma aliança com Abrão. Ele disse: "Eu dou esta terra aos teus descendentes, desde o rio do Egito até o grande rio, o rio Eufrates.
 
 **19** *É a terra* dos queneus, dos quenezeus, dos cadmoneus,
 
@@ -802,7 +802,7 @@ status: checked
 
 **1** Sarai, a mulher de Abrão, não podia ter filhos. Ela tinha uma escrava egípcia chamada Hagar.
 
-**2** Sarai disse a Abrão: "O SENHOR não me deixou ter filhos. Una-se à minha escrava. Talvez por meio dela eu consiga formar família." E Abrão concordou com Sarai.
+**2** Sarai disse a Abrão: "O SENHOR não me deixou ter filhos. Una-se à minha escrava. Talvez por meio dela eu consiga formar família.^[No hebraico há um jogo de palavras: "formar família" (literalmente "ser edificada") soa como a palavra "filho" (ben).]" E Abrão concordou com Sarai.
 
 **3** Então Sarai pegou Hagar, a sua escrava egípcia, e a entregou como mulher a Abrão, o seu marido. Isso aconteceu depois de dez anos que Abrão morava na terra de Canaã.
 
@@ -814,19 +814,19 @@ status: checked
 
 **7** O Anjo do SENHOR encontrou Hagar no deserto, perto de uma fonte de água que fica no caminho de Sur.
 
-**8** Ele perguntou: "Hagar, escrava de Sarai, de onde você está vindo? Para onde você vai?" Ela respondeu: "Estou fugindo de Sarai, a minha dona."
+**8** Ele perguntou: "Hagar, escrava de Sarai, de onde estás vindo? Para onde vais?" Ela respondeu: "Estou fugindo de Sarai, a minha dona."
 
-**9** O Anjo do SENHOR disse: "Volte para a sua dona e obedeça a ela."
+**9** O Anjo do SENHOR disse: "Volta para a tua dona e obedece a ela."
 
-**10** E o Anjo do SENHOR continuou: "Eu vou dar a você tantos descendentes que ninguém vai conseguir contar."
+**10** E o Anjo do SENHOR continuou: "Eu vou te dar tantos descendentes que ninguém vai conseguir contar."
 
-**11** O Anjo do SENHOR disse ainda: "Você está grávida e vai ter um filho. Você vai dar a ele o nome de Ismael, porque o SENHOR ouviu o seu sofrimento.
+**11** O Anjo do SENHOR disse ainda: "Tu estás grávida e vais ter um filho. Vais dar a ele o nome de Ismael,^[No hebraico, Ismael quer dizer "Deus ouve".] porque o SENHOR ouviu o teu sofrimento.
 
 **12** O seu filho vai ser um homem parecido com um jumento selvagem. Ele vai ser contra todos, e todos vão ser contra ele. E vai viver brigado com todos os seus parentes."^[Outra tradução possível: "vai morar perto de todos os seus parentes".]
 
-**13** Então Hagar deu este nome ao SENHOR, que tinha falado com ela: "Você é El-Roi."^[El-Roi quer dizer "Deus que me vê".] Pois ela disse: "Será que aqui eu vi mesmo aquele que me vê?"^[Outra tradução possível: "Será que eu vi aquele que me vê e ainda estou viva?" O hebraico é difícil.]
+**13** Então Hagar deu este nome ao SENHOR, que tinha falado com ela: "Tu és El-Roi."^[El-Roi quer dizer "Deus que me vê".] Pois ela disse: "Será que aqui eu vi mesmo aquele que me vê?"^[Outra tradução possível: "Será que eu vi aquele que me vê e ainda estou viva?" O hebraico é difícil.]
 
-**14** Por isso o poço recebeu o nome de Beer-Laai-Roi. Ele fica entre Cades e Berede.
+**14** Por isso o poço recebeu o nome de Beer-Laai-Roi.^[Esse nome quer dizer "poço do Vivente que me vê".] Ele fica entre Cades e Berede.
 
 **15** Hagar deu um filho a Abrão, e Abrão pôs nele o nome de Ismael.
 
@@ -834,47 +834,47 @@ status: checked
 
 ## 17
 
-**1** Quando Abrão tinha noventa e nove anos, o SENHOR apareceu a ele e disse: "Eu sou o Deus Todo-Poderoso.^[Em hebraico: El Shaddai.] Viva na minha presença e seja íntegro.
+**1** Quando Abrão tinha noventa e nove anos, o SENHOR apareceu a ele e disse: "Eu sou o Deus Todo-Poderoso.^[Em hebraico: El Shaddai.] Vive na minha presença e sê íntegro.
 
-**2** Eu vou fazer uma aliança entre mim e você. E vou dar a você muitos e muitos descendentes."
+**2** Eu vou fazer uma aliança entre mim e ti. E vou te dar muitos e muitos descendentes."
 
 **3** Abrão se curvou, encostando o rosto no chão. E Deus continuou:
 
-**4** "Esta é a aliança que eu faço com você: você vai ser pai de muitas nações.
+**4** "Esta é a aliança que eu faço contigo: tu vais ser pai de muitas nações.
 
-**5** Você não vai mais se chamar Abrão. O seu nome agora é Abraão, porque eu fiz de você pai de muitas nações.
+**5** Tu não vais mais te chamar Abrão. O teu nome agora é Abraão,^[No hebraico, Abraão soa como a expressão "pai de multidão".] porque eu fiz de ti pai de muitas nações.
 
-**6** Eu vou dar a você muitíssimos descendentes. Deles vou formar nações, e alguns deles vão ser reis.
+**6** Eu vou te dar muitíssimos descendentes. Deles vou formar nações, e alguns deles vão ser reis.
 
-**7** Vou manter a minha aliança com você e com os seus descendentes, de geração em geração. É uma aliança para sempre. Eu vou ser o seu Deus e o Deus dos seus descendentes.
+**7** Vou manter a minha aliança contigo e com os teus descendentes, de geração em geração. É uma aliança para sempre. Eu vou ser o teu Deus e o Deus dos teus descendentes.
 
-**8** Esta terra de Canaã, onde você agora vive como estrangeiro, eu vou dar a você e aos seus descendentes para sempre. E eu vou ser o Deus deles."
+**8** Esta terra de Canaã, onde agora vives como estrangeiro, eu vou dar a ti e aos teus descendentes para sempre. E eu vou ser o Deus deles."
 
-**9** Deus disse também a Abraão: "Você e os seus descendentes devem guardar a minha aliança, de geração em geração.
+**9** Deus disse também a Abraão: "Tu e os teus descendentes devem guardar a minha aliança, de geração em geração.
 
-**10** Esta é a minha aliança com você e com os seus descendentes, e vocês devem obedecer a ela: todo homem e todo menino entre vocês deve ser circuncidado.
+**10** Esta é a minha aliança com vocês e com os teus descendentes, e vocês devem obedecer a ela: todo homem e todo menino entre vocês deve ser circuncidado.
 
 **11** Vocês devem cortar a pele da ponta do órgão sexual. Esse vai ser o sinal da aliança entre mim e vocês.
 
-**12** De geração em geração, todo menino deve ser circuncidado quando tiver oito dias de vida. Isso vale também para os meninos nascidos na casa de vocês e para os escravos comprados de estrangeiros, que não são descendentes de vocês.
+**12** De geração em geração, todo menino deve ser circuncidado quando tiver oito dias de vida. Isso vale também para os meninos nascidos na casa de vocês e para os escravos comprados de estrangeiros, que não são teus descendentes.
 
-**13** Todos devem ser circuncidados: o que nasceu na sua casa e o que foi comprado com o seu dinheiro. Assim a minha aliança vai ficar marcada no corpo de vocês como uma aliança para sempre.
+**13** Todos devem ser circuncidados: o que nasceu na tua casa e o que foi comprado com o teu dinheiro. Assim a minha aliança vai ficar marcada no corpo de vocês como uma aliança para sempre.
 
 **14** O homem que não for circuncidado vai ser eliminado do meio do seu povo, porque quebrou a minha aliança."
 
-**15** Deus disse ainda a Abraão: "Sarai, a sua mulher, não vai mais se chamar Sarai. Agora o nome dela é Sara.
+**15** Deus disse ainda a Abraão: "Sarai, a tua mulher, não vai mais se chamar Sarai. Agora o nome dela é Sara.
 
-**16** Eu vou abençoá-la e vou dar a você um filho por meio dela. Vou abençoá-la, sim. Ela vai ser mãe de nações, e dela vão sair reis de povos."
+**16** Eu vou abençoá-la e vou te dar um filho por meio dela. Vou abençoá-la, sim. Ela vai ser mãe de nações, e dela vão sair reis de povos."
 
 **17** Abraão se curvou, com o rosto no chão, e riu. Ele pensou: "Como pode um homem de cem anos ter um filho? E Sara, com noventa anos, ainda vai poder dar à luz?"
 
-**18** Então Abraão disse a Deus: "Que Ismael viva na sua presença!"
+**18** Então Abraão disse a Deus: "Que Ismael viva na tua presença!"
 
-**19** Deus respondeu: "Não. Sara, a sua mulher, vai dar a você um filho, e você vai chamá-lo de Isaque. Com ele eu vou manter a minha aliança, uma aliança para sempre, com ele e com os descendentes dele.
+**19** Deus respondeu: "Não. Sara, a tua mulher, vai te dar um filho, e tu vais chamá-lo de Isaque.^[Isaque quer dizer "ele ri"; veja o versículo 17.] Com ele eu vou manter a minha aliança, uma aliança para sempre, com ele e com os descendentes dele.
 
-**20** Quanto a Ismael, eu ouvi o seu pedido. Vou abençoá-lo e vou dar a ele muitos e muitos descendentes. Ele vai ser pai de doze príncipes, e dele vou fazer uma grande nação.
+**20** Quanto a Ismael, eu ouvi o teu pedido. Vou abençoá-lo e vou dar a ele muitos e muitos descendentes. Ele vai ser pai de doze príncipes, e dele vou fazer uma grande nação.
 
-**21** Mas a minha aliança eu vou manter com Isaque, o filho que Sara vai dar a você no ano que vem, por este tempo."
+**21** Mas a minha aliança eu vou manter com Isaque, o filho que Sara vai te dar no ano que vem, por este tempo."
 
 **22** Quando acabou de falar com Abraão, Deus subiu e se afastou dele.
 
@@ -900,7 +900,7 @@ status: checked
 
 **5** Vou trazer também um pouco de pão para vocês recuperarem as forças. Depois vocês podem seguir viagem, pois foi para isso que passaram pela casa deste seu servo." Eles responderam: "Está bem. Faça como você disse."
 
-**6** Abraão correu para a tenda onde Sara estava e disse: "Depressa! Pegue uns quinze quilos da melhor farinha, amasse e faça pães."
+**6** Abraão correu para a tenda onde Sara estava e disse: "Depressa! Pegue uns quinze quilos da melhor farinha,^[No hebraico, a medida usada é o seá, cerca de sete litros; aqui eram três seás, uns quinze quilos de farinha.] amasse e faça pães."
 
 **7** Depois correu até o gado, escolheu um bezerro novo e gordo e o entregou a um servo, que se apressou em prepará-lo.
 
@@ -908,7 +908,7 @@ status: checked
 
 **9** Eles perguntaram: "Onde está Sara, a sua mulher?" Abraão respondeu: "Está ali na tenda."
 
-**10** Um deles disse: "No ano que vem, por este tempo, eu vou voltar, e Sara, a sua mulher, vai ter um filho." Sara estava escutando na entrada da tenda, atrás dele.
+**10** Um deles disse: "No ano que vem, por este tempo, eu vou voltar, e Sara, a tua mulher, vai ter um filho." Sara estava escutando na entrada da tenda, atrás dele.
 
 **11** Abraão e Sara já eram bem velhos, e Sara já tinha passado da idade de ter filhos.
 
@@ -918,7 +918,7 @@ status: checked
 
 **14** Existe alguma coisa impossível para o SENHOR? No tempo certo, no ano que vem, eu vou voltar, e Sara vai ter um filho."
 
-**15** Sara ficou com medo e negou: "Eu não ri." Mas ele disse: "Você riu, sim."
+**15** Sara ficou com medo e negou: "Eu não ri." Mas ele disse: "Tu riste, sim."
 
 **16** Os homens se levantaram dali e olharam para baixo, na direção de Sodoma. Abraão foi com eles, para se despedir deles no caminho.
 
@@ -926,33 +926,33 @@ status: checked
 
 **18** Abraão vai se tornar uma nação grande e poderosa, e por meio dele todas as nações da terra vão ser abençoadas.^[Outra tradução possível: "vão abençoar a si mesmas".]
 
-**19** Eu o escolhi para que ele mande os seus filhos e os seus descendentes guardarem o caminho do SENHOR e fazerem o que é justo e direito. Assim o SENHOR vai cumprir tudo o que prometeu a Abraão."
+**19** Eu o escolhi^[No hebraico, "escolhi" está escrito como "conheci".] para que ele mande os seus filhos e os seus descendentes guardarem o caminho do SENHOR e fazerem o que é justo e direito. Assim o SENHOR vai cumprir tudo o que prometeu a Abraão."
 
 **20** Então o SENHOR disse: "O clamor contra Sodoma e Gomorra é grande, e o pecado deles é muito grave.
 
 **21** Vou descer para ver se eles fizeram mesmo tudo o que dizem as queixas que chegaram até mim. Se não for assim, eu vou saber."
 
-**22** Os homens saíram dali e foram para Sodoma, mas Abraão continuou de pé diante do SENHOR.
+**22** Os homens saíram dali e foram para Sodoma, mas Abraão continuou de pé diante do SENHOR.^[Uma tradição antiga de copistas diz que o texto original dizia o contrário: "mas o SENHOR continuou de pé diante de Abraão".]
 
-**23** Abraão chegou mais perto e perguntou: "Você vai mesmo destruir o justo junto com o mau?
+**23** Abraão chegou mais perto e perguntou: "Tu vais mesmo destruir o justo junto com o mau?
 
-**24** Talvez haja cinquenta justos na cidade. Você vai destruí-la mesmo assim? Não vai poupar a cidade por causa dos cinquenta justos que moram nela?
+**24** Talvez haja cinquenta justos na cidade. Tu vais destruí-la mesmo assim? Não vais poupar a cidade por causa dos cinquenta justos que moram nela?
 
-**25** Não pode ser que você faça uma coisa dessas: matar o justo junto com o mau, tratando os dois do mesmo jeito! Isso, não! Será que o Juiz de toda a terra não vai agir com justiça?"
+**25** Não pode ser que tu faças uma coisa dessas: matar o justo junto com o mau, tratando os dois do mesmo jeito! Isso, não! Será que o Juiz de toda a terra não vai agir com justiça?"
 
 **26** O SENHOR respondeu: "Se eu encontrar cinquenta justos na cidade de Sodoma, vou poupar a cidade inteira por causa deles."
 
 **27** Abraão continuou: "Eu sei que sou apenas pó e cinza, mas tomei coragem para falar com o Senhor.
 
-**28** Talvez faltem cinco para completar os cinquenta justos. Você vai destruir a cidade inteira por causa de cinco?" Ele respondeu: "Se eu encontrar ali quarenta e cinco, não vou destruir a cidade."
+**28** Talvez faltem cinco para completar os cinquenta justos. Tu vais destruir a cidade inteira por causa de cinco?" Ele respondeu: "Se eu encontrar ali quarenta e cinco, não vou destruir a cidade."
 
 **29** Abraão insistiu: "Talvez só se encontrem ali quarenta." Ele respondeu: "Por causa dos quarenta, eu não vou fazer isso."
 
-**30** Abraão disse: "Não fique irado, Senhor, se eu continuar falando. Talvez só se encontrem ali trinta." Ele respondeu: "Se eu encontrar ali trinta, não vou fazer isso."
+**30** Abraão disse: "Não fiques irado, Senhor, se eu continuar falando. Talvez só se encontrem ali trinta." Ele respondeu: "Se eu encontrar ali trinta, não vou fazer isso."
 
 **31** Abraão continuou: "Tomei coragem para falar com o Senhor. Talvez só se encontrem ali vinte." Ele respondeu: "Por causa dos vinte, não vou destruir a cidade."
 
-**32** Por fim Abraão disse: "Não fique irado, Senhor. Vou falar só mais uma vez. Talvez só se encontrem ali dez." Ele respondeu: "Por causa dos dez, não vou destruir a cidade."
+**32** Por fim Abraão disse: "Não fiques irado, Senhor. Vou falar só mais uma vez. Talvez só se encontrem ali dez." Ele respondeu: "Por causa dos dez, não vou destruir a cidade."
 
 **33** Quando acabou de falar com Abraão, o SENHOR foi embora, e Abraão voltou para o lugar onde morava.
 
@@ -966,7 +966,7 @@ status: checked
 
 **4** Antes de eles irem se deitar, os homens da cidade de Sodoma cercaram a casa. Eram todos os homens da cidade, dos mais novos aos mais velhos, sem faltar nenhum.
 
-**5** Eles gritaram para Ló: "Onde estão os homens que chegaram à sua casa esta noite? Traga esses homens aqui para nós. Queremos ter relações com eles."
+**5** Eles gritaram para Ló: "Onde estão os homens que chegaram à sua casa esta noite? Traga esses homens aqui para nós. Queremos ter relações com eles.^[No hebraico, a expressão usada é "para que os conheçamos".]"
 
 **6** Ló saiu da casa, fechou a porta atrás de si
 
@@ -1000,7 +1000,7 @@ status: checked
 
 **21** Ele respondeu: "Está bem. Vou atender também esse seu pedido. Não vou destruir a cidade de que você falou.
 
-**22** Fuja depressa para lá, porque eu não posso fazer nada enquanto você não chegar." Por isso a cidade recebeu o nome de Zoar.
+**22** Fuja depressa para lá, porque eu não posso fazer nada enquanto você não chegar." Por isso a cidade recebeu o nome de Zoar.^[No hebraico, Zoar soa como a palavra para "pequena".]
 
 **23** O sol estava nascendo sobre a terra quando Ló entrou em Zoar.
 
@@ -1030,9 +1030,9 @@ status: checked
 
 **36** Assim as duas filhas de Ló ficaram grávidas do próprio pai.
 
-**37** A mais velha teve um filho e pôs nele o nome de Moabe. Ele é o antepassado dos moabitas de hoje.
+**37** A mais velha teve um filho e pôs nele o nome de Moabe.^[No hebraico, Moabe soa como a expressão "do pai".] Ele é o antepassado dos moabitas de hoje.
 
-**38** A mais nova também teve um filho e o chamou de Ben-Ami. Ele é o antepassado dos amonitas de hoje.
+**38** A mais nova também teve um filho e o chamou de Ben-Ami.^[Ben-Ami quer dizer "filho do meu povo".] Ele é o antepassado dos amonitas de hoje.
 
 ## 20
 
@@ -1040,15 +1040,15 @@ status: checked
 
 **2** Ali Abraão dizia que Sara, a sua mulher, era irmã dele. Então Abimeleque, o rei de Gerar, mandou buscar Sara e a tomou para si.
 
-**3** Mas, de noite, Deus falou com Abimeleque num sonho. Deus disse: "Você vai morrer por causa dessa mulher que você tomou. Ela é casada."
+**3** Mas, de noite, Deus falou com Abimeleque num sonho. Deus disse: "Tu vais morrer por causa dessa mulher que tomaste. Ela é casada."
 
-**4** Abimeleque ainda não havia tocado nela. Por isso respondeu: "Senhor, você mataria gente inocente?
+**4** Abimeleque ainda não havia tocado nela. Por isso respondeu: "Senhor, matarias gente inocente?
 
 **5** O próprio Abraão me disse: 'Ela é minha irmã'. E ela também disse: 'Ele é meu irmão'. Eu fiz isso com o coração sincero. Não fiz nada de errado."
 
-**6** No sonho, Deus respondeu: "Eu sei que você fez isso com o coração sincero. Fui eu mesmo que não deixei você pecar contra mim. Por isso não permiti que você tocasse nela.
+**6** No sonho, Deus respondeu: "Eu sei que fizeste isso com o coração sincero. Fui eu mesmo que não te deixei pecar contra mim. Por isso não permiti que tocasses nela.
 
-**7** Agora devolva a mulher desse homem. Ele é profeta. Ele vai orar por você, e você vai viver. Mas, se você não devolver a mulher, saiba que vai morrer, você e todos os seus."
+**7** Agora devolve a mulher desse homem. Ele é profeta. Ele vai orar por ti, e tu vais viver. Mas, se não devolveres a mulher, fica sabendo que vais morrer, tu e todos os teus."
 
 **8** Abimeleque se levantou de madrugada e chamou todos os seus servos. Contou tudo a eles, e os homens ficaram com muito medo.
 
@@ -1060,7 +1060,7 @@ status: checked
 
 **12** Além disso, ela é mesmo minha irmã. É filha do meu pai, mas não da minha mãe. E ela se tornou minha mulher.
 
-**13** Quando Deus me mandou sair da casa do meu pai e andar de terra em terra, eu disse a ela: 'Assim você vai mostrar o seu amor fiel por mim: em todo lugar aonde chegarmos, diga que eu sou seu irmão.'"
+**13** Quando Deus me mandou sair da casa do meu pai e andar de terra em terra,^[No hebraico, o verbo "mandou sair" está no plural, talvez porque Abraão fala de Deus com respeito, como quem fala de um rei.] eu disse a ela: 'Assim você vai mostrar o seu amor fiel por mim: em todo lugar aonde chegarmos, diga que eu sou seu irmão.'"
 
 **14** Então Abimeleque pegou ovelhas, bois, servos e servas e os deu a Abraão. E devolveu Sara, a mulher dele.
 
@@ -1084,7 +1084,7 @@ status: checked
 
 **5** Abraão tinha cem anos quando o seu filho Isaque nasceu.
 
-**6** Sara disse: "Deus me fez rir. E todos os que souberem disso vão rir comigo."
+**6** Sara disse: "Deus me fez rir.^[O nome Isaque quer dizer "ele ri".] E todos os que souberem disso vão rir comigo."
 
 **7** E disse mais: "Quem diria a Abraão que Sara ainda ia amamentar filhos? Mas eu dei a ele um filho na velhice dele."
 
@@ -1096,9 +1096,9 @@ status: checked
 
 **11** Abraão ficou muito triste com isso, porque o menino também era seu filho.
 
-**12** Mas Deus disse a Abraão: "Não fique triste por causa do menino e da sua escrava. Faça tudo o que Sara disser. Pois é por meio de Isaque que você vai ter os descendentes que prometi.
+**12** Mas Deus disse a Abraão: "Não fiques triste por causa do menino e da tua escrava. Escuta tudo o que Sara disser. Pois é por meio de Isaque que tu vais ter os descendentes que prometi.
 
-**13** Mas do filho da escrava eu também vou fazer uma nação, porque ele é seu filho."
+**13** Mas do filho da escrava eu também vou fazer uma nação, porque ele é teu filho."
 
 **14** Abraão se levantou de madrugada. Pegou pão e um couro cheio de água e os pôs nos ombros de Agar. Entregou a ela o menino e a mandou embora. Ela partiu e andou perdida pelo deserto de Berseba.
 
@@ -1106,9 +1106,9 @@ status: checked
 
 **16** Depois foi sentar-se sozinha longe dali, à distância de um tiro de flecha. Ela pensava: "Não quero ver o menino morrer." Sentada ali, ela começou a chorar alto.
 
-**17** Deus ouviu o choro do menino. E o anjo de Deus, lá do céu, chamou Agar e disse: "O que você tem, Agar? Não tenha medo. Deus ouviu o choro do menino aí onde ele está.
+**17** Deus ouviu o choro do menino. E o anjo de Deus, lá do céu, chamou Agar e disse: "O que tens, Agar? Não tenhas medo. Deus ouviu o choro do menino aí onde ele está.
 
-**18** Levante-se, ajude o menino a ficar de pé e segure-o pela mão. Eu vou fazer dele uma grande nação."
+**18** Levanta-te, ajuda o menino a ficar de pé e segura-o pela mão. Eu vou fazer dele uma grande nação."
 
 **19** Então Deus abriu os olhos de Agar, e ela viu um poço de água. Ela foi, encheu o couro de água e deu de beber ao menino.
 
@@ -1134,11 +1134,11 @@ status: checked
 
 **30** Abraão respondeu: "Aceite estas sete ovelhinhas da minha mão. Elas são a prova de que fui eu que cavei este poço."
 
-**31** Por isso aquele lugar se chama Berseba. Pois foi ali que os dois fizeram um juramento.
+**31** Por isso aquele lugar se chama Berseba.^[No hebraico, Berseba soa como "poço do juramento" e também como "poço dos sete".] Pois foi ali que os dois fizeram um juramento.
 
 **32** Assim eles fizeram um acordo em Berseba. Depois Abimeleque e Ficol, o comandante do seu exército, voltaram para a terra dos filisteus.
 
-**33** Abraão plantou uma árvore, uma tamargueira, em Berseba. E ali ele adorou o SENHOR, o Deus Eterno.
+**33** Abraão plantou uma árvore, uma tamargueira, em Berseba. E ali ele adorou o SENHOR, o Deus Eterno.^[No hebraico, esse nome é El Olam.]
 
 **34** Abraão ainda morou muito tempo na terra dos filisteus.
 
@@ -1146,7 +1146,7 @@ status: checked
 
 **1** Algum tempo depois, Deus pôs Abraão à prova. Deus o chamou: "Abraão!" Ele respondeu: "Aqui estou."
 
-**2** Então Deus disse: "Pegue Isaque, o seu único filho, aquele que você ama. Vá com ele até a terra de Moriá. Ali me ofereça o seu filho em sacrifício, como oferta totalmente queimada, sobre um dos montes que eu vou mostrar a você."
+**2** Então Deus disse: "Pega Isaque, o teu único filho, aquele que tu amas. Vai com ele até a terra de Moriá. Ali me oferece o teu filho em sacrifício, como oferta totalmente queimada,^[No hebraico, esse tipo de oferta se chama holocausto: um sacrifício totalmente queimado sobre o altar.] sobre um dos montes que eu vou te mostrar."
 
 **3** Abraão se levantou de madrugada e preparou o seu jumento. Levou com ele dois servos e o seu filho Isaque. Cortou lenha para a oferta queimada e partiu para o lugar que Deus tinha indicado.
 
@@ -1166,19 +1166,19 @@ status: checked
 
 **11** Mas o anjo do SENHOR o chamou lá do céu: "Abraão! Abraão!" Ele respondeu: "Aqui estou."
 
-**12** O anjo disse: "Não machuque o menino. Não faça nada com ele. Agora eu sei que você teme a Deus, pois não me negou o seu único filho."
+**12** O anjo disse: "Não machuques o menino. Não faças nada com ele. Agora eu sei que tu temes a Deus, pois não me negaste o teu único filho."
 
 **13** Abraão olhou e viu atrás dele um carneiro preso pelos chifres num arbusto.^[Em muitos manuscritos: "viu um carneiro preso".] Ele foi lá, pegou o carneiro e o ofereceu como oferta queimada, no lugar do seu filho.
 
-**14** Abraão deu àquele lugar o nome de "O SENHOR Providencia". Por isso até hoje se diz: "No monte do SENHOR Deus providencia."^[Outra tradução possível: "No monte do SENHOR ele é visto."]
+**14** Abraão deu àquele lugar o nome de "O SENHOR Providencia".^[No hebraico, esse nome é YHWH-Yireh, que quer dizer "o SENHOR vai providenciar" ou "o SENHOR vai ver".] Por isso até hoje se diz: "No monte do SENHOR Deus providencia."^[Outra tradução possível: "No monte do SENHOR ele é visto."]
 
 **15** O anjo do SENHOR chamou Abraão do céu pela segunda vez
 
-**16** e disse: "Você fez isso e não me negou o seu único filho. Por isso eu juro por mim mesmo, diz o SENHOR:
+**16** e disse: "Tu fizeste isso e não me negaste o teu único filho. Por isso eu juro por mim mesmo, diz o SENHOR:
 
-**17** Vou abençoar você de verdade. Vou fazer os seus descendentes tão numerosos como as estrelas do céu e como a areia da praia do mar. Eles vão conquistar as cidades dos seus inimigos.^[Hebraico: "vão possuir a porta dos seus inimigos".]
+**17** Vou te abençoar de verdade. Vou fazer os teus descendentes tão numerosos como as estrelas do céu e como a areia da praia do mar. Eles vão conquistar as cidades dos seus inimigos.^[Hebraico: "vão possuir a porta dos seus inimigos".]
 
-**18** Por meio dos seus descendentes, todas as nações da terra vão ser abençoadas.^[Outra tradução possível: "vão abençoar a si mesmas".] Isso porque você me obedeceu."
+**18** Por meio dos teus descendentes, todas as nações da terra vão ser abençoadas.^[Outra tradução possível: "vão abençoar a si mesmas".] Isso porque tu me obedeceste."
 
 **19** Então Abraão voltou para onde estavam os servos, e juntos foram para Berseba. E Abraão ficou morando em Berseba.
 
@@ -1198,13 +1198,13 @@ status: checked
 
 **2** Ela morreu em Quiriate-Arba, que hoje é Hebrom, na terra de Canaã. Abraão chorou muito a morte de Sara.
 
-**3** Depois Abraão saiu de perto do corpo da sua mulher e foi falar com os hititas. Ele disse:
+**3** Depois Abraão saiu de perto do corpo da sua mulher e foi falar com os hititas.^[No hebraico, "hititas" é literalmente "filhos de Hete"; o mesmo vale para os versículos seguintes.] Ele disse:
 
 **4** "Eu sou apenas um estrangeiro que mora entre vocês. Vendam-me um terreno aqui, para que eu possa sepultar a minha mulher."
 
 **5** Os hititas responderam a Abraão:
 
-**6** "Ouça, meu senhor. Para nós, você é um grande príncipe. Sepulte a sua mulher no melhor dos nossos túmulos. Nenhum de nós vai negar a você um túmulo para sepultar a sua mulher."
+**6** "Ouça, meu senhor. Para nós, você é um grande príncipe.^[No hebraico, a expressão é "príncipe de Deus", ou seja, um príncipe muito poderoso.] Sepulte a sua mulher no melhor dos nossos túmulos. Nenhum de nós vai negar a você um túmulo para sepultar a sua mulher."
 
 **7** Abraão se levantou e se curvou diante dos hititas, o povo daquela terra.
 
@@ -1238,7 +1238,7 @@ status: checked
 
 **1** Abraão já estava bem velho, e o SENHOR o tinha abençoado em tudo.
 
-**2** Um dia, Abraão chamou o servo mais velho da sua casa, que cuidava de tudo o que ele tinha, e disse: "Ponha a mão debaixo da minha coxa
+**2** Um dia, Abraão chamou o servo mais velho da sua casa, que cuidava de tudo o que ele tinha, e disse: "Ponha a mão debaixo da minha coxa^[Esse gesto tornava um juramento mais solene.]
 
 **3** e jure pelo SENHOR, o Deus do céu e da terra, que você não vai buscar esposa para o meu filho entre as filhas dos cananeus, no meio dos quais eu moro.
 
@@ -1248,21 +1248,21 @@ status: checked
 
 **6** Abraão respondeu: "Cuidado! Nunca leve o meu filho de volta para lá.
 
-**7** O SENHOR, o Deus do céu, me tirou da casa do meu pai e da minha terra natal. Ele me prometeu com juramento: 'Vou dar esta terra aos seus descendentes.' Ele vai enviar o seu anjo adiante de você, e você vai conseguir lá uma esposa para o meu filho.
+**7** O SENHOR, o Deus do céu, me tirou da casa do meu pai e da minha terra natal. Ele me prometeu com juramento: 'Vou dar esta terra aos teus descendentes.' Ele vai enviar o seu anjo adiante de você, e você vai conseguir lá uma esposa para o meu filho.
 
 **8** Se a mulher não quiser vir com você, você fica livre deste juramento. Somente não leve o meu filho de volta para lá."
 
 **9** Então o servo pôs a mão debaixo da coxa de Abraão, o seu senhor, e jurou fazer o que ele tinha pedido.
 
-**10** O servo pegou dez camelos do seu senhor e partiu. Levava também muitos presentes valiosos do seu senhor. Ele foi para a Mesopotâmia, para a cidade onde Naor morava.
+**10** O servo pegou dez camelos do seu senhor e partiu. Levava também muitos presentes valiosos do seu senhor. Ele foi para a Mesopotâmia,^[No hebraico, o nome dessa região é Arã-Naaraim.] para a cidade onde Naor morava.
 
 **11** Era o fim da tarde, a hora em que as mulheres saem para buscar água. O servo fez os camelos se ajoelharem perto do poço, fora da cidade.
 
-**12** E ele orou assim: "SENHOR, Deus do meu senhor Abraão, faça com que tudo dê certo para mim hoje. Mostre o seu amor fiel ao meu senhor Abraão.
+**12** E ele orou assim: "SENHOR, Deus do meu senhor Abraão, deixa tudo dar certo para mim hoje. Mostra o teu amor fiel ao meu senhor Abraão.
 
 **13** Estou aqui em pé, junto à fonte, e as moças da cidade estão vindo buscar água.
 
-**14** Eu vou dizer a uma delas: 'Por favor, abaixe o seu pote para eu beber.' Se ela responder: 'Beba, e eu vou dar água também aos seus camelos', que seja essa a moça que você escolheu para o seu servo Isaque. Assim vou saber que você mostrou amor fiel ao meu senhor."
+**14** Eu vou dizer a uma delas: 'Por favor, abaixe o seu pote para eu beber.' Se ela responder: 'Beba, e eu vou dar água também aos seus camelos', que seja essa a moça que tu escolheste para o teu servo Isaque. Assim vou saber que mostraste amor fiel ao meu senhor."
 
 **15** Ele ainda não tinha acabado de orar quando Rebeca chegou, com o pote no ombro. Ela era filha de Betuel. Betuel era filho de Milca, a mulher de Naor, o irmão de Abraão.
 
@@ -1318,7 +1318,7 @@ status: checked
 
 **41** Se você for até a minha família e eles não quiserem entregar a moça, você fica livre do juramento.'
 
-**42** Hoje eu cheguei à fonte e orei: 'SENHOR, Deus do meu senhor Abraão, faça dar certo esta viagem que estou fazendo.
+**42** Hoje eu cheguei à fonte e orei: 'SENHOR, Deus do meu senhor Abraão, deixa dar certo esta viagem que estou fazendo.
 
 **43** Estou aqui em pé, junto à fonte. Vou dizer a uma moça que vier buscar água: Por favor, me dê um pouco da água do seu pote.
 
@@ -1330,7 +1330,7 @@ status: checked
 
 **47** Então eu perguntei: 'De quem você é filha?' Ela respondeu: 'Sou filha de Betuel, o filho que Milca deu a Naor.' Aí eu coloquei a argola no nariz dela e as pulseiras nos braços dela.
 
-**48** Eu me ajoelhei e adorei o SENHOR. Louvei o SENHOR, o Deus do meu senhor Abraão. Pois ele me guiou pelo caminho certo, para buscar para o filho do meu senhor uma moça da família do irmão dele.
+**48** Eu me ajoelhei e adorei o SENHOR. Louvei o SENHOR, o Deus do meu senhor Abraão. Pois ele me guiou pelo caminho certo, para buscar para o filho do meu senhor uma moça da família do irmão dele.^[Rebeca era neta de Naor, o irmão de Abraão; "filha" aqui indica um descendente, não uma filha direta.]
 
 **49** Agora me digam: vocês vão mostrar amor fiel e verdadeiro ao meu senhor? Se não, digam também. Assim eu saberei o que fazer."
 
@@ -1416,21 +1416,21 @@ status: checked
 
 **22** Os meninos brigavam dentro da barriga dela. Então ela disse: "Se é assim, por que isso está acontecendo comigo?"^[O hebraico aqui é difícil. Outra tradução possível: "por que eu continuo vivendo?"] E foi perguntar ao SENHOR.
 
-**23** O SENHOR respondeu: "Duas nações estão na sua barriga. Dois povos vão sair de você e vão se separar. Um povo será mais forte que o outro, e o mais velho vai servir ao mais novo."
+**23** O SENHOR respondeu: "Duas nações estão na tua barriga. Dois povos vão sair de ti e vão se separar. Um povo será mais forte que o outro, e o mais velho vai servir ao mais novo."
 
 **24** Chegou o dia do parto, e Rebeca teve gêmeos.
 
-**25** O primeiro a nascer era ruivo, com o corpo todo coberto de pelos, como um casaco. Por isso deram a ele o nome de Esaú.
+**25** O primeiro a nascer era ruivo, com o corpo todo coberto de pelos, como um casaco. Por isso deram a ele o nome de Esaú.^[No hebraico, "pelos" (sear) lembra Seir, a região onde Esaú morou, e "ruivo" (admoni) antecipa o nome Edom, que ele recebeu mais tarde.]
 
-**26** Depois nasceu o irmão dele. A mão dele segurava o calcanhar de Esaú. Por isso deram a ele o nome de Jacó. Isaque tinha sessenta anos quando eles nasceram.
+**26** Depois nasceu o irmão dele. A mão dele segurava o calcanhar de Esaú. Por isso deram a ele o nome de Jacó.^[No hebraico, Jacó (Yaaqov) soa como "calcanhar" (aqev) e como o verbo "agarrar pelo calcanhar", isto é, suplantar.] Isaque tinha sessenta anos quando eles nasceram.
 
-**27** Os meninos cresceram. Esaú virou um bom caçador e vivia no campo. Jacó era um homem tranquilo e morava em tendas.
+**27** Os meninos cresceram. Esaú virou um bom caçador e vivia no campo. Jacó era um homem tranquilo^[No hebraico, a palavra usada é tam, que quer dizer "íntegro" ou "completo".] e morava em tendas.
 
 **28** Isaque gostava mais de Esaú, porque gostava de comer carne de caça. Mas Rebeca gostava mais de Jacó.
 
 **29** Um dia, Jacó estava preparando um ensopado. Esaú chegou do campo, muito cansado.
 
-**30** Esaú disse a Jacó: "Estou muito cansado. Me deixe comer um pouco dessa comida vermelha." Por isso Esaú também foi chamado de Edom.
+**30** Esaú disse a Jacó: "Estou muito cansado. Me deixe comer um pouco dessa comida vermelha." Por isso Esaú também foi chamado de Edom.^[No hebraico, Edom soa como a palavra adom, "vermelho".]
 
 **31** Jacó respondeu: "Primeiro venda para mim os seus direitos de filho mais velho."
 
@@ -1444,11 +1444,11 @@ status: checked
 
 **1** Houve fome naquela terra, como já tinha acontecido no tempo de Abraão. Então Isaque foi para Gerar, onde morava Abimeleque, rei dos filisteus.
 
-**2** O SENHOR apareceu a Isaque e disse: "Não desça para o Egito. Fique na terra que eu vou mostrar a você.
+**2** O SENHOR apareceu a Isaque e disse: "Não desças para o Egito. Fica na terra que eu vou te mostrar.
 
-**3** More nesta terra. Eu estarei com você e vou abençoar você. Vou dar todas estas terras a você e aos seus descendentes. Assim vou cumprir a promessa que fiz com juramento a Abraão, o seu pai.
+**3** Mora nesta terra. Eu estarei contigo e vou te abençoar. Vou dar todas estas terras a ti e aos teus descendentes. Assim vou cumprir a promessa que fiz com juramento a Abraão, o teu pai.
 
-**4** Vou fazer os seus descendentes tão numerosos como as estrelas do céu. Vou dar a eles todas estas terras. E, por meio dos seus descendentes, todas as nações da terra serão abençoadas.
+**4** Vou fazer os teus descendentes tão numerosos como as estrelas do céu. Vou dar a eles todas estas terras. E, por meio dos teus descendentes, todas as nações da terra serão abençoadas.
 
 **5** Vou fazer isso porque Abraão me obedeceu. Ele guardou as minhas ordens, os meus mandamentos, as minhas regras e as minhas leis."
 
@@ -1456,7 +1456,7 @@ status: checked
 
 **7** Quando os homens do lugar perguntavam sobre a mulher dele, Isaque dizia: "Ela é minha irmã." Ele tinha medo de dizer que era a sua mulher. Pensava: "Rebeca é bonita. Os homens daqui podem me matar para ficar com ela."
 
-**8** Isaque já estava morando ali fazia muito tempo. Um dia, Abimeleque, o rei dos filisteus, olhou pela janela e viu Isaque acariciando Rebeca, a sua mulher.
+**8** Isaque já estava morando ali fazia muito tempo. Um dia, Abimeleque, o rei dos filisteus, olhou pela janela e viu Isaque acariciando Rebeca,^[No hebraico, o verbo usado aqui (metsacheq, "acariciar, brincar") soa parecido com o nome Isaque, que quer dizer "ele ri".] a sua mulher.
 
 **9** Então Abimeleque chamou Isaque e disse: "Está claro que ela é a sua mulher! Por que você disse que era a sua irmã?" Isaque respondeu: "Eu pensei que poderiam me matar por causa dela."
 
@@ -1480,15 +1480,15 @@ status: checked
 
 **19** Os empregados de Isaque cavaram no vale e encontraram um poço de água boa, que brotava da terra.
 
-**20** Mas os pastores de Gerar brigaram com os pastores de Isaque. Eles diziam: "Essa água é nossa." Por isso Isaque deu ao poço o nome de Eseque, porque ali brigaram com ele.
+**20** Mas os pastores de Gerar brigaram com os pastores de Isaque. Eles diziam: "Essa água é nossa." Por isso Isaque deu ao poço o nome de Eseque,^[Eseque quer dizer "briga".] porque ali brigaram com ele.
 
-**21** Os empregados cavaram outro poço, e houve briga por causa dele também. Por isso Isaque o chamou de Sitna.
+**21** Os empregados cavaram outro poço, e houve briga por causa dele também. Por isso Isaque o chamou de Sitna.^[Sitna quer dizer "inimizade".]
 
-**22** Isaque saiu dali e cavou mais um poço. Por causa desse não houve briga. Então ele o chamou de Reobote e disse: "Agora o SENHOR nos deu espaço, e vamos crescer nesta terra."
+**22** Isaque saiu dali e cavou mais um poço. Por causa desse não houve briga. Então ele o chamou de Reobote^[Reobote quer dizer "espaços abertos".] e disse: "Agora o SENHOR nos deu espaço, e vamos crescer nesta terra."
 
 **23** Dali Isaque subiu para Berseba.
 
-**24** Naquela noite, o SENHOR apareceu a ele e disse: "Eu sou o Deus de Abraão, o seu pai. Não tenha medo, porque eu estou com você. Vou abençoar você e dar a você muitos descendentes, por causa de Abraão, o meu servo."
+**24** Naquela noite, o SENHOR apareceu a ele e disse: "Eu sou o Deus de Abraão, o teu pai. Não tenhas medo, porque eu estou contigo. Vou te abençoar e te dar muitos descendentes, por causa de Abraão, o meu servo."
 
 **25** Isaque construiu ali um altar e ali adorou o SENHOR. Armou ali a sua tenda, e os seus empregados começaram a cavar um poço.
 
@@ -1506,7 +1506,7 @@ status: checked
 
 **32** Naquele mesmo dia, os empregados de Isaque chegaram com notícias do poço que estavam cavando. Eles disseram: "Encontramos água!"
 
-**33** Isaque deu ao poço o nome de Seba. Por isso a cidade se chama Berseba até hoje.
+**33** Isaque deu ao poço o nome de Seba.^[No hebraico, Seba (Shivá) soa como a palavra para "juramento" e também como a palavra para "sete".] Por isso a cidade se chama Berseba até hoje.
 
 **34** Quando Esaú tinha quarenta anos, casou com Judite, filha de Beeri, o heteu. Casou também com Basemate, filha de Elom, o heteu.
 
@@ -1584,7 +1584,7 @@ status: checked
 
 **35** Mas Isaque disse: "O seu irmão veio, me enganou e tomou a bênção que era sua."
 
-**36** Esaú disse: "É por isso que o nome dele é Jacó! Ele já me enganou duas vezes. Primeiro tomou os meus direitos de filho mais velho. Agora tomou a minha bênção." E perguntou: "Você não guardou nenhuma bênção para mim?"
+**36** Esaú disse: "É por isso que o nome dele é Jacó!^[No hebraico, o verbo "enganar" (aqav) soa como o nome Jacó.] Ele já me enganou duas vezes. Primeiro tomou os meus direitos de filho mais velho. Agora tomou a minha bênção." E perguntou: "Você não guardou nenhuma bênção para mim?"
 
 **37** Isaque respondeu: "Eu já fiz dele o seu chefe. Fiz de todos os irmãos servos dele. Garanti a ele trigo e vinho. O que ainda posso fazer por você, meu filho?"
 
@@ -1632,11 +1632,11 @@ status: checked
 
 **12** Então Jacó sonhou. Ele viu uma escada^[Outra tradução possível: "uma escadaria".] que ia da terra até o céu. E os anjos de Deus subiam e desciam por ela.
 
-**13** O SENHOR estava em pé ao lado dele^[Outra tradução possível: "em pé no alto da escada".] e disse: "Eu sou o SENHOR, o Deus do seu pai Abraão e o Deus de Isaque. Vou dar a você e aos seus descendentes esta terra onde você está deitado.
+**13** O SENHOR estava em pé ao lado dele^[Outra tradução possível: "em pé no alto da escada".] e disse: "Eu sou o SENHOR, o Deus do teu pai Abraão e o Deus de Isaque. Vou dar a ti e aos teus descendentes esta terra onde tu estás deitado.
 
-**14** Os seus descendentes vão ser tantos como o pó da terra. Você vai se espalhar para o oeste e para o leste, para o norte e para o sul. E, por meio de você e dos seus descendentes, todas as famílias da terra vão ser abençoadas.
+**14** Os teus descendentes vão ser tantos como o pó da terra. Tu vais te espalhar para o oeste e para o leste, para o norte e para o sul. E, por meio de ti e dos teus descendentes, todas as famílias da terra vão ser abençoadas.
 
-**15** Eu estou com você. Vou proteger você aonde você for e vou trazer você de volta para esta terra. Não vou abandonar você até fazer tudo o que prometi."
+**15** Eu estou contigo. Vou te proteger aonde fores e vou te trazer de volta para esta terra. Não vou te abandonar até fazer tudo o que prometi."
 
 **16** Jacó acordou e disse: "O SENHOR está mesmo neste lugar, e eu não sabia!"
 
@@ -1644,13 +1644,13 @@ status: checked
 
 **18** No dia seguinte, bem cedo, Jacó pegou a pedra que tinha usado como travesseiro. Colocou a pedra em pé, como uma coluna, e derramou azeite em cima dela.
 
-**19** E deu àquele lugar o nome de Betel. Antes a cidade se chamava Luz.
+**19** E deu àquele lugar o nome de Betel.^[Betel quer dizer "casa de Deus".] Antes a cidade se chamava Luz.
 
 **20** Então Jacó fez uma promessa: "Se Deus estiver comigo, se me proteger nesta viagem e me der comida e roupa,
 
 **21** e se eu voltar em paz para a casa do meu pai, então o SENHOR será o meu Deus.
 
-**22** Esta pedra que coloquei em pé será a casa de Deus. E, de tudo o que você me der, eu vou dar a décima parte para você."
+**22** Esta pedra que coloquei em pé será a casa de Deus. E, de tudo o que tu me deres, eu vou dar a décima parte para ti."
 
 ## 29
 
@@ -1676,7 +1676,7 @@ status: checked
 
 **11** Depois Jacó beijou Raquel e chorou bem alto.
 
-**12** Jacó contou a Raquel que era parente do pai dela e filho de Rebeca. Raquel correu para contar ao pai.
+**12** Jacó contou a Raquel que era parente do pai dela^[No hebraico, a palavra usada é literalmente "irmão".] e filho de Rebeca. Raquel correu para contar ao pai.
 
 **13** Quando Labão ouviu as notícias sobre Jacó, o filho da sua irmã, correu ao encontro dele. Ele abraçou Jacó, o beijou e o levou para casa. Ali Jacó contou a Labão tudo o que tinha acontecido.
 
@@ -1714,15 +1714,15 @@ status: checked
 
 **30** Jacó dormiu também com Raquel. E ele amava Raquel mais do que Lia. E trabalhou para Labão mais sete anos.
 
-**31** O SENHOR viu que Lia era desprezada e fez com que ela pudesse ter filhos. Mas Raquel não podia ter filhos.
+**31** O SENHOR viu que Lia era desprezada^[No hebraico, a palavra usada é literalmente "odiada".] e fez com que ela pudesse ter filhos. Mas Raquel não podia ter filhos.
 
-**32** Lia ficou grávida e teve um filho. Ela deu a ele o nome de Rúben, porque disse: "O SENHOR viu o meu sofrimento. Agora o meu marido vai me amar."
+**32** Lia ficou grávida e teve um filho. Ela deu a ele o nome de Rúben,^[No hebraico, Rúben (Reuven) soa como "vejam, um filho" e também lembra a frase "ele viu a minha aflição".] porque disse: "O SENHOR viu o meu sofrimento. Agora o meu marido vai me amar."
 
-**33** Lia ficou grávida de novo e teve outro filho. Ela disse: "O SENHOR ouviu que eu sou desprezada e me deu mais este filho." E deu a ele o nome de Simeão.
+**33** Lia ficou grávida de novo e teve outro filho. Ela disse: "O SENHOR ouviu que eu sou desprezada e me deu mais este filho." E deu a ele o nome de Simeão.^[No hebraico, Simeão (Shimon) soa como o verbo "ouvir" (shama).]
 
-**34** Lia ficou grávida de novo e teve mais um filho. Ela disse: "Agora o meu marido vai se apegar a mim, porque eu dei três filhos a ele." Por isso o menino recebeu o nome de Levi.
+**34** Lia ficou grávida de novo e teve mais um filho. Ela disse: "Agora o meu marido vai se apegar a mim, porque eu dei três filhos a ele." Por isso o menino recebeu o nome de Levi.^[No hebraico, Levi soa como o verbo "apegar-se" (lavah).]
 
-**35** Lia ficou grávida mais uma vez e teve outro filho. Ela disse: "Desta vez vou louvar o SENHOR." Por isso deu ao menino o nome de Judá. Depois disso, Lia parou de ter filhos.
+**35** Lia ficou grávida mais uma vez e teve outro filho. Ela disse: "Desta vez vou louvar o SENHOR." Por isso deu ao menino o nome de Judá.^[No hebraico, Judá (Yehudá) soa como o verbo "louvar" (yadah).] Depois disso, Lia parou de ter filhos.
 
 ## 30
 
@@ -1730,29 +1730,29 @@ status: checked
 
 **2** Jacó ficou irado com Raquel e respondeu: "Por acaso eu estou no lugar de Deus? É ele quem não deixa você ter filhos."
 
-**3** Raquel disse: "Aqui está Bilá, a minha escrava. Durma com ela. Assim ela vai dar à luz sobre os meus joelhos, e os filhos dela vão contar como meus. Por meio dela, eu também vou formar família."
+**3** Raquel disse: "Aqui está Bilá, a minha escrava. Durma com ela. Assim ela vai dar à luz sobre os meus joelhos, e os filhos dela vão contar como meus. Por meio dela, eu também vou formar família.^[Na época, dar à luz sobre os joelhos de outra pessoa era um gesto de adoção.]"
 
 **4** E Raquel deu a sua escrava Bilá a Jacó como mulher. E Jacó dormiu com ela.
 
 **5** Bilá ficou grávida e deu um filho a Jacó.
 
-**6** Então Raquel disse: "Deus me fez justiça. Ele ouviu o meu pedido e me deu um filho." Por isso ela pôs nele o nome de Dã.
+**6** Então Raquel disse: "Deus me fez justiça. Ele ouviu o meu pedido e me deu um filho." Por isso ela pôs nele o nome de Dã.^[No hebraico, Dã soa como a palavra dananni, "ele me fez justiça".]
 
 **7** Bilá, a escrava de Raquel, ficou grávida de novo. E deu a Jacó um segundo filho.
 
-**8** Raquel disse: "Lutei uma luta tremenda com a minha irmã e venci." E pôs no menino o nome de Naftali.
+**8** Raquel disse: "Lutei uma luta tremenda com a minha irmã e venci." E pôs no menino o nome de Naftali.^[No hebraico, a frase é "lutas de Deus lutei", um jeito de dizer "uma luta tremenda"; Naftali soa como niftalti, "lutei".]
 
 **9** Lia viu que tinha parado de ter filhos. Então pegou a sua escrava Zilpa e a deu a Jacó como mulher.
 
 **10** E Zilpa, a escrava de Lia, deu um filho a Jacó.
 
-**11** Lia disse: "Chegou a boa sorte!" E pôs no menino o nome de Gade.
+**11** Lia disse: "Chegou a boa sorte!" E pôs no menino o nome de Gade.^[No hebraico, Gade soa como a palavra gad, "sorte".]
 
 **12** Zilpa, a escrava de Lia, deu a Jacó um segundo filho.
 
-**13** Lia disse: "Como eu sou feliz! As mulheres vão dizer que eu sou feliz." E pôs no menino o nome de Aser.
+**13** Lia disse: "Como eu sou feliz! As mulheres vão dizer que eu sou feliz." E pôs no menino o nome de Aser.^[No hebraico, Aser soa como a palavra osher, "felicidade".]
 
-**14** Na época da colheita do trigo, Rúben saiu ao campo e achou umas plantas chamadas mandrágoras. Ele as levou para Lia, a sua mãe. Então Raquel pediu a Lia: "Por favor, me dê algumas das mandrágoras do seu filho."
+**14** Na época da colheita do trigo, Rúben saiu ao campo e achou umas plantas chamadas mandrágoras.^[Na época, acreditava-se que a mandrágora, uma planta de raiz cheirosa, ajudava a mulher a engravidar.] Ele as levou para Lia, a sua mãe. Então Raquel pediu a Lia: "Por favor, me dê algumas das mandrágoras do seu filho."
 
 **15** Lia respondeu: "Você acha pouco ter tomado o meu marido? Agora quer tomar também as mandrágoras do meu filho?" Raquel disse: "Está bem. Em troca das mandrágoras do seu filho, Jacó vai dormir com você esta noite."
 
@@ -1760,11 +1760,11 @@ status: checked
 
 **17** Deus ouviu Lia. Ela ficou grávida e deu a Jacó o quinto filho.
 
-**18** Lia disse: "Deus me recompensou, porque eu dei a minha escrava ao meu marido." E pôs no menino o nome de Issacar.
+**18** Lia disse: "Deus me recompensou, porque eu dei a minha escrava ao meu marido." E pôs no menino o nome de Issacar.^[No hebraico, Issacar soa como a palavra sakar, "salário" ou "recompensa".]
 
 **19** Lia ficou grávida de novo e deu a Jacó o sexto filho.
 
-**20** Lia disse: "Deus me deu um belo presente. Agora o meu marido vai me honrar,^[Outra tradução possível: "vai morar comigo".] porque eu dei seis filhos a ele." E pôs no menino o nome de Zebulom.
+**20** Lia disse: "Deus me deu um belo presente. Agora o meu marido vai me honrar,^[Outra tradução possível: "vai morar comigo".] porque eu dei seis filhos a ele." E pôs no menino o nome de Zebulom.^[No hebraico, Zebulom soa como as palavras zabad, "presentear", e zabal, "honrar".]
 
 **21** Depois Lia teve uma filha e pôs nela o nome de Diná.
 
@@ -1772,7 +1772,7 @@ status: checked
 
 **23** Raquel ficou grávida e teve um filho. E disse: "Deus tirou a minha vergonha."
 
-**24** Ela pôs no menino o nome de José e disse: "Que o SENHOR me dê ainda mais um filho."
+**24** Ela pôs no menino o nome de José^[No hebraico, José (Yosef) soa como "que ele acrescente".] e disse: "Que o SENHOR me dê ainda mais um filho."
 
 **25** Depois que Raquel deu à luz José, Jacó disse a Labão: "Deixe eu ir embora. Quero voltar para o meu lugar, para a minha terra.
 
@@ -1818,7 +1818,7 @@ status: checked
 
 **2** Jacó também percebeu que Labão já não o tratava como antes.
 
-**3** Então o SENHOR disse a Jacó: "Volte para a terra dos seus pais, para a sua família. Eu estarei com você."
+**3** Então o SENHOR disse a Jacó: "Volta para a terra dos teus pais, para a tua família. Eu estarei contigo."
 
 **4** Jacó mandou chamar Raquel e Lia ao campo, onde estava o rebanho dele.
 
@@ -1836,9 +1836,9 @@ status: checked
 
 **11** No sonho, o Anjo de Deus me chamou: 'Jacó!' Eu respondi: 'Aqui estou.'
 
-**12** Ele disse: 'Levante os olhos e veja: todos os bodes que estão cruzando com as fêmeas são listrados, salpicados e pintados. Pois eu tenho visto tudo o que Labão faz com você.
+**12** Ele disse: 'Levanta os olhos e vê: todos os bodes que estão cruzando com as fêmeas são listrados, salpicados e pintados. Pois eu tenho visto tudo o que Labão faz contigo.
 
-**13** Eu sou o Deus de Betel, onde você derramou azeite sobre uma coluna de pedra e me fez uma promessa. Agora levante-se, saia desta terra e volte para a sua terra natal.'"
+**13** Eu sou o Deus de Betel, onde tu derramaste azeite sobre uma coluna de pedra e me fizeste uma promessa. Agora levanta-te, sai desta terra e volta para a tua terra natal.'"
 
 **14** Raquel e Lia responderam: "Será que ainda temos alguma parte na herança da casa do nosso pai? Não temos.
 
@@ -1850,9 +1850,9 @@ status: checked
 
 **18** Levou todo o seu rebanho e todos os bens que tinha juntado em Padã-Arã. E partiu para a terra de Canaã, onde morava Isaque, o seu pai.
 
-**19** Labão tinha saído para cortar a lã das suas ovelhas. Enquanto isso, Raquel roubou os ídolos que o pai dela guardava em casa.
+**19** Labão tinha saído para cortar a lã das suas ovelhas. Enquanto isso, Raquel roubou os ídolos que o pai dela guardava em casa.^[No hebraico, esses ídolos se chamam terafins, imagens usadas em cultos e adivinhações dentro de casa.]
 
-**20** E Jacó enganou Labão, o arameu: fugiu sem contar nada a ele.
+**20** E Jacó enganou Labão, o arameu: fugiu sem contar nada a ele.^[No hebraico, a frase é literalmente "roubou o coração de Labão".]
 
 **21** Jacó fugiu com tudo o que tinha. Atravessou o rio *Eufrates* e seguiu na direção dos montes de Gileade.
 
@@ -1860,7 +1860,7 @@ status: checked
 
 **23** Então Labão reuniu os seus parentes e perseguiu Jacó durante sete dias de viagem. E o alcançou nos montes de Gileade.
 
-**24** Mas, de noite, Deus veio num sonho a Labão, o arameu, e disse: "Cuidado! Não diga nada a Jacó, nem bem nem mal."
+**24** Mas, de noite, Deus veio num sonho a Labão, o arameu, e disse: "Cuidado! Não digas nada a Jacó, nem bem nem mal."
 
 **25** Labão alcançou Jacó. Jacó tinha armado a sua tenda nos montes. E Labão acampou ali também, nos montes de Gileade, com os seus parentes.
 
@@ -1870,7 +1870,7 @@ status: checked
 
 **28** Você nem deixou que eu beijasse os meus netos e as minhas filhas. Você agiu como um tolo.
 
-**29** Eu tenho poder para fazer mal a vocês. Mas ontem de noite o Deus do pai de vocês me disse: 'Cuidado! Não diga nada a Jacó, nem bem nem mal.'
+**29** Eu tenho poder para fazer mal a vocês. Mas ontem de noite o Deus do pai de vocês me disse: 'Cuidado! Não digas nada a Jacó, nem bem nem mal.'
 
 **30** Está bem, você foi embora porque estava com saudade da casa do seu pai. Mas por que roubou os meus deuses?"
 
@@ -1896,7 +1896,7 @@ status: checked
 
 **41** Assim passei vinte anos na sua casa. Trabalhei catorze anos para casar com as suas duas filhas e seis anos pelo seu rebanho. E você mudou o meu salário dez vezes.
 
-**42** Se o Deus do meu pai, o Deus de Abraão, o Deus a quem Isaque teme, não estivesse comigo, você teria me mandado embora de mãos vazias. Mas Deus viu o meu sofrimento e o meu trabalho duro. Por isso, ontem de noite ele julgou a nossa causa."
+**42** Se o Deus do meu pai, o Deus de Abraão, o Deus a quem Isaque teme,^[No hebraico, esse título é "o Temor de Isaque", um dos nomes usados para Deus.] não estivesse comigo, você teria me mandado embora de mãos vazias. Mas Deus viu o meu sofrimento e o meu trabalho duro. Por isso, ontem de noite ele julgou a nossa causa."
 
 **43** Labão respondeu: "As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos. Tudo o que você está vendo é meu. Mas o que é que eu posso fazer hoje por estas minhas filhas e pelos filhos que elas tiveram?
 
@@ -1906,11 +1906,11 @@ status: checked
 
 **46** E disse aos parentes: "Juntem pedras." Eles pegaram pedras e fizeram um monte. E comeram ali, sobre o monte de pedras.
 
-**47** Labão deu ao monte o nome de Jegar-Saaduta. E Jacó o chamou de Galeede.
+**47** Labão deu ao monte o nome de Jegar-Saaduta. E Jacó o chamou de Galeede.^[Os dois nomes significam "monte do testemunho": o primeiro em aramaico, o segundo em hebraico.]
 
 **48** Labão disse: "Este monte de pedras é hoje testemunha entre mim e você." Por isso o lugar recebeu o nome de Galeede.
 
-**49** E recebeu também o nome de Mispá, porque Labão disse: "Que o SENHOR vigie a mim e a você, quando estivermos longe um do outro.
+**49** E recebeu também o nome de Mispá,^[No hebraico, Mispá quer dizer "posto de vigia" e soa como a palavra "vigiar" (yitsef).] porque Labão disse: "Que o SENHOR vigie a mim e a você, quando estivermos longe um do outro.
 
 **50** Se você maltratar as minhas filhas, ou tomar outras mulheres além delas, lembre: mesmo que ninguém esteja vendo, Deus é testemunha entre mim e você."
 
@@ -1918,17 +1918,17 @@ status: checked
 
 **52** Este monte e esta coluna são testemunhas: eu não vou passar deste monte para o seu lado para fazer o mal, e você não vai passar deste monte e desta coluna para o meu lado para fazer o mal.
 
-**53** Que o Deus de Abraão e o Deus de Naor, o Deus do pai deles, julgue entre nós." E Jacó jurou pelo Deus a quem o seu pai Isaque temia.
+**53** Que o Deus de Abraão e o Deus de Naor, o Deus do pai deles, julgue entre nós.^[No hebraico, o verbo "julgue" está no plural, talvez por respeito, como quando se fala de Deus com um título de honra.]" E Jacó jurou pelo Deus a quem o seu pai Isaque temia.
 
 **54** Depois Jacó ofereceu um sacrifício ali nos montes. E convidou os parentes para comer. Eles comeram e passaram a noite nos montes.
 
 ## 32
 
-**1** Labão se levantou de madrugada, beijou os netos e as filhas e os abençoou. Depois foi embora, de volta para o lugar dele.
+**1** Labão se levantou de madrugada, beijou os netos e as filhas e os abençoou. Depois foi embora, de volta para o lugar dele.^[Em muitas Bíblias em português este versículo aparece como 31.55; aqui a numeração segue o texto hebraico, e os versículos seguintes deste capítulo ficam um número à frente.]
 
 **2** Jacó seguiu o seu caminho. E anjos de Deus vieram ao encontro dele.
 
-**3** Quando Jacó os viu, disse: "Este é o acampamento de Deus." E pôs naquele lugar o nome de Maanaim.
+**3** Quando Jacó os viu, disse: "Este é o acampamento de Deus." E pôs naquele lugar o nome de Maanaim.^[Maanaim quer dizer "dois acampamentos".]
 
 **4** Jacó enviou mensageiros na frente dele para falar com Esaú, o seu irmão, que estava na terra de Seir, na região de Edom.
 
@@ -1942,13 +1942,13 @@ status: checked
 
 **9** Ele pensou: "Se Esaú atacar um grupo, o outro poderá escapar."
 
-**10** Então Jacó orou: "Deus do meu pai Abraão, Deus do meu pai Isaque! SENHOR, você me disse: 'Volte para a sua terra e para a sua família, e eu farei o bem a você.'
+**10** Então Jacó orou: "Deus do meu pai Abraão, Deus do meu pai Isaque! SENHOR, tu me disseste: 'Volta para a tua terra e para a tua família, e eu te farei o bem.'
 
-**11** Eu não mereço todo o amor fiel e toda a fidelidade que você tem mostrado a mim, seu servo. Quando atravessei este rio Jordão, eu tinha só o meu cajado. Agora me tornei estes dois grupos.
+**11** Eu não mereço todo o amor fiel e toda a fidelidade que tens mostrado a mim, teu servo. Quando atravessei este rio Jordão, eu tinha só o meu cajado. Agora me tornei estes dois grupos.
 
-**12** Livre-me, por favor, do meu irmão Esaú. Tenho medo de que ele venha e nos ataque, matando até as mães com os filhos.
+**12** Livra-me, por favor, do meu irmão Esaú. Tenho medo de que ele venha e nos ataque, matando até as mães com os filhos.
 
-**13** Você mesmo prometeu: 'Eu farei o bem a você. Os seus descendentes serão como a areia do mar, tão numerosos que ninguém consegue contar.'"
+**13** Tu mesmo prometeste: 'Eu te farei o bem. Os teus descendentes serão como a areia do mar, tão numerosos que ninguém consegue contar.'"
 
 **14** Jacó passou ali aquela noite. Depois separou, daquilo que tinha, um presente para o seu irmão Esaú:
 
@@ -1980,11 +1980,11 @@ status: checked
 
 **28** O homem perguntou: "Qual é o seu nome?" Ele respondeu: "Jacó."
 
-**29** Então o homem disse: "Você não vai mais se chamar Jacó. O seu nome agora é Israel, porque você lutou com Deus e com homens e venceu."
+**29** Então o homem disse: "Você não vai mais se chamar Jacó. O seu nome agora é Israel,^[No hebraico, Israel está ligado às palavras sarita, "você lutou", e El, "Deus".] porque você lutou com Deus e com homens e venceu."
 
 **30** Jacó pediu: "Diga o seu nome, por favor." Mas o homem respondeu: "Por que você pergunta o meu nome?" E ali ele abençoou Jacó.
 
-**31** Jacó pôs naquele lugar o nome de Peniel, porque disse: "Eu vi Deus face a face, e continuo vivo."
+**31** Jacó pôs naquele lugar o nome de Peniel,^[Peniel quer dizer "face de Deus".] porque disse: "Eu vi Deus face a face, e continuo vivo."
 
 **32** O sol estava nascendo quando Jacó atravessou Peniel. E ele ia mancando por causa da coxa.
 
@@ -2012,7 +2012,7 @@ status: checked
 
 **10** Mas Jacó insistiu: "Não! Se você me recebe bem, aceite este presente das minhas mãos. Pois ver o seu rosto foi como ver o rosto de Deus, de tão bem que você me recebeu.
 
-**11** Aceite, por favor, o presente que eu trouxe para você. Pois Deus tem sido bom comigo, e eu tenho tudo o que preciso." Jacó insistiu tanto que Esaú aceitou.
+**11** Aceite, por favor, o presente^[No hebraico, a palavra usada é literalmente "a minha bênção".] que eu trouxe para você. Pois Deus tem sido bom comigo, e eu tenho tudo o que preciso." Jacó insistiu tanto que Esaú aceitou.
 
 **12** Então Esaú disse: "Vamos seguir viagem, e eu vou junto com você."
 
@@ -2024,7 +2024,7 @@ status: checked
 
 **16** Naquele mesmo dia, Esaú voltou pelo seu caminho para Seir.
 
-**17** Mas Jacó foi para Sucote. Ali construiu uma casa para si e fez abrigos para os animais. Por isso o lugar se chama Sucote.
+**17** Mas Jacó foi para Sucote. Ali construiu uma casa para si e fez abrigos para os animais. Por isso o lugar se chama Sucote.^[Sucote quer dizer "abrigos".]
 
 **18** Jacó chegou bem^[Outra tradução possível: "chegou a Salém, cidade de Siquém".] à cidade de Siquém, na terra de Canaã, quando voltava de Padã-Arã. E acampou em frente da cidade.
 
@@ -2098,7 +2098,7 @@ status: checked
 
 ## 35
 
-**1** Deus disse a Jacó: "Levante-se, suba a Betel e more lá. Faça ali um altar para o Deus que apareceu a você quando você estava fugindo do seu irmão Esaú."
+**1** Deus disse a Jacó: "Levanta-te, sobe a Betel e mora lá. Farás ali um altar para o Deus que apareceu a ti quando tu estavas fugindo do teu irmão Esaú."
 
 **2** Então Jacó disse à sua família e a todos os que estavam com ele: "Joguem fora os deuses estrangeiros que vocês têm. Purifiquem-se e troquem de roupa.
 
@@ -2110,17 +2110,17 @@ status: checked
 
 **6** Jacó chegou a Luz, que é Betel, na terra de Canaã. Com ele estava todo o povo que o acompanhava.
 
-**7** Ali ele construiu um altar e deu ao lugar o nome de El-Betel, porque foi ali que Deus apareceu a ele quando fugia do seu irmão.
+**7** Ali ele construiu um altar e deu ao lugar o nome de El-Betel,^[El-Betel quer dizer "Deus de Betel".] porque foi ali que Deus apareceu a ele quando fugia do seu irmão.
 
-**8** Débora, a mulher que tinha criado Rebeca, morreu. Ela foi sepultada perto de Betel, debaixo do carvalho. Por isso aquele carvalho recebeu o nome de Alom-Bacute.
+**8** Débora, a mulher que tinha criado Rebeca, morreu. Ela foi sepultada perto de Betel, debaixo do carvalho. Por isso aquele carvalho recebeu o nome de Alom-Bacute.^[Alom-Bacute quer dizer "carvalho do choro".]
 
 **9** Deus apareceu outra vez a Jacó, quando ele estava voltando de Padã-Arã, e o abençoou.
 
-**10** Deus disse a ele: "O seu nome é Jacó. Mas você não vai mais ser chamado de Jacó. O seu nome agora será Israel." Assim Deus deu a ele o nome de Israel.
+**10** Deus disse a ele: "O teu nome é Jacó. Mas tu não vais mais ser chamado de Jacó. O teu nome agora será Israel." Assim Deus deu a ele o nome de Israel.
 
-**11** Deus também disse: "Eu sou o Deus Todo-Poderoso. Tenha muitos filhos e aumente em número. De você vão nascer uma nação e um grupo de nações. E reis vão sair de você.
+**11** Deus também disse: "Eu sou o Deus Todo-Poderoso. Tem muitos filhos e aumenta em número. De ti vão nascer uma nação e um grupo de nações. E reis vão sair de ti.
 
-**12** A terra que dei a Abraão e a Isaque, eu dou a você. E depois de você, eu a darei aos seus descendentes."
+**12** A terra que dei a Abraão e a Isaque, eu dou a ti. E depois de ti, eu a darei aos teus descendentes."
 
 **13** Depois Deus subiu e se retirou do lugar onde tinha falado com Jacó.
 
@@ -2132,13 +2132,13 @@ status: checked
 
 **17** Na pior hora do parto, a parteira disse a ela: "Não tenha medo. Você está tendo mais um filho."
 
-**18** Raquel estava morrendo. Com o último suspiro, ela deu ao menino o nome de Benoni. Mas o pai o chamou de Benjamim.
+**18** Raquel estava morrendo. Com o último suspiro, ela deu ao menino o nome de Benoni.^[Benoni quer dizer "filho do meu sofrimento"; Benjamim quer dizer "filho da mão direita".] Mas o pai o chamou de Benjamim.
 
 **19** Raquel morreu e foi sepultada no caminho de Efrata, que é Belém.
 
 **20** Jacó colocou uma coluna sobre a sepultura dela. Essa coluna marca a sepultura de Raquel até hoje.
 
-**21** Israel partiu dali e armou a sua tenda depois de Migdal-Éder.
+**21** Israel partiu dali e armou a sua tenda depois de Migdal-Éder.^[Migdal-Éder quer dizer "torre do rebanho".]
 
 **22** Enquanto Israel morava naquela região, Rúben foi e se deitou com Bila, a concubina do seu pai. E Israel ficou sabendo. Os filhos de Jacó eram doze.
 
@@ -2314,7 +2314,7 @@ status: checked
 
 **34** Jacó rasgou as suas roupas, vestiu roupa de luto e chorou a morte do seu filho por muitos dias.
 
-**35** Todos os seus filhos e todas as suas filhas vieram consolá-lo, mas ele não aceitou consolo. Ele dizia: "Vou descer chorando ao mundo dos mortos, para junto do meu filho." E continuou chorando por José.
+**35** Todos os seus filhos e todas as suas filhas vieram consolá-lo, mas ele não aceitou consolo. Ele dizia: "Vou descer chorando ao mundo dos mortos,^[No hebraico, esse lugar se chama Sheol.] para junto do meu filho." E continuou chorando por José.
 
 **36** Enquanto isso, no Egito, os medanitas^[No hebraico: medanitas, provavelmente o mesmo povo dos midianitas do v. 28.] venderam José a Potifar, oficial de Faraó e capitão da guarda.
 
@@ -2360,7 +2360,7 @@ status: checked
 
 **20** Judá mandou o cabrito pelo seu amigo de Adulão, para pegar de volta a garantia que estava com a mulher. Mas o amigo não a encontrou.
 
-**21** Ele perguntou aos homens do lugar: "Onde está a prostituta que ficava em Enaim, na beira do caminho?" Eles responderam: "Nunca houve prostituta nenhuma por aqui."
+**21** Ele perguntou aos homens do lugar: "Onde está a prostituta^[No hebraico há uma palavra diferente aqui (qedeshah, "prostituta de templo") da usada no versículo 15.] que ficava em Enaim, na beira do caminho?" Eles responderam: "Nunca houve prostituta nenhuma por aqui."
 
 **22** Ele voltou a Judá e disse: "Não a encontrei. E os homens do lugar disseram que nunca houve prostituta nenhuma por lá."
 
@@ -2376,7 +2376,7 @@ status: checked
 
 **28** Durante o parto, um deles pôs a mão para fora. A parteira pegou a mão dele e amarrou nela um fio vermelho, dizendo: "Este saiu primeiro."
 
-**29** Mas ele puxou a mão de volta, e foi o irmão dele que saiu. Então a parteira disse: "Como você conseguiu abrir caminho para sair!" E ele recebeu o nome de Perez.
+**29** Mas ele puxou a mão de volta, e foi o irmão dele que saiu. Então a parteira disse: "Como você conseguiu abrir caminho para sair!" E ele recebeu o nome de Perez.^[No hebraico, Perez lembra o verbo que significa "abrir brecha", "romper".]
 
 **30** Depois saiu o irmão, que estava com o fio vermelho na mão. E ele recebeu o nome de Zerá.
 
@@ -2454,7 +2454,7 @@ status: checked
 
 **12** José disse: "O significado é este: os três ramos são três dias.
 
-**13** Daqui a três dias, Faraó vai soltar você e devolver o seu cargo. Você vai entregar a taça na mão dele, como fazia antes, quando era o copeiro dele.
+**13** Daqui a três dias, Faraó vai soltar você e devolver o seu cargo.^[No hebraico, a expressão é "levantar a sua cabeça", um jeito de dizer que alguém volta a ocupar um lugar de honra.] Você vai entregar a taça na mão dele, como fazia antes, quando era o copeiro dele.
 
 **14** Quando tudo estiver bem com você, lembre-se de mim. Trate-me com amor fiel: fale de mim a Faraó e me tire desta prisão.
 
@@ -2466,7 +2466,7 @@ status: checked
 
 **18** José respondeu: "O significado é este: os três cestos são três dias.
 
-**19** Daqui a três dias, Faraó vai mandar cortar a sua cabeça e pendurar o seu corpo numa árvore. E as aves vão comer a sua carne."
+**19** Daqui a três dias, Faraó vai mandar cortar a sua cabeça^[No hebraico há um jogo de palavras com o versículo 13: lá, "levantar a cabeça" significa devolver a alguém a sua posição; aqui, a mesma expressão é usada para dizer que a cabeça será cortada.] e pendurar o seu corpo numa árvore. E as aves vão comer a sua carne."
 
 **20** Três dias depois era o aniversário de Faraó. Ele deu uma festa para todos os seus servos. Diante deles, mandou trazer o chefe dos copeiros e o chefe dos padeiros.
 
@@ -2556,7 +2556,7 @@ status: checked
 
 **39** E Faraó disse a José: "Foi Deus quem mostrou tudo isso a você. Por isso não há ninguém tão inteligente e sábio como você.
 
-**40** Você vai ser o chefe do meu palácio, e todo o meu povo vai obedecer às suas ordens. Só eu, no trono, serei maior do que você."
+**40** Você vai ser o chefe do meu palácio, e todo o meu povo vai obedecer às suas ordens.^[No hebraico, a frase é literalmente "pela sua boca todo o meu povo se beijará", um jeito de dizer que todos vão se submeter a você.] Só eu, no trono, serei maior do que você."
 
 **41** Faraó disse ainda a José: "Veja! Eu coloco você como governador de toda a terra do Egito."
 
@@ -2566,7 +2566,7 @@ status: checked
 
 **44** Faraó disse a José: "Eu sou Faraó. Mas, sem a sua permissão, ninguém vai levantar a mão nem o pé em toda a terra do Egito."
 
-**45** Faraó deu a José o nome de Zafenate-Paneia. E deu a ele, como esposa, Asenate, filha de Potífera, sacerdote de Om. E José saiu para percorrer a terra do Egito.
+**45** Faraó deu a José o nome de Zafenate-Paneia.^[Esse é um nome egípcio; não se sabe ao certo o que ele significa.] E deu a ele, como esposa, Asenate, filha de Potífera, sacerdote de Om. E José saiu para percorrer a terra do Egito.
 
 **46** José tinha trinta anos quando se apresentou a Faraó, o rei do Egito. Ele saiu da presença de Faraó e percorreu toda a terra do Egito.
 
@@ -2578,9 +2578,9 @@ status: checked
 
 **50** Antes de começar o primeiro ano de fome, nasceram dois filhos de José. A mãe deles era Asenate, filha de Potífera, sacerdote de Om.
 
-**51** No primeiro filho, José pôs o nome de Manassés, porque disse: "Deus me fez esquecer todo o meu sofrimento e toda a família do meu pai."
+**51** No primeiro filho, José pôs o nome de Manassés,^[No hebraico, Manassés lembra o verbo "fazer esquecer" (nashah).] porque disse: "Deus me fez esquecer todo o meu sofrimento e toda a família do meu pai."
 
-**52** No segundo, pôs o nome de Efraim, porque disse: "Deus me fez frutificar na terra onde eu sofri."
+**52** No segundo, pôs o nome de Efraim,^[No hebraico, Efraim lembra o verbo "frutificar" (parah).] porque disse: "Deus me fez frutificar na terra onde eu sofri."
 
 **53** Os sete anos de fartura na terra do Egito chegaram ao fim.
 
@@ -2610,7 +2610,7 @@ status: checked
 
 **8** José tinha reconhecido os irmãos, mas eles não o reconheceram.
 
-**9** Então José se lembrou dos sonhos que tinha tido com eles. E disse: "Vocês são espiões! Vieram descobrir os pontos fracos do nosso país."
+**9** Então José se lembrou dos sonhos que tinha tido com eles. E disse: "Vocês são espiões! Vieram descobrir os pontos fracos do nosso país.^[No hebraico, a expressão é literalmente "a nudez da terra".]"
 
 **10** Eles responderam: "Não, meu senhor! Os seus servos vieram comprar comida.
 
@@ -2826,7 +2826,7 @@ status: checked
 
 **7** Deus me mandou na frente de vocês para garantir que vocês tenham descendentes na terra e para salvar a vida de vocês com um grande livramento.
 
-**8** Então não foram vocês que me mandaram para cá. Foi Deus. Ele me tornou o conselheiro mais importante de Faraó, o chefe de todo o palácio dele e o governador de toda a terra do Egito.
+**8** Então não foram vocês que me mandaram para cá. Foi Deus. Ele me tornou o conselheiro mais importante de Faraó,^[No hebraico, esse título é "pai de Faraó", um título egípcio para o principal conselheiro do rei.] o chefe de todo o palácio dele e o governador de toda a terra do Egito.
 
 **9** Voltem depressa para o meu pai e digam a ele: 'O seu filho José manda dizer: Deus me tornou senhor de todo o Egito. Desça até mim. Não demore.
 
@@ -2874,9 +2874,9 @@ status: checked
 
 **2** De noite, Deus falou com Israel numa visão: "Jacó! Jacó!" Ele respondeu: "Aqui estou".
 
-**3** Deus disse: "Eu sou Deus, o Deus do seu pai. Não tenha medo de descer para o Egito, pois lá eu vou fazer de você uma grande nação.
+**3** Deus disse: "Eu sou Deus, o Deus do teu pai. Não tenhas medo de descer para o Egito, pois lá eu vou fazer de ti uma grande nação.
 
-**4** Eu mesmo vou descer com você para o Egito, e eu mesmo vou trazer você de volta. E será José quem vai pôr a mão sobre os seus olhos quando você morrer".
+**4** Eu mesmo vou descer contigo para o Egito, e eu mesmo vou te trazer de volta. E será José quem vai pôr a mão sobre os teus olhos quando tu morreres".
 
 **5** Então Jacó saiu de Berseba. Os filhos de Israel levaram o pai, as crianças e as mulheres nas carroças que Faraó tinha mandado para levá-lo.
 
@@ -2996,7 +2996,7 @@ status: checked
 
 **28** Jacó viveu dezessete anos no Egito. Os anos da sua vida foram cento e quarenta e sete.
 
-**29** Chegou perto o dia da morte de Israel. Ele chamou o seu filho José e disse: "Se você quer mostrar bondade para comigo, ponha a mão debaixo da minha coxa e jure. Trate-me com amor fiel e lealdade: não me sepulte no Egito.
+**29** Chegou perto o dia da morte de Israel. Ele chamou o seu filho José e disse: "Se você quer mostrar bondade para comigo, ponha a mão debaixo da minha coxa e jure.^[Esse gesto tornava um juramento mais solene no mundo antigo.] Trate-me com amor fiel e lealdade: não me sepulte no Egito.
 
 **30** Quando eu morrer e me juntar aos meus pais, leve-me do Egito e sepulte-me onde eles estão sepultados". José respondeu: "Farei o que você está pedindo".
 
@@ -3010,7 +3010,7 @@ status: checked
 
 **3** Jacó disse a José: "O Deus Todo-Poderoso apareceu para mim em Luz, na terra de Canaã, e me abençoou.
 
-**4** Ele me disse: 'Eu vou dar a você muitos filhos e vou multiplicar os seus descendentes. Farei de você uma comunidade de povos e darei esta terra aos seus descendentes, para ser deles para sempre'.
+**4** Ele me disse: 'Eu vou te dar muitos filhos e vou multiplicar os teus descendentes. Farei de ti uma comunidade de povos e darei esta terra aos teus descendentes, para ser deles para sempre'.
 
 **5** Agora, os seus dois filhos, que nasceram no Egito antes de eu chegar aqui, são meus. Efraim e Manassés serão meus filhos, como Rúben e Simeão são.
 
@@ -3034,7 +3034,7 @@ status: checked
 
 **15** Então abençoou José, dizendo: "O Deus a quem os meus pais Abraão e Isaque serviram, o Deus que cuida de mim como um pastor desde que nasci até hoje,
 
-**16** o Anjo que me livrou de todo mal, abençoe estes meninos. Que eles levem o meu nome e o nome dos meus pais Abraão e Isaque. E que eles tenham muitos e muitos descendentes na terra".
+**16** o Anjo que me livrou de todo mal, abençoe estes meninos. Que eles levem o meu nome e o nome dos meus pais Abraão e Isaque. E que eles tenham muitos e muitos descendentes na terra^[No hebraico, o verbo usado lembra a grande quantidade de filhotes dos peixes.]".
 
 **17** José viu que o pai tinha posto a mão direita na cabeça de Efraim e não gostou. Ele segurou a mão do pai para passá-la da cabeça de Efraim para a cabeça de Manassés.
 
@@ -3064,7 +3064,7 @@ status: checked
 
 **7** Maldita seja a raiva deles, porque é violenta! Maldito seja o furor deles, porque é cruel! Vou dividi-los entre os filhos de Jacó e espalhá-los por todo o Israel.
 
-**8** Judá, os seus irmãos vão louvar você. A sua mão estará no pescoço dos seus inimigos. Os filhos do seu pai vão se curvar diante de você.
+**8** Judá, os seus irmãos vão louvar você.^[No hebraico há um jogo de palavras: "Judá" (Yehudah) soa como o verbo "louvar" (yadah).] A sua mão estará no pescoço dos seus inimigos. Os filhos do seu pai vão se curvar diante de você.
 
 **9** Judá é um leão novo. Da caça você volta, meu filho. Como leão, ele se abaixa e se deita; como leoa, quem vai fazê-lo levantar?
 
@@ -3080,13 +3080,13 @@ status: checked
 
 **15** Ele viu que o descanso era bom e que a terra era agradável. Então curvou os ombros para carregar peso e virou escravo de trabalhos forçados.
 
-**16** Dã vai julgar o seu povo como uma das tribos de Israel.
+**16** Dã vai julgar o seu povo^[No hebraico há um jogo de palavras: "Dã" soa como o verbo "julgar" (din).] como uma das tribos de Israel.
 
 **17** Que Dã seja uma cobra na beira do caminho, uma víbora na beira da estrada. Ela morde o calcanhar do cavalo, e o cavaleiro cai para trás.
 
-**18** SENHOR, eu espero pela sua salvação!
+**18** SENHOR, eu espero pela tua salvação!
 
-**19** Gade vai ser atacado por um bando, mas ele vai perseguir e atacar os calcanhares deles.
+**19** Gade vai ser atacado por um bando, mas ele vai perseguir e atacar os calcanhares deles.^[No hebraico há um jogo de palavras: "Gade" soa como as palavras "tropa" (gedud) e "atacar" (gud).]
 
 **20** A terra de Aser vai dar comida farta. Ele vai produzir delícias dignas de um rei.
 
@@ -3138,7 +3138,7 @@ status: checked
 
 **10** Eles chegaram à eira de Atade, que fica do outro lado do rio Jordão. Ali choraram alto, com muita tristeza. E José fez sete dias de luto pelo pai.
 
-**11** Os cananeus que moravam naquela terra viram o luto na eira de Atade e disseram: "Que luto pesado o dos egípcios!" Por isso aquele lugar, que fica do outro lado do Jordão, recebeu o nome de Abel-Mizraim.
+**11** Os cananeus que moravam naquela terra viram o luto na eira de Atade e disseram: "Que luto pesado o dos egípcios!" Por isso aquele lugar, que fica do outro lado do Jordão, recebeu o nome de Abel-Mizraim.^[No hebraico, esse nome soa como "luto do Egito".]
 
 **12** Os filhos de Jacó fizeram o que ele tinha mandado:
 
@@ -3162,7 +3162,7 @@ status: checked
 
 **22** José continuou morando no Egito, ele e a família do pai. E José viveu cento e dez anos.
 
-**23** José chegou a ver a terceira geração dos filhos de Efraim. Também os filhos de Maquir, filho de Manassés, quando nasceram, foram postos no colo de José, e ele os recebeu como parte da família.
+**23** José chegou a ver a terceira geração dos filhos de Efraim. Também os filhos de Maquir, filho de Manassés, quando nasceram, foram postos no colo de José, e ele os recebeu como parte da família.^[No hebraico, dizer que nasceram "sobre os joelhos" de José era uma forma de dizer que ele os recebeu como parte da família.]
 
 **24** José disse aos irmãos: "Eu estou para morrer. Mas com certeza Deus virá em auxílio de vocês^[Outra tradução possível: "Deus visitará vocês".] e vai tirar vocês desta terra. Ele vai levar vocês para a terra que prometeu com juramento a Abraão, a Isaque e a Jacó".
 

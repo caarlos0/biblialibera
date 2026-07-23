@@ -26,7 +26,7 @@ status: checked
 
 **10** peço a você em favor de Onésimo. Ele se tornou meu filho *na fé* aqui na prisão.
 
-**11** Antes ele era inútil para você, mas agora é útil tanto para você quanto para mim.
+**11** Antes ele era inútil para você, mas agora é útil^[No grego, há um jogo de palavras: o nome Onésimo quer dizer "útil". Paulo usa as palavras "inútil" e "muito útil", que no grego soam parecidas com o nome dele.] tanto para você quanto para mim.
 
 **12** Agora eu o estou mandando de volta para você, e é como se o meu próprio coração fosse junto.
 
@@ -44,7 +44,7 @@ status: checked
 
 **19** Eu, Paulo, escrevo isto com a minha própria mão: eu pagarei. Isso sem falar que você me deve até você mesmo.
 
-**20** Sim, meu irmão, faça-me esse favor no Senhor. Reanime o meu coração em Cristo.
+**20** Sim, meu irmão, faça-me esse favor^[No grego, a palavra usada para "favor" (que também pode ser traduzida como "proveito") lembra o nome Onésimo, que significa "útil".] no Senhor. Reanime o meu coração em Cristo.
 
 **21** Escrevo a você porque tenho certeza de que você vai obedecer. Sei que você vai fazer até mais do que estou pedindo.
 

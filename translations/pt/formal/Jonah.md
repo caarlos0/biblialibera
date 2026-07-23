@@ -8,7 +8,7 @@ status: checked
 
 **1** A palavra do SENHOR^[Hebraico: YHWH, o nome pessoal de Deus. Segundo a tradição das traduções bíblicas, é representado por SENHOR em letras maiúsculas.] veio a Jonas, filho de Amitai:
 
-**2** "Levante-se, vá a Nínive, a grande cidade, e pregue contra ela, porque a maldade deles subiu até a minha presença."
+**2** "Levanta-te, vai a Nínive, a grande cidade, e prega contra ela, porque a maldade deles subiu até a minha presença."
 
 **3** Jonas, porém, levantou-se para fugir para Társis, para longe da presença do SENHOR. Desceu a Jope, encontrou um navio que partia para Társis, pagou a passagem e embarcou nele, a fim de ir com a tripulação para Társis, para longe da presença do SENHOR.
 
@@ -32,7 +32,7 @@ status: checked
 
 **13** Mesmo assim, os homens remaram com força para voltar à terra, mas não conseguiram, porque o mar se agitava cada vez mais contra eles.
 
-**14** Então clamaram ao SENHOR: "Ah, SENHOR! Não nos deixe perecer por causa da vida deste homem, e não ponha sobre nós sangue inocente; pois você, SENHOR, fez como quis."
+**14** Então clamaram ao SENHOR: "Ah, SENHOR! Não nos deixes perecer por causa da vida deste homem, e não ponhas sobre nós sangue inocente; pois tu, SENHOR, fizeste como quiseste."
 
 **15** Em seguida, pegaram Jonas e o lançaram ao mar, e o mar parou de se enfurecer.
 
@@ -44,21 +44,21 @@ status: checked
 
 **2** Do ventre do peixe, Jonas orou ao SENHOR, seu Deus,
 
-**3** e disse: "Na minha angústia clamei ao SENHOR, e ele me respondeu; do ventre do Sheol^[Sheol: a morada dos mortos no pensamento hebraico.] gritei por socorro, e você ouviu a minha voz.
+**3** e disse: "Na minha angústia clamei ao SENHOR, e ele me respondeu; do ventre do Sheol^[Sheol: a morada dos mortos no pensamento hebraico.] gritei por socorro, e tu ouviste a minha voz.
 
-**4** Você me lançou nas profundezas, no coração dos mares, e a corrente me cercou; todas as suas vagas e ondas passaram sobre mim.
+**4** Tu me lançaste nas profundezas, no coração dos mares, e a corrente me cercou; todas as tuas vagas e ondas passaram sobre mim.
 
-**5** Eu havia dito: 'Fui expulso de diante dos seus olhos; contudo, tornarei a contemplar o seu santo templo.'^[Ou, como pergunta: "Como tornarei a contemplar o seu santo templo?"]
+**5** Eu havia dito: 'Fui expulso de diante dos teus olhos; contudo, tornarei a contemplar o teu santo templo.'^[Ou, como pergunta: "Como tornarei a contemplar o teu santo templo?"]
 
 **6** As águas me envolveram até a garganta,^[Hebraico: nefesh, "garganta" e também "vida"; a água chegava a pôr em risco a sua vida.] o abismo me cercou, algas se enrolaram na minha cabeça.
 
-**7** Desci até as raízes dos montes; a terra, com suas trancas, fechou-se sobre mim para sempre. Mas você fez subir a minha vida da cova, ó SENHOR, meu Deus.
+**7** Desci até as raízes dos montes; a terra, com suas trancas, fechou-se sobre mim para sempre. Mas tu fizeste subir a minha vida da cova, ó SENHOR, meu Deus.
 
-**8** Quando a minha alma desfalecia dentro de mim, eu me lembrei do SENHOR, e a minha oração chegou a você, ao seu santo templo.
+**8** Quando a minha alma desfalecia dentro de mim, eu me lembrei do SENHOR, e a minha oração chegou a ti, ao teu santo templo.
 
 **9** Os que se apegam a ídolos inúteis abandonam a bondade leal que poderiam receber.^[Hebraico: "abandonam a sua hesed". Também se pode entender: "abandonam a sua própria lealdade".]
 
-**10** Mas eu, com voz de gratidão, oferecerei sacrifício a você; cumprirei o que prometi. A salvação pertence ao SENHOR!"
+**10** Mas eu, com voz de gratidão, oferecerei sacrifício a ti; cumprirei o que prometi. A salvação pertence ao SENHOR!"
 
 **11** Então o SENHOR falou ao peixe, e este vomitou Jonas em terra seca.
 
@@ -66,7 +66,7 @@ status: checked
 
 **1** A palavra do SENHOR veio a Jonas pela segunda vez:
 
-**2** "Levante-se, vá a Nínive, a grande cidade, e proclame a ela a mensagem que eu lhe disser."
+**2** "Levanta-te, vai a Nínive, a grande cidade, e proclama a ela a mensagem que eu te disser."
 
 **3** Jonas se levantou e foi a Nínive, conforme a palavra do SENHOR. Ora, Nínive era uma cidade imensa,^[Hebraico: "grande para Deus", expressão de superlativo: "imensa".] com três dias de travessia.
 
@@ -88,11 +88,11 @@ status: checked
 
 **1** Isso, porém, desagradou profundamente a Jonas, e ele ficou irado.^[Hebraico: literalmente "foi um grande mal para Jonas". A mesma palavra ra'ah que designava a desgraça agora poupada descreve aqui o desgosto de Jonas.]
 
-**2** Ele orou ao SENHOR e disse: "Ah, SENHOR! Não foi isto que eu disse quando ainda estava na minha terra? Foi por isso que me apressei a fugir para Társis; pois eu sabia que você é Deus clemente e compassivo, paciente e cheio de bondade leal, e que se arrepende de enviar a desgraça.
+**2** Ele orou ao SENHOR e disse: "Ah, SENHOR! Não foi isto que eu disse quando ainda estava na minha terra? Foi por isso que me apressei a fugir para Társis; pois eu sabia que tu és Deus clemente e compassivo, paciente e cheio de bondade leal, e que te arrependes de enviar a desgraça.
 
-**3** Agora, ó SENHOR, tire de mim a minha vida, pois para mim é melhor morrer do que viver."
+**3** Agora, ó SENHOR, toma de mim a minha vida, pois para mim é melhor morrer do que viver."
 
-**4** O SENHOR perguntou: "É justo que você fique irado?"
+**4** O SENHOR perguntou: "É justo que tu fiques irado?"
 
 **5** Jonas saiu da cidade e sentou-se a leste dela. Ali fez para si um abrigo e sentou-se debaixo dele, à sombra, para ver o que aconteceria à cidade.
 
@@ -102,8 +102,8 @@ status: checked
 
 **8** Quando o sol se levantou, Deus designou um vento leste abrasador;^[Hebraico: charishit, de sentido incerto, provavelmente "abrasador" ou "sufocante".] o sol bateu na cabeça de Jonas, e ele desfaleceu. Então desejou a morte e disse: "Para mim é melhor morrer do que viver."
 
-**9** Mas Deus perguntou a Jonas: "É justo que você fique irado por causa da mamoneira?" Ele respondeu: "É justo, sim! Estou irado a ponto de querer morrer."
+**9** Mas Deus perguntou a Jonas: "É justo que tu fiques irado por causa da mamoneira?" Ele respondeu: "É justo, sim! Estou irado a ponto de querer morrer."
 
-**10** Então o SENHOR disse: "Você teve pena da mamoneira, pela qual não trabalhou nem a fez crescer; numa noite ela nasceu e noutra noite pereceu.
+**10** Então o SENHOR disse: "Tu tiveste pena da mamoneira, pela qual não trabalhaste nem a fizeste crescer; numa noite ela nasceu e noutra noite pereceu.
 
 **11** E eu não haveria de ter pena de Nínive, a grande cidade, em que há mais de cento e vinte mil pessoas que não sabem distinguir a direita da esquerda, além de muitos animais?"
