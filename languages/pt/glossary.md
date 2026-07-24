@@ -111,7 +111,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | Lema | Translit. | formal | simple | Observações |
 |------|-----------|--------|--------|-------------|
 | ἀγάπη | agape | amor | amor | |
-| χάρις | charis | graça | favor/bondade de Deus | |
+| χάρις | charis | graça | graça / favor de Deus | No simple os DOIS termos valem, flexionando conforme o contexto (decisão do usuário, 2026-07-24); dentro de um mesmo trecho argumentativo, manter um só (Rm 5.20-21 e 6.14-15 usam "favor de Deus"; Rm 11.5-6 usa "graça"). Distinto de χάρισμα ("dom") e δωρεά ("dádiva") |
 | εὐαγγέλιον | euangelion | evangelho | boa notícia | |
 | ἐκκλησία | ekklesia | igreja | igreja/comunidade | "Igreja" para a comunidade cristã |
 | μετάνοια | metanoia | arrependimento | arrependimento | Verbo μετανοέω: "arrepender-se" nos dois registros. Decisão do usuário 2026-07-24, revertendo o "mudança de vida" anterior. Distinto de μεταμέλομαι (remorso sem conversão, Mt 27.3), que mantém "mudar de ideia" |
@@ -205,6 +205,38 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | δεσπότης (referente humano) | despotes | senhor / dono | senhor / dono | Distinto do uso já listado como título divino (Jd 4); em 1Pe 2.18 refere-se ao dono humano da casa, par de oiketes (servo doméstico) |
 | φιλαργυρία / ἀφιλάργυρος | philargyria/aphilargyros | amor ao dinheiro / que não ama o dinheiro | amor ao dinheiro / que não é apegado ao dinheiro | 1Tm 3.3; 6.10 ("o amor ao dinheiro é raiz de todos os males", sujeito é philargyria, não o dinheiro em si); 2Tm 3.2; Hb 13.5 |
 | ἀσέλγεια | aselgeia | libertinagem | vida imoral | Conduta sexual/moral sem freio (2Pe 2.2, 7, 18; alinhado com Jd 4) |
+| νόμος | nomos | lei / a Lei | lei / a Lei | Maiúscula quando é a Lei de Moisés ou o Pentateuco; minúscula quando é princípio ou norma genérica (Rm 7.21, 23; 8.2). Nunca "religião" nem "regras". No simple, o princípio paulino pode virar "regra" quando a maiúscula sozinha não sustentar a distinção na primeira leitura |
+| ἔργα νόμου | erga nomou | obras da lei | cumprir o que a lei manda | Fórmula fixa, idêntica em todas as ocorrências de cada registro (Rm 3.20, 28; Gl 2.16; 3.2, 5, 10) |
+| πίστις Χριστοῦ | pistis Christou | fé em Cristo | fé em Cristo | Genitivo ambíguo: objetivo ("fé em Cristo") ou subjetivo ("a fidelidade de Cristo"). Política do projeto: adotar o objetivo no texto e ANOTAR o subjetivo na 1ª ocorrência de cada livro (Rm 3.22, 26; Gl 2.16, 20; 3.22; Ef 3.12) |
+| πνεῦμα | pneuma | Espírito / espírito | Espírito / espírito | Maiúscula quando é o Espírito de Deus; minúscula quando é o espírito humano ou uma disposição. Não achatar para "ânimo" ou "coragem". Em Rm 8 o grego alterna de propósito: decidir caso a caso e anotar onde for ambíguo. Espelha ruach |
+| δικαιοσύνη θεοῦ | dikaiosyne theou | a justiça de Deus | a justiça de Deus | Nota do genitivo na 1ª ocorrência do livro (atributo de Deus, ação de Deus, ou o estatuto que ele concede): Rm 1.17; 3.21-22; 10.3 |
+| ἁμαρτία (potência) | hamartia | o pecado | o pecado | Em Rm 5-8 é potência personificada que reina e escraviza: manter o SINGULAR e a personificação, sem pluralizar para "pecados" |
+| παράπτωμα / παράβασις / παρακοή | paraptoma/parabasis/parakoe | transgressão / violação / desobediência | transgressão / violação / desobediência | Três termos distintos, mantidos distintos (Rm 5.14-20; Gl 3.19; 6.1; Ef 1.7; 2.1, 5); nenhum deles se confunde com hamartia |
+| λογίζομαι | logizomai | creditar / levar em conta | contar a favor de / colocar na conta | Mesma raiz em todas as ocorrências do argumento de Rm 4 (11x) e em Gl 3.6, que cita Gn 15.6 |
+| ἀπολύτρωσις | apolytrosis | redenção | libertação paga com um resgate | Nota do resgate na 1ª ocorrência do livro (Rm 3.24; 8.23; Ef 1.7, 14; 4.30; Cl 1.14) |
+| υἱοθεσία | huiothesia | adoção como filhos | adoção como filhos | Nota da instituição jurídica greco-romana na 1ª ocorrência do livro (Rm 8.15, 23; 9.4; Gl 4.5; Ef 1.5) |
+| καταλλαγή / καταλλάσσω | katallage | reconciliação / reconciliar | fazer as pazes com Deus | Rm 5.10-11; 11.15; 2Co 5.18-20 |
+| ἐπαγγελία | epangelia | promessa | promessa | Rm 4; Gl 3 (leitmotiv); Ef 2.12; 3.6 |
+| χάρισμα / δωρεά | charisma/dorea | dom / dádiva | dom / presente | Distintos entre si e de χάρις ("graça"); o trio aparece junto em Rm 5.15-17 |
+| ἐκλογή / προορίζω | ekloge/proorizo | eleição / predestinar | escolha de Deus / decidir de antemão | Formal mantém os termos técnicos; o simple pode parafrasear (Rm 8.29-30; 9.11; 11.5-7, 28; Ef 1.5, 11) |
+| περιτομή / ἀκροβυστία | peritome/akrobystia | circuncisão / incircuncisão | circuncisos / não circuncisos | O par também designa grupos de pessoas (Rm 2.25-27; Gl 2.7-9; Ef 2.11) |
+| καυχάομαι / καύχησις | kauchaomai | gloriar-se / motivo de gloriar-se | se orgulhar | Manter a mesma raiz entre as ocorrências; não alternar com "vangloriar-se" (Rm 2.17, 23; 3.27; 4.2; 5.2-3; Gl 6.13-14; Ef 2.9) |
+| μὴ γένοιτο | me genoito | De modo nenhum! | De jeito nenhum! | Fórmula fixa de rejeição enfática, idêntica em todas as ocorrências de cada registro (Rm 3.4, 6, 31; 6.2, 15; 7.7, 13; 9.14; 11.1, 11; Gl 2.17; 3.21; 6.14) |
+| λεῖμμα / ὑπόλειμμα | leimma | remanescente | os que restaram | Espelha sheerit do AT (Rm 9.27; 11.5) |
+| οἰκτιρμός / οἰκτίρω | oiktirmos | compaixão / compadecer-se | compaixão | Distinto de ἔλεος ("misericórdia"), que tem entrada própria (Rm 9.15; 12.1) |
+| πώρωσις / πωρόω | porosis | endurecimento / endurecer | endurecimento | Distinto de σκληρύνω (Rm 9.18); Rm 11.7, 25 |
+| πρόσκομμα / σκάνδαλον | proskomma/skandalon | tropeço / armadilha | tropeço / armadilha | Par distinto, não fundir; o verbo σκανδαλίζω já tem entrada (Rm 14.13, 20-21; 16.17) |
+| προσλαμβάνομαι | proslambanomai | acolher | receber bem | Leitmotiv da seção fortes/fracos (Rm 14.1, 3; 15.7) |
+| παράκλησις | paraklesis | consolação | consolo e ânimo | Reúne consolo e encorajamento, com nota; distinto de παρακαλέω = "rogar" (Rm 15.4-5, 30) |
+| ἀνοχή | anoche | tolerância | paciência de Deus em não punir logo | Distinto de μακροθυμία e de ὑπομονή, que já têm entrada (Rm 2.4; 3.26) |
+| παιδαγωγός | paidagogos | tutor | quem tomava conta da criança | O escravo que levava a criança à escola e a vigiava: custódia temporária. NUNCA "mestre" nem "professor"; nota da instituição (Gl 3.24-25) |
+| ἀνάθεμα | anathema | anátema | maldito por Deus | Sentença grave, não desabafo; nota de força na 1ª ocorrência (Gl 1.8-9; Rm 9.3) |
+| ἐλευθερία | eleutheria | liberdade | liberdade | Leitmotiv de Gálatas (2.4; 4.22-31; 5.1, 13); manter sempre a mesma raiz, incluindo o verbo e o adjetivo |
+| σπέρμα | sperma | descendente (sg.) / descendência | descendente (sg.) / descendência | Em Gl 3.16 o argumento DEPENDE do singular; nota cruzando com o coletivo hebraico zera (Gn 12.7) e com Gl 3.29 |
+| ἐπουράνια | epourania | regiões celestiais | regiões celestiais | Fórmula fixa nas cinco ocorrências de Efésios (1.3, 20; 2.6; 3.10; 6.12); nota só na 1ª |
+| οἰκονομία | oikonomia | administração / plano | plano de Deus / tarefa confiada | Contexto decide; nota do leque de sentidos na 1ª ocorrência (Ef 1.10; 3.2, 9; Cl 1.25) |
+| ἀρραβών | arrabon | penhor | garantia / entrada que garante o resto | Ef 1.14; 2Co 1.22; 5.5 |
+| πανοπλία | panoplia | armadura completa | armadura completa | Cada peça distinta e na ordem exata da fonte (Ef 6.11-17) |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
