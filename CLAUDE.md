@@ -44,17 +44,21 @@ code; Portuguese names live in `languages/pt/book-names.json`.
    per-register note policy, verse-by-verse verification against the source;
    divergences in the formal are reported, never fixed by the deriver.
 3. Validate structurally (script above; must print OK).
-4. Cross-check with **Sonnet** subagents against literal references (ASV, YLT,
-   ARC, RV), structured flags by severity; covers BOTH registers, so the
-   derived simple keeps the same quality gate. **In transition:** an Audit
-   stage runs in parallel, doing the same job against VERSIONED public-domain
-   references (`references/bsb`, `references/riv1927`,
-   `languages/pt/references/tb1917`) with alignment computed in code
-   (`pipeline/audit-align.js`, `pipeline/prompts/audit-meaning.md`), so it is
-   reproducible and versification-safe. Consolidate flags from BOTH stages and
-   compare them; once the audit is proven to catch everything the cross-check
-   does, drop the cross-check. Never treat a reference as a correction source:
-   the original text is the only arbiter, references only flag.
+4. Audit with **Sonnet** subagents (the SOLE quality gate, audit-only since
+   batch 10) against VERSIONED public-domain references (`references/bsb`,
+   `references/riv1927`, `languages/pt/references/tb1917`) with alignment
+   computed in code (`pipeline/audit-align.js`,
+   `pipeline/prompts/audit-meaning.md`), so it is reproducible and
+   versification-safe and does not depend on the model's recall of any
+   reference text. Structured flags by severity; covers BOTH registers, incl.
+   cross-register contradiction, so the derived simple keeps the same quality
+   gate. Never treat a reference as a correction source: the original text is
+   the only arbiter, references only flag. The simple register MAY clarify
+   meaning for first-read comprehension; that is its purpose, not "added
+   content" to be stripped. The old cross-check (against ASV/YLT/ARC/RV
+   recalled from model memory) was dropped by user decision 2026-07-24; the
+   batch-9 trial showed its unique output was mostly false positives and
+   readability-flattening (`decisions/2026-07-24-audit-only.md`).
 5. Orchestrator consolidates flags, applies fixes, revalidates, promotes
    frontmatter to `status: checked`, updates `review-status.md` and glossary,
    writes the per-book decision log `languages/pt/decisions/<Book>.md`
@@ -72,7 +76,7 @@ cross-chunk consistency scan — it catches real drift (e.g. Mark 1:11 vs 9:7).
 ## Model recommendations
 
 - Subagent models are hardcoded in the workflow script: **Opus** translates
-  the formal, **Sonnet** derives the simple, assembles and cross-checks. Do
+  the formal, **Sonnet** derives the simple, assembles and audits. Do
   not downgrade the formal translator.
 - Orchestrator (the interactive session): **Fable** when available — it counts
   against a separate weekly limit, and its role (judgment on flags, reviews
@@ -105,8 +109,9 @@ cross-chunk consistency scan — it catches real drift (e.g. Mark 1:11 vs 9:7).
   mislead. Derive quality risk is real but caught by the existing gates:
   Isaiah's only high flag was the deriver flattening divine causatives
   (63.17); Zephaniah's medium was similar (3.8). Watch for register-drift
-  in derived output during consolidation. Still pending: sampling
-  cross-check, Haiku for mechanical stages.
+  in derived output during consolidation. Still pending: Haiku for
+  mechanical stages. (The quality gate is audit-only since batch 10; the
+  cross-check was dropped, so its old cost line no longer applies.)
 - Run batches from a fresh session (long contexts dominate cost); this file +
   the repo docs are the full context a fresh session needs.
 

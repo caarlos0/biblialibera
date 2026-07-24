@@ -13,7 +13,7 @@
 //     { "osis": "Mark", "name": "Marcos", "source": "n4", "verses": 674,
 //       "chunks": [ { "label": "ch1-4", "chapters": [1,2,3,4], "verses": 149,
 //                     "gaps": "- versification notes for this chunk" } ],
-//       "checkScopes": ["chapters 1-8", "chapters 9-16"],   // optional cross-check split override
+//       "auditScopes": ["chapters 1-8", "chapters 9-16"],   // optional audit split override
 //       "care": "..." }
 //   ]
 // }
@@ -25,27 +25,29 @@
 // Register strategy (cost optimization, batch 4+): the Opus translator
 // produces ONLY the formal register; a Sonnet stage derives the simple
 // register by rewriting the formal (same exegesis, register transform),
-// verifying every verse against the source. The cross-check stage still
-// checks BOTH registers against the source, so the derived simple keeps the
-// same quality gate it always had.
+// verifying every verse against the source. The Audit stage checks BOTH
+// registers against the source, so the derived simple keeps the same quality
+// gate as the formal.
 //
-// Quality-gate transition (in progress): the Cross-check stage uses reference
-// translations from model memory (ASV, YLT, ARC, RV). The Audit stage does the
-// same job against VERSIONED public-domain references (references/bsb,
+// Quality gate (batch 10+): AUDIT ONLY. The audit flags semantic divergence
+// against VERSIONED public-domain references (references/bsb,
 // references/riv1927, languages/pt/references/*) with alignment computed in
-// code (pipeline/audit-align.js), so it is reproducible. Both run in parallel
-// for now; once a batch confirms the audit catches everything the cross-check
-// does (and the orchestrator has compared their flags), drop the Cross-check
-// stage and keep only the Audit.
+// code (pipeline/audit-align.js), so it does not depend on the model's recall
+// of any reference text and is reproducible run to run (only the Sonnet
+// judgment varies). The old Cross-check stage compared against references
+// recalled from model memory (ASV, YLT, ARC, RV); the batch-9 trial
+// (Ruth/Obadiah/Nahum/Habakkuk) showed its unique output was mostly false
+// positives and pressure to strip legitimate simple-register clarifying
+// glosses, which flatten readability. Dropped by user decision, 2026-07-24
+// (see languages/pt/decisions/2026-07-24-audit-only.md).
 
 export const meta = {
   name: 'translate-batch',
-  description: 'Translate a batch of Bible books with validation and cross-check',
+  description: 'Translate a batch of Bible books with validation and audit',
   phases: [
     { title: 'Translate', detail: 'Opus translators, formal register' },
     { title: 'Derive', detail: 'Sonnet derives the simple register from the formal' },
     { title: 'Assemble', detail: 'Merge chunked books, validate, consistency scan' },
-    { title: 'Cross-check', detail: 'Sonnet checkers vs literal reference translations' },
     { title: 'Audit', detail: 'Sonnet auditors vs versioned public-domain references (deterministic alignment)' },
   ],
 }
@@ -127,7 +129,7 @@ Output: ${SCRATCH}/${b.osis}-simple-${c.label}.md — same fragment format as th
 Rules:
 - Glossary simple column is binding; apply it wherever the formal used the formal column.
 - Footnotes: EVERY footnote in the formal carries over to the simple register, rephrased plainly ("Outra tradução possível: ...", "No grego, ..."). This includes erudite/transliteration/wordplay notes. Never drop a note; a reader opening a short passage mid-book must not lose the information. (User decision, 2026-07-23.)
-- Keep italics marking translator-supplied words; the simple register may supply more words for first-read clarity, all italicized.
+- Keep italics marking translator-supplied words; the simple register may supply more words for first-read clarity, all italicized. The simple register is ALLOWED to clarify meaning for first-read comprehension; that is its purpose, not "added content" to be stripped. (User decision, 2026-07-24.)
 - Verse-by-verse, verify against the SOURCE line that no clause was lost or added relative to the original; if the formal itself seems to diverge from the source, do NOT fix the formal — copy the best simple rendering you can and REPORT the verse.
 - Never use the em dash. Do not modify the formal fragment or any other file.
 
@@ -162,7 +164,7 @@ ${b.care ? '\nCare points (register-specific rules included):\n' + b.care : ''}
 Rules:
 - Glossary simple column is binding; apply it wherever the formal used the formal column.
 - Footnotes: EVERY footnote in the formal carries over to the simple register, rephrased plainly ("Outra tradução possível: ...", "No grego, ..."). This includes erudite/transliteration/wordplay notes. Never drop a note; a reader opening a short passage mid-book must not lose the information. (User decision, 2026-07-23.)
-- Keep italics marking translator-supplied words; the simple register may supply more words for first-read clarity, all italicized.
+- Keep italics marking translator-supplied words; the simple register may supply more words for first-read clarity, all italicized. The simple register is ALLOWED to clarify meaning for first-read comprehension; that is its purpose, not "added content" to be stripped. (User decision, 2026-07-24.)
 - Verse-by-verse, verify against the SOURCE line that no clause was lost or added relative to the original; if the formal itself seems to diverge from the source, do NOT fix the formal — copy the best simple rendering you can and REPORT the verse.
 - Never use the em dash. Do not modify the formal file or any other file.
 
@@ -185,20 +187,11 @@ Steps:
 
 Return: validation output for both registers and the compact verse-referenced consistency report.`
 
-const checkPrompt = (b, scope, extra) => `Work in ${DIR}. You are the cross-check stage of the translation pipeline.
-
-Check translations/pt/formal/${b.osis}.md and translations/pt/simple/${b.osis}.md against the source sources/${b.source}/${b.osis}.txt${scope ? ', RESTRICTED to ' + scope : ''}.
-
-Compare every verse in scope semantically against literal public domain references you know well (ASV 1901, YLT, Almeida Revista e Corrigida, Reina-Valera). Flag semantic divergence: wrong subject/object, missing clause, added content with no footnote, opposite meaning, wrong number or proper noun, or the two registers contradicting each other in exegesis. Do NOT flag register/style differences, word order, footnoted interpretive choices, modern vocabulary, "voce" address, "escravo" for doulos, or measure conversions in the simple register.
-${extra || ''}
-Be strict about real divergence but do not manufacture flags; a clean result is valid. Report totals by severity in the summary.`
-
-// Audit stage (trialed in parallel with cross-check before it replaces it):
-// same "flag semantic divergence" goal, but against VERSIONED public-domain
-// references (references/bsb, references/riv1927, languages/pt/references/*)
-// with alignment done deterministically in code (pipeline/audit-align.js),
-// not from model memory. Audits BOTH registers plus cross-register
-// contradiction. Reuses the cross-check flag schema for direct comparison.
+// Audit stage: the sole quality gate (since batch 10). Flags semantic
+// divergence against VERSIONED public-domain references (references/bsb,
+// references/riv1927, languages/pt/references/*) with alignment done
+// deterministically in code (pipeline/audit-align.js), not from model memory.
+// Audits BOTH registers plus cross-register contradiction.
 const scopeToChapters = (scope) => {
   if (!scope) return null
   const m = scope.match(/(\d+)\s*-\s*(\d+)/) || scope.match(/(\d+)/)
@@ -208,7 +201,7 @@ const scopeToChapters = (scope) => {
 const auditPrompt = (b, scope) => {
   const chapters = scopeToChapters(scope)
   const bundle = `${SCRATCH}/audit-${b.osis}${chapters ? '-' + chapters.replace('-', '_') : ''}.json`
-  return `Work in ${DIR}. You are the audit stage of the translation pipeline (trialed alongside the cross-check).
+  return `Work in ${DIR}. You are the audit stage of the translation pipeline (the quality gate).
 
 Step 1, build the aligned bundle deterministically. Run exactly:
   node pipeline/audit-align.js ${b.osis} --both${chapters ? ' --chapters ' + chapters : ''} --json ${bundle}
@@ -216,16 +209,16 @@ Step 1, build the aligned bundle deterministically. Run exactly:
 Step 2, read the audit prompt and follow it EXACTLY:
   pipeline/prompts/audit-meaning.md
 
-Step 3, read the bundle at ${bundle} and audit ${scope ? scope + ' of ' : ''}the book ${b.osis} (both registers) per that prompt's method, voting rule, both-registers cross-register check, and out-of-scope list. The original-language 'source' field is the sole arbiter; references are witnesses only, never a correction source.
+Step 3, read the bundle at ${bundle} and audit ${scope ? scope + ' of ' : ''}the book ${b.osis} (both registers) per that prompt's method, voting rule, both-registers cross-register check, and out-of-scope list. The original-language 'source' field is the sole arbiter; references are witnesses only, never a correction source. Note: the simple register is allowed to clarify meaning for first-read comprehension; do NOT flag a simple-register clarification as "added content" unless it changes or contradicts the source's meaning.
 
 Return the structured flags (verse, register, severity, issue, references, and the audit-specific aligned/vote fields fit into 'references' if the schema lacks them) with a summary of totals by severity.`
 }
 
-// Split a chunked book's chapters into halves for cross-checking.
-// A book may override with an explicit "checkScopes" array of scope strings
-// (e.g. very large books that need more than two checkers).
-function checkScopes(b) {
-  if (b.checkScopes) return b.checkScopes
+// Split a chunked book's chapters into halves for auditing. A book may override
+// with an explicit "auditScopes" array of scope strings (e.g. very large books
+// that need more than two auditors).
+function auditScopes(b) {
+  if (b.auditScopes) return b.auditScopes
   if (!b.chunks) return [null]
   const all = b.chunks.flatMap(c => c.chapters)
   const mid = Math.ceil(all.length / 2)
@@ -249,21 +242,15 @@ const runBook = (b) => async () => {
     translateReports = [await agent(smallPrompt(b), { label: `translate:${b.osis}`, phase: 'Translate', model: 'opus' })]
     deriveReports = [await agent(deriveSmallPrompt(b), { label: `derive:${b.osis}`, phase: 'Derive', model: 'sonnet' })]
   }
-  // Cross-check and audit run concurrently: both only read the finished files
-  // and produce comparable flags. Trial period, keep both until the audit is
-  // proven to catch everything the cross-check does; then drop the cross-check.
-  const [checks, audits] = await parallel([
-    () => parallel(checkScopes(b).map(scope => () =>
-      agent(checkPrompt(b, scope, b.checkExtra), { label: `check:${b.osis}${scope ? ':' + scope : ''}`, phase: 'Cross-check', model: 'sonnet', schema: FLAGS_SCHEMA }))),
-    () => parallel(checkScopes(b).map(scope => () =>
-      agent(auditPrompt(b, scope), { label: `audit:${b.osis}${scope ? ':' + scope : ''}`, phase: 'Audit', model: 'sonnet', schema: FLAGS_SCHEMA }))),
-  ])
+  // Quality gate: audit only (see header). Auditors run concurrently across
+  // scopes; each reads the finished files and produces flags.
+  const audits = await parallel(auditScopes(b).map(scope => () =>
+    agent(auditPrompt(b, scope), { label: `audit:${b.osis}${scope ? ':' + scope : ''}`, phase: 'Audit', model: 'sonnet', schema: FLAGS_SCHEMA })))
   return {
     book: b.osis,
     translateReports: translateReports.filter(Boolean),
     deriveReports: deriveReports.filter(Boolean),
     assembly,
-    checks: (checks || []).filter(Boolean),
     audits: (audits || []).filter(Boolean),
   }
 }

@@ -1,6 +1,6 @@
 ---
 name: translate
-description: Run a translation batch (N books, both registers) through the full pipeline - Opus formal translators, Sonnet simple-register derivation, structural validation, Sonnet cross-check, flag consolidation, commit. Use when the user asks to translate the next batch of books, e.g. "roda o lote 2" or "traduz Mateus e as epistolas".
+description: Run a translation batch (N books, both registers) through the full pipeline - Opus formal translators, Sonnet simple-register derivation, structural validation, Sonnet audit (sole quality gate), flag consolidation, commit. Use when the user asks to translate the next batch of books, e.g. "roda o lote 2" or "traduz Mateus e as epistolas".
 ---
 
 # Translate a batch of books
@@ -10,7 +10,8 @@ Full runbook for one batch cycle. Proven on batch 1 (Mark + Titus + Jude,
 batch 3 (Psalms, 14 chunks, ~789 tokens/verse). Since batch 4 the Opus
 translator produces only the FORMAL register; a Sonnet stage derives the
 simple register from it (same exegesis, register transform, verified against
-the source) and the cross-check still covers both registers.
+the source) and the audit (the sole quality gate, audit-only since batch 10)
+covers both registers.
 
 ## 1. Prepare the batch spec
 
@@ -51,22 +52,20 @@ Run from a fresh session (long contexts dominate cost).
 
 ## 3. Consolidate (orchestrator, after the workflow returns)
 
-1. Read every check's `flags` AND every audit's `flags` (the audit stage runs
-   in parallel against versioned public-domain references, same schema), the
-   `deriveReports` (verses where the deriver thinks the formal diverges from
-   the source, plus register decisions) and the assembly consistency report.
-   If the result was truncated, read the run's `journal.jsonl`.
-1b. Gate comparison (trial period, while both stages run): per book, diff the
-   cross-check flags against the audit flags. Note verses only the cross-check
-   caught, only the audit caught, and both. This is the evidence for deciding
-   whether the audit can replace the cross-check; record the tally in the
-   decision log. Consolidate the UNION of both flag sets (a real flag from
-   either gate is a real flag). Low-severity flags vary run to run: treat
-   high/medium as firm signal, low as "worth a look".
+1. Read every audit's `flags` (the audit is the sole quality gate: one Sonnet
+   agent per scope, against versioned public-domain references with code
+   alignment), the `deriveReports` (verses where the deriver thinks the formal
+   diverges from the source, plus register decisions) and the assembly
+   consistency report. If the result was truncated, read the run's
+   `journal.jsonl`. Consolidate the flag set; low-severity flags vary run to
+   run, so treat high/medium as firm signal, low as "worth a look".
 2. Inspect each flagged verse yourself against the source before editing;
-   checkers and auditors are strict but not infallible. For an audit flag,
-   the original-language `source` is the sole arbiter; a reference is a
-   witness, never a correction to copy.
+   auditors are strict but not infallible. The original-language `source` is
+   the sole arbiter; a reference is a witness, never a correction to copy. Do
+   NOT strip a simple-register clarification just because it goes beyond the
+   literal source: the simple register may clarify for first-read
+   comprehension (user decision, 2026-07-24,
+   `languages/pt/decisions/2026-07-24-audit-only.md`).
 3. Apply fixes with Edit; also fix consistency-scan drift (glossary wins).
    NEVER delete a footnote during consolidation: repeated explanatory notes
    stay (user decision, 2026-07-23); fixes may reword a note, never drop it.
