@@ -167,6 +167,24 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | ἐριθεία | eritheia | ambição egoísta | ambição egoísta / querer aparecer | Espírito faccioso, de rivalidade interesseira (Fp 1.17; 2.3; Rm 2.8; Gl 5.20; Tg 3.14) |
 | τέλειος | teleios | maduro / perfeito | maduro / perfeito | Contexto decide: "maduro" quando fala de maturidade espiritual (Fp 3.15; 1Co 2.6), "perfeito/completo" quando fala de plenitude (Mt 5.48); nota quando ambíguo |
 | πολίτευμα / πολιτεύομαι | politeuma/politeuomai | cidadania / viver como cidadãos | cidadania / viver como bons cidadãos | Par ligado (Fp 1.27 o verbo; 3.20 o substantivo): a metáfora da cidadania (do céu); nota cruzando as duas ocorrências |
+| ὑπομονή / ὑπομένω | hypomone/hypomeno | perseverança / perseverar | perseverança / continuar firme | Recorrente nas epístolas (1Ts 1.3; 2Ts 1.4; 3.5; Tg 1.3-4, 12; 5.11; 1Pe 2.20); distinto de makrothymia (paciência com pessoas) |
+| μακροθυμία / μακροθυμέω | makrothymia/makrothymeo | paciência / ser paciente | paciência | Paciência com pessoas, distinta de hypomone (perseverança em provação); Tg 5.7-8, 10 |
+| πειρασμός / πειράζω | peirasmos/peirazo | provação / tentar; tentação / tentar | provação / tentação; tentar | Duplo sentido grego (teste que fortalece vs. convite ao pecado); contexto decide, nota quando ambíguo (Tg 1.2, 12-14; 1Pe 1.6; 4.12) |
+| δίψυχος | dipsychos | de ânimo dividido | de coração dividido | Literalmente "de duas almas"; indeciso entre confiar e não confiar em Deus (Tg 1.8; 4.8) |
+| θρησκεία | threskeia | religião | religião | Prática religiosa externa (Tg 1.26-27) |
+| προσωπολημψία / προσωπολημπτέω | prosopolempsia | favoritismo / acepção de pessoas | tratar melhor uns que outros | Julgar pela aparência ou posição social (Tg 2.1, 9; cf. Rm 2.11) |
+| ἀρετή | arete | virtude | virtude / grandeza de caráter | Excelência moral, distinta de dynamis (poder/força); como atributo de Deus (2Pe 1.3) e como qualidade humana na escada de 2Pe 1.5, onde simple pode flexionar ("vontade de fazer o bem") |
+| πλήρωμα | pleroma | plenitude | plenitude / tudo o que Deus é | Termo cristológico central de Colossenses (1.19; 2.9 "plenitude da divindade"); nota na 1ª ocorrência do livro |
+| στοιχεῖα τοῦ κόσμου | stoicheia tou kosmou | princípios elementares do mundo | princípios elementares do mundo / ensinos elementares do mundo | Ambíguo entre filosofia/tradição humana e poderes espirituais-cósmicos; não resolver, nota na 1ª ocorrência (Cl 2.8, 20). Distinto do sentido cosmológico/físico de stoicheia em 2Pe 3.10, 12 ("elementos materiais") |
+| κεφαλή | kephale | cabeça | cabeça | Manter a imagem literal (corpo/cabeça); não suavizar para "líder" fora de contexto que exija (Cl 1.18; 2.10, 19) |
+| παραθήκη | paratheke | depósito | o que foi confiado | O ensino/encargo confiado a alguém para guardar fielmente (2Tm 1.12, 14); manter consistente nas duas ocorrências |
+| ἀντίχριστος | antichristos | anticristo | anticristo | Transliterado nos dois registros, nota de transliteração na 1ª ocorrência do livro (1Jo 2.18, 22; 4.3; 2Jo 7) |
+| μένω | meno | permanecer | permanecer | Leitmotiv de 1 João (~24 ocorrências); manter "permanecer" nos dois registros, não achatar para "ficar" |
+| ἱλασμός | hilasmos | propiciação | sacrifício que tira os pecados | Cognato de hilasterion (já listado); mesma tradução em ambos, nota na 1ª ocorrência (1Jo 2.2; 4.10) |
+| ὁ πρεσβύτερος (singular) | ho presbyteros | o presbítero | o presbítero | Autodesignação do autor em 2 e 3 João (2Jo 1; 3Jo 1); distinto do plural presbyteroi (líderes da igreja/anciãos) já listado |
+| δεσπότης (referente humano) | despotes | senhor / dono | senhor / dono | Distinto do uso já listado como título divino (Jd 4); em 1Pe 2.18 refere-se ao dono humano da casa, par de oiketes (servo doméstico) |
+| φιλαργυρία / ἀφιλάργυρος | philargyria/aphilargyros | amor ao dinheiro / que não ama o dinheiro | amor ao dinheiro / que não é apegado ao dinheiro | 1Tm 3.3; 6.10 ("o amor ao dinheiro é raiz de todos os males", sujeito é philargyria, não o dinheiro em si); 2Tm 3.2; Hb 13.5 |
+| ἀσέλγεια | aselgeia | libertinagem | vida imoral | Conduta sexual/moral sem freio (2Pe 2.2, 7, 18; alinhado com Jd 4) |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
