@@ -852,7 +852,7 @@ status: checked
 
 **4** Por isso eu disse: "Desviem o olhar de mim, deixem-me chorar amargamente; não insistam em me consolar pela destruição da filha do meu povo."
 
-**5** Porque o Senhor DEUS dos Exércitos reservou um dia de tumulto, de opressão e de confusão no Vale da Visão, dia de derrubar muralhas e de gritar em direção à montanha.
+**5** Porque o Senhor DEUS dos Exércitos reservou um dia de tumulto, de opressão e de confusão^[No hebraico, três palavras de som parecido (mehumah, mevusah, mevukhah) fazem a própria frase soar caótica; o português traduz o sentido, não o som.] no Vale da Visão, dia de derrubar muralhas e de gritar em direção à montanha.
 
 **6** Elão tomou a aljava, com carros tripulados e cavaleiros, e Quir descobriu o escudo.
 
@@ -2554,7 +2554,7 @@ status: checked
 
 ## 63
 
-**1** Quem é este que vem de Edom, de Bozra, com vestes tingidas de vermelho? Este, majestoso em sua vestimenta, marchando na grandeza da sua força? "Sou eu, que falo em justiça, poderoso para salvar."
+**1** Quem é este que vem de Edom, de Bozra,^[Há um jogo de palavras no hebraico: "Edom" lembra "adom" (vermelho) e "Bozra" lembra "batsir" (vindima), preparando a imagem do lagar em 63.3.] com vestes tingidas de vermelho? Este, majestoso em sua vestimenta, marchando na grandeza da sua força? "Sou eu, que falo em justiça, poderoso para salvar."
 
 **2** Por que a tua vestimenta está vermelha, e as tuas roupas como as de quem pisa no lagar?
 

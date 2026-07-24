@@ -500,7 +500,7 @@ status: checked
 
 **29** Moisés respondeu: "Assim que eu sair da cidade, vou levantar as mãos para o SENHOR: os trovões vão parar e não vai haver mais chuva de pedra, para que você saiba que a terra pertence ao SENHOR.
 
-**30** Mas eu sei que você e os seus servos ainda não têm respeito pelo SENHOR Deus."
+**30** Mas eu sei que você e os seus servos ainda não temem o SENHOR Deus."
 
 **31** O linho e a cevada foram destruídos, porque a cevada já estava com espigas, e o linho já estava florindo.
 
@@ -1014,7 +1014,7 @@ status: checked
 
 **20** Ensine a eles as ordens e as leis, e mostre a eles o caminho que devem seguir e o que devem fazer.
 
-**21** Mas escolha, entre todo o povo, homens capazes, que respeitam a Deus, homens de confiança, que não gostam de ganhar dinheiro de forma desonesta, e coloque-os sobre o povo como chefes de mil, chefes de cem, chefes de cinquenta e chefes de dez,
+**21** Mas escolha, entre todo o povo, homens capazes, que temem a Deus, homens de confiança, que não gostam de ganhar dinheiro de forma desonesta, e coloque-os sobre o povo como chefes de mil, chefes de cem, chefes de cinquenta e chefes de dez,
 
 **22** para que eles julguem o povo o tempo todo. Todo caso grande, eles trarão até você, mas todo caso pequeno, eles mesmos vão julgar. Assim vai ficar mais leve para você, e eles vão carregar a carga com você.
 
@@ -1040,7 +1040,7 @@ status: checked
 
 **5** Agora, se vocês realmente ouvirem a minha voz e guardarem o meu acordo, vocês serão o meu tesouro especial^[Em hebraico: segullah, o bem valioso que um rei guarda só para si.] entre todos os povos, porque toda a terra é minha;
 
-**6** e vocês vão ser para mim um reino de sacerdotes e um povo consagrado a Deus'. Estas são as palavras que vais dizer aos filhos de Israel."
+**6** e vocês vão ser para mim um reino de sacerdotes e uma nação santa'. Estas são as palavras que vais dizer aos filhos de Israel."
 
 **7** Moisés voltou, chamou os líderes do povo e contou a eles todas essas palavras que o SENHOR tinha mandado.
 
@@ -1048,7 +1048,7 @@ status: checked
 
 **9** O SENHOR disse a Moisés: "Olha, eu vou até ti numa nuvem espessa, para que o povo ouça quando eu falar contigo, e também confie em ti para sempre". E Moisés contou ao SENHOR a resposta do povo.
 
-**10** O SENHOR disse a Moisés: "Vai ao povo e prepara-os para me adorar hoje e amanhã. Que eles lavem as suas roupas
+**10** O SENHOR disse a Moisés: "Vai ao povo e consagra-os hoje e amanhã. Que eles lavem as suas roupas
 
 **11** e estejam prontos para o terceiro dia, porque no terceiro dia o SENHOR vai descer sobre o monte Sinai à vista de todo o povo.
 
@@ -1056,7 +1056,7 @@ status: checked
 
 **13** Ninguém vai encostar a mão nele:^[Ou seja, na pessoa que desobedecer, que deve ser morta a distância; alguns entendem que é "no monte".] essa pessoa será morta com pedras ou com flechas; seja animal, seja pessoa, não vai continuar viva'. Quando a trombeta^[Em hebraico: yovel, a trombeta feita de chifre de carneiro.] tocar um som longo, então eles poderão subir ao monte."
 
-**14** Moisés desceu do monte até o povo, preparou o povo para adorar a Deus, e eles lavaram as suas roupas.
+**14** Moisés desceu do monte até o povo, consagrou o povo, e eles lavaram as suas roupas.
 
 **15** E ele disse ao povo: "Estejam prontos para o terceiro dia; não se aproximem de mulher."
 
@@ -1072,9 +1072,9 @@ status: checked
 
 **21** O SENHOR disse a Moisés: "Desce e avisa o povo, para que eles não rompam os limites para ver o SENHOR e muitos deles morram.
 
-**22** Também os sacerdotes^[O texto fala em sacerdotes antes de Deus instituir esse cargo mais tarde (Êx 28); provavelmente eram os que já faziam esse trabalho.] que se aproximam do SENHOR devem se preparar para adorar, para que o SENHOR não os castigue de repente."
+**22** Também os sacerdotes^[O texto fala em sacerdotes antes de Deus instituir esse cargo mais tarde (Êx 28); provavelmente eram os que já faziam esse trabalho.] que se aproximam do SENHOR devem se consagrar, para que o SENHOR não os castigue de repente."
 
-**23** Moisés disse ao SENHOR: "O povo não vai poder subir ao monte Sinai, porque tu mesmo nos avisaste: 'Marca limites ao redor do monte e prepara o povo para me adorar.'"
+**23** Moisés disse ao SENHOR: "O povo não vai poder subir ao monte Sinai, porque tu mesmo nos avisaste: 'Marca limites ao redor do monte e consagra o povo.'"
 
 **24** O SENHOR disse a ele: "Vai, desce; depois sobe, tu e Arão contigo. Mas os sacerdotes e o povo não devem romper os limites para subir até o SENHOR, para que ele não os castigue de repente."
 
@@ -1120,7 +1120,7 @@ status: checked
 
 **19** E disseram a Moisés: "Fale você com a gente, e nós vamos ouvir; mas que Deus não fale com a gente, para que a gente não morra."
 
-**20** Moisés respondeu ao povo: "Não tenham medo, porque Deus veio para testar vocês e para que vocês sempre o respeitem, e assim não pequem."
+**20** Moisés respondeu ao povo: "Não tenham medo, porque Deus veio para testar vocês e para que vocês tenham temor dele, e assim não pequem."
 
 **21** O povo ficou longe, e Moisés se aproximou da escuridão espessa onde Deus estava.
 
@@ -1286,9 +1286,9 @@ status: checked
 
 **6** Não sejas injusto com o pobre na causa dele.
 
-**7** Fica longe da acusação mentirosa e não mates quem é inocente e correto, porque eu não vou livrar o culpado.
+**7** Fica longe da acusação mentirosa e não mates o inocente e o justo, porque eu não vou livrar o culpado.
 
-**8** Não aceites suborno, porque o suborno deixa cego quem enxerga bem e torce as palavras de quem tem razão.
+**8** Não aceites suborno, porque o suborno deixa cego quem enxerga bem e torce as palavras dos justos.
 
 **9** Não oprimas o estrangeiro: vocês sabem como é a vida^[Hebraico: nefesh, o que a pessoa sente por dentro.] do estrangeiro, porque vocês foram estrangeiros na terra do Egito.
 

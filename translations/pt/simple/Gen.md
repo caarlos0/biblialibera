@@ -1288,7 +1288,7 @@ status: checked
 
 **26** Então o homem se ajoelhou e adorou o SENHOR.
 
-**27** Ele disse: "Bendito seja o SENHOR, o Deus do meu senhor Abraão! Ele não deixou de mostrar o seu amor fiel ao meu senhor. E me guiou no caminho certo, até a casa dos parentes do meu senhor."
+**27** Ele disse: "Bendito seja o SENHOR, o Deus do meu senhor Abraão! Ele não deixou de mostrar o seu amor fiel e a sua fidelidade ao meu senhor. E me guiou no caminho certo, até a casa dos parentes do meu senhor."
 
 **28** A moça correu para a casa da sua mãe e contou tudo o que tinha acontecido.
 
@@ -2370,7 +2370,7 @@ status: checked
 
 **25** Quando estava sendo levada para fora, Tamar mandou este recado ao sogro: "Estou grávida do dono destas coisas. Veja bem de quem são este selo, este cordão e este cajado."
 
-**26** Judá reconheceu os objetos e disse: "Ela está mais certa do que eu, porque eu não a dei como esposa ao meu filho Selá." E Judá nunca mais teve relações com ela.
+**26** Judá reconheceu os objetos e disse: "Ela é mais justa do que eu, porque eu não a dei como esposa ao meu filho Selá." E Judá nunca mais teve relações com ela.
 
 **27** Quando chegou a hora de Tamar dar à luz, descobriu-se que havia gêmeos na sua barriga.
 
@@ -2636,7 +2636,7 @@ status: checked
 
 **21** Então disseram uns aos outros: "É verdade: nós somos culpados pelo que fizemos com o nosso irmão. Nós vimos a angústia dele quando ele nos implorava, e não quisemos ouvir. Por isso estamos passando por esta angústia."
 
-**22** Rúben disse: "Eu não falei para vocês não fazerem mal ao menino? Mas vocês não me ouviram. Agora estamos pagando pelo sangue dele."
+**22** Rúben disse: "Eu não falei para vocês não pecarem contra o menino? Mas vocês não me ouviram. Agora estamos pagando pelo sangue dele."
 
 **23** Eles não sabiam que José entendia tudo, porque ele falava com eles por meio de um intérprete.
 
@@ -2728,7 +2728,7 @@ status: checked
 
 **28** Eles responderam: "O seu servo, nosso pai, está bem. Ainda vive." E se inclinaram e se curvaram diante dele.
 
-**29** José olhou e viu Benjamim, o seu irmão, filho da sua própria mãe. E perguntou: "É este o irmão mais novo de vocês, de quem me falaram?" E disse a Benjamim: "Que Deus seja bom com você, meu filho."
+**29** José olhou e viu Benjamim, o seu irmão, filho da sua própria mãe. E perguntou: "É este o irmão mais novo de vocês, de quem me falaram?" E disse a Benjamim: "Que Deus seja gracioso com você, meu filho."
 
 **30** Então José saiu depressa, porque ficou com o coração muito comovido ao ver o irmão, e estava quase chorando. Ele entrou no quarto e chorou ali.
 
@@ -2864,7 +2864,7 @@ status: checked
 
 **26** E contaram: "José ainda está vivo! É ele que governa toda a terra do Egito!" O coração de Jacó ficou gelado, pois ele não acreditou neles.
 
-**27** Então contaram tudo o que José tinha falado. E, quando viu as carroças que José tinha mandado para levá-lo, Jacó recobrou o ânimo.
+**27** Então contaram tudo o que José tinha falado. E, quando viu as carroças que José tinha mandado para levá-lo, o espírito do seu pai Jacó reviveu.
 
 **28** E Israel disse: "Basta! O meu filho José ainda está vivo. Vou vê-lo antes de morrer."
 

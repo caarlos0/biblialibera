@@ -21,6 +21,9 @@ bureaucratic stiffness, no invented solemnity.
 - **Fidelity to form.** Mirrors the source's structure, imagery and sentence
   rhythm wherever fluency allows; longer periods are acceptable when they
   reflect the original.
+- **Literary features.** Preserve imagery, repetition, parallelism and
+  wordplay wherever they remain natural and intelligible, using footnotes
+  when necessary to explain effects that cannot be fully reproduced.
 - **Vocabulary.** Full adult range. Consolidated theological terms are kept
   ("justification", "propitiation" and their equivalents), with an
   explanatory footnote at the first opaque occurrence.
@@ -41,7 +44,11 @@ speech, not of written argument.
   translator-supplied words.
 - **Vocabulary.** Everyday words only. Technical terms are paraphrased into
   their plain meaning (defined per language in the glossary's simple
-  column).
+  column). Essential biblical vocabulary is retained where it can be
+  understood from the context.
+- **Idioms and figurative language.** Expressions that would hinder
+  immediate understanding may be translated by their plain meaning rather
+  than their literal wording.
 - **Measures.** Converted to modern units and relatable values ("about 45
   centimeters", "a day's wage").
 - **Intended reader.** Someone with little reading practice or no prior

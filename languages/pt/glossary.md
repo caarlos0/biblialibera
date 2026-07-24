@@ -19,7 +19,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | שָׁלוֹם | shalom | paz | paz | Nota quando o sentido for "bem-estar pleno" |
 | קָדוֹשׁ | qadosh | santo | santo/separado para Deus | |
 | שְׁאוֹל | sheol | Sheol | mundo dos mortos | formal mantém com nota na 1ª ocorrência |
-| רוּחַ | ruach | espírito/Espírito | espírito/Espírito | Nota quando "vento/sopro" for possível |
+| רוּחַ | ruach | espírito/Espírito | espírito/Espírito | Manter "espírito" nos dois registros; não achatar para "ânimo", "coragem" ou "coração". Nota quando "vento/sopro" for possível |
 | גֹּאֵל | goel | resgatador | aquele que resgata | Como título divino (Is 41.14; 43.14; 44.6, 24; 47.4; 49.7, 26; 54.5, 8; 59.20; 60.16; 63.16): "Resgatador" maiúsculo nos dois registros |
 | מָנָה | manah | designar | mandar | Providência divina; em Jonas, Deus "designa" peixe, planta, verme e vento |
 | חוּס | chus | ter pena | ter pena | Compaixão que poupa (Jonas 4.10-11) |
@@ -78,6 +78,13 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | תְּרוּמָה | terumah | contribuição | contribuição | Ofertas para o santuário (Êx 25.2; 30.13-15; 35-36) |
 | תְּנוּפָה | tenufah | oferta movida | (parafrasear: apresentar/balançar diante do SENHOR) | Nota na 1ª ocorrência do livro (Êx 29.24) |
 | תְּכֵלֶת / אַרְגָּמָן / תוֹלַעַת שָׁנִי | tekhelet/argaman/tolaat shani | fio azul, púrpura e carmesim | fio azul, roxo e vermelho | Ordem sempre a da fonte (Êx 25-39) |
+| יָרֵא / יִרְאָה | yare/yirah | temer / temor | temer / temor | O temor reverente de Deus. Manter "temor/temer"; não achatar para "respeito" ou "medo" quando o objeto é Deus/o SENHOR (Êx 20.20; Jn 1.16; Sl). "Medo" fica para o susto comum |
+| קִדֵּשׁ | qadash (verbo) | consagrar / santificar | consagrar / tornar santo | Verbo, distinto do adjetivo qadosh (santo). Manter a ideia de sagrado / separar para Deus; não "preparar para adorar" (Êx 19.10-23; Sf 1.7) |
+| כָּבוֹד | kavod | glória | glória | Manter "glória"; não trocar por "honra". O verbo de gloriar-se (hitpael de halal; e no NT δοξάζω) mantém "glória / gloriar-se / glorificar", não "louvar" nem "orgulhar-se" quando o sentido é glória |
+| צַדִּיק | tsaddiq | justo | justo | Adjetivo, distinto do substantivo tsedaqah. Manter "justo"; não achatar para "certo", "bom" ou "correto" |
+| אֱמֶת | emet | fidelidade / verdade | fidelidade / verdade | Muitas vezes em par com hesed ("amor fiel e verdadeiro"); não omitir o termo par (Gn 24.27, 49) |
+| חָנַן / רַחוּם | chanan/rachum | ter misericórdia / misericordioso | ter misericórdia / misericordioso | Na súplica "tem misericórdia de mim" (Sl 51.3; 86.3 etc.), manter "misericórdia", não "pena". Quando chanan é o favor gracioso de uma benção (Gn 43.29 "graça"; Sl 86.15 "cheio de graça"), usar "graça / gracioso" |
+| אָמַן (he'emin) | aman | crer | crer | A resposta de fé a Deus mantém "crer" (Gn 15.6; Jn 3.5); "acreditar" só quando puramente factual. Espelha πιστεύω |
 
 ## Novo Testamento (grego)
 
@@ -87,7 +94,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | χάρις | charis | graça | favor/bondade de Deus | |
 | εὐαγγέλιον | euangelion | evangelho | boa notícia | |
 | ἐκκλησία | ekklesia | igreja | igreja/comunidade | "Igreja" para a comunidade cristã |
-| μετάνοια | metanoia | arrependimento | mudança de vida | |
+| μετάνοια | metanoia | arrependimento | arrependimento | Verbo μετανοέω: "arrepender-se" nos dois registros. Decisão do usuário 2026-07-24, revertendo o "mudança de vida" anterior. Distinto de μεταμέλομαι (remorso sem conversão, Mt 27.3), que mantém "mudar de ideia" |
 | δικαιοσύνη | dikaiosyne | justiça | o que é justo diante de Deus | |
 | δικαιόω | dikaioo | justificar | aceitar como justo | |
 | ἱλαστήριον | hilasterion | propiciação | sacrifício que tira os pecados | formal com nota |
@@ -121,7 +128,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | δηνάριον | denarion | denário | moeda de prata | Formal com nota de valor; simple com conversão |
 | δεσπότης | despotes | Soberano | dono e Senhor | Aplicado a Deus/Cristo (Jd 4) |
 | ἀσέβεια | asebeia | impiedade | falta de respeito a Deus | Adjetivo: "ímpio" / "quem não respeita a Deus" |
-| ἔλεος | eleos | misericórdia | misericórdia | |
+| ἔλεος | eleos | misericórdia | misericórdia | Inclui o verbo ἐλεέω e o adjetivo ἐλεήμων: "misericórdia / ter misericórdia / misericordioso" nos DOIS registros. Não achatar para "pena", "compaixão" ou "bondade" (essas ficam para σπλαγχνίζομαι / χάρις) |
 | εὐσέβεια | eusebeia | piedade | vida que agrada a Deus | Frequente nas Pastorais |
 | ὑγιαίνουσα διδασκαλία | hygiainousa didaskalia | sã doutrina | ensino correto | Pastorais |
 | σώφρων | sophron | sensato | equilibrado | Família sophron- (Tito) |
@@ -151,6 +158,10 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | στρατηγοί (τοῦ ἱεροῦ) | strategoi | oficiais da guarda do templo | oficiais da guarda do templo | Lc 22.4, 52; distinto de archiereis |
 | מַשָּׂא | massa | Oráculo | Mensagem | Título de oráculo profético de juízo; literalmente "carga, peso". Nota na 1ª ocorrência do livro (Na 1.1; Hc 1.1) |
 | חַיִל | chayil / chel | conforme o contexto | conforme o contexto | Polissêmico: "força, exército", "riquezas, bens" ou "valor, valentia". Escolher um sentido pelo contexto; quando ambíguo, footnote com a alternativa e o MESMO sentido nos dois registros (Ob 1.11 *chel* = "riquezas") |
+| δίκαιος | dikaios | justo | justo | Adjetivo, distinto de dikaiosyne (substantivo). Manter "justo"; não "certo", "bom", "inocente" nem "que age certo" (Mt 5.45; 13.43; 25.37, 46; 27.19) |
+| προφητεύω | propheteuo | profetizar | profetizar | Verbo; manter "profetizar", não "falar como profeta" nem "falar sobre o futuro" (Mt 7.22; 11.13) |
+| σῴζω | sozo | salvar | salvar | No sentido de salvação, manter "salvar / será salvo"; não achatar para "ficar bem" (Lc 8.50). Quando é cura puramente física, pode flexionar ("ficar curado") |
+| ἐγείρω / ἀνίστημι | egeiro/anistemi | ressuscitar | ressuscitar | No sentido de ressurreição, manter "ressuscitar", não "voltar a viver" (Mt; Mc; Lc 9.7, 22) |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.

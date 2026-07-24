@@ -338,7 +338,7 @@ status: checked
 
 **6** "Já que este povo rejeitou as águas de Siloé, que correm mansas, e se alegrou com Rezim e com o filho de Remalias,^[Outra tradução possível: "e treme de medo diante de Rezim e do filho de Remalias"; o hebraico aqui não é certo.]
 
-**7** o Senhor vai fazer subir sobre eles as águas do rio Eufrates,^[O rio Eufrates representa aqui o poder do império assírio.] fortes e cheias: o rei da Assíria com toda a sua força. Esse rio vai subir sobre todos os seus canais e vai transbordar por todas as suas margens;
+**7** o Senhor vai fazer subir sobre eles as águas do rio Eufrates,^[O rio Eufrates representa aqui o poder do império assírio.] fortes e cheias: o rei da Assíria com toda a sua glória. Esse rio vai subir sobre todos os seus canais e vai transbordar por todas as suas margens;
 
 **8** vai varrer Judá, vai inundar tudo e vai passar adiante, até chegar no pescoço. E as suas asas abertas vão cobrir toda a largura da tua terra, ó Emanuel!"
 
@@ -852,7 +852,7 @@ status: checked
 
 **4** Por isso eu disse: "Não olhem para mim, deixem-me chorar amargamente; não insistam em me consolar pela destruição do meu povo."
 
-**5** Porque o Senhor DEUS dos Exércitos escolheu um dia de tumulto, de opressão e de confusão no Vale da Visão, um dia de derrubar muralhas e de gritar em direção à montanha.
+**5** Porque o Senhor DEUS dos Exércitos escolheu um dia de tumulto, de opressão e de confusão^[No hebraico, essas três palavras têm um som parecido, quase como uma rima, e isso já passa a ideia de caos; em português dá para traduzir o sentido, mas não esse som.] no Vale da Visão, um dia de derrubar muralhas e de gritar em direção à montanha.
 
 **6** Elão pegou a aljava de flechas, com carros e soldados a cavalo, e Quir tirou a capa do escudo.
 
@@ -1164,7 +1164,7 @@ status: checked
 
 **12** E, se derem o livro para alguém que não sabe ler, dizendo: "Leia isto, por favor", ele vai responder: "Não sei ler."
 
-**13** Por isso o Senhor diz: "Este povo se aproxima de mim com a boca e me honra com os lábios, mas o coração deles está longe de mim; o respeito que têm por mim não passa de regras humanas aprendidas de cor.
+**13** Por isso o Senhor diz: "Este povo se aproxima de mim com a boca e me honra com os lábios, mas o coração deles está longe de mim; o temor que têm de mim não passa de regras humanas aprendidas de cor.
 
 **14** Por isso, vou continuar fazendo coisas espantosas com este povo, milagres sobre milagres; a sabedoria dos seus sábios vai acabar, e o entendimento dos seus inteligentes vai desaparecer."
 
@@ -1218,7 +1218,7 @@ status: checked
 
 **14** Ela se quebra como se quebra a panela de barro do oleiro, feita em pedaços sem dó, e entre os cacos dela não se acha nem um pedaço para pegar brasa do fogo ou tirar água da cisterna."
 
-**15** Pois assim diz o Senhor DEUS, o Santo de Israel: "A salvação de vocês está em voltar para mim e descansar; a força de vocês está em ficar quietos e confiar." Mas vocês não quiseram.
+**15** Pois assim diz o Senhor DEUS, o Santo de Israel: "A salvação de vocês está em se converterem a mim e ter descanso; a força de vocês está em ficar quietos e confiar." Mas vocês não quiseram.
 
 **16** Vocês disseram: "Não! Vamos fugir a cavalo." Por isso vão fugir mesmo! E disseram: "Vamos montar em cavalos velozes." Por isso os que perseguem vocês também serão velozes.
 
@@ -1710,7 +1710,7 @@ status: checked
 
 **15** Olha, eu faço de ti um trilho de debulhar, novo e afiado, cheio de dentes. Tu vais debulhar os montes e triturar eles, e vais reduzir as colinas a palha.
 
-**16** Tu vais jogar eles para cima, e o vento vai levar eles; um vento forte vai espalhar eles. Mas tu vais te alegrar no SENHOR e vais te orgulhar do Santo de Israel.
+**16** Tu vais jogar eles para cima, e o vento vai levar eles; um vento forte vai espalhar eles. Mas tu vais te alegrar no SENHOR e vais te gloriar no Santo de Israel.
 
 **17** Os pobres e os necessitados procuram água, mas não têm; a língua deles está seca de sede. Mas eu, o SENHOR, vou responder a eles; eu, o Deus de Israel, não vou abandonar eles.
 
@@ -1956,7 +1956,7 @@ status: checked
 
 **24** De mim vão dizer: "Só no SENHOR estão a justiça e a força." A ele vão vir e vão ficar envergonhados todos os que ficaram furiosos contra ele.
 
-**25** Mas no SENHOR vão ser considerados justos e vão se alegrar todos os descendentes de Israel.
+**25** Mas no SENHOR vão ser considerados justos e vão se gloriar todos os descendentes de Israel.
 
 ## 46
 
@@ -2554,7 +2554,7 @@ status: checked
 
 ## 63
 
-**1** "Quem é este que vem de Edom, da cidade de Bozra, com roupas tingidas de vermelho? Este, com roupas cheias de grandeza, andando com toda a sua força?" "Sou eu, que falo o que é justo, e tenho poder para salvar."
+**1** "Quem é este que vem de Edom, da cidade de Bozra,^[No hebraico há um jogo de palavras: "Edom" soa como "vermelho" e "Bozra" soa como "colheita de uvas", preparando a imagem do lagar do versículo 3.] com roupas tingidas de vermelho? Este, com roupas cheias de grandeza, andando com toda a sua força?" "Sou eu, que falo o que é justo, e tenho poder para salvar."
 
 **2** "Por que a tua roupa está vermelha, como a roupa de quem pisa uvas no lagar?"
 
@@ -2644,7 +2644,7 @@ status: checked
 
 **13** Por isso, assim diz o Senhor DEUS: "Escutem: os meus servos vão comer, mas vocês vão passar fome. Os meus servos vão beber, mas vocês vão ter sede. Os meus servos vão se alegrar, mas vocês vão passar vergonha.
 
-**14** Os meus servos vão cantar de tanta alegria no coração, mas vocês vão gritar de dor no coração e vão chorar alto por causa da tristeza profunda.
+**14** Os meus servos vão cantar de tanta alegria no coração, mas vocês vão gritar de dor no coração e vão chorar alto por causa da angústia no espírito.
 
 **15** Vocês vão deixar o nome de vocês como uma maldição para os meus escolhidos. O Senhor DEUS vai matar vocês, mas aos seus servos vai dar outro nome,
 

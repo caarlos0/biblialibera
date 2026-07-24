@@ -12,7 +12,7 @@ status: checked
 
 **3** "Alguém grita no deserto: 'Preparem o caminho do Senhor! Façam caminhos retos para ele!'"
 
-**4** E assim João apareceu no deserto. Ele batizava as pessoas e pregava: "Mudem de vida e sejam batizados, e Deus perdoará os pecados de vocês."
+**4** E assim João apareceu no deserto. Ele batizava as pessoas e pregava: "Arrependam-se e sejam batizados, e Deus perdoará os pecados de vocês."
 
 **5** Todo o povo da região da Judeia e todos os moradores de Jerusalém iam até João. Confessavam os seus pecados, e ele os batizava no rio Jordão.
 
@@ -34,7 +34,7 @@ status: checked
 
 **14** Depois que João foi preso, Jesus foi para a Galileia. Ali ele anunciava a boa notícia de Deus.
 
-**15** Ele dizia: "Chegou a hora! O Reino de Deus está perto. Mudem de vida e creiam na boa notícia!"
+**15** Ele dizia: "Chegou a hora! O Reino de Deus está perto. Arrependam-se e creiam na boa notícia!"
 
 **16** Jesus estava passando pela beira do mar da Galileia. Ali viu Simão e o seu irmão André. Eles estavam jogando a rede no mar, pois eram pescadores.
 
@@ -348,7 +348,7 @@ status: checked
 
 **18** Quando Jesus estava entrando no barco, o homem que tinha sido libertado dos espíritos maus pediu para ir com ele.
 
-**19** Jesus não deixou. Ele disse: "Vá para casa, para a sua família. Conte a eles tudo o que o Senhor fez por você e como teve pena de você."
+**19** Jesus não deixou. Ele disse: "Vá para casa, para a sua família. Conte a eles tudo o que o Senhor fez por você e como teve misericórdia de você."
 
 **20** O homem foi embora e começou a anunciar na região das Dez Cidades^[Em grego: Decápolis.] tudo o que Jesus tinha feito por ele. E todos ficavam admirados.
 
@@ -422,7 +422,7 @@ status: checked
 
 **11** Se em algum lugar não receberem vocês nem quiserem ouvir, saiam de lá e sacudam o pó dos seus pés. Isso será um aviso contra eles."
 
-**12** Então os discípulos saíram e anunciaram que o povo devia mudar de vida.
+**12** Então os discípulos saíram e anunciaram que o povo devia se arrepender.
 
 **13** Eles expulsavam muitos demônios. E passavam azeite em muitos doentes e os curavam.
 
@@ -856,9 +856,9 @@ status: checked
 
 **46** Eles chegaram a Jericó. Quando Jesus estava saindo da cidade com os discípulos e uma grande multidão, um mendigo cego chamado Bartimeu, filho de Timeu, estava sentado à beira do caminho.
 
-**47** Quando ouviu que era Jesus de Nazaré, ele começou a gritar: "Jesus, Filho de Davi, tenha pena de mim!"
+**47** Quando ouviu que era Jesus de Nazaré, ele começou a gritar: "Jesus, Filho de Davi, tenha misericórdia de mim!"
 
-**48** Muitos o repreendiam para que ficasse calado, mas ele gritava ainda mais: "Filho de Davi, tenha pena de mim!"
+**48** Muitos o repreendiam para que ficasse calado, mas ele gritava ainda mais: "Filho de Davi, tenha misericórdia de mim!"
 
 **49** Jesus parou e disse: "Chamem o cego." Eles o chamaram e disseram: "Coragem! Levante-se, Jesus está chamando você."
 

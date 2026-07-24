@@ -18,7 +18,7 @@ status: checked
 
 **6** Vou eliminar também os que deixaram de seguir o SENHOR, e os que não o buscam nem pedem a opinião dele.
 
-**7** Fiquem em silêncio diante do Senhor DEUS!^[No hebraico, esta expressão é Adonai YHWH, duas palavras diferentes para "Senhor" usadas juntas.] O Dia do SENHOR está perto. O SENHOR já preparou um sacrifício e separou os seus convidados.
+**7** Fiquem em silêncio diante do Senhor DEUS!^[No hebraico, esta expressão é Adonai YHWH, duas palavras diferentes para "Senhor" usadas juntas.] O Dia do SENHOR está perto. O SENHOR já preparou um sacrifício e consagrou os seus convidados.
 
 **8** No dia do sacrifício do SENHOR, vou castigar os líderes, os filhos do rei e todos os que vestem roupas estrangeiras.
 

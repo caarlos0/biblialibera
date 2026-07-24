@@ -52,7 +52,7 @@ status: checked
 
 **3** Muitos dizem sobre mim: "Deus não vai salvá-lo."
 
-**4** Mas tu, SENHOR, és o escudo que me protege. Tu és a minha honra; és tu que me fazes levantar a cabeça.
+**4** Mas tu, SENHOR, és o escudo que me protege. Tu és a minha glória; és tu que me fazes levantar a cabeça.
 
 **5** Eu grito por socorro ao SENHOR, e ele me responde do seu monte santo.
 
@@ -70,7 +70,7 @@ status: checked
 
 **2** Responde quando eu chamar, ó Deus, que me fazes justiça! Quando eu estava na angústia, tu me deste alívio. Tem pena de mim e ouve a minha oração.
 
-**3** Homens, até quando vocês vão transformar a minha honra em vergonha? Até quando vão amar ilusões e correr atrás de mentiras?
+**3** Homens, até quando vocês vão transformar a minha glória em vergonha? Até quando vão amar ilusões e correr atrás de mentiras?
 
 **4** Saibam disto: o SENHOR escolheu para si quem é fiel a ele. O SENHOR ouve quando eu o chamo.
 
@@ -870,7 +870,7 @@ status: checked
 
 **10** "Que vantagem há na minha morte^[No hebraico, literalmente "no meu sangue".], em eu descer à sepultura? Será que o pó vai te louvar? Vai anunciar a tua fidelidade?
 
-**11** Ouve, SENHOR, e tem pena de mim! SENHOR, vem me ajudar!"
+**11** Ouve, SENHOR, e tem misericórdia de mim! SENHOR, vem me ajudar!"
 
 **12** Tu transformaste o meu choro em dança. Tu tiraste de mim a roupa de luto e me vestiste de alegria.
 
@@ -896,7 +896,7 @@ status: checked
 
 **9** Tu não me entregaste nas mãos do inimigo. Tu me puseste num lugar seguro e espaçoso.
 
-**10** Tem pena de mim, SENHOR, pois estou aflito. De tanta tristeza, os meus olhos já estão fracos, e também a minha alma e o meu corpo.
+**10** Tem misericórdia de mim, SENHOR, pois estou aflito. De tanta tristeza, os meus olhos já estão fracos, e também a minha alma e o meu corpo.
 
 **11** A minha vida está acabando em tristeza, e os meus anos, em gemidos. A minha força enfraquece por causa do meu pecado^[Outra tradução possível: "do meu sofrimento".], e até os meus ossos se enfraquecem.
 
@@ -930,9 +930,9 @@ status: checked
 
 ## 32
 
-**1** De Davi. Masquil.^[Masquil: palavra de sentido incerto; talvez "poema de ensino".] Feliz é aquele que tem os seus pecados perdoados, as suas faltas apagadas!
+**1** De Davi. Masquil.^[Masquil: palavra de sentido incerto; talvez "poema de ensino".] Feliz é aquele que tem os seus pecados perdoados, os seus pecados apagados!
 
-**2** Feliz é a pessoa que o SENHOR não considera culpada e que não tem falsidade no coração!
+**2** Feliz é a pessoa que o SENHOR não considera culpada e em cujo espírito não há engano!
 
 **3** Enquanto eu fiquei calado, o meu corpo definhava, de tanto gemer o dia inteiro.
 
@@ -1018,7 +1018,7 @@ status: checked
 
 **9** Provem e vejam como o SENHOR é bom! Feliz é aquele que se abriga nele!
 
-**10** Temam o SENHOR, vocês que pertencem a ele, pois nada falta para os que o temem.
+**10** Temam o SENHOR, vocês, os seus santos, pois nada falta para os que o temem.
 
 **11** Até os leões novos passam necessidade e fome, mas, para quem busca o SENHOR, nenhum bem vai faltar.
 
@@ -1036,7 +1036,7 @@ status: checked
 
 **18** *Os justos* gritam por socorro, e o SENHOR ouve. Ele os livra de todas as suas aflições.
 
-**19** O SENHOR está perto dos que têm o coração partido e salva os que perderam o ânimo.
+**19** O SENHOR está perto dos que têm o coração partido e salva os que têm o espírito abatido.
 
 **20** O justo sofre muitos males, mas o SENHOR o livra de todos eles.
 
@@ -1670,7 +1670,7 @@ status: checked
 
 **2** Quando o profeta Natã foi falar com Davi, depois que Davi teve relações com Bate-Seba.
 
-**3** Ó Deus, tem pena de mim, por causa do teu amor fiel! Apaga os meus pecados, porque a tua compaixão é grande.
+**3** Ó Deus, tem misericórdia de mim, por causa do teu amor fiel! Apaga os meus pecados, porque a tua compaixão é grande.
 
 **4** Lava-me completamente da minha maldade e limpa-me do meu pecado.
 
@@ -1822,7 +1822,7 @@ status: checked
 
 **1** Ao regente do coro. Segundo jonate-elem-recoquim.^[Nome de uma melodia; o sentido não é bem conhecido.] Mictam de Davi, quando os filisteus o prenderam em Gate.
 
-**2** Ó Deus, tem pena de mim, pois há homens me perseguindo para me esmagar; o dia inteiro eles me atacam e me apertam.
+**2** Ó Deus, tem misericórdia de mim, pois há homens me perseguindo para me esmagar; o dia inteiro eles me atacam e me apertam.
 
 **3** Os meus inimigos me perseguem o dia todo; muitos me atacam cheios de orgulho.^[Outra tradução possível: "ó Altíssimo".]
 
@@ -1852,7 +1852,7 @@ status: checked
 
 **1** Ao regente do coro. Segundo al-tasquete.^[Nome de uma melodia; em hebraico quer dizer "não destruas".] Mictam de Davi, quando ele fugiu de Saul e se escondeu na caverna.
 
-**2** Tem pena de mim, ó Deus, tem pena! Pois é em ti que eu me abrigo. Debaixo da sombra das tuas asas eu fico protegido, até que o perigo passe.
+**2** Tem misericórdia de mim, ó Deus, tem misericórdia! Pois é em ti que eu me abrigo. Debaixo da sombra das tuas asas eu fico protegido, até que o perigo passe.
 
 **3** Eu clamo a Deus, o Altíssimo, ao Deus que realiza o seu plano para mim.
 
@@ -1912,7 +1912,7 @@ status: checked
 
 **5** Eu não fiz nada de errado, mas eles correm e se preparam para me atacar. Levanta-te, vem me socorrer e vê!
 
-**6** SENHOR, Deus dos Exércitos, Deus de Israel, acorda e castiga todas as nações! Não tenhas pena desses traidores malvados!
+**6** SENHOR, Deus dos Exércitos, Deus de Israel, acorda e castiga todas as nações! Não tenhas misericórdia desses traidores malvados!
 
 **7** Eles voltam ao anoitecer, rosnando como cachorros e rondando a cidade.
 
@@ -2568,7 +2568,7 @@ status: checked
 
 **12** Façam promessas ao SENHOR, o Deus de vocês, e cumpram todas. Que todos os povos vizinhos tragam presentes ao Deus que merece temor.
 
-**13** Ele tira a coragem dos governantes. Os reis da terra têm medo dele.
+**13** Ele quebranta o espírito dos governantes. Os reis da terra têm medo dele.
 
 ## 77
 
@@ -2948,7 +2948,7 @@ status: checked
 
 **11** Um dia nos pátios da tua casa é melhor do que mil dias *em outro lugar*. Prefiro ficar na porta da casa do meu Deus a morar nas casas dos maus.
 
-**12** Pois o SENHOR Deus é sol e escudo. O SENHOR dá graça e honra. Ele não nega nenhum bem aos que vivem de modo correto.
+**12** Pois o SENHOR Deus é sol e escudo. O SENHOR dá graça e glória. Ele não nega nenhum bem aos que vivem de modo correto.
 
 **13** SENHOR dos Exércitos, feliz é aquele que confia em ti!
 
@@ -2988,7 +2988,7 @@ status: checked
 
 **2** Protege a minha vida, pois sou fiel a ti. Tu és o meu Deus. Salva este teu servo que confia em ti!
 
-**3** Senhor, tem pena de mim, pois clamo a ti o dia inteiro.
+**3** Senhor, tem misericórdia de mim, pois clamo a ti o dia inteiro.
 
 **4** Alegra o coração deste teu servo, pois eu entrego a minha vida a ti, Senhor.
 
@@ -3012,9 +3012,9 @@ status: checked
 
 **14** Ó Deus, homens orgulhosos me atacam. Um bando de gente violenta quer me matar. São pessoas que não se importam contigo.
 
-**15** Mas tu, Senhor, és Deus de compaixão e bondade. Tu demoras para ficar irado e és cheio de amor fiel e fidelidade.
+**15** Mas tu, Senhor, és Deus compassivo e cheio de graça. Tu demoras para ficar irado e és cheio de amor fiel e fidelidade.
 
-**16** Olha para mim e tem pena de mim! Dá a tua força a este teu servo. Salva este filho da tua serva!
+**16** Olha para mim e tem misericórdia de mim! Dá a tua força a este teu servo. Salva este filho da tua serva!
 
 **17** Dá-me uma prova da tua bondade. Assim os que me odeiam vão ver e ficar envergonhados, pois tu, SENHOR, me ajudaste e me consolaste.
 
@@ -3086,11 +3086,11 @@ status: checked
 
 **5** 'Vou firmar a tua descendência para sempre. Vou manter o teu trono firme por todas as gerações.'"
 
-**6** SENHOR, os céus louvam as tuas maravilhas e a tua fidelidade na reunião dos seres celestiais^[No hebraico, literalmente "a assembleia dos santos": os seres que cercam Deus no céu.].
+**6** SENHOR, os céus louvam as tuas maravilhas e a tua fidelidade na reunião dos santos^[No hebraico, literalmente "a assembleia dos santos": os seres que cercam Deus no céu.].
 
 **7** Pois quem lá nas nuvens pode se comparar ao SENHOR? Quem entre os seres celestiais^[No hebraico, literalmente "entre os filhos dos deuses".] é igual ao SENHOR?
 
-**8** Deus é temido no conselho dos seres celestiais. Ele é maior e mais terrível do que todos os que estão ao seu redor.
+**8** Deus é temido no conselho dos santos. Ele é maior e mais terrível do que todos os que estão ao seu redor.
 
 **9** SENHOR, Deus dos Exércitos, quem é poderoso como tu, SENHOR? A tua fidelidade está ao teu redor.
 
@@ -3702,7 +3702,7 @@ status: checked
 
 **14** Mas ele não deixou ninguém maltratar o seu povo. Por causa deles, ele repreendeu até reis:
 
-**15** "Não toquem nos meus escolhidos! Não façam mal aos meus profetas!"
+**15** "Não toquem nos meus ungidos! Não façam mal aos meus profetas!"
 
 **16** Então ele mandou fome sobre a terra e acabou com todo o alimento^[No hebraico, literalmente "quebrou toda vara de pão", uma forma de dizer que faltou comida.].
 
@@ -4698,9 +4698,9 @@ status: checked
 
 **1** Cântico de peregrinação. Eu levanto os meus olhos para ti, que estás sentado no teu trono no céu.
 
-**2** Assim como os escravos olham para a mão do seu dono, e a escrava olha para a mão da sua dona, assim nós olhamos para o SENHOR, o nosso Deus, até que ele tenha pena de nós.
+**2** Assim como os escravos olham para a mão do seu dono, e a escrava olha para a mão da sua dona, assim nós olhamos para o SENHOR, o nosso Deus, até que ele tenha misericórdia de nós.
 
-**3** Tem pena de nós, SENHOR! Tem pena de nós, porque já aguentamos desprezo demais.
+**3** Tem misericórdia de nós, SENHOR! Tem misericórdia de nós, porque já aguentamos desprezo demais.
 
 **4** Já estamos cansados de tanta zombaria dos que vivem tranquilos e de tanto desprezo dos orgulhosos.
 
@@ -5202,7 +5202,7 @@ status: checked
 
 **7** Eles vão lembrar e proclamar a tua grande bondade. Vão cantar alegres a tua justiça.
 
-**8** O SENHOR é bondoso e tem compaixão. Ele é paciente e grande em amor fiel.
+**8** O SENHOR é misericordioso e tem compaixão. Ele é paciente e grande em amor fiel.
 
 **9** O SENHOR é bom para todos. Ele tem compaixão de tudo o que fez.
 

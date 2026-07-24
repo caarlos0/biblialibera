@@ -104,7 +104,7 @@ status: checked
 
 **49** porque o Deus Poderoso fez grandes coisas por mim. Santo é o seu nome,
 
-**50** e a sua bondade alcança, de geração em geração, todos os que o respeitam.
+**50** e a sua misericórdia alcança, de geração em geração, todos os que o respeitam.
 
 **51** Ele mostrou a força do seu braço; espalhou os orgulhosos e os planos que tinham no coração.
 
@@ -112,7 +112,7 @@ status: checked
 
 **53** Ele encheu de coisas boas os que tinham fome e mandou embora os ricos de mãos vazias.
 
-**54** Ele ajudou Israel, o seu povo, porque se lembrou da sua bondade,
+**54** Ele ajudou Israel, o seu povo, porque se lembrou da sua misericórdia,
 
 **55** como havia prometido aos nossos antepassados: a Abraão e aos seus descendentes, para sempre."
 
@@ -120,7 +120,7 @@ status: checked
 
 **57** Chegou a hora de Isabel dar à luz, e ela teve um filho.
 
-**58** Os vizinhos e parentes ouviram que o Senhor tinha mostrado grande bondade com ela, e todos se alegraram.
+**58** Os vizinhos e parentes ouviram que o Senhor tinha mostrado grande misericórdia com ela, e todos se alegraram.
 
 **59** No oitavo dia, eles foram circuncidar o menino e queriam chamá-lo de Zacarias, como o pai.
 
@@ -148,7 +148,7 @@ status: checked
 
 **71** ele nos salva dos nossos inimigos e de todos os que nos odeiam,
 
-**72** para mostrar bondade aos nossos antepassados e se lembrar da sua aliança sagrada,
+**72** para mostrar misericórdia aos nossos antepassados e se lembrar da sua aliança sagrada,
 
 **73** do juramento que fez a Abraão, nosso pai, prometendo
 
@@ -160,7 +160,7 @@ status: checked
 
 **77** para ensinar ao seu povo como ser salvo, pelo perdão dos seus pecados,
 
-**78** por causa do amor e da bondade do nosso Deus, que vai nos visitar como um sol que nasce lá do alto,^[Outra tradução possível: "o Renovo", um título usado para o rei que Deus prometeu enviar.]
+**78** por causa do amor e da misericórdia do nosso Deus, que vai nos visitar como um sol que nasce lá do alto,^[Outra tradução possível: "o Renovo", um título usado para o rei que Deus prometeu enviar.]
 
 **79** para dar luz aos que vivem na escuridão e na sombra da morte, e para guiar os nossos passos pelo caminho da paz."
 
@@ -206,7 +206,7 @@ status: checked
 
 **19** Mas Maria guardava todas essas coisas e pensava sobre elas no seu coração.
 
-**20** Os pastores voltaram, louvando e agradecendo a Deus por tudo o que tinham ouvido e visto, exatamente como lhes foi dito.
+**20** Os pastores voltaram, glorificando e louvando a Deus por tudo o que tinham ouvido e visto, exatamente como lhes foi dito.
 
 **21** Quando o menino completou oito dias, ele foi circuncidado e recebeu o nome de Jesus, o nome que o anjo tinha dado antes de ele ser gerado.
 
@@ -278,7 +278,7 @@ status: checked
 
 **2** durante o tempo em que Anás e Caifás eram os Grandes Sacerdotes, a palavra de Deus veio a João, filho de Zacarias, no deserto.
 
-**3** Ele percorreu toda a região perto do rio Jordão, anunciando que as pessoas deviam mudar de vida e ser batizadas para receber o perdão dos pecados,
+**3** Ele percorreu toda a região perto do rio Jordão, anunciando que as pessoas deviam se arrepender e ser batizadas para receber o perdão dos pecados,
 
 **4** como está escrito no livro do profeta Isaías: "Uma voz grita no deserto: 'Preparem o caminho do Senhor, deixem os caminhos dele retos.
 
@@ -288,7 +288,7 @@ status: checked
 
 **7** João dizia às multidões que iam ser batizadas por ele: "Vocês são como cobras venenosas! Quem disse a vocês que podem fugir do castigo que está chegando?
 
-**8** Então mostrem, com as suas atitudes, que vocês realmente mudaram de vida. E não comecem a pensar: 'Nós somos filhos de Abraão', porque eu digo a vocês: Deus pode fazer destas pedras filhos para Abraão.
+**8** Então mostrem, com as suas atitudes, que vocês realmente se arrependeram. E não comecem a pensar: 'Nós somos filhos de Abraão', porque eu digo a vocês: Deus pode fazer destas pedras filhos para Abraão.
 
 **9** O machado já está pronto para cortar a raiz das árvores. Toda árvore que não dá bom fruto será cortada e jogada no fogo."
 
@@ -490,9 +490,9 @@ status: checked
 
 **24** Mas, para que vocês saibam que o Filho do Homem tem autoridade na terra para perdoar pecados", disse ao paralítico: "eu digo a você: levante-se, pegue a sua maca e vá para a sua casa."
 
-**25** Na mesma hora, o homem se levantou diante de todos, pegou a maca onde estava deitado e foi para casa, louvando a Deus.
+**25** Na mesma hora, o homem se levantou diante de todos, pegou a maca onde estava deitado e foi para casa, glorificando a Deus.
 
-**26** Todos ficaram espantados e louvavam a Deus. Cheios de temor, diziam: "Hoje vimos coisas incríveis."
+**26** Todos ficaram espantados e glorificavam a Deus. Cheios de temor, diziam: "Hoje vimos coisas incríveis."
 
 **27** Depois disso, Jesus saiu e viu um cobrador de impostos chamado Levi. Ele estava sentado no seu posto de cobrança. Jesus disse a ele: "Siga-me."
 
@@ -504,7 +504,7 @@ status: checked
 
 **31** Jesus respondeu: "Quem tem saúde não precisa de médico. Quem precisa é o doente.
 
-**32** Eu não vim chamar os justos, mas os pecadores, para mudarem de vida."
+**32** Eu não vim chamar os justos, mas os pecadores, para se arrependerem."
 
 **33** Eles disseram a Jesus: "Os discípulos de João jejuam com frequência e fazem orações. Os discípulos dos fariseus também. Mas os seus discípulos comem e bebem."
 
@@ -822,7 +822,7 @@ status: checked
 
 **49** Enquanto Jesus ainda falava, chegou alguém da casa do chefe da sinagoga e disse: "A sua filha morreu; não incomode mais o Mestre."
 
-**50** Mas Jesus ouviu isso e respondeu: "Não tenha medo; apenas creia, e ela vai ficar bem.^[Ou: "será curada". Grego: sōthēsetai.]"
+**50** Mas Jesus ouviu isso e respondeu: "Não tenha medo; apenas creia, e ela será salva.^[Ou: "será curada". Grego: sōthēsetai.]"
 
 **51** Quando chegou à casa, Jesus não deixou ninguém entrar com ele, só Pedro, João, Tiago, e o pai e a mãe da menina.
 
@@ -850,9 +850,9 @@ status: checked
 
 **6** Os discípulos partiram e passavam pelos povoados, anunciando a boa notícia e curando pessoas em todo lugar.
 
-**7** Herodes, o governador,^[Grego: tetrarca, governante de uma parte de um reino, sob o domínio de Roma.] ouviu falar de tudo o que estava acontecendo e ficou confuso, porque algumas pessoas diziam que João tinha voltado a viver depois de morto;
+**7** Herodes, o governador,^[Grego: tetrarca, governante de uma parte de um reino, sob o domínio de Roma.] ouviu falar de tudo o que estava acontecendo e ficou confuso, porque algumas pessoas diziam que João tinha ressuscitado dos mortos;
 
-**8** outras diziam que Elias tinha aparecido; e outras ainda, que um dos profetas antigos tinha voltado a viver.
+**8** outras diziam que Elias tinha aparecido; e outras ainda, que um dos profetas antigos tinha ressuscitado.
 
 **9** Mas Herodes disse: "Eu mandei cortar a cabeça de João. Então quem é este de quem eu ouço essas coisas?" E ele queria muito ver Jesus.
 
@@ -874,13 +874,13 @@ status: checked
 
 **18** Certo dia, quando Jesus estava orando sozinho, os discípulos estavam com ele, e ele perguntou a eles: "Quem as multidões dizem que eu sou?"
 
-**19** Eles responderam: "Alguns dizem João Batista; outros, Elias; e outros ainda, que um dos profetas antigos voltou a viver."
+**19** Eles responderam: "Alguns dizem João Batista; outros, Elias; e outros ainda, que um dos profetas antigos ressuscitou."
 
 **20** Ele então perguntou a eles: "E vocês, quem dizem que eu sou?" Pedro respondeu: "O Cristo de Deus."
 
 **21** Mas Jesus avisou e ordenou que não contassem isso a ninguém,
 
-**22** e acrescentou: "É preciso que o Filho do Homem sofra muitas coisas, seja rejeitado pelos líderes do povo, pelos chefes dos sacerdotes e pelos mestres da Lei, seja morto e, no terceiro dia, volte a viver."
+**22** e acrescentou: "É preciso que o Filho do Homem sofra muitas coisas, seja rejeitado pelos líderes do povo, pelos chefes dos sacerdotes e pelos mestres da Lei, seja morto e, no terceiro dia, ressuscite."
 
 **23** E dizia a todos: "Se alguém quer me seguir, negue a si mesmo, carregue a sua cruz todos os dias e me siga.
 
@@ -1436,7 +1436,7 @@ status: checked
 
 **6** e, quando chega em casa, chama os amigos e os vizinhos e diz: 'Fiquem alegres comigo, porque encontrei a minha ovelha que estava perdida.'
 
-**7** Eu digo a vocês: assim também vai haver mais alegria no céu por um pecador que se arrepende do que por noventa e nove pessoas boas que não precisam se arrepender.
+**7** Eu digo a vocês: assim também vai haver mais alegria no céu por um pecador que se arrepende do que por noventa e nove justos que não precisam se arrepender.
 
 **8** "Ou pensem numa mulher que tem dez moedas de prata^[Moeda que valia mais ou menos o salário de um dia de trabalho.] e perde uma delas. O que ela faz? Ela acende uma lamparina, varre a casa e procura com cuidado até encontrar a moeda.
 
@@ -1536,7 +1536,7 @@ status: checked
 
 **23** No mundo dos mortos,^[Hades, na cultura grega: o lugar dos mortos, como o Sheol dos hebreus.] em meio a muito sofrimento, o rico olhou para cima e viu Abraão bem longe, com Lázaro ao seu lado^[No grego, literalmente "no colo dele", uma expressão para o lugar de honra bem perto de Abraão.].
 
-**24** Então ele gritou: 'Pai Abraão, tenha pena de mim! Manda Lázaro molhar a ponta do dedo na água e refrescar a minha língua, porque estou sofrendo muito neste fogo.'
+**24** Então ele gritou: 'Pai Abraão, tenha misericórdia de mim! Manda Lázaro molhar a ponta do dedo na água e refrescar a minha língua, porque estou sofrendo muito neste fogo.'
 
 **25** Mas Abraão respondeu: 'Filho, lembre-se: você recebeu coisas boas durante a sua vida, e Lázaro recebeu coisas ruins. Agora ele está sendo consolado aqui, e você está sofrendo.
 
@@ -1578,7 +1578,7 @@ status: checked
 
 **12** Quando ele entrou num povoado, dez leprosos^[No grego, o termo usado abrangia várias doenças de pele, não só a lepra como conhecemos hoje.] vieram ao seu encontro. Eles pararam a certa distância
 
-**13** e gritaram: "Jesus, Mestre^[No grego, epistata, tratamento característico de Lucas: "chefe", "superintendente".], tenha pena de nós!"
+**13** e gritaram: "Jesus, Mestre^[No grego, epistata, tratamento característico de Lucas: "chefe", "superintendente".], tenha misericórdia de nós!"
 
 **14** Ao vê-los, ele disse: "Vão se mostrar aos sacerdotes." E, enquanto eles iam, ficaram curados.
 
@@ -1652,7 +1652,7 @@ status: checked
 
 **12** Eu jejuo duas vezes por semana e dou a décima parte de tudo o que ganho.'
 
-**13** O cobrador de impostos, porém, ficou longe e nem queria olhar para o céu. Ele batia no peito e dizia: 'Ó Deus, tem pena de mim, porque eu sou pecador!'^[No grego, literalmente "sê propício a mim", um verbo ligado ao sacrifício que tira o pecado.]
+**13** O cobrador de impostos, porém, ficou longe e nem queria olhar para o céu. Ele batia no peito e dizia: 'Ó Deus, tem misericórdia de mim, porque eu sou pecador!'^[No grego, literalmente "sê propício a mim", um verbo ligado ao sacrifício que tira o pecado.]
 
 **14** Eu digo a vocês: este homem voltou para casa aceito por Deus como justo, e o outro não. Porque todo aquele que se acha importante será humilhado, e quem se humilha será exaltado."
 
@@ -1702,9 +1702,9 @@ status: checked
 
 **37** Disseram a ele que Jesus de Nazaré estava passando por ali.
 
-**38** Então ele gritou: "Jesus, Filho de Davi, tenha pena de mim!"
+**38** Então ele gritou: "Jesus, Filho de Davi, tenha misericórdia de mim!"
 
-**39** As pessoas que iam na frente o repreendiam para que ele ficasse quieto, mas ele gritava ainda mais: "Filho de Davi, tenha pena de mim!"
+**39** As pessoas que iam na frente o repreendiam para que ele ficasse quieto, mas ele gritava ainda mais: "Filho de Davi, tenha misericórdia de mim!"
 
 **40** Jesus parou e mandou trazerem o cego até ele. Quando o cego chegou perto, Jesus perguntou:
 
@@ -2114,7 +2114,7 @@ status: checked
 
 **63** Os homens que guardavam Jesus zombavam dele e batiam nele.
 
-**64** Cobriram o rosto dele e perguntavam: "Adivinhe! Quem foi que bateu em você?"
+**64** Cobriram o rosto dele e perguntavam: "Profetize! Quem foi que bateu em você?"
 
 **65** E diziam muitas outras coisas contra ele, insultando-o.
 
@@ -2336,7 +2336,7 @@ status: checked
 
 **46** e disse: "Está escrito assim: o Cristo ia sofrer e ressuscitar dos mortos no terceiro dia,
 
-**47** e em nome dele seria anunciado que as pessoas devem mudar de vida para receber o perdão dos pecados, em todas as nações, começando por Jerusalém.
+**47** e em nome dele seria anunciado que as pessoas devem se arrepender para receber o perdão dos pecados, em todas as nações, começando por Jerusalém.
 
 **48** Vocês são testemunhas dessas coisas.
 

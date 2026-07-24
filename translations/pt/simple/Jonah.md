@@ -24,7 +24,7 @@ status: checked
 
 **9** Ele respondeu: "Eu sou hebreu e adoro^[Outra tradução possível: "temo" ou "respeito". No hebraico é o mesmo verbo usado para o medo dos marinheiros nos versículos 10 e 16.] o SENHOR, o Deus do céu, que fez o mar e a terra seca."
 
-**10** Aí os homens ficaram com muito medo e perguntaram: "Por que você fez isso?" Eles já sabiam que Jonas estava fugindo do SENHOR, porque ele mesmo tinha contado.
+**10** Aí os homens ficaram com grande temor e perguntaram: "Por que você fez isso?" Eles já sabiam que Jonas estava fugindo do SENHOR, porque ele mesmo tinha contado.
 
 **11** O mar estava cada vez mais agitado. Por isso eles perguntaram a Jonas: "O que devemos fazer com você para o mar se acalmar?"
 
@@ -36,7 +36,7 @@ status: checked
 
 **15** Depois pegaram Jonas e o jogaram no mar. E o mar parou de se agitar.
 
-**16** Então aqueles homens ficaram com muito medo do SENHOR. Ofereceram um sacrifício a ele e fizeram promessas.
+**16** Então aqueles homens tiveram grande temor do SENHOR. Ofereceram um sacrifício a ele e fizeram promessas.
 
 ## 2
 
@@ -72,17 +72,17 @@ status: checked
 
 **4** Jonas entrou na cidade e caminhou por ela o dia inteiro. Ele anunciava: "Daqui a quarenta dias, Nínive vai ser destruída!"^[No hebraico, o verbo usado aqui pode significar tanto "ser destruída" como "ser transformada". Há aqui uma ironia: no fim, Nínive realmente muda, mas pelo arrependimento, não pela destruição.]
 
-**5** O povo de Nínive acreditou em Deus. Eles decidiram fazer jejum, e todos, do mais importante ao mais simples, vestiram roupa de luto.
+**5** O povo de Nínive creu em Deus. Eles decidiram fazer jejum, e todos, do mais importante ao mais simples, vestiram roupa de luto.
 
 **6** Quando a notícia chegou ao rei de Nínive, ele se levantou do trono, tirou a capa real, vestiu roupa de luto e sentou-se no meio das cinzas.
 
 **7** Depois mandou anunciar em toda a cidade: "Por ordem do rei e das suas autoridades: ninguém pode comer nada, nem as pessoas nem os animais, nem o gado nem as ovelhas. Não comam nem bebam água.
 
-**8** Todos, pessoas e animais, devem vestir roupa de luto. Cada um deve gritar a Deus com toda a força e deixar o seu mau caminho e a violência que faz.
+**8** Todos, pessoas e animais, devem vestir roupa de luto. Cada um deve gritar a Deus com toda a força e converter-se do seu mau caminho e da violência que faz.
 
 **9** Talvez Deus mude de ideia, deixe de lado a sua raiva forte e não nos destrua. Quem sabe?"
 
-**10** Deus viu o que eles fizeram e viu que deixaram o mau caminho. Então mudou de ideia e não trouxe sobre eles a desgraça que tinha dito que traria.^[No hebraico, a mesma palavra (ra'ah) é usada tanto para o "mau caminho" do povo quanto para a "desgraça" que Deus tinha dito que traria. Quando o povo deixou o seu mal, Deus também deixou de lado o mal que preparava para eles.]
+**10** Deus viu o que eles fizeram e viu que se converteram do seu mau caminho. Então mudou de ideia e não trouxe sobre eles a desgraça que tinha dito que traria.^[No hebraico, a mesma palavra (ra'ah) é usada tanto para o "mau caminho" do povo quanto para a "desgraça" que Deus tinha dito que traria. Quando o povo deixou o seu mal, Deus também deixou de lado o mal que preparava para eles.]
 
 ## 4
 

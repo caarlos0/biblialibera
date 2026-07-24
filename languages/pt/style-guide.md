@@ -72,6 +72,7 @@ solenidade inventada. Acompanha a forma e o ritmo do original sempre que a
 fluência permitir.
 
 - Períodos mais longos são aceitáveis quando espelham a estrutura do original.
+- Sempre que possível, preserve imagens, paralelismos, repetições e jogos de palavras do texto original, recorrendo a notas quando necessário para explicá-los.
 - Vocabulário teológico consolidado é permitido ("justificação", "santificação",
   "propiciação"), com nota explicativa na primeira ocorrência quando o termo for opaco.
 - Pesos, medidas e moedas: **termos originais** (côvado, efa, siclo, denário),
@@ -90,6 +91,11 @@ nunca teve contato com a Bíblia.
 - Vocabulário do cotidiano. Termos técnicos são parafraseados:
   "propiciação" vira "sacrifício que tira os pecados", "justificados" vira
   "aceitos por Deus como justos".
+- Expressões idiomáticas e linguagem figurada que dificultem a compreensão
+  imediata podem ser traduzidas pelo sentido, não ao pé da letra ("inclinar
+  o ouvido" vira "escutar com atenção"). Isso é escolha de tradução, não vai
+  marcado.
+- Preserve o vocabulário bíblico essencial ("Deus", "Cristo", "Espírito Santo", "fé", "pecado", "discípulo" etc.) sempre que ele puder ser compreendido pelo contexto.
 - Pesos, medidas e moedas: **convertidos para o sistema métrico** e valores
   compreensíveis ("cerca de 45 centímetros", "o salário de um dia").
 - Pode desdobrar uma frase longa do original em várias, desde que sem perda de sentido.

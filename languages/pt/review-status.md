@@ -26,6 +26,17 @@ altos, 27 médios, 23 baixos), todos consolidados; Zefanias, Tito e Filemom
 saíram limpos. Detalhes e correções por livro em
 `decisions/2026-07-24-audit-retroativo.md`.
 
+Correção retroativa de vocabulário em 2026-07-24: audit dedicado das duas
+dimensões novas de registro (recursos literários no formal; vocabulário bíblico
+essencial no simple). O formal saiu quase limpo; no simple, 90 correções em 9
+livros (Gênesis, Êxodo, Salmos, Isaías, Jonas, Sofonias, Mateus, Marcos,
+Lucas), restaurando famílias que o deriver achatava de forma sistemática
+(*eleos*, *ruach*, temor, *qadash*, glória, *justo* etc.). As famílias foram
+codificadas no glossário para impedir a recorrência, e a família *metanoia* foi
+revertida para "arrependimento/arrepender-se" também no simple. Duas notas de
+jogo de palavras acrescentadas em Isaías (63.1; 22.5). Detalhes em
+`decisions/2026-07-24-retro-vocab-simple.md`.
+
 ## Antigo Testamento
 
 | Livro | formal | simple | Observações |

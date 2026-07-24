@@ -108,7 +108,7 @@ status: checked
 
 **1** Naqueles dias, apareceu João Batista. Ele pregava no deserto da Judeia e dizia:
 
-**2** "Mudem de vida, porque o Reino dos céus está perto."
+**2** "Arrependam-se, porque o Reino dos céus está perto."
 
 **3** Foi sobre João que o profeta Isaías falou: "Voz do que grita no deserto: 'Preparem o caminho do Senhor, façam os caminhos dele bem retos.'"
 
@@ -120,13 +120,13 @@ status: checked
 
 **7** Mas, ao ver que muitos fariseus e saduceus vinham para ser batizados, João disse a eles: "Raça de cobras venenosas! Quem disse a vocês que dá para fugir do castigo que vem?
 
-**8** Mostrem com atos que vocês realmente mudaram de vida.
+**8** Mostrem com atos que vocês realmente se arrependeram.
 
 **9** E não pensem que podem dizer para si mesmos: 'Temos Abraão como pai', porque eu digo a vocês que, destas pedras, Deus pode fazer nascer filhos para Abraão.
 
 **10** O machado já está pronto na raiz das árvores. Por isso, toda árvore que não dá fruto bom é cortada e jogada no fogo.
 
-**11** Eu batizo vocês com água,^[Ou: "em água... no Espírito Santo e no fogo". O grego permite as duas leituras.] mostrando que vocês mudaram de vida. Mas aquele que vem depois de mim é mais forte do que eu, e eu não mereço nem carregar as suas sandálias. Ele vai batizar vocês com o Espírito Santo e com fogo.
+**11** Eu batizo vocês com água,^[Ou: "em água... no Espírito Santo e no fogo". O grego permite as duas leituras.] mostrando que vocês se arrependeram. Mas aquele que vem depois de mim é mais forte do que eu, e eu não mereço nem carregar as suas sandálias. Ele vai batizar vocês com o Espírito Santo e com fogo.
 
 **12** Ele já está com a pá na mão: vai limpar por completo a sua área de trabalho, vai guardar o trigo no celeiro e vai queimar a palha num fogo que nunca se apaga."
 
@@ -174,7 +174,7 @@ status: checked
 
 **16** o povo que estava sentado nas trevas viu uma grande luz, e para os que estavam sentados na região da sombra da morte, uma luz brilhou."
 
-**17** Desde então, Jesus começou a pregar, dizendo: "Mudem de vida, porque o Reino dos céus está perto."
+**17** Desde então, Jesus começou a pregar, dizendo: "Arrependam-se, porque o Reino dos céus está perto."
 
 **18** Andando à beira do mar da Galileia, Jesus viu dois irmãos, Simão, chamado Pedro, e André, irmão dele. Eles estavam jogando a rede ao mar, porque eram pescadores.
 
@@ -206,7 +206,7 @@ status: checked
 
 **6** Felizes os que têm fome e sede do que é justo, porque vão ficar satisfeitos.
 
-**7** Felizes os que têm compaixão dos outros, porque vão receber compaixão.
+**7** Felizes os misericordiosos, porque vão receber misericórdia.
 
 **8** Felizes os que têm o coração puro, porque vão ver Deus.
 
@@ -282,7 +282,7 @@ status: checked
 
 **44** Mas eu digo a vocês: amem os seus inimigos e orem por quem persegue vocês,
 
-**45** para que vocês se tornem filhos do Pai de vocês, que está nos céus. Porque ele faz o sol dele nascer sobre as pessoas más e as boas, e faz chover sobre as pessoas certas e as erradas.
+**45** para que vocês se tornem filhos do Pai de vocês, que está nos céus. Porque ele faz o sol dele nascer sobre as pessoas más e as boas, e faz chover sobre justos e injustos.
 
 **46** Porque, se vocês só amam quem ama vocês, que prêmio vão ganhar? Os cobradores de impostos não fazem a mesma coisa?
 
@@ -404,7 +404,7 @@ status: checked
 
 **21** Não é todo mundo que me chama de 'Senhor, Senhor' que vai entrar no Reino dos céus, mas sim quem faz a vontade do meu Pai, que está no céu.
 
-**22** Muitos vão me dizer naquele dia: 'Senhor, Senhor, nós não falamos em seu nome como profetas? Nós não expulsamos demônios em seu nome? Nós não fizemos muitos milagres em seu nome?'
+**22** Muitos vão me dizer naquele dia: 'Senhor, Senhor, não profetizamos em seu nome? Nós não expulsamos demônios em seu nome? Nós não fizemos muitos milagres em seu nome?'
 
 **23** Então eu vou dizer para eles: 'Eu nunca conheci vocês. Saiam de perto de mim, vocês que praticam o mal.'
 
@@ -506,7 +506,7 @@ status: checked
 
 **7** Ele se levantou e foi para a sua casa.
 
-**8** Vendo isso, as multidões ficaram com medo e louvaram a Deus, porque ele tinha dado essa autoridade tão grande aos homens.
+**8** Vendo isso, as multidões ficaram com medo e glorificaram a Deus, porque ele tinha dado essa autoridade tão grande aos homens.
 
 **9** Passando por ali, Jesus viu um homem chamado Mateus sentado no posto de cobrança de impostos e disse a ele: "Siga-me." Ele se levantou e o seguiu.
 
@@ -516,7 +516,7 @@ status: checked
 
 **12** Jesus ouviu e disse: "Quem tem saúde não precisa de médico; quem precisa são os doentes.
 
-**13** Vão aprender o que quer dizer isto: 'Eu quero misericórdia, e não sacrifício.'^[Oseias 6.6.] Porque eu não vim chamar as pessoas certas com Deus, mas os pecadores."
+**13** Vão aprender o que quer dizer isto: 'Eu quero misericórdia, e não sacrifício.'^[Oseias 6.6.] Porque eu não vim chamar justos, mas pecadores."
 
 **14** Então os discípulos de João chegaram perto dele e perguntaram: "Por que nós e os fariseus jejuamos, mas os seus discípulos não jejuam?"
 
@@ -566,7 +566,7 @@ status: checked
 
 **37** Então ele disse aos seus discípulos: "A colheita é grande, mas os trabalhadores são poucos.
 
-**38** Por isso, peçam ao dono da colheita que mande^[No grego, a palavra é mais forte: significa "jogue para fora", mostrando um pedido urgente.] trabalhadores para colher a plantação."
+**38** Por isso, peçam ao Senhor da colheita que mande^[No grego, a palavra é mais forte: significa "jogue para fora", mostrando um pedido urgente.] trabalhadores para colher a plantação."
 
 ## 10
 
@@ -616,9 +616,9 @@ status: checked
 
 **23** Quando perseguirem vocês numa cidade, fujam para outra; eu digo a verdade a vocês: vocês não vão terminar de visitar todas as cidades de Israel antes que o Filho do Homem venha.
 
-**24** O aluno não é maior do que o seu mestre, nem o escravo é maior do que o seu dono.
+**24** O discípulo não é maior do que o seu mestre, nem o escravo é maior do que o seu dono.
 
-**25** Já é bastante para o aluno ser como o seu mestre, e para o escravo ser como o seu dono. Se as pessoas chamaram o dono da casa de Belzebu^[Belzebu era o nome dado ao chefe dos demônios (veja 12.24).], quanto mais vão falar mal dos que moram com ele!
+**25** Já é bastante para o discípulo ser como o seu mestre, e para o escravo ser como o seu dono. Se as pessoas chamaram o dono da casa de Belzebu^[Belzebu era o nome dado ao chefe dos demônios (veja 12.24).], quanto mais vão falar mal dos que moram com ele!
 
 **26** Por isso, não tenham medo dessas pessoas; tudo o que está escondido vai ser mostrado, e tudo o que está em segredo vai ficar conhecido.
 
@@ -680,7 +680,7 @@ status: checked
 
 **12** Desde os dias de João Batista até agora, o Reino dos céus é atacado com violência, e pessoas violentas tentam tomá-lo à força.^[Ou: o Reino dos céus avança com força, e pessoas cheias de força o alcançam.]
 
-**13** Porque todos os profetas e a Lei falaram sobre o futuro até a época de João;
+**13** Porque todos os profetas e a Lei profetizaram até a época de João;
 
 **14** e, se vocês quiserem aceitar, ele é o Elias que devia vir.
 
@@ -694,9 +694,9 @@ status: checked
 
 **19** O Filho do Homem veio, e ele come e bebe, e as pessoas dizem: 'Vejam, um homem que come e bebe demais, amigo de cobradores de impostos e de pecadores.' Mas a sabedoria de Deus se prova certa pelo que ela faz."^[Isto é, o que a sabedoria de Deus faz mostra que ela está certa.]
 
-**20** Então Jesus começou a repreender as cidades onde ele tinha feito a maior parte dos seus milagres, porque elas não mudaram de vida:
+**20** Então Jesus começou a repreender as cidades onde ele tinha feito a maior parte dos seus milagres, porque elas não se arrependeram:
 
-**21** "Ai de você, Corazim! Ai de você, Betsaida! Se os milagres que eu fiz em vocês tivessem acontecido em Tiro e Sidom, essas cidades já teriam mudado de vida há muito tempo, vestindo roupa de luto e se cobrindo de cinza.
+**21** "Ai de você, Corazim! Ai de você, Betsaida! Se os milagres que eu fiz em vocês tivessem acontecido em Tiro e Sidom, essas cidades já teriam se arrependido há muito tempo, vestindo roupa de luto e se cobrindo de cinza.
 
 **22** Mas eu digo a vocês: no dia do julgamento, o castigo de Tiro e Sidom vai ser mais leve do que o castigo de vocês.
 
@@ -798,7 +798,7 @@ status: checked
 
 **40** Porque, assim como Jonas ficou três dias e três noites dentro do grande peixe^[No grego, a palavra usada é "ketos", que fala de um grande animal do mar.], assim o Filho do Homem vai ficar três dias e três noites dentro da terra.
 
-**41** No dia do julgamento, os homens de Nínive vão se levantar junto com esta geração e vão condená-la, porque eles mudaram de vida quando Jonas pregou; e aqui está *algo* maior do que Jonas.
+**41** No dia do julgamento, os homens de Nínive vão se levantar junto com esta geração e vão condená-la, porque eles se arrependeram quando Jonas pregou; e aqui está *algo* maior do que Jonas.
 
 **42** No dia do julgamento, a rainha do Sul vai se levantar junto com esta geração e vai condená-la, porque ela veio do fim do mundo para ouvir a sabedoria de Salomão; e aqui está *algo* maior do que Salomão.
 
@@ -1178,7 +1178,7 @@ status: checked
 
 **14** Quando chegaram onde estava a multidão, um homem se aproximou de Jesus, ajoelhou-se diante dele
 
-**15** e disse: "Senhor, tenha pena do meu filho! Ele tem convulsões^[No grego, a palavra é "lunático", termo antigo para as crises que se atribuíam à lua.] e sofre muito; muitas vezes cai no fogo, e muitas vezes cai na água.
+**15** e disse: "Senhor, tenha misericórdia do meu filho! Ele tem convulsões^[No grego, a palavra é "lunático", termo antigo para as crises que se atribuíam à lua.] e sofre muito; muitas vezes cai no fogo, e muitas vezes cai na água.
 
 **16** Eu o trouxe aos seus discípulos, mas eles não conseguiram curá-lo."
 
@@ -1266,7 +1266,7 @@ status: checked
 
 **32** Então o senhor chamou aquele escravo e disse: 'Escravo mau! Eu perdoei toda a sua dívida, porque você me implorou.
 
-**33** Você não devia ter tido pena do seu companheiro, assim como eu tive pena de você?'
+**33** Você não devia ter tido misericórdia do seu companheiro, assim como eu tive misericórdia de você?'
 
 **34** E, cheio de raiva, o seu senhor o entregou aos torturadores, até que pagasse tudo o que devia.
 
@@ -1394,9 +1394,9 @@ status: checked
 
 **29** Quando eles estavam saindo de Jericó, uma grande multidão seguiu Jesus.
 
-**30** Dois cegos estavam sentados à beira do caminho. Quando ouviram que Jesus estava passando, gritaram: "Senhor, tenha compaixão de nós, Filho de Davi!"
+**30** Dois cegos estavam sentados à beira do caminho. Quando ouviram que Jesus estava passando, gritaram: "Senhor, tenha misericórdia de nós, Filho de Davi!"
 
-**31** A multidão mandava que eles ficassem calados, mas eles gritavam ainda mais: "Senhor, tenha compaixão de nós, Filho de Davi!"
+**31** A multidão mandava que eles ficassem calados, mas eles gritavam ainda mais: "Senhor, tenha misericórdia de nós, Filho de Davi!"
 
 **32** Jesus parou, chamou os dois cegos e perguntou: "O que vocês querem que eu faça por vocês?"
 
@@ -1646,9 +1646,9 @@ status: checked
 
 **27** Ai de vocês, mestres da Lei e fariseus, gente que finge o que não é! Vocês são como túmulos pintados de branco: por fora parecem bonitos, mas por dentro estão cheios de ossos de gente morta e de toda sujeira.
 
-**28** Assim são vocês também: por fora parecem pessoas certas diante dos outros, mas por dentro estão cheios de fingimento e de maldade.
+**28** Assim são vocês também: por fora parecem justos diante dos outros, mas por dentro estão cheios de fingimento e de maldade.
 
-**29** Ai de vocês, mestres da Lei e fariseus, gente que finge o que não é! Vocês constroem os túmulos dos profetas e enfeitam os monumentos das pessoas boas,
+**29** Ai de vocês, mestres da Lei e fariseus, gente que finge o que não é! Vocês constroem os túmulos dos profetas e enfeitam os monumentos dos justos,
 
 **30** e dizem: 'Se nós tivéssemos vivido no tempo dos nossos pais, não teríamos ajudado *eles* a matar os profetas'.
 
@@ -1660,7 +1660,7 @@ status: checked
 
 **34** Por isso, escutem: eu vou mandar a vocês profetas, sábios e mestres da Lei. Vocês vão matar e pregar na cruz alguns deles; outros vocês vão bater com chicote nas suas sinagogas e vão perseguir de cidade em cidade,
 
-**35** para que caia sobre vocês *o castigo por* todo sangue de gente inocente derramado na terra, desde o sangue do justo Abel até o sangue de Zacarias, filho de Baraquias, que vocês mataram entre o templo e o altar.
+**35** para que caia sobre vocês *o castigo por* todo sangue justo derramado na terra, desde o sangue do justo Abel até o sangue de Zacarias, filho de Baraquias, que vocês mataram entre o templo e o altar.
 
 **36** Eu digo a verdade a vocês: tudo isso vai cair em cima desta geração de agora.
 
@@ -1848,7 +1848,7 @@ status: checked
 
 **36** eu estava sem roupa, e vocês me vestiram; fiquei doente, e vocês cuidaram de mim; eu estava preso, e vocês vieram me ver'.
 
-**37** Então os que agem certo vão responder a ele: 'Senhor, quando foi que vimos você com fome e demos comida a você, ou com sede e demos água a você?
+**37** Então os justos vão responder a ele: 'Senhor, quando foi que vimos você com fome e demos comida a você, ou com sede e demos água a você?
 
 **38** Quando foi que vimos você estrangeiro e o recebemos bem, ou sem roupa e o vestimos?
 
@@ -1866,7 +1866,7 @@ status: checked
 
 **45** Então ele vai responder a eles: 'Eu digo a verdade a vocês: o que vocês não fizeram para um destes mais simples, também não fizeram para mim'.
 
-**46** E estes vão para o castigo eterno, mas os que agem certo vão para a vida eterna."
+**46** E estes vão para o castigo eterno, mas os justos vão para a vida eterna."
 
 ## 26
 
@@ -2058,7 +2058,7 @@ status: checked
 
 **18** Porque ele sabia que tinham entregado Jesus por inveja.
 
-**19** Enquanto Pilatos estava sentado julgando, a mulher dele mandou avisar: "Não se envolva com esse homem bom, porque hoje eu sofri muito em um sonho por causa dele."
+**19** Enquanto Pilatos estava sentado julgando, a mulher dele mandou avisar: "Não se envolva com esse justo, porque hoje eu sofri muito em um sonho por causa dele."
 
 **20** Mas os chefes dos sacerdotes e os líderes do povo convenceram a multidão a pedir a soltura de Barrabás e a morte de Jesus.
 
