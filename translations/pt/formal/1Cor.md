@@ -1,0 +1,911 @@
+---
+status: checked
+---
+
+# 1 Coríntios
+
+## 1
+
+**1** Paulo, chamado a ser apóstolo de Cristo Jesus pela vontade de Deus, e o irmão Sóstenes,
+
+**2** à igreja de Deus que está em Corinto, aos santificados em Cristo Jesus, chamados a ser santos, junto com todos os que, em todo lugar, invocam o nome de nosso Senhor Jesus Cristo, Senhor deles e nosso:^[As últimas palavras ("deles e nosso") podem qualificar "Senhor", como traduzimos, ou "em todo lugar", e então seria: "em todo lugar, deles e nosso".]
+
+**3** graça e paz a vocês, da parte de Deus, nosso Pai, e do Senhor Jesus Cristo.
+
+**4** Dou graças a Deus sempre, a respeito de vocês, pela graça de Deus que lhes foi dada em Cristo Jesus,
+
+**5** porque nele vocês foram enriquecidos em tudo, em toda palavra e em todo conhecimento,
+
+**6** assim como o testemunho a respeito de Cristo^[Ou: "o testemunho que Cristo deu". O genitivo grego não decide se Cristo é o conteúdo do testemunho ou quem o presta; o v. 23 favorece a primeira leitura.] foi confirmado entre vocês,
+
+**7** de modo que não lhes falta nenhum dom,^[Grego *charisma*, o dom concedido pela graça. Distinto de *charis* ("graça") e de *dorea* ("dádiva"). O termo volta como tema nos capítulos 12 a 14.] enquanto aguardam a revelação de nosso Senhor Jesus Cristo.
+
+**8** Ele também os confirmará até o fim, irrepreensíveis no dia de nosso Senhor Jesus Cristo.^[O pronome grego pode referir-se a Cristo, mencionado imediatamente antes, ou a Deus, sujeito do v. 4 e do v. 9. Preferimos Deus, porque o v. 9 continua falando dele.]
+
+**9** Fiel é Deus, por meio de quem vocês foram chamados à comunhão com o seu Filho, Jesus Cristo, nosso Senhor.^[Ou: "à participação no seu Filho". Grego *koinonia*: o genitivo pode indicar aquele com quem se tem comunhão ou aquilo de que se participa.]
+
+**10** Rogo a vocês, irmãos,^[Grego: *adelphoi*. Dirigido à comunidade inteira, o masculino é inclusivo: "irmãos e irmãs".] pelo nome de nosso Senhor Jesus Cristo, que todos digam a mesma coisa e que não haja divisões^[Grego *schismata*, literalmente "rasgos", como os de um tecido que se rompe.] entre vocês; antes, que estejam bem unidos no mesmo modo de pensar e no mesmo parecer.^[O verbo grego *katartizo* é o do remendo de redes e da recomposição de um osso quebrado: recolocar no lugar aquilo que se desajustou.]
+
+**11** Pois fui informado a respeito de vocês, meus irmãos, pelos da casa de Cloé,^[Literalmente: "pelos de Cloé", isto é, os que pertencem à sua casa, familiares ou escravos. Cloé não é mencionada em nenhum outro lugar.] de que há discórdias entre vocês.
+
+**12** Refiro-me a isto: cada um de vocês diz: "Eu sou de Paulo", "Eu, de Apolo", "Eu, de Cefas",^[Cefas é o nome aramaico de Pedro (*kefa*, "pedra"). Mantemos a forma que a fonte traz, como em Gálatas.] "Eu, de Cristo".
+
+**13** Cristo está dividido? Foi Paulo crucificado por vocês? Ou foi em nome de Paulo que vocês foram batizados?^[Literalmente: "para o nome de Paulo". A fórmula grega vinha do comércio e indicava a quem a coisa passava a pertencer.]
+
+**14** Dou graças por não ter batizado nenhum de vocês, exceto Crispo e Gaio,
+
+**15** para que ninguém diga que vocês foram batizados em meu nome.
+
+**16** Batizei também a casa de Estéfanas; de resto, não sei se batizei mais alguém.
+
+**17** Pois Cristo não me enviou para batizar, mas para anunciar o evangelho, e não com sabedoria de palavra,^[Isto é, com os recursos da retórica aprendida, a arte de bem falar valorizada nas cidades gregas.] para que a cruz de Cristo não se esvazie.
+
+**18** Pois a palavra da cruz é loucura para os que estão perecendo, mas para nós, que estamos sendo salvos, é poder de Deus.
+
+**19** Porque está escrito: "Destruirei a sabedoria dos sábios, e rejeitarei o entendimento dos inteligentes."^[Isaías 29.14, segundo a versão grega (Septuaginta), que aqui traz verbos na primeira pessoa onde o hebraico diz que a sabedoria "perecerá".]
+
+**20** Onde está o sábio? Onde está o escriba? Onde está o debatedor^[Grego *syzetetes*, o que discute e disputa em público; a palavra não aparece em nenhum outro texto grego conhecido antes de Paulo.] desta era? Não tornou Deus louca a sabedoria do mundo?
+
+**21** Pois, visto que, na sabedoria de Deus, o mundo não conheceu a Deus por meio da sabedoria,^[Ou: "por meio da sua sabedoria, Deus fez com que o mundo não o conhecesse pela sabedoria". A expressão "na sabedoria de Deus" pode indicar a esfera em que isso se deu ou o meio pelo qual se deu.] aprouve a Deus salvar os que creem por meio da loucura da pregação.
+
+**22** Pois os judeus pedem sinais e os gregos buscam sabedoria,
+
+**23** mas nós pregamos Cristo crucificado: para os judeus, armadilha;^[Grego *skandalon*, a isca ou o gatilho da armadilha, e daí aquilo que faz alguém cair. Que o Messias tivesse morrido na cruz era, para os judeus, exatamente isso. Ver Romanos 9.33.] para os gentios, loucura;
+
+**24** mas, para os que foram chamados, tanto judeus como gregos, *Cristo é* poder de Deus e sabedoria de Deus.
+
+**25** Porque a loucura de Deus é mais sábia do que os homens, e a fraqueza de Deus é mais forte do que os homens.^[Literalmente: "o louco de Deus" e "o fraco de Deus". Paulo não atribui loucura nem fraqueza a Deus: fala daquilo que os homens julgam louco e fraco na ação de Deus.]
+
+**26** Vejam, irmãos, o chamado que vocês receberam: não há muitos sábios segundo a carne,^[Grego *sarx*. Em Paulo, "carne" designa a existência humana em sua fragilidade e em sua dimensão puramente terrena; aqui, o critério humano de avaliação.] não muitos poderosos, não muitos de nascimento nobre.
+
+**27** Mas Deus escolheu o que no mundo é loucura para envergonhar os sábios, e Deus escolheu o que no mundo é fraco para envergonhar o que é forte,
+
+**28** e Deus escolheu o que no mundo é de baixa origem e o que é desprezado, o que não é, para reduzir a nada o que é,
+
+**29** a fim de que nenhuma carne se glorie diante de Deus.^["Toda carne", no uso bíblico, quer dizer todo ser humano; a negação grega equivale a "ninguém".]
+
+**30** É por obra dele que vocês estão em Cristo Jesus, o qual se tornou para nós sabedoria vinda de Deus, e também justiça, santificação e redenção,^[Grego *apolytrosis*, a libertação de um cativo ou de um escravo mediante o pagamento de um resgate.]
+
+**31** para que, como está escrito, "aquele que se gloria, glorie-se no Senhor".^[Eco de Jeremias 9.22-23, em forma abreviada.]
+
+## 2
+
+**1** E eu, irmãos, quando fui até vocês, não fui com discurso ou sabedoria de alto estilo ao anunciar-lhes o testemunho de Deus.^[Parte dos manuscritos traz "o mistério de Deus" em lugar de "o testemunho de Deus". A diferença é de uma palavra parecida no grego (*martyrion* / *mysterion*), e ambas se encaixam no contexto: comparar o v. 7.]
+
+**2** Pois decidi nada saber entre vocês, a não ser Jesus Cristo, e este crucificado.
+
+**3** E eu estive entre vocês em fraqueza, com temor e muito tremor,
+
+**4** e a minha palavra e a minha pregação não *consistiram* em palavras persuasivas de sabedoria, mas em demonstração do Espírito e de poder,^[Ou: "em demonstração que o Espírito e o poder produzem". O genitivo grego pode indicar o que é demonstrado ou quem demonstra.]
+
+**5** para que a fé de vocês não estivesse *fundada* em sabedoria de homens, mas no poder de Deus.
+
+**6** Falamos, sim, sabedoria entre os maduros;^[Grego *teleioi*, os que chegaram ao seu termo, os adultos na fé, em contraste com as "crianças em Cristo" de 3.1.] sabedoria, porém, que não é desta era nem dos governantes desta era, os quais estão sendo reduzidos a nada.
+
+**7** Mas falamos a sabedoria de Deus em mistério,^[Ou: "falamos, em mistério, a sabedoria de Deus". A expressão pode qualificar a sabedoria (uma sabedoria que é mistério) ou o modo de falar. Grego *mysterion*: não o que é ininteligível, mas o que estava escondido e agora foi revelado.] a *sabedoria* que esteve oculta, a qual Deus predestinou antes dos séculos para a nossa glória.
+
+**8** Nenhum dos governantes desta era a conheceu; pois, se a tivessem conhecido, não teriam crucificado o Senhor da glória.^[Os "governantes desta era" (vv. 6 e 8) podem ser as autoridades humanas que condenaram Jesus ou os poderes espirituais que atuam por trás delas. O grego não decide, e as duas leituras se sustentam.]
+
+**9** Mas, como está escrito: "Aquilo que olho não viu, nem ouvido ouviu, nem subiu ao coração do homem, tudo o que Deus preparou para os que o amam."^[A citação não corresponde exatamente a nenhum texto do Antigo Testamento que conheçamos; o mais próximo é Isaías 64.3. A frase grega fica sem oração principal, e a tradução mantém esse corte.]
+
+**10** A nós, porém, Deus *as* revelou por meio do Espírito; pois o Espírito perscruta todas as coisas, até as profundezas de Deus.
+
+**11** Pois quem, entre os homens, conhece as coisas do homem, senão o espírito do homem, que está nele? Assim também ninguém conhece as coisas de Deus, senão o Espírito de Deus.^[Grego *pneuma* nos dois casos. Escrevemos com minúscula o espírito humano e com maiúscula o Espírito de Deus; o grego, escrito todo em maiúsculas, não fazia essa distinção, e ela é uma decisão de leitura.]
+
+**12** Nós, porém, não recebemos o espírito do mundo, mas o Espírito que vem de Deus,^[Também aqui a distinção entre minúscula e maiúscula é decisão nossa. Alguns leem as duas ocorrências como disposições ("um modo de pensar que vem do mundo" e "um modo de pensar que vem de Deus"), mas o v. 13 fala do Espírito como quem ensina.] para que conheçamos as coisas que Deus nos deu gratuitamente.
+
+**13** E delas falamos, não com palavras ensinadas pela sabedoria humana, mas com palavras ensinadas pelo Espírito, interpretando *realidades* espirituais para *os que são* espirituais.^[Três palavras gregas, três leituras possíveis: "interpretando coisas espirituais para pessoas espirituais" (que adotamos, apoiados nos vv. 14-15), "expondo verdades espirituais em termos espirituais" ou "comparando coisas espirituais com coisas espirituais". O verbo *synkrino* significa combinar, comparar e também interpretar.]
+
+**14** O homem natural^[Grego *psychikos*, formado sobre *psyche* ("alma, vida"): o ser humano tal como é por natureza, vivo e dotado de razão, mas sem o Espírito de Deus. O par *psychikos* / *pneumatikos* volta em 15.44-46, aplicado ao corpo ("corpo natural" e "corpo espiritual").] não aceita as coisas do Espírito de Deus, pois para ele são loucura; e não pode conhecê-las, porque elas se discernem espiritualmente.
+
+**15** O espiritual, porém, discerne todas as coisas, mas ele mesmo por ninguém é discernido.
+
+**16** Pois "quem conheceu a mente do Senhor, para que possa instruí-lo?" Nós, porém, temos a mente de Cristo.^[Isaías 40.13, segundo a versão grega (Septuaginta), que traz "a mente do Senhor" onde o hebraico diz "o espírito do SENHOR". A mesma citação aparece em Romanos 11.34.]
+
+## 3
+
+**1** E eu, irmãos, não pude falar a vocês como a espirituais, mas como a *pessoas* de carne, como a crianças pequenas em Cristo.^[Aqui o grego usa *sarkinos*, "feito de carne", que descreve a condição; no v. 3 usa *sarkikos*, "carnal", que descreve o comportamento. Mantivemos a diferença.]
+
+**2** Dei-lhes leite a beber, não alimento *sólido*, pois ainda não podiam; e nem mesmo agora podem,
+
+**3** porque ainda são carnais. Havendo entre vocês inveja e discórdia, não são carnais e não andam à maneira dos homens?
+
+**4** Pois, quando um diz: "Eu sou de Paulo", e outro: "Eu, de Apolo", não estão sendo *apenas* homens?^[Parte dos manuscritos traz aqui "não são carnais?", retomando o v. 3. A leitura que seguimos é a mais antiga.]
+
+**5** Que é, então, Apolo? E que é Paulo?^[O grego pergunta "o quê", e não "quem": Paulo pergunta pela função de cada um, não pela pessoa.] Servos por meio de quem vocês creram, e isso conforme o Senhor concedeu a cada um.
+
+**6** Eu plantei, Apolo regou, mas Deus *é que* fazia crescer.
+
+**7** De modo que nem o que planta é alguma coisa, nem o que rega, mas Deus, que faz crescer.
+
+**8** O que planta e o que rega são uma só coisa, e cada um receberá o seu próprio salário,^[Ou: "a sua própria recompensa". O termo grego é o do pagamento devido ao trabalhador, e a imagem continua a da lavoura.] conforme o seu próprio trabalho.
+
+**9** Pois somos cooperadores de Deus;^[Ou: "cooperadores que pertencem a Deus", isto é, colaboradores um do outro a serviço dele. O genitivo grego admite as duas leituras, e a segunda combina melhor com os vv. 5-7, onde só Deus faz crescer.] vocês são lavoura de Deus, edifício de Deus.
+
+**10** Segundo a graça de Deus que me foi dada, como sábio mestre de obras^[Grego *architekton*, o responsável pela obra, que traça o projeto e dirige a construção.] lancei o fundamento, e outro edifica sobre ele. Mas veja cada um como edifica.
+
+**11** Pois ninguém pode pôr outro fundamento além do que já está posto, que é Jesus Cristo.
+
+**12** Se alguém edifica sobre o fundamento ouro, prata, pedras preciosas, madeira, feno, palha,
+
+**13** a obra de cada um se tornará manifesta; pois o Dia^[O Dia do julgamento, quando o Senhor vier (4.5). Paulo o chama apenas de "o Dia", como faziam os profetas.] a mostrará, porque *esse Dia* se revela no fogo, e o próprio fogo provará qual é a obra de cada um.^[Ou: "porque *a obra* se revela no fogo". O verbo grego não traz sujeito expresso.]
+
+**14** Se a obra que alguém edificou permanecer, ele receberá salário;
+
+**15** se a obra de alguém for queimada, ele sofrerá prejuízo; ele mesmo, porém, será salvo, mas assim como quem escapa através do fogo.^[A imagem é a de quem sai vivo de um incêndio tendo perdido tudo. O texto não diz nada sobre uma purificação depois da morte.]
+
+**16** Não sabem que vocês são santuário de Deus e que o Espírito de Deus habita em vocês?^[Grego *naos*, o santuário propriamente dito, onde Deus habita, distinto de *hieron*, o conjunto do templo. Aqui "vocês" está no plural: o santuário é a comunidade inteira, não cada pessoa isolada.]
+
+**17** Se alguém destrói o santuário de Deus, Deus o destruirá; pois o santuário de Deus é santo, e esse santuário são vocês.^[O grego repete o mesmo verbo nas duas frases: quem destrói será destruído. A pena corresponde exatamente ao crime.]
+
+**18** Ninguém se engane a si mesmo: se alguém entre vocês julga ser sábio nesta era, torne-se louco, para que se torne sábio.
+
+**19** Pois a sabedoria deste mundo é loucura diante de Deus; porque está escrito: "Ele apanha os sábios na própria astúcia deles";^[Jó 5.13. O verbo grego é o de quem fecha a mão sobre alguma coisa e a agarra.]
+
+**20** e ainda: "O Senhor conhece os pensamentos dos sábios, e sabe que são vãos."^[Salmo 94.11, segundo a versão grega (Septuaginta). Onde o salmo diz "os pensamentos do homem", Paulo cita "os pensamentos dos sábios", ajustando a frase ao seu argumento.]
+
+**21** Portanto, ninguém se glorie em homens; pois todas as coisas são de vocês:
+
+**22** seja Paulo, seja Apolo, seja Cefas,^[Cefas é o nome aramaico de Pedro (*kefa*, "pedra"), o mesmo de 1.12.] seja o mundo, seja a vida, seja a morte, seja o presente, seja o futuro. Tudo é de vocês,
+
+**23** e vocês são de Cristo, e Cristo é de Deus.
+
+## 4
+
+**1** Que cada um nos considere assim: como servidores^[Grego *hyperetes*, literalmente o remador do banco inferior de um navio; daí, o subordinado que executa ordens.] de Cristo e administradores dos mistérios de Deus.
+
+**2** Ora, o que se exige dos administradores é que cada um seja achado fiel.
+
+**3** Para mim, muito pouco importa ser julgado por vocês ou por qualquer tribunal humano;^[Literalmente: "por um dia humano". A expressão grega, que não se encontra em nenhum outro texto, parece jogar com "o Dia" de 3.13 e do v. 5: qualquer julgamento de homens é um "dia" que nada vale diante daquele.] nem eu a mim mesmo me julgo.
+
+**4** Pois nada tenho na consciência contra mim, mas nem por isso estou justificado; quem me julga é o Senhor.
+
+**5** Portanto, não julguem nada antes do tempo, até que venha o Senhor. Ele trará à luz o que está oculto nas trevas e manifestará as intenções dos corações; e então cada um receberá de Deus o seu louvor.
+
+**6** Irmãos, apliquei essas coisas a mim mesmo e a Apolo,^[O verbo grego *metaschematizo* significa transferir uma figura de um caso para outro: Paulo diz que usou a si mesmo e a Apolo como exemplos, para tratar de uma situação que na verdade envolve outras pessoas.] por causa de vocês, para que em nós aprendam *a regra* "Não além do que está escrito", a fim de que ninguém se encha de orgulho em favor de um contra o outro.^[A frase "não além do que está escrito" é obscura. Pode ser um ditado conhecido dos coríntios, uma remissão às citações bíblicas dos capítulos 1 a 3, ou até uma anotação de copista que entrou no texto. Traduzimos como está, sem completá-la.]
+
+**7** Pois quem faz você diferente *dos outros*? Que você tem que não tenha recebido? E, se de fato recebeu, por que se gloria como se não tivesse recebido?
+
+**8** Já estão saciados! Já ficaram ricos! Sem nós, começaram a reinar! E quem dera vocês reinassem mesmo, para que também nós reinássemos com vocês!^[O tom destes três primeiros períodos é irônico: Paulo repete, como quem cita, a autoavaliação dos coríntios. A última frase abandona a ironia.]
+
+**9** Pois me parece que Deus nos exibiu, a nós, os apóstolos, em último lugar, como condenados à morte; porque nos tornamos espetáculo^[Grego *theatron*: a imagem é a da arena, onde os condenados eram expostos ao público no fim do dia de jogos.] para o mundo, tanto para anjos como para homens.
+
+**10** Nós, loucos por causa de Cristo; vocês, prudentes em Cristo. Nós, fracos; vocês, fortes. Vocês, honrados; nós, desprezados.
+
+**11** Até esta hora passamos fome e sede, andamos mal vestidos, somos esbofeteados e não temos onde morar,
+
+**12** e nos esgotamos, trabalhando com as próprias mãos. Insultados, abençoamos; perseguidos, suportamos;
+
+**13** caluniados, respondemos com bondade.^[Grego *parakaleo*: falar com brandura, consolar, interceder.] Tornamo-nos como o lixo do mundo, a escória de todos, até agora.^[As duas palavras gregas designam o que se retira na limpeza e o que se raspa do fundo. Ambas eram também usadas para as vítimas humanas oferecidas em rituais de expiação nas cidades gregas, e essa ressonância pode estar presente aqui.]
+
+**14** Não escrevo isto para envergonhá-los, mas para adverti-los como a filhos meus amados.
+
+**15** Pois, ainda que tenham dez mil tutores^[Grego *paidagogos*: não o mestre nem o professor, mas o escravo encarregado de levar a criança à escola e vigiar sua conduta. A imagem é de custódia, não de ensino, e contrasta com a do pai no restante do versículo. "Dez mil" é o número grego usado para dizer "incontáveis".] em Cristo, não têm muitos pais; porque em Cristo Jesus, por meio do evangelho, fui eu que os gerei.
+
+**16** Rogo-lhes, portanto: tornem-se meus imitadores.
+
+**17** Foi exatamente por isso que lhes enviei Timóteo, que é meu filho amado e fiel no Senhor. Ele lhes recordará os meus caminhos em Cristo Jesus, conforme ensino por toda parte, em cada igreja.
+
+**18** Alguns se encheram de orgulho, como se eu não fosse até vocês.
+
+**19** Mas irei em breve até vocês, se o Senhor quiser, e então conhecerei não a palavra dos que se encheram de orgulho, mas o poder deles.
+
+**20** Pois o Reino de Deus não consiste em palavra, mas em poder.
+
+**21** Que preferem? Que eu vá até vocês com vara, ou com amor e espírito de mansidão?^[Grego *pneuma*, aqui a disposição com que Paulo iria, e não o Espírito de Deus. A escolha entre minúscula e maiúscula é decisão de leitura: o grego não a fazia.]
+
+## 5
+
+**1** Ouve-se, de modo geral,^[Grego *holos*: "de modo geral", "em toda parte", ou ainda "realmente". A palavra pode indicar tanto a amplitude do boato quanto a certeza do fato.] que há entre vocês imoralidade sexual, e imoralidade tal que nem entre os gentios *existe*:^[Grego *ethne*, os povos não judeus. Paulo toma o padrão moral dos próprios pagãos como termo de comparação.] alguém tem a mulher do seu pai.^[Isto é, a madrasta, e não a própria mãe: a expressão "a mulher do pai" é a mesma que a Lei usa em Levítico 18.8 e Deuteronômio 23.1.]
+
+**2** E vocês estão inchados de orgulho!^[Grego *physioo*, "inflar-se, encher-se de ar". O verbo é recorrente nesta carta (4.6, 18-19; 5.2; 8.1; 13.4) e reaparece em 8.1, onde "o conhecimento incha".] Não deveriam antes ter ficado de luto, para que fosse tirado do meio de vocês aquele que praticou tal ação?
+
+**3** Pois eu, ausente no corpo mas presente no espírito,^[O espírito humano de Paulo, e não o Espírito de Deus: ele se diz presente à assembleia sem estar ali fisicamente.] já julguei, como se estivesse presente, aquele que cometeu tal ato:
+
+**4** em nome do Senhor Jesus,^[A expressão pode ligar-se ao que vem antes ("já julguei em nome do Senhor Jesus") ou ao que vem depois ("reunidos vocês em nome do Senhor Jesus"). A frase grega admite as duas leituras.] reunidos vocês e o meu espírito, com o poder do nosso Senhor Jesus,
+
+**5** *decidi* entregar tal homem a Satanás para a destruição da carne, a fim de que o espírito seja salvo no Dia do Senhor.^[Versículo muito discutido. "Destruição da carne" tem sido entendido como a morte física, como o adoecimento do corpo, ou como a ruína do impulso pecaminoso do homem, uma vez expulso da comunidade; e "o espírito" tanto como o espírito do próprio culpado quanto, por alguns, como o espírito da comunidade. O texto não decide. Alguns manuscritos trazem "no Dia do Senhor Jesus" ou "do nosso Senhor Jesus Cristo".]
+
+**6** Não é bom aquilo de que vocês se gloriam. Não sabem que um pouco de fermento leveda toda a massa?
+
+**7** Limpem-se do velho fermento, para que sejam massa nova, como de fato vocês são pães sem fermento. Pois também a nossa Páscoa, Cristo, foi sacrificada.^[A imagem vem do rito da Páscoa: antes da festa, toda a casa era vasculhada e todo fermento, eliminado. "A nossa Páscoa" designa aqui o cordeiro pascal, sacrificado na véspera.]
+
+**8** Portanto, celebremos a festa, não com fermento velho, nem com fermento de maldade e perversidade, mas com pães sem fermento de sinceridade e verdade.
+
+**9** Escrevi a vocês, na carta,^[Uma carta anterior a esta, que não se conservou.] que não se misturassem com os que praticam imoralidade sexual;
+
+**10** não, de modo algum, com os imorais deste mundo, ou com os gananciosos e os extorsionários,^[Grego *harpax*, "o que arrebata": quem toma dos outros pela força ou pela fraude. Distinto de "ladrão" (*kleptes*), que aparece na lista de 6.10.] ou com os idólatras, pois nesse caso vocês teriam de sair do mundo.
+
+**11** Agora, porém, escrevi a vocês que não se misturem com quem, chamando-se irmão, seja imoral sexual, ou ganancioso, ou idólatra, ou difamador, ou beberrão, ou extorsionário. Com esse, nem sequer comam.
+
+**12** Pois que tenho eu a ver com julgar os de fora? Não são os de dentro que vocês julgam?
+
+**13** Aos de fora, Deus os julgará. "Expulsem o perverso do meio de vocês."^[Fórmula repetida em Deuteronômio (13.6; 17.7; 19.19; 22.21-24; 24.7), citada aqui conforme a Septuaginta.]
+
+## 6
+
+**1** Atreve-se algum de vocês, tendo uma questão contra outro, a ir a juízo diante dos injustos, e não diante dos santos?
+
+**2** Ou não sabem que os santos julgarão o mundo? E, se o mundo é julgado por vocês, são vocês indignos de julgar as causas mínimas?^[Grego *kriteria*: tanto os tribunais quanto as causas neles julgadas. Aqui, as questões de menor importância.]
+
+**3** Não sabem que julgaremos anjos? Quanto mais as coisas desta vida!
+
+**4** Portanto, se vocês têm causas relativas a esta vida, são justamente os que a igreja tem em nada que vocês fazem sentar como juízes?^[A frase pode ser lida como pergunta irônica, como aqui, ou como ordem: "então designem como juízes os que a igreja tem em menos conta", isto é, qualquer um serve para questões tão pequenas. O grego não distingue as duas leituras.]
+
+**5** Digo isso para vergonha de vocês. Será que não há entre vocês um só sábio que possa julgar entre um irmão e outro?^[Literalmente: "julgar entre o seu irmão". A frase grega está incompleta e supõe o segundo termo, "e o irmão dele".]
+
+**6** Mas irmão vai a juízo contra irmão, e isso diante de descrentes!
+
+**7** Ora, já é uma derrota completa para vocês o fato de terem processos uns contra os outros.^[Grego *hettema*, "derrota"; alguns entendem "perda", "prejuízo". A ideia é a de uma causa perdida antes mesmo do julgamento.] Por que não preferem sofrer a injustiça? Por que não preferem ser lesados?
+
+**8** Mas são vocês que cometem injustiça e lesam, e isso contra irmãos.
+
+**9** Ou não sabem que os injustos não herdarão o Reino de Deus? Não se enganem: nem os imorais sexuais, nem os idólatras, nem os adúlteros, nem os efeminados,^[Grego *malakoi*, literalmente "moles, macios". O sentido aqui é genuinamente disputado. No vocabulário moral grego a palavra designa o homem tido por mole, sem firmeza, entregue ao prazer e ao luxo; em listas como esta, muitos entendem que designa o parceiro passivo na relação entre homens. A informação disponível não permite decidir, e a palavra não corresponde a nenhuma categoria moderna.] nem os que se deitam com homens,^[Grego *arsenokoitai*, palavra masculina composta de *arsen*, "macho", e *koite*, "leito, relação sexual". Praticamente não há registro dela antes de Paulo, e tudo indica que foi formada sobre a expressão da Septuaginta em Levítico 18.22 e 20.13 ("com homem não te deitarás como se deita com mulher"). O alcance exato do termo permanece discutido.]
+
+**10** nem os ladrões, nem os gananciosos, nem os beberrões, nem os difamadores, nem os extorsionários herdarão o Reino de Deus.
+
+**11** E alguns de vocês eram isso. Mas foram lavados,^[O verbo grego está na voz média, "vocês se lavaram", e a maioria entende aqui uma referência ao batismo.] mas foram santificados, mas foram justificados, no nome do Senhor Jesus Cristo e no Espírito do nosso Deus.
+
+**12** "Tudo me é lícito", mas nem tudo convém. "Tudo me é lícito", mas eu não me deixarei dominar por coisa alguma.^[As duas frases entre aspas são, muito provavelmente, um lema dos próprios coríntios, que Paulo repete e em seguida qualifica; o mesmo lema reaparece em 10.23. Há ainda um jogo de palavras: "é lícito" (*exestin*) e "ser dominado" (*exousiazo*) têm a mesma raiz, a de "autoridade".]
+
+**13** "Os alimentos são para o estômago, e o estômago para os alimentos",^[Provavelmente outro lema dos coríntios: como a comida, também o sexo seria uma necessidade puramente física.] mas Deus destruirá tanto um quanto os outros. O corpo, porém, não é para a imoralidade sexual, mas para o Senhor, e o Senhor para o corpo.
+
+**14** E Deus, que ressuscitou o Senhor, também nos ressuscitará pelo seu poder.
+
+**15** Não sabem que os corpos de vocês são membros de Cristo? Tomarei, então, os membros de Cristo e farei deles membros de uma prostituta? De modo nenhum!
+
+**16** Ou não sabem que quem se une a uma prostituta é um só corpo *com ela*? Pois *a Escritura* diz: "Os dois serão uma só carne."^[Gênesis 2.24. Note-se a passagem de "corpo" (*soma*) para "carne" (*sarx*): Paulo argumenta com o vocabulário do próprio texto citado.]
+
+**17** Mas quem se une ao Senhor é um só espírito *com ele*.^[Pode-se entender o espírito humano, unido ao Senhor, ou o Espírito de Deus, que faz essa união. O grego não distingue maiúscula de minúscula.]
+
+**18** Fujam da imoralidade sexual. Todo pecado que a pessoa comete está fora do corpo; mas quem pratica imoralidade sexual peca contra o próprio corpo.^[Alguns entendem que a frase "todo pecado... está fora do corpo" é mais um lema dos coríntios, citado por Paulo para em seguida ser corrigido.]
+
+**19** Ou não sabem que o corpo de vocês é santuário do Espírito Santo,^[Grego *naos*, o santuário propriamente dito, a parte mais interna do templo, e não o conjunto dos seus pátios (*hieron*).] que está em vocês, o qual receberam de Deus, e que vocês não pertencem a si mesmos?
+
+**20** Pois vocês foram comprados por um preço.^[Literalmente: "com preço", isto é, mediante pagamento, como quem compra a liberdade de um escravo. A mesma expressão volta em 7.23.] Glorifiquem, portanto, a Deus no corpo de vocês.
+
+## 7
+
+**1** Quanto ao que vocês escreveram: "É bom para o homem não tocar em mulher."^[Muito provavelmente outro lema dos coríntios, que Paulo cita para em seguida qualificá-lo. "Tocar em mulher" é um modo velado de dizer "ter relações sexuais".]
+
+**2** Mas, por causa das imoralidades sexuais, cada um tenha a sua própria esposa, e cada uma tenha o seu próprio marido.
+
+**3** O marido cumpra com a esposa o seu dever *conjugal*, e da mesma forma a esposa com o marido.^[Literalmente: "o marido pague à mulher o que lhe é devido". O grego usa o vocabulário da dívida.]
+
+**4** A esposa não tem autoridade sobre o próprio corpo, mas *sim* o marido; e da mesma forma o marido não tem autoridade sobre o próprio corpo, mas *sim* a esposa.
+
+**5** Não se privem um ao outro, a não ser de comum acordo, por um tempo, para se dedicarem à oração;^[Muitos manuscritos trazem "ao jejum e à oração"; a fonte seguida aqui traz apenas "à oração".] e depois voltem a estar juntos, para que Satanás não os tente por causa da falta de domínio próprio de vocês.
+
+**6** Digo isso como concessão, não como ordem.^[Grego *syngnome*, o consentimento que se dá cedendo, e não a permissão dada de bom grado.]
+
+**7** Eu gostaria que todos fossem como eu; mas cada um tem de Deus o seu próprio dom, um de uma maneira, outro de outra.
+
+**8** Aos não casados e às viúvas digo: é bom que permaneçam como eu.^[Grego *agamoi*, "os que não têm cônjuge"; o termo cobre tanto os solteiros quanto, provavelmente, os viúvos.]
+
+**9** Mas, se não têm domínio próprio, casem-se; pois é melhor casar do que arder.^[Isto é, consumir-se de desejo. Alguns entenderam "arder" como referência ao juízo, mas o contexto imediato é o do desejo não contido.]
+
+**10** Aos casados ordeno, não eu, mas o Senhor: que a esposa não se separe do marido
+
+**11** (e, se de fato se separar, permaneça sem casar-se, ou reconcilie-se com o marido); e que o marido não abandone a esposa.
+
+**12** Aos demais digo eu, não o Senhor: se algum irmão tem esposa descrente, e ela consente em viver com ele, não a abandone;
+
+**13** e a mulher que tem marido descrente, e ele consente em viver com ela, não abandone o marido.
+
+**14** Pois o marido descrente é santificado pela esposa, e a esposa descrente é santificada pelo irmão;^[Muitos manuscritos trazem "pelo marido", em vez de "pelo irmão", que é a leitura da fonte seguida aqui.] do contrário, os filhos de vocês seriam impuros, mas agora são santos.
+
+**15** Mas, se o descrente se separa, que se separe: nesses casos o irmão ou a irmã não está preso como escravo. Deus chamou vocês para viver em paz.^[Alguns manuscritos trazem "nos chamou". A frase também admite ser lida como "foi em paz que Deus os chamou".]
+
+**16** Pois como sabe você, mulher, se salvará o seu marido? Ou como sabe você, marido, se salvará a sua esposa?^[A pergunta admite dois tons opostos: esperançoso ("quem sabe você o salve", e por isso vale a pena continuar juntos) ou realista ("você não tem como saber se o salvará", e por isso deixe partir quem quer partir). O grego não decide.]
+
+**17** Fora esse caso, cada um viva conforme o Senhor lhe repartiu, conforme Deus o chamou.^[Literalmente: "senão, a cada um como o Senhor repartiu". A expressão grega é abrupta e retoma o assunto geral depois da exceção do versículo anterior.] É assim que ordeno em todas as igrejas.
+
+**18** Alguém foi chamado já circuncidado? Não desfaça a circuncisão.^[Havia um procedimento para disfarçar a circuncisão, praticado por judeus que queriam frequentar sem constrangimento os ginásios e banhos gregos.] Alguém foi chamado incircunciso? Não se circuncide.
+
+**19** A circuncisão não é nada, e a incircuncisão não é nada; mas *o que vale é* guardar os mandamentos de Deus.
+
+**20** Cada um permaneça na condição em que foi chamado.^[Literalmente: "no chamado em que foi chamado". Grego *klesis*: aqui, a situação de vida em que a pessoa estava quando Deus a chamou.]
+
+**21** Você foi chamado sendo escravo? Não se preocupe com isso; mas, se de fato puder tornar-se livre, aproveite antes *a oportunidade*.^[Frase célebre por sua ambiguidade: o grego diz apenas "antes, use", sem dizer o que se deve usar. Pode significar "aproveite antes a liberdade" (leitura adotada aqui) ou "continue antes na sua condição de escravo, e use-a para o Senhor".]
+
+**22** Pois quem foi chamado no Senhor sendo escravo é liberto do Senhor; da mesma forma, quem foi chamado sendo livre é escravo de Cristo.
+
+**23** Vocês foram comprados por um preço; não se tornem escravos de pessoas.
+
+**24** Irmãos, cada um permaneça diante de Deus na condição em que foi chamado.
+
+**25** Quanto às virgens, não tenho mandamento do Senhor; dou, porém, a minha opinião, como quem recebeu do Senhor a misericórdia de ser digno de confiança.^[Grego *parthenoi*, plural que aqui designa provavelmente as mulheres solteiras em idade de casar, embora a palavra possa cobrir também os homens não casados.]
+
+**26** Considero, pois, que, por causa da angústia presente, é bom isto: é bom para a pessoa permanecer como está.^[Grego *anagke*, "necessidade, aperto". Pode designar uma aflição já em curso ou uma aflição iminente, ligada ao fim dos tempos.]
+
+**27** Você está ligado a uma mulher? Não busque separar-se. Você está livre de mulher? Não busque mulher.
+
+**28** Mas, se você se casar, não peca; e, se a virgem se casar, não peca. Esses, porém, terão aflição na carne, e eu quero poupá-los.
+
+**29** Digo isto, irmãos: o tempo se encurtou. Doravante,^[Literalmente: "o restante". A palavra pode ligar-se ao que vem antes ("o tempo que resta é curto") ou ao que vem depois ("de agora em diante"), como aqui.] os que têm esposa sejam como se não tivessem;
+
+**30** os que choram, como se não chorassem; os que se alegram, como se não se alegrassem; os que compram, como se nada possuíssem;
+
+**31** e os que usam o mundo, como se dele não se aproveitassem. Pois a figura deste mundo está passando.^[Grego *schema*, a forma exterior, a aparência; alguns entendem a imagem de um cenário de teatro que se desmonta.]
+
+**32** Quero que vocês estejam livres de preocupações. O não casado se preocupa com as coisas do Senhor, com o modo de agradar ao Senhor;
+
+**33** mas o casado se preocupa com as coisas do mundo, com o modo de agradar à esposa,
+
+**34** e está dividido.^[Alguns manuscritos ligam "e está dividido" ao que vem depois: "e a mulher não casada e a virgem estão divididas". A pontuação antiga não decidia a questão.] E a mulher não casada, *bem como* a virgem, preocupa-se com as coisas do Senhor, para ser santa tanto no corpo quanto no espírito; a casada, porém, preocupa-se com as coisas do mundo, com o modo de agradar ao marido.
+
+**35** Digo isso para o proveito de vocês mesmos, não para lhes lançar um laço,^[Grego *brochos*, o laço com que se prende um animal.] mas em vista do que é decoroso e do serviço constante ao Senhor, sem distração.^[Grego *euparedros*, literalmente "que se senta bem ao lado", como quem permanece à disposição de alguém.]
+
+**36** Se alguém julga estar agindo de modo inconveniente para com a sua noiva, caso ela já tenha passado da flor da idade, e assim tenha de ser, faça o que quer: não peca; casem-se.^[Passagem ambígua. Adotou-se aqui a leitura do noivo e da sua noiva (literalmente, "a sua virgem"), sustentada sobretudo pelo plural "casem-se". A outra leitura, igualmente antiga, entende o pai e a sua filha virgem, que ele decide dar ou não em casamento. Além disso, "passado da flor da idade" (grego *hyperakmos*) tanto pode dizer-se dela, que passou da idade de casar, quanto dele, que está no auge do desejo.]
+
+**37** Mas quem está firme no seu coração, sem sofrer constrangimento, tendo domínio sobre a própria vontade, e decidiu no seu coração guardar a sua noiva *como está*, fará bem.
+
+**38** Assim, quem se casa com a sua noiva faz bem, e quem não se casa fará melhor.^[O verbo grego usado aqui, *gamizo*, significa propriamente "dar em casamento", e é o principal argumento a favor da leitura que vê nestes versículos o pai e a sua filha, e não o noivo e a sua noiva.]
+
+**39** A mulher está ligada enquanto o seu marido viver.^[Muitos manuscritos acrescentam "pela lei": "está ligada pela lei enquanto o marido viver".] Mas, se o marido adormecer,^[Modo habitual de dizer "morrer" no vocabulário cristão primitivo.] ela está livre para casar-se com quem quiser, contanto que seja no Senhor.
+
+**40** Ela, porém, será mais feliz se permanecer como está, na minha opinião; e penso que também eu tenho o Espírito de Deus.^[A frase tem um leve tom irônico, dirigido aos que em Corinto se apresentavam como os únicos verdadeiramente espirituais.]
+
+## 8
+
+**1** Quanto às carnes sacrificadas aos ídolos:^[Grego *eidolothyta*, a carne que sobrava dos sacrifícios oferecidos nos templos pagãos e era consumida ali mesmo, em banquetes, ou vendida no mercado.] sabemos que "todos temos conhecimento".^[Provavelmente mais um lema dos coríntios, citado por Paulo para em seguida ser qualificado; o mesmo vale para as duas frases do versículo 4.] O conhecimento incha; o amor, porém, edifica.^["Inchar" é o mesmo verbo de 5.2. "Edificar" (grego *oikodomeo*, construir uma casa) volta em 8.10 e domina os capítulos 12 a 14.]
+
+**2** Se alguém julga ter conhecido alguma coisa, ainda não conheceu como é preciso conhecer.
+
+**3** Mas, se alguém ama a Deus, esse é conhecido por ele.
+
+**4** Portanto, quanto a comer das carnes sacrificadas aos ídolos: sabemos que "um ídolo nada é no mundo" e que "não há Deus senão um só".
+
+**5** Pois, ainda que existam os chamados deuses, seja no céu, seja na terra, como de fato há muitos deuses e muitos senhores,
+
+**6** para nós, contudo, há um só Deus, o Pai, de quem vêm todas as coisas e para quem nós existimos; e um só Senhor, Jesus Cristo, por meio de quem existem todas as coisas e por meio de quem nós existimos.
+
+**7** Mas não há em todos esse conhecimento. Alguns, pelo hábito que até agora tinham com o ídolo,^[Alguns manuscritos trazem "pela consciência que até agora tinham do ídolo": as duas palavras gregas, *synetheia* (hábito) e *syneidesis* (consciência), diferem por poucas letras.] comem essa carne como carne sacrificada a um ídolo, e a consciência deles, sendo fraca, fica contaminada.
+
+**8** A comida não nos apresentará a Deus: nem, se não comermos, ficamos em falta; nem, se comermos, ficamos em vantagem.^[Vários manuscritos invertem a ordem das duas frases finais. Alguns intérpretes veem também aqui um lema dos coríntios.]
+
+**9** Cuidem, porém, para que esse direito de vocês^[Grego *exousia*, "autoridade": aqui, a liberdade de agir que o conhecimento lhes dá.] não venha a ser tropeço para os fracos.
+
+**10** Pois, se alguém vir você, que tem conhecimento, à mesa dentro do templo de um ídolo, a consciência dele, sendo fraca, não será "edificada" a ponto de comer das carnes sacrificadas aos ídolos?^[Paulo usa de propósito o mesmo verbo do versículo 1, "edificar", agora em sentido irônico: o que se constrói assim é a ruína do outro.]
+
+**11** Assim se perde, por causa do seu conhecimento, aquele que é fraco, o irmão por quem Cristo morreu.
+
+**12** Pecando dessa maneira contra os irmãos e ferindo a consciência deles, que é fraca, é contra Cristo que vocês pecam.
+
+**13** Por isso, se comida faz o meu irmão tropeçar, nunca mais comerei carne, para não fazer o meu irmão tropeçar.
+
+## 9
+
+**1** Não sou livre? Não sou apóstolo? Não vi Jesus, o nosso Senhor? Não são vocês a minha obra no Senhor?
+
+**2** Se para outros não sou apóstolo, ao menos para vocês sou; pois o selo do meu apostolado são vocês, no Senhor.
+
+**3** A minha defesa diante dos que me submetem a exame é esta.^["Esta" provavelmente aponta para o que vem a seguir, mas pode apontar para o que acaba de ser dito nos versículos 1 e 2. Grego: apologia, a defesa apresentada em juízo.]
+
+**4** Será que não temos o direito^[Grego: exousia, "autoridade, poder"; aqui, o direito reconhecido a alguém. A mesma palavra volta nos versículos 5, 6, 12 e 18.] de comer e beber?
+
+**5** Será que não temos o direito de levar conosco uma irmã como esposa,^[Isto é, uma esposa que também é cristã. Outra leitura, menos provável: uma mulher cristã que acompanhasse o apóstolo para servi-lo.] como fazem os demais apóstolos, os irmãos do Senhor e Cefas?^[Cefas é o nome aramaico de Pedro; significa "pedra".]
+
+**6** Ou somente eu e Barnabé não temos o direito de deixar de trabalhar?
+
+**7** Quem, alguma vez, presta serviço militar à sua própria custa?^[Grego: opsonia, o soldo pago ao soldado.] Quem planta uma vinha e não come do seu fruto? Ou quem apascenta um rebanho e não se alimenta do leite do rebanho?
+
+**8** Estarei dizendo isso apenas segundo critérios humanos? A Lei não diz o mesmo?
+
+**9** Pois na Lei de Moisés está escrito: "Não amordaçarás o boi que debulha."^[Dt 25.4.] Será que é com os bois que Deus se preocupa?
+
+**10** Ou é claramente por nossa causa que ele fala? Sim, foi por nossa causa que isso se escreveu, porque quem ara deve arar com esperança, e quem debulha deve fazê-lo na esperança de receber a sua parte.
+
+**11** Se nós semeamos entre vocês os bens espirituais, será demais colhermos dos seus bens materiais?^[Literalmente: "as coisas da carne", isto é, o sustento material.]
+
+**12** Se outros participam desse direito sobre vocês, não o temos nós ainda mais? Contudo, não usamos desse direito; ao contrário, tudo suportamos, para não criar nenhum obstáculo ao evangelho de Cristo.
+
+**13** Não sabem que os que trabalham no serviço sagrado comem do que vem do templo, e que os que servem ao altar têm parte no que se oferece no altar?^[Literalmente: "repartem com o altar".]
+
+**14** Assim também o Senhor determinou que os que anunciam o evangelho vivam do evangelho.
+
+**15** Eu, porém, não usei de nenhum desses direitos. E não escrevi isso para que assim se faça comigo; pois para mim seria melhor morrer do que... Ninguém esvaziará o meu motivo de gloriar-me!^[A frase grega se interrompe no meio e recomeça em outra construção. O sentido é: "melhor morrer do que perder isto".]
+
+**16** Pois, se anuncio o evangelho, não tenho motivo de gloriar-me: sobre mim pesa uma obrigação. Ai de mim se não anunciar o evangelho!
+
+**17** Se faço isso por vontade própria, tenho recompensa; mas, se o faço contra a minha vontade, é uma administração que me foi confiada.^[Grego: oikonomia, o encargo entregue a um administrador, que responde por ele diante do seu senhor.]
+
+**18** Qual é, então, a minha recompensa? É que, ao anunciar o evangelho, eu o apresente gratuitamente, sem fazer uso pleno do direito que o evangelho me dá.
+
+**19** Pois, sendo livre em relação a todos, fiz-me escravo de todos, para ganhar o maior número possível.
+
+**20** Para os judeus tornei-me como judeu, a fim de ganhar os judeus; para os que estão sob a Lei, como quem está sob a Lei, embora eu mesmo não esteja sob a Lei, a fim de ganhar os que estão sob a Lei;
+
+**21** para os que estão sem lei, como quem está sem lei, não estando eu sem a lei de Deus, mas sob a lei de Cristo, a fim de ganhar os que estão sem lei.^[Jogo de palavras no grego entre anomos, "sem lei", e ennomos, "dentro da lei". "Os que estão sem lei" são os que não têm a Lei de Moisés, isto é, os não judeus.]
+
+**22** Para os fracos tornei-me fraco, a fim de ganhar os fracos. Tornei-me tudo para todos, para de algum modo salvar alguns.
+
+**23** Tudo faço por causa do evangelho, para me tornar participante dele *com eles*.
+
+**24** Não sabem que, dos que correm no estádio, todos correm, mas um só recebe o prêmio? Corram de tal modo que o alcancem.
+
+**25** Todo atleta que compete se domina em tudo. Eles o fazem para receber uma coroa perecível;^[A coroa de folhas com que se premiava o vencedor dos jogos.] nós, porém, uma imperecível.
+
+**26** Eu, portanto, corro assim: não sem rumo. Luto assim: não como quem golpeia o ar.
+
+**27** Ao contrário, castigo o meu corpo^[Literalmente: "soco-o abaixo do olho", imagem tirada do pugilato.] e o submeto à escravidão, para que, depois de ter pregado a outros, eu mesmo não venha a ser reprovado.^[Grego: adokimos, o que não passa no exame; a mesma raiz reaparece em 11.19, "os aprovados".]
+
+## 10
+
+**1** Não quero que vocês ignorem, irmãos, que os nossos pais estiveram todos debaixo da nuvem e todos passaram pelo mar,
+
+**2** e todos foram batizados em Moisés, na nuvem e no mar,^[Ou: "batizados para Moisés". A imagem liga a passagem do mar e a coluna de nuvem ao batismo cristão.]
+
+**3** e todos comeram o mesmo alimento espiritual,
+
+**4** e todos beberam a mesma bebida espiritual, pois bebiam de uma rocha espiritual que os seguia; e a rocha era Cristo.
+
+**5** Contudo, Deus não se agradou da maioria deles: eles ficaram prostrados pelo deserto.^[Literalmente: "foram estendidos por terra", isto é, morreram e ficaram caídos ao longo do deserto.]
+
+**6** Ora, essas coisas se tornaram figuras para nós,^[Grego: typoi, "moldes, figuras": acontecimentos que prefiguram o que se passa conosco.] para que não desejemos o mal, como aqueles desejaram.
+
+**7** Nem se tornem idólatras, como alguns deles; conforme está escrito: "O povo sentou-se para comer e beber, e levantou-se para se divertir."^[Êx 32.6. O verbo grego paizein, "brincar, folgar", pode incluir a ideia de folia desenfreada.]
+
+**8** Nem pratiquemos imoralidade sexual, como alguns deles praticaram, e num só dia caíram vinte e três mil.^[Ver Nm 25.1-9, onde o número é vinte e quatro mil; Paulo fala em vinte e três mil, talvez contando apenas os que morreram "num só dia".]
+
+**9** Nem ponhamos o Senhor à prova, como alguns deles puseram, e foram destruídos pelas serpentes.^[Ver Nm 21.5-6. Parte dos manuscritos traz aqui "a Cristo", em lugar de "o Senhor".]
+
+**10** Nem murmurem, como alguns deles murmuraram, e foram destruídos pelo destruidor.^[O anjo exterminador; ver Êx 12.23; Nm 16.41-49.]
+
+**11** Essas coisas aconteceram a eles como figuras, e foram escritas para advertência nossa, sobre quem chegou o fim dos tempos.^[Literalmente: "os fins das eras".]
+
+**12** Portanto, quem pensa estar de pé, cuide para não cair.
+
+**13** Nenhuma tentação^[Ou: "provação". A palavra grega peirasmos cobre tanto o teste que fortalece quanto o convite ao pecado.] tomou vocês que não fosse humana. E Deus é fiel: ele não deixará que vocês sejam tentados além do que podem suportar, mas, com a tentação, dará também a saída, para que a possam suportar.^[Ou: "que não fosse à medida das forças humanas". O adjetivo grego significa "próprio dos homens, comum a todos".]
+
+**14** Por isso, meus amados, fujam da idolatria.
+
+**15** Falo como a pessoas sensatas: julguem vocês mesmos o que digo.
+
+**16** O cálice da bênção que abençoamos não é comunhão com o sangue de Cristo?^[Ou: "participação no sangue de Cristo". O genitivo grego admite as duas leituras, aqui e na frase seguinte.] O pão que partimos não é comunhão com o corpo de Cristo?
+
+**17** Porque há um só pão, nós, embora muitos, somos um só corpo; pois todos participamos do único pão.
+
+**18** Olhem para Israel segundo a carne:^[Isto é, Israel considerado na sua descendência física.] os que comem dos sacrifícios não estão em comunhão com o altar?
+
+**19** Que digo, então? Que a carne sacrificada a ídolos seja alguma coisa? Ou que o ídolo seja alguma coisa?^[Paulo retoma aqui as afirmações discutidas em 8.4.]
+
+**20** Não, mas que aquilo que eles sacrificam, sacrificam a demônios e não a Deus;^[Alusão a Dt 32.17.] e eu não quero que vocês entrem em comunhão com os demônios.
+
+**21** Vocês não podem beber o cálice do Senhor e o cálice dos demônios; não podem ter parte na mesa do Senhor e na mesa dos demônios.
+
+**22** Ou vamos provocar o ciúme do Senhor?^[Alusão a Dt 32.21.] Somos, por acaso, mais fortes do que ele?
+
+**23** "Tudo é permitido", mas nem tudo convém. "Tudo é permitido", mas nem tudo edifica.^[Provavelmente uma palavra de ordem dos próprios coríntios, que Paulo cita para em seguida qualificá-la; ver 6.12.]
+
+**24** Ninguém busque o seu próprio *interesse*, mas o do outro.
+
+**25** Comam de tudo o que se vende no mercado,^[Grego: makellon, palavra tomada do latim: o mercado de carnes, onde muito do que se vendia vinha de sacrifícios pagãos.] sem nada perguntar por questão de consciência,
+
+**26** pois "do Senhor é a terra e tudo o que nela há".^[Sl 24.1.]
+
+**27** Se algum descrente convida vocês e vocês querem ir, comam de tudo o que lhes for servido, sem nada perguntar por questão de consciência.
+
+**28** Mas, se alguém lhes disser: "Isto foi oferecido em sacrifício", não comam, por causa de quem avisou e por causa da consciência.^[Aqui o grego usa hierothyton, "sacrificado a uma divindade", e não o termo depreciativo eidolothyton, "sacrificado a ídolos", dos versículos 19 e 20: provavelmente as palavras do próprio informante.]
+
+**29** Refiro-me à consciência do outro, não à sua. Pois por que haveria a minha liberdade de ser julgada por consciência alheia?
+
+**30** Se eu participo *da refeição* com gratidão, por que sou censurado por aquilo pelo qual dou graças?^[Ou: "se participo pela graça de Deus". O grego chariti admite as duas leituras.]
+
+**31** Portanto, quer vocês comam, quer bebam, quer façam qualquer outra coisa, façam tudo para a glória de Deus.
+
+**32** Não sejam motivo de tropeço nem para judeus, nem para gregos, nem para a igreja de Deus,
+
+**33** assim como também eu procuro agradar a todos em tudo, não buscando o meu próprio proveito, mas o de muitos, para que sejam salvos.
+
+## 11
+
+**1** Sejam meus imitadores, como eu também sou de Cristo.
+
+**2** Eu os elogio porque em tudo se lembram de mim e mantêm as tradições assim como as transmiti a vocês.
+
+**3** Quero, porém, que vocês saibam que a cabeça de todo homem é Cristo, a cabeça da mulher é o homem, e a cabeça de Cristo é Deus.^[Grego: kephale, a cabeça do corpo. A imagem é mantida ao pé da letra; o sentido figurado é discutido, entre "autoridade sobre" e "origem, fonte". Nos versículos 3 a 16, as palavras gregas para "homem" e "mulher" também significam "marido" e "esposa", e não se pode decidir com certeza qual dos dois pares está em foco.]
+
+**4** Todo homem que ora ou profetiza tendo *algo* sobre a cabeça^[Literalmente: "tendo algo que desce da cabeça"; provavelmente um véu ou manto puxado sobre a cabeça, como se usava no culto romano. Alguns entendem cabelo comprido, por causa dos versículos 14 e 15.] desonra a sua cabeça.^[Ou: "desonra a sua Cabeça", isto é, Cristo, conforme o versículo 3. O grego joga com os dois sentidos, aqui e no versículo seguinte.]
+
+**5** Mas toda mulher que ora ou profetiza com a cabeça descoberta desonra a sua cabeça, pois é uma e a mesma coisa que estar com a cabeça raspada.
+
+**6** Pois, se a mulher não se cobre, corte também o cabelo; mas, se é vergonhoso para a mulher cortar o cabelo ou raspar a cabeça, então se cubra.
+
+**7** O homem não deve cobrir a cabeça, por ser imagem e glória de Deus; a mulher, porém, é a glória do homem.
+
+**8** Pois não é o homem que vem da mulher, mas a mulher, do homem;
+
+**9** e, de fato, não foi o homem criado por causa da mulher, mas a mulher, por causa do homem.
+
+**10** Por isso a mulher deve ter autoridade sobre a cabeça, por causa dos anjos.^[A expressão é obscura e não se deve resolvê-la em silêncio. "Ter autoridade sobre a cabeça" pode significar a autoridade que ela própria exerce, ou um sinal, sobre a cabeça, da autoridade a que está sujeita. "Por causa dos anjos" também é discutido: os anjos como testemunhas do culto, como guardiães da ordem da criação, ou uma alusão a Gn 6.1-4.]
+
+**11** Contudo, no Senhor, nem a mulher *existe* sem o homem, nem o homem sem a mulher;
+
+**12** pois, assim como a mulher veio do homem, assim também o homem vem por meio da mulher; e tudo vem de Deus.
+
+**13** Julguem vocês mesmos: é conveniente que a mulher ore a Deus com a cabeça descoberta?
+
+**14** A própria natureza não lhes ensina que, se o homem usa cabelo comprido, isso é desonra para ele,
+
+**15** mas que, se a mulher usa cabelo comprido, isso é glória para ela? Pois o cabelo lhe foi dado *como* cobertura.^[Ou: "em lugar de um véu".]
+
+**16** Se, porém, alguém quiser ser contencioso: nós não temos tal costume, nem as igrejas de Deus.^["Tal costume" pode referir-se ao hábito de discutir, ou à prática de a mulher orar com a cabeça descoberta.]
+
+**17** Ao dar esta instrução, não os elogio, pois vocês se reúnem não para o melhor, mas para o pior.
+
+**18** Em primeiro lugar, ouço que, quando vocês se reúnem em assembleia,^[Ou: "na igreja". A palavra grega designa a comunidade e, aqui, a sua reunião.] há divisões entre vocês; e em parte eu acredito.
+
+**19** Pois é necessário que haja também facções^[Grego: haireseis, os grupos que se separam; daí, mais tarde, "heresias".] entre vocês, para que se tornem manifestos entre vocês os aprovados.^[Grego: dokimoi, os que passam no exame; ver 9.27, "reprovado".]
+
+**20** Quando, então, vocês se reúnem no mesmo lugar, não é a ceia do Senhor que comem;^[Ou: "não é possível comer a ceia do Senhor". Grego: kyriakon deipnon, a refeição própria do Senhor.]
+
+**21** pois, na hora de comer, cada um toma antes a própria ceia, e um fica com fome enquanto outro se embriaga.
+
+**22** Será que não têm casas para comer e beber? Ou desprezam a igreja de Deus e humilham os que nada têm? Que direi a vocês? Devo elogiá-los? Nisto não os elogio.
+
+**23** Pois eu recebi do Senhor o que também transmiti a vocês: que o Senhor Jesus, na noite em que era entregue,^[Ou: "em que era traído". O verbo grego é o mesmo que aparece em "transmiti" no começo do versículo: entregar algo a alguém.] tomou um pão
+
+**24** e, tendo dado graças, partiu-o e disse: "Isto é o meu corpo, *que é* por vocês. Façam isto em memória de mim."^[Parte dos manuscritos traz "que é partido por vocês".]
+
+**25** Do mesmo modo, *tomou* também o cálice, depois de cear, dizendo: "Este cálice é a nova aliança no meu sangue. Façam isto, todas as vezes que o beberem, em memória de mim."
+
+**26** Pois, todas as vezes que comerem este pão e beberem o cálice, vocês anunciam a morte do Senhor, até que ele venha.
+
+**27** Por isso, quem comer o pão ou beber o cálice do Senhor indignamente será réu do corpo e do sangue do Senhor.
+
+**28** Examine-se cada um a si mesmo e, então, coma do pão e beba do cálice.
+
+**29** Pois quem come e bebe sem discernir o corpo come e bebe juízo contra si mesmo.^["O corpo" pode ser o corpo do Senhor na ceia ou a comunidade como corpo de Cristo, ou os dois ao mesmo tempo; ver 10.17 e 12.27. Parte dos manuscritos traz "indignamente" e "o corpo do Senhor".]
+
+**30** Por isso há entre vocês muitos fracos e doentes, e vários já dormiram.^["Dormir" é o modo habitual de Paulo dizer "morrer".]
+
+**31** Se, porém, nos discerníssemos a nós mesmos, não seríamos julgados;^[Os versículos 29 a 32 encadeiam quatro verbos da mesma raiz no grego: discernir, julgar, ser julgado e condenar.]
+
+**32** mas, quando somos julgados pelo Senhor, somos disciplinados, para não sermos condenados com o mundo.
+
+**33** Portanto, meus irmãos, quando se reunirem para comer, esperem uns pelos outros.^[Ou: "acolham uns aos outros". O verbo grego admite as duas leituras.]
+
+**34** Se alguém tem fome, coma em casa, para que não se reúnam para juízo. Quanto ao mais, darei instruções quando eu for.
+
+## 12
+
+**1** Quanto aos *dons* espirituais,^[O grego traz apenas "quanto às coisas espirituais" ou "quanto aos espirituais": a forma pode ser neutra (os dons) ou masculina (as pessoas espirituais). Adotamos a leitura neutra, sustentada pelo assunto dos capítulos 12 a 14.] irmãos, não quero que vocês fiquem sem saber.
+
+**2** Vocês sabem que, quando eram gentios,^[Ou: "pagãos". O grego ethne designa os povos não judeus e, por extensão, a sua religião.] eram levados para os ídolos mudos, arrastados conforme *alguém* os conduzia.^[A frase grega é truncada (literalmente algo como "como quer que fossem levados, sendo conduzidos") e qualquer tradução precisa completá-la. O sentido é a passividade de quem era conduzido sem saber para onde.]
+
+**3** Por isso lhes declaro que ninguém, falando pelo Espírito de Deus, diz: "Anátema seja Jesus!",^[Literalmente: "Jesus *é* anátema". Anátema é a sentença que entrega alguém à maldição e ao juízo de Deus, não um simples insulto.] e ninguém pode dizer: "Jesus é Senhor!", a não ser pelo Espírito Santo.
+
+**4** Ora, há diversidade de dons, mas o Espírito é o mesmo;^[Grego diaireseis: "variedades" ou "distribuições". A mesma raiz reaparece no v. 11 ("que distribui").]
+
+**5** e há diversidade de serviços, mas o Senhor é o mesmo;
+
+**6** e há diversidade de operações, mas é o mesmo Deus que opera todas as coisas em todos.^[Ou: "que realiza tudo em todas as coisas"; a última palavra grega pode ser masculina (as pessoas) ou neutra (as coisas).]
+
+**7** A cada um, porém, é dada a manifestação do Espírito para o proveito *comum*.^[Ou: "para aquilo que é útil". "Manifestação do Espírito" pode significar aquilo em que o Espírito se manifesta ou aquilo que o Espírito manifesta.]
+
+**8** Pois a um é dada, pelo Espírito, a palavra de sabedoria; a outro, a palavra de conhecimento, segundo o mesmo Espírito;
+
+**9** a outro, fé, no mesmo Espírito; a outro, dons de curas, no único Espírito;^[Entre os vv. 8 e 10 o grego alterna dois pronomes diferentes para "a outro", sem que a distinção seja clara; alguns entendem que ela separa grupos de dons.]
+
+**10** a outro, operações de milagres;^[Literalmente: "operações de poderes".] a outro, profecia; a outro, discernimento de espíritos; a outro, variedades de línguas; a outro, interpretação de línguas.^[Línguas: no grego, a mesma palavra designa o órgão da fala, o idioma e o falar inspirado de que Paulo trata nos capítulos 12 a 14. Mantemos "línguas" em todo o trecho, para que a ligação permaneça visível.]
+
+**11** Mas todas essas coisas são operadas por um único e mesmo Espírito, que distribui a cada um em particular, conforme quer.
+
+**12** Pois, assim como o corpo é um só e tem muitos membros, e todos os membros do corpo, embora muitos, são um só corpo, assim também é Cristo.
+
+**13** Pois em um só Espírito todos nós fomos batizados em um só corpo, quer judeus, quer gregos, quer escravos, quer livres; e a todos nós foi dado beber de um só Espírito.^[Ou: "por um só Espírito fomos batizados". O verbo final significa literalmente "fomos dados a beber de um só Espírito"; alguns entendem "fomos regados com um só Espírito", como se rega uma plantação.]
+
+**14** Pois também o corpo não é um só membro, mas muitos.
+
+**15** Se o pé disser: "Como não sou mão, não sou do corpo", nem por isso deixa de ser do corpo.
+
+**16** E, se o ouvido disser: "Como não sou olho, não sou do corpo", nem por isso deixa de ser do corpo.
+
+**17** Se o corpo inteiro fosse olho, onde estaria a audição? Se fosse todo audição, onde estaria o olfato?
+
+**18** Mas agora Deus dispôs os membros, cada um deles, no corpo, conforme quis.
+
+**19** E, se todos fossem um só membro, onde estaria o corpo?
+
+**20** Mas agora há muitos membros e um só corpo.
+
+**21** O olho não pode dizer à mão: "Não preciso de você"; nem tampouco a cabeça aos pés: "Não preciso de vocês."
+
+**22** Ao contrário, os membros do corpo que parecem ser os mais fracos são justamente os necessários,
+
+**23** e aqueles que julgamos menos honrosos no corpo, esses nós revestimos de honra maior; e as nossas partes indecorosas recebem um decoro maior,^[Paulo fala, por eufemismo, das partes do corpo que se cobrem. "Decoro" traduz a palavra que designa a aparência conveniente aos olhos dos outros; a mesma raiz volta em 14.40 ("com decoro").]
+
+**24** ao passo que as nossas partes decorosas não têm necessidade *disso*. Deus, porém, compôs o corpo dando honra maior ao que dela carecia,
+
+**25** para que não haja divisão no corpo, mas os membros cuidem igualmente uns dos outros.^[Divisão: a mesma palavra grega, schisma, usada para os partidos da igreja de Corinto (1.10; 11.18).]
+
+**26** E, se um membro sofre, todos os membros sofrem com ele; se um membro é glorificado, todos os membros se alegram com ele.^[Ou: "é honrado". O verbo grego é o mesmo que se usa para dar glória.]
+
+**27** Ora, vocês são corpo de Cristo, e cada um, por sua parte, membro *dele*.^[A expressão final do grego é muito concisa (literalmente "membros a partir de uma parte") e admite outras leituras: "membros, cada um com a sua parte" ou "membros que são apenas parte do todo".]
+
+**28** E a uns Deus pôs na igreja: primeiro, apóstolos; segundo, profetas; terceiro, mestres; depois, milagres; depois, dons de curas, auxílios, direção,^[Grego kyberneseis, palavra tirada da náutica: a arte de conduzir o leme. Daí "governos", "administração".] variedades de línguas.^[A frase grega começa como se fosse enumerar pessoas ("a uns pôs...") e termina enumerando funções e dons; a construção fica inacabada, e a tradução acompanha esse desalinho.]
+
+**29** Serão todos apóstolos? Serão todos profetas? Serão todos mestres? Operarão todos milagres?^[Nos vv. 29 e 30 o grego usa a partícula que já pressupõe a resposta "não".]
+
+**30** Terão todos dons de curas? Falarão todos em línguas? Interpretarão todos?
+
+**31** Procurem com zelo, porém, os dons maiores.^[O verbo pode ser lido como imperativo ("procurem com zelo") ou como indicativo ("vocês cobiçam os dons maiores"), o que faria da frase uma constatação crítica.] E eu lhes mostro um caminho ainda muito mais excelente.
+
+## 13
+
+**1** Ainda que eu fale as línguas dos homens e dos anjos, se não tiver amor, serei como o bronze que ressoa ou o címbalo que retine.
+
+**2** E ainda que eu tenha *o dom de* profecia, e conheça todos os mistérios e todo o conhecimento, e ainda que tenha toda a fé, a ponto de remover montanhas, se não tiver amor, nada sou.
+
+**3** E ainda que eu reparta em migalhas^[O verbo grego descreve dar de comer bocado a bocado, e daí distribuir os bens aos pobres.] todos os meus bens, e ainda que entregue o meu corpo para ser queimado, de nada me aproveita, se não tiver amor.^[Manuscritos importantes trazem, em lugar de "para ser queimado" (kauthesomai), uma forma quase idêntica no grego: "para eu me gloriar" (kauchesomai), da raiz de "gloriar-se" que atravessa a carta (1.29-31; 9.15-16). Adotamos a primeira leitura, que é a da fonte seguida aqui.]
+
+**4** O amor é paciente, o amor é bondoso; não inveja, o amor não se ostenta, não se enche de orgulho,
+
+**5** não age de modo inconveniente,^[O verbo é da mesma raiz das "partes indecorosas" de 12.23.] não busca os seus próprios interesses, não se irrita, não leva em conta o mal;^[Ou: "não guarda registro do mal *sofrido*". O verbo grego é o da contabilidade: lançar algo na conta de alguém.]
+
+**6** não se alegra com a injustiça, mas se alegra junto com a verdade;
+
+**7** tudo suporta,^[O verbo grego significa tanto "cobrir, proteger" quanto "suportar, aguentar"; os dois sentidos cabem aqui.] tudo crê, tudo espera, em tudo persevera.
+
+**8** O amor nunca acaba.^[Literalmente: "nunca cai". Alguns entendem "nunca falha"; o contraste com o que é abolido logo a seguir favorece o sentido de chegar ao fim.] Mas, quanto às profecias, serão abolidas; quanto às línguas, cessarão; quanto ao conhecimento, será abolido.
+
+**9** Pois em parte conhecemos e em parte profetizamos;
+
+**10** quando, porém, vier o que é perfeito, o que é em parte será abolido.^[Grego teleion: "perfeito", "completo" ou "maduro". Em 14.20 a mesma palavra aparece como "maduros"; aqui o contraste é com aquilo que é parcial.]
+
+**11** Quando eu era criança, falava como criança, pensava como criança, raciocinava como criança; quando me tornei homem, deixei para trás o que era de criança.^["Deixei para trás" traduz o mesmo verbo que nos vv. 8 e 10 aparece como "abolir".]
+
+**12** Pois agora vemos por meio de espelho, de modo enigmático; então, porém, *veremos* face a face. Agora conheço em parte; então conhecerei plenamente, assim como também plenamente fui conhecido.^[Os espelhos antigos eram de metal polido e devolviam uma imagem imperfeita. "De modo enigmático" traduz literalmente "em enigma": a imagem que ainda precisa ser decifrada.]
+
+**13** Agora, pois, permanecem estes três: fé, esperança e amor; mas o maior deles é o amor.
+
+## 14
+
+**1** Busquem com empenho o amor^[O verbo grego é o de "perseguir", usado tanto para a caça quanto para a perseguição; aqui indica a busca insistente.] e procurem com zelo os *dons* espirituais, sobretudo o de profetizar.
+
+**2** Pois quem fala em língua não fala aos homens, mas a Deus, porque ninguém o entende;^[O verbo grego é "ouvir", usado aqui no sentido de "compreender".] pelo espírito, porém, fala mistérios.^[Ou: "pelo Espírito". O grego não distingue aqui entre o espírito humano de quem fala e o Espírito de Deus; como nos vv. 14 a 16 o mesmo termo aparece claramente com o sentido do espírito do próprio orante, adotamos a minúscula.]
+
+**3** Já quem profetiza fala aos homens para edificação, encorajamento e consolo.^[Grego paraklesis, palavra que reúne consolo e encorajamento (em Rm 15.4-5 traduzida por "consolação"); como aqui vem em par com outro termo que significa "consolo", traduzimos por "encorajamento".]
+
+**4** Quem fala em língua edifica a si mesmo; quem profetiza edifica a igreja.
+
+**5** Eu quero que todos vocês falem em línguas, mas prefiro que profetizem: maior é quem profetiza do que quem fala em línguas, a não ser que *este* interprete, para que a igreja receba edificação.^[O grego não deixa claro se quem interpreta é o próprio que fala em línguas ou outra pessoa.]
+
+**6** E agora, irmãos, se eu for até vocês falando em línguas, em que os beneficiarei, se não lhes falar por revelação, ou por conhecimento, ou por profecia, ou por ensino?
+
+**7** Assim também os objetos inanimados que produzem som, seja a flauta, seja a cítara: se não derem distinção aos sons, como se reconhecerá o que se toca na flauta ou na cítara?
+
+**8** E, se a trombeta der um som indistinto, quem se preparará para a batalha?
+
+**9** Do mesmo modo vocês: se com a língua não pronunciarem palavra inteligível, como se saberá o que se está dizendo? Estarão falando ao ar.^[Jogo de palavras do grego: a mesma palavra que designa o dom de "línguas" designa aqui a língua como órgão da fala.]
+
+**10** Há no mundo, quem sabe, tantos tipos de idiomas, e nenhum deles é sem som.^[Ou: "e nenhum é sem significado". A palavra grega é a mesma aplicada aos ídolos "mudos" em 12.2.]
+
+**11** Portanto, se eu não souber o sentido do idioma, serei um bárbaro para quem fala, e quem fala será um bárbaro para mim.^[Para um grego, "bárbaro" designava quem falava uma língua ininteligível, sem que o termo trouxesse necessariamente desprezo: um estrangeiro.]
+
+**12** Assim também vocês: já que são zelosos por *dons* espirituais,^[Literalmente: "zelosos de espíritos". O plural é insólito e provavelmente designa as manifestações do Espírito nos que falam.] procurem abundar *neles* para a edificação da igreja.
+
+**13** Por isso, quem fala em língua ore para que possa interpretar.^[Ou: "ore *pedindo o dom de* interpretar". A frase grega também pode significar que ele ore de tal modo que consiga interpretar o que disser.]
+
+**14** Pois, se eu oro em língua, o meu espírito ora, mas a minha mente fica infrutífera.^[Literalmente: "sem fruto". Pode significar que a mente não participa da oração ou que a oração não produz fruto para os outros.]
+
+**15** Que fazer, então? Orarei com o espírito, mas orarei também com a mente; cantarei com o espírito, mas cantarei também com a mente.^[O verbo grego significa cantar louvores, originalmente ao som de instrumento de cordas; dele vem a palavra "salmo".]
+
+**16** Do contrário, se você bendisser *a Deus* apenas com o espírito, como dirá "Amém" à sua ação de graças aquele que ocupa o lugar do não iniciado, se não sabe o que você está dizendo?^[Grego idiotes: quem está de fora, sem instrução ou sem o dom em questão. Não há acordo sobre quem seja exatamente: um visitante, um simpatizante ainda não batizado, ou um membro da igreja que não tem esse dom.]
+
+**17** Você, de fato, dá bem as graças, mas o outro não é edificado.
+
+**18** Dou graças a Deus *porque* falo em línguas mais do que todos vocês;
+
+**19** mas, na igreja, prefiro falar cinco palavras com a minha mente, para instruir também os outros, a dez mil palavras em língua.^[Literalmente: "dez mil", número que em grego serve para dizer "incontáveis".]
+
+**20** Irmãos, não sejam crianças no modo de pensar; quanto à maldade, sim, sejam bebês, mas, no modo de pensar, tornem-se maduros.^["Maduros" traduz a mesma palavra vertida por "o que é perfeito" em 13.10.]
+
+**21** Está escrito na Lei: "Por homens de outras línguas e por lábios de estrangeiros falarei a este povo, e nem assim me escutarão, diz o Senhor."^[Isaías 28.11-12, citado numa forma que não coincide exatamente nem com o hebraico nem com a versão grega corrente. Paulo chama de "Lei" o conjunto das Escrituras, e não apenas os cinco livros de Moisés.]
+
+**22** Portanto, as línguas são sinal não para os que creem, mas para os incrédulos; a profecia, porém, *é sinal* não para os incrédulos, mas para os que creem.
+
+**23** Se, pois, toda a igreja se reunir no mesmo lugar e todos falarem em línguas, e entrarem não iniciados ou incrédulos, não dirão que vocês estão loucos?
+
+**24** Mas, se todos profetizarem e entrar algum incrédulo ou não iniciado, ele é convencido por todos, é examinado por todos;^[Os dois verbos gregos são de ambiente judicial: o primeiro é "expor a culpa, convencer do erro"; o segundo, "interrogar, submeter a exame", o mesmo de 2.14-15.]
+
+**25** os segredos do seu coração se tornam manifestos e, assim, caindo com o rosto em terra, adorará a Deus, declarando: "Deus está realmente entre vocês!"^[Ou: "Deus está realmente em vocês". A frase ecoa Isaías 45.14 e Zacarias 8.23.]
+
+**26** Que fazer, então, irmãos? Quando vocês se reúnem, cada um tem um salmo, tem um ensino, tem uma revelação, tem uma língua, tem uma interpretação. Que tudo se faça para edificação.
+
+**27** Se alguém falar em língua, sejam dois, ou no máximo três, e cada um por sua vez, e um só interprete.
+
+**28** Mas, se não houver intérprete, cale-se na igreja e fale consigo mesmo e com Deus.
+
+**29** Quanto aos profetas, falem dois ou três, e os outros avaliem *o que foi dito*.^[O verbo é da mesma raiz do "discernimento de espíritos" de 12.10.]
+
+**30** Mas, se a algum dos que estão sentados for revelada alguma coisa, cale-se o primeiro.
+
+**31** Pois todos podem profetizar, um a um, para que todos aprendam e todos sejam encorajados.
+
+**32** E os espíritos dos profetas estão sujeitos aos profetas.^[Não está claro se cada profeta domina o próprio espírito ou se os profetas se submetem ao julgamento uns dos outros (v. 29).]
+
+**33** Pois Deus não é *Deus* de desordem, mas de paz. Como em todas as igrejas dos santos,^[Esta última frase pode encerrar o v. 33 ("como em todas as igrejas dos santos, Deus é Deus de paz") ou abrir o v. 34 ("como em todas as igrejas dos santos, as mulheres calem-se"). O grego não traz pontuação, e a decisão altera o peso da ordem que vem a seguir. Adotamos a segunda leitura, seguindo a fonte usada aqui.]
+
+**34** as mulheres calem-se nas igrejas, pois não lhes é permitido falar; antes, estejam submissas, como também diz a lei.^[Parte dos manuscritos (os do chamado texto ocidental) traz os vv. 34 e 35 depois do v. 40, e não neste ponto; nenhum manuscrito conhecido os omite. O deslocamento é discutido e pesa na leitura da passagem. Além disso, "a lei" não é citada aqui: costuma-se remeter a Gênesis 3.16.]
+
+**35** E, se querem aprender alguma coisa, perguntem em casa aos seus próprios maridos, pois é vergonhoso que uma mulher fale na igreja.
+
+**36** Por acaso a palavra de Deus saiu de vocês? Ou chegou somente a vocês?
+
+**37** Se alguém julga ser profeta ou espiritual, reconheça que o que lhes escrevo é mandamento do Senhor.
+
+**38** E, se alguém ignora *isso*, é ignorado.^[Assim no texto adotado, com um jogo de palavras: quem não reconhece não é reconhecido *por Deus*. Outros manuscritos trazem: "que ele ignore".]
+
+**39** Portanto, meus irmãos, procurem com zelo o profetizar, e não impeçam o falar em línguas.
+
+**40** Mas que tudo se faça com decoro e com ordem.^["Com decoro" traduz a palavra da mesma raiz das "partes decorosas" de 12.23-24.]
+
+## 15
+
+**1** Irmãos, eu lhes torno conhecido o evangelho que lhes anunciei, que vocês também receberam, no qual também permanecem firmes
+
+**2** e pelo qual também estão sendo salvos, se retêm a palavra com que eu lhes anunciei o evangelho; a menos que tenham crido em vão.^[A construção grega é abrupta, literalmente "com que palavra lhes anunciei o evangelho, se retêm". Ou: "se retêm em que termos eu lhes anunciei o evangelho".]
+
+**3** Porque, entre as primeiras coisas, eu lhes transmiti aquilo que também recebi:^[Os verbos gregos *paradidomi* ("transmitir") e *paralambano* ("receber") são os termos técnicos da entrega de uma tradição já formulada: Paulo cita aqui um resumo da fé anterior a ele.] que Cristo morreu pelos nossos pecados, segundo as Escrituras,^[Ou: "em primeiro lugar", em sentido cronológico. Grego *en protois*, que pode indicar tanto ordem quanto importância.]
+
+**4** e que foi sepultado, e que foi ressuscitado ao terceiro dia, segundo as Escrituras,^[O grego usa aqui o perfeito (*egegertai*), que descreve um ato passado cujo efeito permanece: "foi ressuscitado e continua ressuscitado". A mesma forma recorre nos vv. 12-17 e 20.]
+
+**5** e que apareceu a Cefas,^[*Cefas* é o nome aramaico de Pedro, que significa "rocha" (ver João 1.42). Paulo o usa também em 1.12; 3.22 e 9.5.] depois aos doze;^["Os doze" é a designação fixa do grupo, mantida mesmo quando o número de seus integrantes já não era exatamente esse.]
+
+**6** depois apareceu a mais de quinhentos irmãos de uma só vez, dos quais a maioria permanece até agora, embora alguns tenham adormecido;^["Adormecer" é o eufemismo grego e judaico para morrer, mantido aqui porque Paulo o explora no argumento: quem dorme será despertado (vv. 18, 20, 51).]
+
+**7** depois apareceu a Tiago, em seguida a todos os apóstolos;
+
+**8** e, por último de todos, apareceu também a mim, como a um nascido fora de tempo.^[Grego *ektroma*: o feto expulso antes do tempo, natimorto ou abortado. O termo é duro e talvez retome um insulto usado contra Paulo por seus adversários; o português não comporta a palavra sem obscurecer a frase.]
+
+**9** Pois eu sou o menor dos apóstolos, e não sou digno de ser chamado apóstolo, porque persegui a igreja de Deus.
+
+**10** Mas, pela graça de Deus, sou o que sou; e a graça dele para comigo não se tornou vazia. Ao contrário, trabalhei mais do que todos eles; não eu, porém, mas a graça de Deus comigo.^[Ou: "a graça de Deus que está comigo". O grego não traz artigo diante da expressão, e as duas leituras são possíveis.]
+
+**11** Portanto, seja eu, sejam eles, é assim que pregamos e assim que vocês creram.
+
+**12** Ora, se se prega que Cristo foi ressuscitado dentre os mortos, como dizem alguns entre vocês que não há ressurreição dos mortos?
+
+**13** Se não há ressurreição dos mortos, também Cristo não foi ressuscitado.
+
+**14** E, se Cristo não foi ressuscitado, então é vazia a nossa pregação, e vazia também a fé de vocês.
+
+**15** E somos ainda achados falsas testemunhas de Deus, porque testemunhamos contra Deus^[Ou: "a respeito de Deus". A preposição grega *kata* com genitivo indica normalmente oposição, mas aqui pode ser apenas "acerca de".] que ele ressuscitou o Cristo, a quem não ressuscitou, se de fato os mortos não ressuscitam.
+
+**16** Pois, se os mortos não ressuscitam, também Cristo não foi ressuscitado.
+
+**17** E, se Cristo não foi ressuscitado, é inútil a fé de vocês: vocês ainda estão em seus pecados.^[O grego usa dois adjetivos distintos: *kenos* no v. 14 ("vazia", sem conteúdo) e *mataios* aqui ("inútil", sem efeito).]
+
+**18** Logo, também os que adormeceram em Cristo pereceram.
+
+**19** Se é somente para esta vida que temos esperança em Cristo, somos os mais dignos de pena de todos os homens.^[A posição do "somente" no grego é ambígua: pode qualificar "esta vida" (leitura adotada) ou o verbo, isto é: "se apenas temos esperança em Cristo nesta vida, e nada mais".]
+
+**20** Mas de fato Cristo foi ressuscitado dentre os mortos, primícias dos que adormeceram.^[*Primícias* (grego *aparche*): a primeira parte da colheita, oferecida a Deus, que garantia e representava o restante ainda por vir.]
+
+**21** Pois, visto que a morte *veio* por meio de um homem, também por meio de um homem *vem* a ressurreição dos mortos.
+
+**22** Porque, assim como em Adão todos morrem, assim também em Cristo todos serão vivificados.
+
+**23** Cada um, porém, na sua própria ordem:^[Grego *tagma*, termo militar: a divisão ou o destacamento que ocupa o seu lugar na formação.] Cristo, as primícias; depois, na sua vinda,^[Grego *parousia*, "vinda", "chegada": o termo usado para a volta de Cristo. Em 16.17 a mesma palavra aparece no sentido comum de "chegada" de pessoas.] os que são de Cristo;
+
+**24** depois, o fim, quando ele entregar o Reino ao Deus e Pai, depois de haver destruído todo principado, toda autoridade e poder.^[O verbo grego *katargeo* significa "reduzir à inatividade", "privar de força"; recorre no v. 26 a respeito da morte.]
+
+**25** Pois é necessário que ele reine até que tenha posto todos os inimigos debaixo dos seus pés.^[Alusão ao Salmo 110.1.]
+
+**26** O último inimigo a ser destruído é a morte.
+
+**27** Porque *Deus* sujeitou todas as coisas debaixo dos seus pés.^[Citação do Salmo 8.7.] Quando, porém, disser que todas as coisas lhe estão sujeitas, é evidente que se excetua aquele que lhe sujeitou todas as coisas.^[O sujeito de "disser" não está expresso: pode ser Deus, a Escritura ou o próprio Paulo.]
+
+**28** E, quando todas as coisas lhe estiverem sujeitas, então também o próprio Filho se sujeitará àquele que lhe sujeitou todas as coisas, para que Deus seja tudo em todos.^[Ou: "tudo em todas as coisas". O grego *panta en pasin* admite os dois entendimentos, pessoal e cósmico.]
+
+**29** De outro modo, que farão os que se batizam pelos mortos? Se os mortos absolutamente não ressuscitam, por que também se batizam por eles?^[Paulo menciona de passagem uma prática que o próprio texto não explica e sobre a qual nada mais se sabe; a preposição grega *hyper* pode significar "em favor de", "no lugar de" ou "por causa de". A tradução mantém a formulação literal, sem harmonizar nem especular.]
+
+**30** E por que também nós nos expomos a perigo a toda hora?
+
+**31** Cada dia eu morro. *Juro* pelo motivo de gloriar-me que tenho por causa de vocês, irmãos, em Cristo Jesus, nosso Senhor.^[O grego abre com a partícula de juramento *ne*, que o português não tem. "O motivo de gloriar-me que tenho por causa de vocês" traduz *he hymetera kauchesis*, expressão que pode ainda significar "o motivo de gloriar-se que vocês têm".]
+
+**32** Se, por motivos meramente humanos, lutei com feras em Éfeso, que proveito tive?^[Grego *kata anthropon*, "à maneira humana": pode indicar o motivo ("por interesses puramente humanos") ou o modo de falar ("humanamente falando"). Também não se sabe se Paulo combateu feras de fato na arena ou usa a imagem para descrever adversários violentos.] Se os mortos não ressuscitam, "comamos e bebamos, porque amanhã morreremos!"^[Citação de Isaías 22.13.]
+
+**33** Não se deixem enganar: "más companhias corrompem bons costumes".^[Verso do poeta grego Menandro, da comédia *Tais*, provavelmente já proverbial na época.]
+
+**34** Voltem à sobriedade, como é justo, e não pequem; pois alguns têm desconhecimento de Deus. Digo isso para vergonha de vocês.^[O verbo grego *eknepho* é o de quem desperta da embriaguez.]
+
+**35** Mas alguém dirá: "Como ressuscitam os mortos? E com que corpo eles vêm?"
+
+**36** Insensato! O que você semeia não é vivificado se não morrer.
+
+**37** E o que você semeia não é o corpo que há de existir, mas um grão nu,^[Isto é, o grão sozinho, sem o corpo da planta que dele nascerá.] seja de trigo, seja de alguma das outras sementes.
+
+**38** Deus, porém, lhe dá um corpo como quis, e a cada uma das sementes o seu próprio corpo.
+
+**39** Nem toda carne é a mesma carne: uma é a dos homens, outra a carne dos animais, outra a carne das aves, outra a dos peixes.
+
+**40** Há também corpos celestiais e corpos terrestres; mas uma é a glória dos celestiais, e outra a dos terrestres.
+
+**41** Uma é a glória do sol, outra a glória da lua, e outra a glória das estrelas; pois uma estrela difere de outra em glória.
+
+**42** Assim também é a ressurreição dos mortos. Semeia-se em corrupção, ressuscita-se em incorrupção;^[Grego *phthora* e *aphtharsia*: a deterioração que leva à morte e a condição que não a sofre.]
+
+**43** semeia-se em desonra, ressuscita-se em glória; semeia-se em fraqueza, ressuscita-se em poder;
+
+**44** semeia-se corpo natural, ressuscita-se corpo espiritual. Se há corpo natural, há também *corpo* espiritual.^[Grego *soma psychikon*, do substantivo *psyche* ("alma", "vida"): o corpo próprio da vida natural, animado pela alma, como Adão, que "se tornou alma vivente" (v. 45). O mesmo par de adjetivos, *psychikos* e *pneumatikos*, aparece em 2.14-15 aplicado a pessoas.]
+
+**45** Assim também está escrito: "O primeiro homem, Adão, tornou-se alma vivente"; o último Adão, espírito vivificante.^[Citação de Gênesis 2.7, que em nossa tradução do hebraico traz "o homem se tornou um ser vivente"; o argumento de Paulo depende do termo grego *psyche* ("alma"), que liga o versículo ao "corpo natural" (*psychikon*) do v. 44. Em "espírito vivificante", o grego *pneuma* pode designar aqui a condição do Cristo ressuscitado ou o próprio Espírito de Deus que ele passa a comunicar.]
+
+**46** Mas não é primeiro o espiritual, e sim o natural; depois, o espiritual.
+
+**47** O primeiro homem, *tirado* da terra, é feito de pó;^[Alusão a Gênesis 2.7: "o SENHOR Deus formou o homem do pó do solo".] o segundo homem *vem* do céu.
+
+**48** Qual o *homem* feito de pó, tais também os *que são* feitos de pó; e qual o *homem* celestial, tais também os celestiais.
+
+**49** E, assim como trouxemos a imagem do *homem* feito de pó, tragamos também a imagem do celestial.^[Outros manuscritos trazem "traremos também a imagem do celestial", afirmação de promessa em vez de exortação. As duas formas gregas diferem por uma única letra.]
+
+**50** Digo isto, irmãos: carne e sangue não podem herdar o Reino de Deus, nem a corrupção herda a incorrupção.^["Carne e sangue" é expressão semítica para o ser humano na sua condição frágil e mortal.]
+
+**51** Eis que lhes digo um mistério: nem todos adormeceremos, mas todos seremos transformados,^[Os manuscritos divergem bastante neste versículo: além da leitura adotada, alguns trazem "todos adormeceremos, mas nem todos seremos transformados", e outros "todos ressuscitaremos, mas nem todos seremos transformados".]
+
+**52** num instante, num piscar de olhos, à última trombeta. Pois a trombeta soará, e os mortos ressuscitarão incorruptíveis, e nós seremos transformados.^[Grego *en atomo*, literalmente "num indivisível": o menor intervalo de tempo, que já não se pode dividir.]
+
+**53** Porque é necessário que este *corpo* corruptível se revista de incorruptibilidade, e que este *corpo* mortal se revista de imortalidade.
+
+**54** E, quando este *corpo* corruptível se revestir de incorruptibilidade e este *corpo* mortal se revestir de imortalidade, então se cumprirá a palavra que está escrita: "A morte foi tragada pela vitória".^[Isaías 25.8, em forma grega diferente do hebraico, que em nossa tradução traz "Ele destruirá a morte para sempre". Ou: "tragada para sempre", pois a expressão grega *eis nikos* traduz um hebraico que significa tanto "para a vitória" quanto "definitivamente".]
+
+**55** "Onde está, ó morte, a sua vitória? Onde está, ó morte, o seu aguilhão?"^[Oseias 13.14, também em forma grega. Parte dos manuscritos traz na segunda pergunta "ó Hades" (o mundo dos mortos) em vez de "ó morte". *Aguilhão* (grego *kentron*) é o ferrão do escorpião ou a ponta de ferro com que se aguilhoava o boi.]
+
+**56** O aguilhão da morte é o pecado, e o poder do pecado é a Lei.
+
+**57** Mas graças a Deus, que nos dá a vitória por meio de nosso Senhor Jesus Cristo!
+
+**58** Portanto, meus amados irmãos, permaneçam firmes, inabaláveis, sempre abundantes na obra do Senhor, sabendo que o trabalho de vocês não é vazio no Senhor.^[Mesmo adjetivo grego (*kenos*) dos vv. 10 e 14: um trabalho sem conteúdo e sem resultado.]
+
+## 16
+
+**1** Quanto à coleta em favor dos santos,^[Grego *logeia*, palavra rara, usada nos papiros para a arrecadação de dinheiro. Trata-se da coleta que Paulo organizava entre as igrejas gentílicas para os cristãos pobres de Jerusalém.] façam também vocês como ordenei às igrejas da Galácia.
+
+**2** No primeiro dia da semana,^[Grego, literalmente, "no primeiro *dia* do sábado": *sabbaton* designa aqui a semana, contada a partir do sábado.] cada um de vocês ponha de parte em casa aquilo que tiver conseguido poupar,^[Literalmente "o que quer que seja em que tenha prosperado", isto é, conforme os ganhos de cada um.] para que não se façam coletas quando eu chegar.
+
+**3** E, quando eu chegar, enviarei com cartas aqueles que vocês aprovarem, para levarem a Jerusalém a doação de vocês.^[Grego *charis*, a mesma palavra traduzida por "graça" em outros contextos; aqui designa o donativo entendido como gesto de generosidade. Ou: "aqueles que vocês aprovarem por cartas": no grego, a expressão "com cartas" pode ligar-se ao verbo "enviarei" (leitura adotada) ou a "aprovarem".]
+
+**4** E, se valer a pena que eu também vá, eles irão comigo.
+
+**5** Irei ter com vocês depois de atravessar a Macedônia, pois vou atravessar a Macedônia,
+
+**6** e talvez eu fique algum tempo com vocês, ou até passe o inverno, para que vocês me encaminhem para onde eu for.^[O verbo grego *propempo* inclui prover o necessário para a viagem: provisões, dinheiro, companhia de estrada.]
+
+**7** Pois desta vez não quero vê-los apenas de passagem; espero permanecer algum tempo com vocês, se o Senhor permitir.
+
+**8** Mas ficarei em Éfeso até o Pentecostes,^[Festa judaica celebrada cinquenta dias depois da Páscoa; o nome grego significa "quinquagésimo".]
+
+**9** porque se abriu para mim uma porta grande e promissora,^[Grego *energes*, "eficaz", "que produz efeito": uma oportunidade ampla e produtiva de trabalho.] e há muitos adversários.
+
+**10** Se Timóteo chegar, cuidem para que ele esteja sem temor entre vocês, pois ele realiza a obra do Senhor, como também eu.
+
+**11** Portanto, que ninguém o despreze. Encaminhem-no em paz, para que venha ter comigo, pois eu o espero com os irmãos.^[Ou: "eu, com os irmãos, o espero". O grego não deixa claro se os irmãos acompanham Timóteo na viagem ou aguardam com Paulo.]
+
+**12** Quanto ao irmão Apolo, insisti muito com ele para que fosse ter com vocês com os irmãos; e de modo algum era a vontade de que ele fosse agora, mas irá quando tiver oportunidade.^[O grego diz apenas "não era vontade", sem indicar de quem: pode ser a vontade de Apolo ou a vontade de Deus.]
+
+**13** Vigiem, permaneçam firmes na fé, sejam corajosos, sejam fortes.^["Sejam corajosos" traduz o verbo grego *andrizomai*, literalmente "portar-se como homem", usado para a coragem no combate; era expressão corrente, sem restringir o apelo aos homens.]
+
+**14** Tudo o que vocês fizerem seja feito com amor.
+
+**15** Rogo a vocês, irmãos: vocês sabem que a casa de Estéfanas é as primícias da Acaia^[Isto é, os primeiros a se converterem naquela província, que abrangia o sul da Grécia e tinha Corinto por capital. *Primícias*: a primeira parte da colheita, oferecida a Deus.] e que eles se dedicaram ao serviço dos santos;
+
+**16** por isso, sujeitem-se também vocês a pessoas assim e a todo aquele que coopera *com eles* e trabalha.
+
+**17** Alegro-me com a chegada de Estéfanas, de Fortunato e de Acaico, porque eles supriram o que faltava da parte de vocês.^[Ou: "supriram a ausência de vocês", isto é, o que Paulo sentia falta por estar longe da comunidade. Aqui o grego *parousia* aparece no sentido comum de "chegada", "presença", e não como em 15.23.]
+
+**18** Pois tranquilizaram o meu espírito e o de vocês. Reconheçam, portanto, pessoas assim.
+
+**19** As igrejas da Ásia^[A província romana da Ásia, no oeste da atual Turquia, cuja capital era Éfeso.] saúdam vocês. Áquila e Prisca, com a igreja que se reúne na casa deles, saúdam vocês calorosamente no Senhor.^[*Prisca* é a forma que Paulo usa; o livro de Atos a chama pelo diminutivo *Priscila*.]
+
+**20** Todos os irmãos saúdam vocês. Saúdem-se uns aos outros com um beijo santo.
+
+**21** Esta saudação é de próprio punho, de Paulo.^[Paulo ditava as cartas a um escriba e escrevia pessoalmente a saudação final, como assinatura autenticadora.]
+
+**22** Se alguém não ama o Senhor, seja anátema.^[Grego *anathema*, aquilo que se entrega à ira divina, o objeto de maldição. A fórmula tem a força de uma sentença solene, não de um desabafo. O verbo traduzido por "ama" é *phileo*, o do afeto pessoal, e não *agapao*.] Marana tha.^[Expressão aramaica conservada em grego sem tradução. Conforme o corte das palavras, significa "Vem, Senhor nosso!" (*marana tha*, invocação) ou "O Senhor vem" / "O Senhor veio" (*maran atha*, afirmação). Não há como decidir pelo texto.]
+
+**23** A graça do Senhor Jesus esteja com vocês.
+
+**24** O meu amor está com todos vocês em Cristo Jesus.

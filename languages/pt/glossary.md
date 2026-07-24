@@ -111,7 +111,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | Lema | Translit. | formal | simple | Observações |
 |------|-----------|--------|--------|-------------|
 | ἀγάπη | agape | amor | amor | |
-| χάρις | charis | graça | graça / favor de Deus | No simple os DOIS termos valem, flexionando conforme o contexto (decisão do usuário, 2026-07-24); dentro de um mesmo trecho argumentativo, manter um só (Rm 5.20-21 e 6.14-15 usam "favor de Deus"; Rm 11.5-6 usa "graça"). Distinto de χάρισμα ("dom") e δωρεά ("dádiva") |
+| χάρις | charis | graça | graça / favor de Deus | No simple os DOIS termos valem, flexionando conforme o contexto (decisão do usuário, 2026-07-24); dentro de um mesmo trecho argumentativo, manter um só (Rm 5.20-21 e 6.14-15 usam "favor de Deus"; Rm 11.5-6 usa "graça"). Distinto de χάρισμα ("dom") e δωρεά ("dádiva"). EXCEÇÃO em 2Co 8-9: ali charis não é a graça teológica, e sim a coleta, a generosidade e o próprio donativo (8.1, 4, 6, 7, 19; 9.8, 14, 15). Traduzir pelo sentido em cada ocorrência, com nota em 8.1 ligando ao termo do resto da carta; a regra de um só termo por trecho argumentativo não se aplica a esse arco |
 | εὐαγγέλιον | euangelion | evangelho | boa notícia | |
 | ἐκκλησία | ekklesia | igreja | igreja/comunidade | "Igreja" para a comunidade cristã |
 | μετάνοια | metanoia | arrependimento | arrependimento | Verbo μετανοέω: "arrepender-se" nos dois registros. Decisão do usuário 2026-07-24, revertendo o "mudança de vida" anterior. Distinto de μεταμέλομαι (remorso sem conversão, Mt 27.3), que mantém "mudar de ideia" |
@@ -237,6 +237,26 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | οἰκονομία | oikonomia | administração / plano | plano de Deus / tarefa confiada | Contexto decide; nota do leque de sentidos na 1ª ocorrência (Ef 1.10; 3.2, 9; Cl 1.25) |
 | ἀρραβών | arrabon | penhor | garantia / entrada que garante o resto | Ef 1.14; 2Co 1.22; 5.5 |
 | πανοπλία | panoplia | armadura completa | armadura completa | Cada peça distinta e na ordem exata da fonte (Ef 6.11-17) |
+| οἰκοδομέω / οἰκοδομή | oikodomeo | edificar / edificação | fortalecer | O formal mantém a metáfora da construção, que liga a passagem a 1Co 3.9-17; no simple, "fortalecer" em TODAS as ocorrências do sentido metafórico (1Co 8.1, 10; 10.23; 14.3-26), porque "edificar" nesse sentido é jargão que não se lê de primeira. O sentido literal de construir (1Co 3) usa "construir" nos dois registros |
+| μωρία / μωρός | moria/moros | loucura / louco | loucura / louco | Par temático com σοφία em 1Co 1.18-25; 3.18-19; 4.10. Distinto de "insensato", usado onde o termo é insulto comum (Mt) |
+| ναός | naos | santuário | santuário | Sempre distinto de ἱερόν ("templo", já listado): naos é o edifício sagrado propriamente dito (1Co 3.16-17; 6.19; 2Co 6.16) |
+| φυσιόω | physioo | encher-se de orgulho | ficar cheio de orgulho | Literalmente "inchar, como um balão"; leitmotiv coríntio, raiz única em todas as ocorrências (1Co 4.6, 18-19; 5.2; 8.1; 13.4) |
+| ψυχικός / πνευματικός | psychikos/pneumatikos | natural / espiritual | natural / espiritual | Par técnico; o mesmo par tem de reaparecer em "corpo natural / corpo espiritual" (1Co 2.14-15; 15.44-46), com nota cruzando os dois lugares |
+| σχίσμα | schisma | divisão | divisão | 1Co 1.10; 11.18; 12.25 |
+| πορνεία / πόρνος | porneia/pornos | imoralidade sexual / imoral sexual | imoralidade sexual | Alinhado com Ef 5.3 e Gl 5.19 (1Co 5.1-11; 6.9-18; 7.2) |
+| εἰδωλόθυτα | eidolothyta | carne sacrificada aos ídolos | carne sacrificada aos ídolos | A carne que sobrava dos sacrifícios pagãos; nota na 1ª ocorrência do livro (1Co 8.1-13; 10.19-28) |
+| συνείδησις | syneidesis | consciência | consciência | 1Co 8.7-12; 10.25-29; Rm 2.15; 13.5 |
+| γλῶσσα (dom) | glossa | línguas | línguas | Nota do triplo sentido (órgão, idioma, falar inspirado) na 1ª ocorrência; terminologia idêntica em 1Co 12-14 |
+| κοιμάομαι | koimaomai | dormir | morrer / adormecer | Eufemismo para a morte, com nota na 1ª ocorrência do livro (1Co 7.39; 11.30; 15.6, 18, 20, 51; 1Ts 4.13-15) |
+| μαλακοί / ἀρσενοκοῖται | malakoi/arsenokoitai | conforme a nota | conforme a nota | 1Co 6.9. Termos genuinamente disputados: arsenokoites quase não tem uso anterior a Paulo e parece formado sobre Lv 18.22 e 20.13 na Septuaginta; malakoi é ainda mais incerto. Traduzir sem eufemismo e sem importar categoria moderna, com nota longa declarando o literal e o estado da discussão. Nunca resolver em silêncio |
+| ὑπηρέτης | hyperetes | servidor | ajudante | Distinto de διάκονος e de δοῦλος, ambos já listados (1Co 4.1) |
+| μαρὰν ἀθά | maran atha | Maranata | Maranata | Aramaico, transliterado, com nota do duplo corte possível ("o Senhor vem" ou "Vem, Senhor nosso"), 1Co 16.22 |
+| θριαμβεύω | thriambeuo | conduzir em triunfo | levar no desfile da vitória | Imagem do cortejo triunfal romano; ambíguo entre sermos os cativos exibidos e sermos feitos triunfar. Escolher e anotar (2Co 2.14) |
+| γράμμα / πνεῦμα | gramma/pneuma | letra / Espírito | letra / Espírito | "A letra mata, mas o Espírito vivifica" (2Co 3.6): gramma é a letra escrita, nunca "a legalidade" nem "o legalismo" |
+| ἁπλότης | haplotes | generosidade / inteireza | generosidade / sinceridade | Contexto decide entre a simplicidade sem dobrez e a liberalidade no dar (2Co 8.2; 9.11, 13; 11.3) |
+| σκόλοψ | skolops | espinho | espinho | 2Co 12.7; pode ser "espinho" ou "estaca", e a natureza do problema é desconhecida. Traduzir sem especular, com nota |
+| οἱ ὑπερλίαν ἀπόστολοι | hyperlian apostoloi | os superapóstolos | os superapóstolos | Irônico (2Co 11.5; 12.11), com nota; distinto de ψευδαπόστολοι = "falsos apóstolos" (11.13) |
+| Βελιάρ | Beliar | Beliar | Beliar | Transliterado, com nota (2Co 6.15) |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
