@@ -21,7 +21,7 @@ Both registers are generated from the same source texts and the same exegetical 
 
 > **Pre-release (0.x): incomplete and not fully verified.** Only some books
 > are bundled (not the whole Bible yet), and every book is at `status: checked`
-> (passed the automated cross-check) but has **not** completed human review.
+> (passed the automated audit) but has **not** completed human review.
 > Expect gaps and corrections; the public API may still change before 1.0.
 > Each book carries its `status` so you can filter. Do not treat 0.x as a
 > final, authoritative text.
@@ -51,6 +51,24 @@ pt.getBook('Jonah', { register: 'formal' });        // full book with chapters
 pt.books();                                          // per-book summary + status
 ```
 
+Pass `withOriginal: true` to get the matching original-language verse
+alongside the translation, looked up by osisID:
+
+```js
+pt.getVerse('Jonah.1.1', { register: 'formal', withOriginal: true });
+// {
+//   id: 'Jonah.1.1', chapter: 1, verse: 1,
+//   text: 'A palavra do SENHOR veio a Jonas, filho de Amitai:',
+//   footnotes: [...],
+//   original: { id: 'Jonah.1.1', chapter: '1', verse: 1, text: 'וַֽיְהִי֙ דְּבַר־יְהוָ֔ה ...' }
+// }
+```
+
+`withOriginal` works on `getBook`/`getChapter`/`getVerse` alike (every verse
+in the result gets an `original` field) and has no cost when omitted: the
+original-texts bundle is only read, and only for the books actually
+requested, when `withOriginal` is set.
+
 The root `biblialibera` is a registry over what is bundled:
 
 ```js
@@ -64,9 +82,31 @@ Per-language API: `books()`, `getBook(book, opts?)`,
 `registers()`, `language()`. Books are identified by OSIS code (`Gen`,
 `Jonah`, `Matt`, ...); `opts.register` is `"formal"` (default) or `"simple"`.
 Lookups return `null` when a book, chapter, or verse is not bundled. Only books
-that have cleared the automated cross-check are shipped; each carries its
-`status` so consumers can filter. The bundle is built from the translation
-sources by `pipeline/build-package.js`.
+that have passed the automated audit are shipped; each carries its `status`
+so consumers can filter. The bundle is built from the translation sources by
+`pipeline/build-package.js`.
+
+### Original-language source texts
+
+`biblialibera/original` bundles the texts every translation is made from
+(Hebrew WLC, Greek Nestle 1904, Greek Septuagint/Swete), in the same
+chapters-of-verses JSON shape as the translations, so the two line up by
+osisID. No registers here, just the source text:
+
+```js
+const original = require('biblialibera/original');
+
+original.getVerse('Gen.1.1');
+// { id: 'Gen.1.1', chapter: '1', verse: 1, text: 'בְּרֵאשִׁ֖ית בָּרָ֣א ...' }
+
+original.corpora(); // -> [{ code: 'wlc', name: 'Westminster Leningrad Codex', license: ... }, ...]
+original.books();   // per-text summary (osis, corpus, chapters, verses)
+```
+
+API: `corpora()`, `books()`, `getBook(osis)`, `getChapter(osis, chapter)`,
+`getVerse('Book.chapter.verse')`. Built by `pipeline/build-original.js` from
+`sources/canon.json`, so it stays in lockstep with which texts are classified
+there. See [Source texts](#source-texts) below for licensing per corpus.
 
 ## Why
 
@@ -133,7 +173,7 @@ into JSON/USFM/XML. See `docs/format.md`.
 1. **Normalization**: the source texts are converted to a verse-per-line format with stable book/chapter/verse identifiers.
 2. **Style guide and glossary**: per-language decisions are fixed in `languages/<lang>/style-guide.md` and key recurring terms in `languages/<lang>/glossary.md`, keeping voice and terminology consistent across all 31,000+ verses.
 3. **Translation**: each passage is translated from the original language with a documented prompt, producing every register of the language plus translator notes where the original is ambiguous. Output follows `docs/format.md`.
-4. **Cross-check**: every generated verse is compared semantically against public domain literal reference translations, and validated structurally against the source (`pipeline/validate-translation.js`). Relevant divergences are flagged for human review.
+4. **Audit**: every generated verse (both registers) is compared semantically against versioned public-domain reference translations with alignment computed in code, and validated structurally against the source (`pipeline/validate-translation.js`). Relevant divergences are flagged and consolidated before release.
 5. **Review**: flagged verses and whole books go through human review, tracked in `languages/<lang>/review-status.md`.
 
 Ambiguities and textual variants are surfaced as footnotes, never silently resolved.
@@ -148,9 +188,8 @@ contribution is human review. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Status
 
-In progress. Nine books translated in both registers and automatically
-cross-checked (Genesis, Psalms, Isaiah, Jonah, Zephaniah, Mark, Titus,
-Philemon, Jude); human review pending. The live per-book status is in
+In progress. 28 books translated in both registers and passed the automated
+audit; human review pending. The live per-book status is in
 [languages/pt/review-status.md](languages/pt/review-status.md), and the
 planned order for the remaining books in
 [languages/pt/roadmap.md](languages/pt/roadmap.md).

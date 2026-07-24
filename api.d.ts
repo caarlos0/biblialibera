@@ -1,5 +1,7 @@
 // Per-language API surface, shared by every `biblialibera/<lang>` entrypoint.
 
+import type { OriginalVerse } from './api-original';
+
 export type Register = 'formal' | 'simple';
 export type Status = 'draft' | 'checked' | 'reviewed';
 
@@ -12,6 +14,9 @@ export interface Verse {
   text: string;
   /** Footnote texts in document order; empty when the verse has none. */
   footnotes: string[];
+  /** The matching original-language verse (by osisID), or null if
+   * unavailable. Only present when the call passed `withOriginal: true`. */
+  original?: OriginalVerse | null;
 }
 
 export interface Chapter {
@@ -47,6 +52,11 @@ export interface BookSummary {
 export interface Options {
   /** Defaults to "formal". */
   register?: Register;
+  /** When true, every returned verse also carries `original`: the matching
+   * verse from `biblialibera/original`, looked up lazily by osisID (no cost
+   * when omitted, and only the books actually touched are read). Defaults
+   * to false. */
+  withOriginal?: boolean;
 }
 
 /** The full read API bound to one bundled language. */

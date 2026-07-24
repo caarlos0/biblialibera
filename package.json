@@ -1,7 +1,7 @@
 {
   "name": "biblialibera",
-  "version": "0.1.0",
-  "description": "Structured Bible text (formal and simple registers) from the Biblia Libera open translation, one entrypoint per language (biblialibera/pt).",
+  "version": "0.2.0",
+  "description": "Structured Bible text (formal and simple registers) from the Biblia Libera open translation, one entrypoint per language (biblialibera/pt), plus the original-language source texts (biblialibera/original).",
   "keywords": [
     "bible",
     "biblia",
@@ -41,6 +41,8 @@
     "index.d.ts",
     "core.js",
     "api.d.ts",
+    "core-original.js",
+    "api-original.d.ts",
     "langs/",
     "data/"
   ],
@@ -48,10 +50,10 @@
     "access": "public"
   },
   "scripts": {
-    "build": "node pipeline/build-package.js",
+    "build": "node pipeline/build-package.js && node pipeline/build-original.js",
     "preview": "node pipeline/preview.js",
     "validate": "node pipeline/validate.js",
-    "prepack": "node pipeline/build-package.js"
+    "prepack": "node pipeline/build-package.js && node pipeline/build-original.js"
   },
   "engines": {
     "node": ">=18"

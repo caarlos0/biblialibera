@@ -13,6 +13,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const createOriginalApi = require('./core-original.js');
 
 const REGISTERS = ['formal', 'simple'];
 const DEFAULT_REGISTER = 'formal';
@@ -40,6 +41,33 @@ function createApi(dataDir) {
     return manifestCache;
   }
 
+  // The original-texts bundle (data/original, a sibling of this language's
+  // data dir), lazily bound. Falls back to a no-op if it was not built
+  // alongside this language (should not happen in the published package,
+  // both are built by the same `npm run build`).
+  let originalApiCache = null;
+  function getOriginalApi() {
+    if (!originalApiCache) {
+      const originalDir = path.join(dataDir, '..', 'original');
+      originalApiCache = fs.existsSync(path.join(originalDir, 'manifest.json'))
+        ? createOriginalApi(originalDir)
+        : { getVerse: () => null };
+    }
+    return originalApiCache;
+  }
+
+  // Attaches the matching original-language verse (by osisID) to every
+  // verse in a book, when opts.withOriginal is set.
+  function attachOriginal(bookData) {
+    return {
+      ...bookData,
+      chapters: bookData.chapters.map((c) => ({
+        chapter: c.chapter,
+        verses: c.verses.map((v) => ({ ...v, original: getOriginalApi().getVerse(v.id) })),
+      })),
+    };
+  }
+
   // Language code of this bundle ("pt").
   function language() {
     return loadManifest().language;
@@ -60,15 +88,20 @@ function createApi(dataDir) {
 
   // Full book for a register, or null if that book/register is not bundled.
   //   { book, name, abbrev, register, status, title, chapters: [{ chapter, verses }] }
+  // With opts.withOriginal, every verse also carries an `original` field:
+  // the matching original-language verse by osisID, or null if unavailable.
   function getBook(book, opts) {
     const register = resolveRegister(opts);
     const cacheKey = `${register}/${book}`;
-    if (bookCache.has(cacheKey)) return bookCache.get(cacheKey);
-
-    const file = path.join(dataDir, register, `${book}.json`);
-    let data = null;
-    if (fs.existsSync(file)) data = loadJson(file);
-    bookCache.set(cacheKey, data);
+    let data;
+    if (bookCache.has(cacheKey)) {
+      data = bookCache.get(cacheKey);
+    } else {
+      const file = path.join(dataDir, register, `${book}.json`);
+      data = fs.existsSync(file) ? loadJson(file) : null;
+      bookCache.set(cacheKey, data);
+    }
+    if (data && opts && opts.withOriginal) return attachOriginal(data);
     return data;
   }
 

@@ -4,6 +4,35 @@ All notable changes to the `biblialibera` npm package are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/), and the
 project adheres to [Semantic Versioning](https://semver.org/).
 
+## 0.2.0
+
+### Added
+
+- Portuguese (`pt`) grows by 11 books: 1-2 Thessalonians, Colossians, 1-2
+  Timothy, James, 1-2 Peter, 1-3 John. 28 books bundled now (up from 12),
+  10,799 verses per register.
+- New export, `require('biblialibera/original')`: the original-language
+  source texts every translation is made from (Hebrew Westminster Leningrad
+  Codex, Greek Nestle 1904, Greek Septuagint/Swete), as the same
+  chapters-of-verses structured JSON shape used for translations, so the two
+  line up by osisID. API: `corpora()`, `books()`, `getBook(osis)`,
+  `getChapter(osis, chapter)`, `getVerse('Book.chapter.verse')`. 77 texts,
+  35,593 verses, built by the new `pipeline/build-original.js` from
+  `sources/canon.json`. Corpus license notes travel with the data: WLC and
+  Nestle 1904 are public domain; the Septuagint text is public domain but its
+  transcription data is GPL-3.0 (see `sources/README.md`).
+- Deuterocanonical additions (Daniel's Prayer of Azariah, Susanna, Bel and
+  the Dragon) are sliced out of their host file where the exact verse range
+  is known (Prayer of Azariah: Daniel 3:24-90); the Greek Esther additions
+  have no reliably known range in this repo's sources, so the complete Greek
+  Esther is exported under its own code (`EsthGr`) instead of a guessed
+  slice.
+- `pt.getVerse/getChapter/getBook(ref, { withOriginal: true })`: every
+  returned verse also carries `original`, the matching verse from
+  `biblialibera/original` looked up by osisID. Lazy and zero-cost when
+  omitted; only the specific book(s) touched are read from the
+  original-texts bundle.
+
 ## 0.1.0
 
 First public release. Pre-release quality (0.x): the bundle is incomplete (not
