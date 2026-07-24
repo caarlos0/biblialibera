@@ -270,7 +270,7 @@ status: checked
 
 **38** Vocês ouviram que foi dito: 'Olho por olho e dente por dente.'
 
-**39** Eu, porém, digo a vocês: não resistam ao que é mau.^[Ou: "ao homem mau", "ao Maligno".] Pelo contrário, se alguém lhe der um tapa na face direita, ofereça-lhe também a outra;
+**39** Eu, porém, digo a vocês: não resistam a quem é mau.^[Ou: "ao mal" (impessoal); "ao Maligno".] Pelo contrário, se alguém lhe der um tapa na face direita, ofereça-lhe também a outra;
 
 **40** e, se alguém quiser processar você para tomar a sua túnica, deixe-lhe também a capa;
 

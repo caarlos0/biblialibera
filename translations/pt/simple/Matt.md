@@ -344,7 +344,7 @@ status: checked
 
 **26** Olhem para os pássaros: eles não plantam, não colhem e não guardam comida em depósitos, e o Pai de vocês, que está no céu, alimenta eles. Vocês não valem muito mais do que os pássaros?
 
-**27** Quem de vocês, só de tanto se preocupar, consegue viver um pouco mais?^[Ou: "consegue crescer um pouco mais de estatura, cerca de 45 centímetros."]
+**27** Quem de vocês, só de tanto se preocupar, consegue acrescentar um palmo à sua altura?^[Ou: "consegue viver um pouco mais de tempo".]
 
 **28** E por que vocês vivem preocupados com a roupa? Olhem como crescem os lírios do campo: eles não trabalham e não fazem fios de linha.
 
@@ -1900,7 +1900,7 @@ status: checked
 
 **15** e disse: "O que vocês vão me dar, se eu entregar Jesus para vocês?" Eles pesaram trinta moedas de prata e deram a ele.^[Outra tradução possível: "contaram trinta moedas de prata".]
 
-**16** E, a partir daquele momento, ele esperava a hora certa para entregar Jesus.
+**16** E, a partir daquele momento, ele ficava procurando uma oportunidade para entregar Jesus.
 
 **17** No primeiro dia *da festa* dos Pães sem Fermento, os discípulos foram até Jesus e perguntaram: "Onde você quer que a gente prepare tudo para você comer a Páscoa?"
 
@@ -1920,7 +1920,7 @@ status: checked
 
 **25** Judas, o que ia entregar Jesus, perguntou: "Sou eu, Mestre?"^[No hebraico, "Mestre" é "Rabi".] Jesus respondeu: "Você mesmo disse."
 
-**26** Enquanto comiam, Jesus pegou um pão, deu graças, partiu o pão e deu aos discípulos, dizendo: "Peguem, comam; isto é o meu corpo."
+**26** Enquanto comiam, Jesus pegou um pão, abençoou, partiu o pão e deu aos discípulos, dizendo: "Peguem, comam; isto é o meu corpo."
 
 **27** Depois pegou um cálice, deu graças e deu a eles, dizendo: "Bebam todos deste cálice;
 

@@ -80,7 +80,7 @@ status: checked
 
 **7** Muitos perguntam: "Quem nos mostrará o bem?" Levanta sobre nós, SENHOR, a luz do teu rosto!
 
-**8** Tu encheste de alegria o meu coração, alegria maior do que a deles quando o trigo e o vinho são abundantes.
+**8** Tu encheste de alegria o meu coração, alegria maior do que a deles quando o trigo e o vinho novo são abundantes.
 
 **9** Em paz me deito e logo adormeço, pois só tu, SENHOR, me fazes morar em segurança.
 
@@ -660,7 +660,7 @@ status: checked
 
 **29** Pois do SENHOR é o reino, e ele domina sobre as nações.
 
-**30** Todos os poderosos da terra comerão e o adorarão; diante dele se ajoelharão todos os que descem ao pó, os que não podem conservar a própria vida.^[Hebraico difícil; literalmente: "e a sua alma ele não fez viver".]
+**30** Todos os ricos da terra comerão e o adorarão; diante dele se ajoelharão todos os que descem ao pó, os que não podem conservar a própria vida.^[Hebraico difícil; literalmente: "e a sua alma ele não fez viver".]
 
 **31** Uma descendência o servirá, e se falará do Senhor à geração futura.
 
@@ -782,7 +782,7 @@ status: checked
 
 **3** Ainda que um exército me cerque, o meu coração não temerá; ainda que a guerra se levante contra mim, mesmo assim estarei confiante.
 
-**4** Uma coisa pedi ao SENHOR, e é isso que busco: morar na casa do SENHOR todos os dias da minha vida, para contemplar a beleza do SENHOR e meditar no seu templo.
+**4** Uma coisa pedi ao SENHOR, e é isso que busco: morar na casa do SENHOR todos os dias da minha vida, para contemplar a beleza do SENHOR e meditar no seu templo.^[O verbo hebraico (levaqqer) pode significar "contemplar/meditar" ou "buscar/consultar" (a Deus no seu templo); as versões divergem.]
 
 **5** Pois no dia da desgraça ele me esconderá no seu abrigo, vai me ocultar no interior da sua tenda e me colocará em segurança sobre uma rocha.
 
@@ -1406,7 +1406,7 @@ status: checked
 
 **3** Foste tu, com a tua própria mão, que expulsaste as nações e plantaste os nossos pais; tu arruinaste os povos e os lançaste fora.^[Ou: "e fez os nossos pais se espalharem", como planta que estende os ramos.]
 
-**4** Pois não foi pela espada que eles conquistaram a terra, nem foi o braço deles que os salvou, mas a tua mão direita, o teu braço e a luz do teu rosto, porque tu os amavas.
+**4** Pois não foi pela espada que eles conquistaram a terra, nem foi o braço deles que os salvou, mas a tua mão direita, o teu braço e a luz do teu rosto, porque tu os favoreceste.
 
 **5** Tu és o meu Rei, ó Deus; ordena as vitórias de Jacó.
 
@@ -2352,7 +2352,7 @@ status: checked
 
 **15** A minha boca contará a tua justiça e a tua salvação o dia todo, embora eu não saiba enumerá-las.
 
-**16** Virei proclamar os feitos poderosos do Senhor DEUS; farei lembrar a tua justiça, somente a tua.
+**16** Virei proclamar os feitos poderosos do Senhor DEUS; farei lembrar a tua justiça, somente a tua.^[Ou, tomando a frase como o modo da vinda: "virei/entrarei com os feitos poderosos do Senhor DEUS"; a análise é debatida.]
 
 **17** Ó Deus, tu me ensinaste desde a minha juventude, e até hoje anuncio as tuas maravilhas.
 
@@ -5332,7 +5332,7 @@ status: checked
 
 **3** Louvem o seu nome com danças; cantem louvores a ele com tamborim e harpa!
 
-**4** Pois o SENHOR se agrada do seu povo; ele adorna os humildes com a vitória.
+**4** Pois o SENHOR se agrada do seu povo; ele adorna os humildes com a salvação.
 
 **5** Exultem os fiéis com glória; cantem de alegria nas suas camas!
 

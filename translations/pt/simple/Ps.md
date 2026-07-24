@@ -80,7 +80,7 @@ status: checked
 
 **7** Muitos perguntam: "Quem vai nos mostrar o bem?" SENHOR, levanta sobre nós a luz do teu rosto!
 
-**8** Tu encheste o meu coração de alegria. É uma alegria maior do que a daqueles que têm trigo e vinho de sobra.
+**8** Tu encheste o meu coração de alegria. É uma alegria maior do que a daqueles que têm trigo e vinho novo de sobra.
 
 **9** Eu me deito e durmo em paz, porque só tu, SENHOR, me fazes viver em segurança.
 
@@ -782,7 +782,7 @@ status: checked
 
 **3** Mesmo que um exército me cerque, o meu coração não vai ter medo. Mesmo que comecem uma guerra contra mim, ainda assim vou confiar.
 
-**4** Eu pedi uma coisa ao SENHOR, e é isso que eu busco: morar na casa do SENHOR todos os dias da minha vida, para ver a beleza do SENHOR e meditar no seu templo.
+**4** Eu pedi uma coisa ao SENHOR, e é isso que eu busco: morar na casa do SENHOR todos os dias da minha vida, para ver a beleza do SENHOR e meditar no seu templo.^[O verbo hebraico usado aqui pode significar "meditar/contemplar" ou "buscar/consultar" (a Deus no seu templo); as versões divergem.]
 
 **5** No dia da desgraça, ele vai me esconder no seu abrigo. Vai me esconder dentro da sua tenda. Vai me colocar em segurança no alto de uma rocha.
 
@@ -1072,7 +1072,7 @@ status: checked
 
 **12** Elas me pagam o bem com o mal, e eu fico desamparado.
 
-**13** Mas eu, quando eles estavam doentes, vestia roupa de luto e jejuava, me humilhando. E eu orava de cabeça baixa.^[O sentido do hebraico é incerto. Diz: "a minha oração voltava ao meu peito".]
+**13** Mas eu, quando eles estavam doentes, vestia roupa de luto e jejuava, me humilhando. E a minha oração voltava para o meu peito.^[O sentido do hebraico é incerto; talvez: "eu orava de cabeça baixa".]
 
 **14** Eu andava triste, como se sofresse por um amigo ou um irmão. Andava curvado e de luto, como quem chora pela própria mãe.
 
@@ -1406,7 +1406,7 @@ status: checked
 
 **3** Foi a tua mão que expulsou as nações, e tu plantaste os nossos pais na terra delas. Tu arruinaste os povos e os lançaste fora.^[Outra tradução possível: "e fez os nossos pais crescerem e se espalharem".]
 
-**4** Não foi com a espada que eles conquistaram a terra. Não foi a força deles que os salvou. Foi a tua mão direita, o teu braço e a luz do teu rosto, porque tu os amavas.
+**4** Não foi com a espada que eles conquistaram a terra. Não foi a força deles que os salvou. Foi a tua mão direita, o teu braço e a luz do teu rosto, porque tu tinhas prazer neles.
 
 **5** Tu és o meu Rei, ó Deus. Manda, e o povo de Jacó terá vitória.
 
@@ -2352,7 +2352,7 @@ status: checked
 
 **15** A minha boca vai contar o dia inteiro que tu és justo e que tu salvas, mesmo sem eu conseguir contar tudo.
 
-**16** Vou proclamar os feitos poderosos do Senhor DEUS. Vou anunciar que só tu és justo.
+**16** Vou proclamar os feitos poderosos do Senhor DEUS. Vou anunciar que só tu és justo.^[Ou, de outro jeito: "vou entrar com os feitos poderosos do Senhor DEUS", como o modo de eu chegar; os estudiosos divergem.]
 
 **17** Ó Deus, tu me ensinas desde a minha juventude, e até hoje eu anuncio as tuas maravilhas.
 
@@ -3114,7 +3114,7 @@ status: checked
 
 **19** O nosso escudo pertence ao SENHOR. O nosso rei pertence ao Santo de Israel.
 
-**20** Um dia falaste em visão aos teus fiéis. Tu disseste: "Dei ajuda a um guerreiro valente.^[Outra tradução possível: "Coloquei uma coroa num guerreiro valente".] Escolhi um jovem do meio do povo e o coloquei em posição de honra.
+**20** Um dia falaste em visão aos teus fiéis. Tu disseste: "Dei ajuda a um guerreiro valente.^[Outra tradução possível: "Coloquei uma coroa num guerreiro valente".] Escolhi um homem do meio do povo e o coloquei em posição de honra.
 
 **21** Encontrei o meu servo Davi. Derramei sobre ele o meu óleo sagrado.
 
@@ -4050,7 +4050,7 @@ status: checked
 
 **2** De Sião o SENHOR vai estender o cetro do seu poder: "Domina no meio dos teus inimigos!"
 
-**3** No dia em que você mostrar o seu poder, o seu povo se apresentará por vontade própria. Vestidos de santidade, desde o nascer da aurora, os seus jovens virão a você como o orvalho.^[O texto hebraico deste versículo é muito difícil de entender. A tradução não é certa.]
+**3** No dia em que você mostrar o seu poder, o seu povo se apresentará por vontade própria. Vestidos de santidade, desde o nascer da aurora, a você pertence o orvalho da sua juventude.^[O texto hebraico deste versículo é muito difícil de entender. A tradução não é certa.]
 
 **4** O SENHOR jurou e não vai mudar de ideia: "Tu és sacerdote para sempre, do mesmo modo que Melquisedeque."
 
@@ -5262,9 +5262,9 @@ status: checked
 
 **4** Ele conta as estrelas e chama cada uma pelo nome.
 
-**5** O nosso Senhor é grande e muito poderoso. A sua sabedoria não tem limite.
+**5** O nosso Senhor é grande e muito poderoso. O seu entendimento não tem limite.
 
-**6** O SENHOR levanta os humildes, mas joga os maus no chão.
+**6** O SENHOR sustém os humildes, mas joga os maus no chão.
 
 **7** Cantem ao SENHOR dando graças! Toquem harpa para o nosso Deus!
 
@@ -5332,7 +5332,7 @@ status: checked
 
 **3** Louvem o seu nome com danças! Toquem tamborim e harpa para ele!
 
-**4** Pois o SENHOR se agrada do seu povo. Ele coroa os humildes com a vitória.
+**4** Pois o SENHOR se agrada do seu povo. Ele coroa os humildes com a salvação.
 
 **5** Que o povo fiel se alegre com essa glória! Que cantem de alegria até nas suas camas!
 

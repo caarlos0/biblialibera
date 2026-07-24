@@ -50,7 +50,7 @@ status: checked
 
 **22** E tenham compaixão daqueles que estão em dúvida^[Ou: "que discutem com vocês". A estrutura dos versículos 22 e 23 varia nos manuscritos; alguns distinguem três grupos de pessoas, não dois.];
 
-**23** salvem-nos, arrebatando-os do fogo; de outros tenham compaixão com temor, odiando até a túnica contaminada pela carne.
+**23** salvem essas pessoas, arrebatando-as do fogo; de outros tenham compaixão com temor, odiando até a túnica contaminada pela carne.
 
 **24** Àquele que é poderoso para guardar vocês de tropeçar e para apresentá-los diante da sua glória, sem defeito e com grande alegria,
 

@@ -1226,7 +1226,7 @@ status: checked
 
 **7** Se o ladrão não for encontrado, o dono da casa vai se apresentar diante de Deus,^[Outra tradução possível: "diante dos juízes"; assim também no v. 8.] para jurar que não pegou nada do seu próximo.
 
-**8** Em todo caso de furto, seja de boi, jumento, ovelha ou roupa, ou de qualquer coisa perdida sobre a qual alguém diga: 'É minha', a causa das duas pessoas vai ser levada diante de Deus. Aquele que Deus declarar culpado vai pagar o dobro ao seu próximo.
+**8** Em todo caso de furto, seja de boi, jumento, ovelha ou roupa, ou de qualquer coisa perdida sobre a qual alguém diga: 'É minha', a causa das duas pessoas vai ser levada diante de Deus^[Outra tradução possível: "diante dos juízes"; o mesmo termo hebraico já foi notado em Êx 21.6.]. Aquele que Deus declarar culpado vai pagar o dobro ao seu próximo.
 
 **9** Se alguém der ao seu próximo um jumento, um boi, uma ovelha ou qualquer outro animal para guardar, e o animal morrer, ficar aleijado ou for levado sem ninguém ver,
 
@@ -2328,7 +2328,7 @@ status: checked
 
 **23** Com ele estava Aoliabe, filho de Aisamaque, da tribo de Dã, um artesão que sabia desenhar e bordar com fio azul, roxo, vermelho e linho fino.
 
-**24** Todo o ouro usado na obra do santuário, oferecido *como presente para o SENHOR*,^[No hebraico, esse tipo de oferta se chama tenufah, "oferta balançada", apresentada a Deus com um gesto ritual.] foi de *quase novecentos e oitenta e seis quilos*, mais setecentos e trinta pedaços de prata,^[O talento pesava cerca de 34 quilos; o siclo, cerca de 11,5 gramas.] pesados segundo o padrão do santuário.
+**24** Todo o ouro usado na obra do santuário, oferecido *como presente para o SENHOR*,^[No hebraico, esse tipo de oferta se chama tenufah, "oferta balançada", apresentada a Deus com um gesto ritual.] foi de *cerca de novecentos e noventa e quatro quilos de ouro*.^[No original: vinte e nove talentos e setecentos e trinta siclos. O talento pesava cerca de 34 quilos; o siclo, cerca de 11,5 gramas.] Esse ouro foi pesado segundo o padrão do santuário.
 
 **25** A prata que o povo trouxe quando foi contado foi de *quase três mil quatrocentos e vinte quilos*, pesada segundo o padrão do santuário:
 

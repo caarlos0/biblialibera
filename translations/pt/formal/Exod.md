@@ -1226,7 +1226,7 @@ status: checked
 
 **7** Se o ladrão não for encontrado, o dono da casa se apresentará diante de Deus^[Ou: "diante dos juízes"; assim também no v. 8.] *para jurar* que não pôs a mão nos bens do seu próximo.
 
-**8** Em todo caso de delito, seja sobre boi, jumento, ovelha ou roupa, seja sobre qualquer coisa perdida de que alguém diga: 'É esta', a causa das duas partes virá diante de Deus; aquele que Deus declarar culpado pagará o dobro ao seu próximo.
+**8** Em todo caso de delito, seja sobre boi, jumento, ovelha ou roupa, seja sobre qualquer coisa perdida de que alguém diga: 'É esta', a causa das duas partes virá diante de Deus^[Ou: "diante dos juízes"; hebraico ha'elohim, o mesmo termo notado em Êx 21.6.]; aquele que Deus declarar culpado pagará o dobro ao seu próximo.
 
 **9** Se alguém der ao seu próximo um jumento, um boi, uma ovelha ou qualquer animal para guardar, e este morrer, ficar aleijado ou for levado sem que ninguém veja,
 

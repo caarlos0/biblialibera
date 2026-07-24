@@ -200,7 +200,7 @@ status: checked
 
 **8** Ai dos que juntam casa a casa e acrescentam campo a campo, até não sobrar lugar algum e vocês morarem sozinhos no meio da terra!
 
-**9** Aos meus ouvidos o SENHOR dos Exércitos *jurou*: Certamente muitas casas ficarão desertas; casas grandes e belas ficarão sem morador.
+**9** Aos meus ouvidos o SENHOR dos Exércitos *declara*: Certamente muitas casas ficarão desertas; casas grandes e belas ficarão sem morador.
 
 **10** Pois dez jeiras^[Hebraico: "dez juntas", a área que dez juntas de bois lavram em um dia.] de vinha darão apenas um bato,^[Cerca de 22 litros.] e um ômer^[Cerca de 220 litros.] de semente dará apenas um efa.^[Cerca de 22 litros: a colheita será um décimo do que foi semeado.]
 
@@ -762,7 +762,7 @@ status: checked
 
 **10** Os fabricantes de tecido ficarão abatidos, e todos os assalariados terão a alma triste.^[Versículo de hebraico obscuro; a tradução é aproximada.]
 
-**11** Os príncipes de Zoã não passam de tolos; os sábios conselheiros do faraó dão conselhos insensatos. Como podem dizer ao faraó: "Sou filho de sábios, descendente de reis antigos"?
+**11** Os príncipes de Zoã não passam de tolos; os sábios conselheiros do faraó dão conselhos insensatos. Como podem dizer ao faraó: "Sou filho de sábios, descendente de reis antigos"^[Hebraico *qedem*: pode significar "antigos" (no tempo) ou "do oriente" (no lugar); ambos os sentidos são possíveis.]?
 
 **12** Onde estão agora os seus sábios? Que eles lhe anunciem, se é que sabem, o que o SENHOR dos Exércitos decidiu contra o Egito.
 
@@ -1578,7 +1578,7 @@ status: checked
 
 **13** Esperei pacientemente até o amanhecer, mas, como um leão, ele quebrou todos os meus ossos; do amanhecer ao anoitecer tu me dás fim.
 
-**14** Como a andorinha, como o grou, eu piava; gemia como a pomba. Os meus olhos se cansaram de olhar para o alto. Estou aflito, ó Senhor! Vem em meu socorro.^[Hebraico *ashqah-li orveni*, "há opressão sobre mim; sê a minha garantia", súplica de auxílio.]
+**14** Como a andorinha, como o grou, eu piava; gemia como a pomba. Os meus olhos se cansaram de olhar para o alto. Estou aflito, ó Senhor! Sê tu o meu fiador.^[Hebraico *ashqah-li orveni*, "há opressão sobre mim; sê a minha garantia", súplica de auxílio.]
 
 **15** Mas o que posso dizer? Ele me falou, e ele mesmo agiu. Andarei humildemente todos os meus anos, por causa desta amargura da minha alma.
 
@@ -1856,7 +1856,7 @@ status: checked
 
 **3** Pois derramarei água sobre o solo sedento e correntes sobre a terra seca; derramarei o meu Espírito sobre a tua descendência e a minha bênção sobre os teus rebentos.
 
-**4** Eles brotarão como a relva no meio das águas, como salgueiros junto aos regatos.
+**4** Eles brotarão no meio da relva, como salgueiros junto às correntes de água.
 
 **5** Um dirá: "Pertenço ao SENHOR"; outro se chamará pelo nome de Jacó; outro ainda escreverá na própria mão: "Do SENHOR", e tomará para si o nome de Israel.
 

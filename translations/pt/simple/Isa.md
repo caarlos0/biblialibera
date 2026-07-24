@@ -58,7 +58,7 @@ status: checked
 
 **26** Vou trazer de volta os teus juízes, como eram no começo, e os teus conselheiros, como no princípio. Depois disso tu serás chamada Cidade da Justiça, Cidade Fiel.
 
-**27** Sião será salva porque Deus vai fazer justiça, e os que nela se arrependerem^[Outra tradução possível: "os que voltarem para ela".] serão salvos porque ele faz o que é certo.
+**27** Sião será resgatada pelo direito, e os que nela se arrependerem^[Outra tradução possível: "os que voltarem para ela".] serão resgatados pela justiça.
 
 **28** Mas os rebeldes e os pecadores serão destruídos juntos, e os que abandonam o SENHOR vão desaparecer.
 
@@ -200,7 +200,7 @@ status: checked
 
 **8** Ai dos que juntam casa com casa e campo com campo, até não sobrar espaço nenhum, e vocês ficarem morando sozinhos no meio da terra!
 
-**9** Eu ouvi o SENHOR dos Exércitos *jurar*: Com certeza muitas casas vão ficar vazias; casas grandes e bonitas vão ficar sem morador.
+**9** Eu ouvi o SENHOR dos Exércitos *dizer*: Com certeza muitas casas vão ficar vazias; casas grandes e bonitas vão ficar sem morador.
 
 **10** Porque uma vinha grande^[No hebraico, "dez jeiras": a área que dez parelhas de bois conseguem arar num dia, um terreno grande.] vai dar apenas 22 litros de vinho^[No hebraico, "um bato", medida antiga de líquidos, de cerca de 22 litros.], e 220 litros de sementes plantadas^[No hebraico, "um ômer", medida antiga de grãos, de cerca de 220 litros.] vão dar apenas 22 litros de colheita.^[As medidas originais eram antigas e incertas; a ideia é que a colheita vai ser dez vezes menor do que o esperado.]
 
@@ -762,7 +762,7 @@ status: checked
 
 **10** Os fabricantes de tecido vão ficar abatidos, e todos os trabalhadores assalariados vão ficar tristes por dentro.^[Este versículo é de hebraico difícil de entender; a tradução é aproximada.]
 
-**11** Os príncipes de Zoã não passam de tolos; os sábios conselheiros do faraó dão conselhos sem sentido. Como é que eles podem dizer ao faraó: "Eu sou filho de sábios, descendente de reis antigos"?
+**11** Os príncipes de Zoã não passam de tolos; os sábios conselheiros do faraó dão conselhos sem sentido. Como é que eles podem dizer ao faraó: "Eu sou filho de sábios, descendente de reis antigos"^[No hebraico, a palavra *qedem* pode significar "antigos" (no tempo) ou "do oriente" (no lugar); as duas leituras são possíveis.]?
 
 **12** Onde estão agora os seus sábios? Que eles anunciem a você, se é que sabem, o que o SENHOR dos Exércitos decidiu contra o Egito.
 
@@ -1578,7 +1578,7 @@ status: checked
 
 **13** Esperei com paciência até o amanhecer, mas, como um leão, ele quebrou todos os meus ossos; do amanhecer até a noite tu me dás fim.
 
-**14** Como a andorinha, como o grou, eu piava; gemia como a pomba. Os meus olhos se cansaram de olhar para cima. Estou aflito, Senhor! Vem me socorrer.^[No hebraico, literalmente "há opressão sobre mim; sê a minha garantia", um pedido de socorro.]
+**14** Como a andorinha, como o grou, eu piava; gemia como a pomba. Os meus olhos se cansaram de olhar para cima. Estou aflito, Senhor! Seja o meu fiador.^[No hebraico, literalmente "há opressão sobre mim; sê a minha garantia", um pedido de socorro.]
 
 **15** Mas o que posso dizer? Ele falou comigo, e ele mesmo agiu. Vou andar humildemente todos os meus anos, por causa desta amargura da minha alma.
 
@@ -1682,7 +1682,7 @@ status: checked
 
 **1** Fiquem calados diante de mim, ó ilhas! Que os povos ganhem forças de novo! Aproximem-se e falem; vamos juntos ao tribunal.
 
-**2** Quem foi que despertou lá do oriente aquele a quem a vitória^[Hebraico tsedeq: "justiça" ou "vitória". Aqui a passagem fala de Ciro, que vai ser apresentado em 44.28.] chama para o seu serviço? Ele entrega as nações diante dele e faz os reis se curvarem; ele reduz a espada deles a pó, e o arco deles a palha levada pelo vento.
+**2** Quem foi que despertou lá do oriente aquele a quem a justiça^[Hebraico tsedeq: "justiça" ou "vitória". Aqui a passagem fala de Ciro, que vai ser apresentado em 44.28.] chama para o seu serviço? Ele entrega as nações diante dele e faz os reis se curvarem; ele reduz a espada deles a pó, e o arco deles a palha levada pelo vento.
 
 **3** Ele os persegue e avança em segurança, por um caminho que os seus pés nunca tinham percorrido.
 
@@ -1750,7 +1750,7 @@ status: checked
 
 **5** Assim diz Deus, o SENHOR, que criou os céus e os abriu, que estendeu a terra e tudo o que vem dela, que dá fôlego ao povo que vive nela e espírito aos que andam nela:
 
-**6** "Eu, o SENHOR, te chamei com justiça; vou segurar a tua mão e te guardar. Vou fazer de ti um acordo para o povo e uma luz para as nações,
+**6** "Eu, o SENHOR, te chamei com justiça; vou segurar a tua mão e te guardar. Vou fazer de ti uma aliança para o povo e uma luz para as nações,
 
 **7** para abrir os olhos que estão cegos, para libertar da prisão os presos e do cárcere os que moram nas trevas.
 
@@ -1856,7 +1856,7 @@ status: checked
 
 **3** Porque vou derramar água sobre o chão sedento e correntes sobre a terra seca; vou derramar o meu Espírito sobre os teus descendentes e a minha bênção sobre os teus filhos.
 
-**4** Eles vão brotar como o capim no meio das águas, como salgueiros perto dos riachos.
+**4** Eles vão brotar no meio do capim, como salgueiros perto dos riachos de água.
 
 **5** Um vai dizer: "Eu pertenço ao SENHOR"; outro vai se chamar pelo nome de Jacó; outro ainda vai escrever com a própria mão: "Do SENHOR", e vai tomar para si o nome de Israel.
 

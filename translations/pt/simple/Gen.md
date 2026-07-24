@@ -628,7 +628,7 @@ status: checked
 
 **1** O SENHOR disse a Abrão: "Sai da tua terra, do meio dos teus parentes e da casa do teu pai. Vai para a terra que eu vou te mostrar.
 
-**2** Farei de ti um grande povo. Vou te abençoar e tornar o teu nome famoso. E tu serás uma bênção.
+**2** Farei de ti um grande povo. Vou te abençoar e tornar o teu nome famoso. E tu serás uma bênção.^[No hebraico, a forma verbal usada aqui é uma ordem ("sê uma bênção"); algumas pessoas leem como uma ordem, outras como um resultado ("e assim tu serás uma bênção").]
 
 **3** Vou abençoar os que te abençoarem e vou amaldiçoar quem te amaldiçoar. Por meio de ti, todas as famílias da terra serão abençoadas^[Outra tradução possível: "vão se abençoar".]."
 
@@ -766,7 +766,7 @@ status: checked
 
 **5** O SENHOR levou Abrão para fora e disse: "Olha para o céu e conta as estrelas, se é que consegues contar." E acrescentou: "Assim vão ser os teus descendentes."
 
-**6** Abrão creu no SENHOR, e por isso o SENHOR o aceitou como justo.
+**6** Abrão creu no SENHOR, e o SENHOR considerou isso como justiça.
 
 **7** O SENHOR disse ainda: "Eu sou o SENHOR. Fui eu que te tirei de Ur dos caldeus, para te dar esta terra como herança."
 
@@ -992,7 +992,7 @@ status: checked
 
 **17** Quando já estavam fora, um deles disse: "Fuja! Salve a sua vida! Não olhe para trás e não pare em lugar nenhum do vale. Fuja para as montanhas, senão você vai morrer."
 
-**18** Mas Ló respondeu: "Não, meu senhor!
+**18** Mas Ló respondeu: "Não, meu senhor^[Outra tradução possível: "meu Senhor", como quem fala com Deus. Aqui pode ser que Ló esteja falando com o SENHOR ou com os dois visitantes, tratando-os como autoridades.]!
 
 **19** Você tem sido muito bom com este seu servo e salvou a minha vida. Mas eu não consigo fugir até as montanhas. O desastre pode me alcançar antes, e aí eu morro.
 

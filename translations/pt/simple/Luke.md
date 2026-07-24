@@ -38,7 +38,7 @@ status: checked
 
 **16** Ele vai fazer muitos israelitas voltarem para o Senhor, o Deus deles,
 
-**17** e vai preparar o caminho do Senhor, com o mesmo espírito e o mesmo poder do profeta Elias. Ele vai fazer os pais amarem de novo os seus filhos e vai levar os desobedientes a pensar como as pessoas justas. Assim, ele vai deixar pronto um povo preparado para o Senhor."
+**17** e vai adiante do Senhor, com o mesmo espírito e o mesmo poder do profeta Elias. Ele vai fazer os pais amarem de novo os seus filhos e vai levar os desobedientes a pensar como as pessoas justas. Assim, ele vai deixar pronto um povo preparado para o Senhor."
 
 **18** Zacarias perguntou ao anjo: "Como posso ter certeza disso? Eu já sou velho, e minha esposa também é idosa."
 
@@ -270,7 +270,7 @@ status: checked
 
 **51** Então ele desceu com eles e foi para Nazaré, e sempre os obedecia. Sua mãe guardava todas essas coisas no coração.
 
-**52** E Jesus crescia em sabedoria, em idade^[Outra tradução possível: "em estatura".] e na simpatia de Deus e das pessoas.
+**52** E Jesus crescia em sabedoria, em estatura^[Outra tradução possível: "em idade".] e na simpatia de Deus e das pessoas.
 
 ## 3
 
@@ -918,7 +918,7 @@ status: checked
 
 **40** Eu pedi aos seus discípulos que expulsassem o espírito, mas eles não conseguiram."
 
-**41** Jesus respondeu: "Ah, gente sem fé e que não segue o caminho certo! Até quando eu vou ficar com vocês e ter que aguentar vocês? Traga o seu filho aqui."
+**41** Jesus respondeu: "Ah, gente sem fé e perversa! Até quando eu vou ficar com vocês e ter que aguentar vocês? Traga o seu filho aqui."
 
 **42** Quando o menino ainda estava se aproximando, o demônio o jogou no chão e o sacudiu com força. Mas Jesus deu ordem ao espírito mau, curou o menino e o entregou de volta ao pai.
 
@@ -2212,7 +2212,7 @@ status: checked
 
 **41** Nós estamos sofrendo com justiça, porque estamos recebendo o que os nossos atos merecem. Mas este homem não fez nada de errado."
 
-**42** E disse: "Jesus, lembre-se de mim quando você vier como rei."^[Ou: "quando você entrar no seu reino". Alguns manuscritos trazem "vier no seu reino", outros "vier para o seu reino".]
+**42** E disse: "Jesus, lembre-se de mim quando você vier para o seu reino."^[Ou: "quando você entrar no seu reino". Alguns manuscritos trazem "vier no seu reino", outros "vier para o seu reino".]
 
 **43** Jesus respondeu: "Eu digo a verdade: hoje você estará comigo no Paraíso."
 

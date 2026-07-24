@@ -19,6 +19,13 @@ tabelas: regra do tu na 2ª pessoa do singular envolvendo Deus (guia de
 estilo; log em `decisions/2026-07-23-tu-com-deus.md`) e sync retroativo das
 notas do formal para o simple (`decisions/2026-07-23-sync-notas-simple.md`).
 
+Mudança de gate em 2026-07-24: o cross-check foi descontinuado; o audit passa
+a ser o gate único (`decisions/2026-07-24-audit-only.md`). Os 12 livros
+verificados antes do audit passaram por um audit retroativo: 53 flags (3
+altos, 27 médios, 23 baixos), todos consolidados; Zefanias, Tito e Filemom
+saíram limpos. Detalhes e correções por livro em
+`decisions/2026-07-24-audit-retroativo.md`.
+
 ## Antigo Testamento
 
 | Livro | formal | simple | Observações |

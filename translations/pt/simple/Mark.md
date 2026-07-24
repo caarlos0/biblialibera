@@ -1280,13 +1280,13 @@ status: checked
 
 **16** Os soldados levaram Jesus para dentro do palácio do governador, chamado Pretório, e chamaram toda a tropa.
 
-**17** Puseram nele uma capa vermelha, fizeram uma coroa de espinhos e colocaram na cabeça dele.
+**17** Puseram nele uma capa roxa, fizeram uma coroa de espinhos e colocaram na cabeça dele.
 
 **18** Então começaram a saudar Jesus, gritando: "Viva o rei dos judeus!"
 
 **19** Batiam na cabeça dele com uma vara e cuspiam nele. E se ajoelhavam, fazendo reverência diante dele.
 
-**20** Depois de zombarem de Jesus, tiraram a capa vermelha e vestiram nele as roupas dele mesmo. Então o levaram para fora, para crucificá-lo.
+**20** Depois de zombarem de Jesus, tiraram a capa roxa e vestiram nele as roupas dele mesmo. Então o levaram para fora, para crucificá-lo.
 
 **21** Um homem chamado Simão, da cidade de Cirene, pai de Alexandre e de Rufo, estava passando por ali, voltando do campo. Os soldados obrigaram Simão a carregar a cruz de Jesus.
 

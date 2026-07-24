@@ -58,7 +58,7 @@ status: checked
 
 **9** Os que se apegam a ídolos inúteis abandonam a bondade leal que poderiam receber.^[Hebraico: "abandonam a sua hesed". Também se pode entender: "abandonam a sua própria lealdade".]
 
-**10** Mas eu, com voz de gratidão, oferecerei sacrifício a ti; cumprirei o que prometi. A salvação pertence ao SENHOR!"
+**10** Mas eu, com voz de gratidão, oferecerei sacrifício a ti; cumprirei o que prometi. A salvação pertence ao SENHOR!^[Outra leitura possível: "a salvação vem do SENHOR"; o hebraico é ambíguo.]"
 
 **11** Então o SENHOR falou ao peixe, e este vomitou Jonas em terra seca.
 

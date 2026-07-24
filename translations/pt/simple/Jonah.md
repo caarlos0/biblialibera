@@ -12,7 +12,7 @@ status: checked
 
 **3** Mas Jonas se levantou para fugir para longe do SENHOR. Ele queria ir para Társis. Desceu até a cidade de Jope, achou um navio que ia para Társis, pagou a passagem e embarcou. Assim, foi com os outros para Társis, para fugir do SENHOR.
 
-**4** Então o SENHOR mandou um vento forte sobre o mar. Veio uma tempestade tão grande que o navio quase se quebrou.
+**4** Então o SENHOR lançou um vento forte sobre o mar. Veio uma tempestade tão grande que o navio quase se quebrou.
 
 **5** Os marinheiros ficaram com medo, e cada um gritou pedindo ajuda ao seu deus. Para deixar o navio mais leve, jogaram no mar a carga que estava a bordo. Enquanto isso, Jonas tinha descido para o fundo do navio, tinha se deitado e dormia pesado.
 
@@ -36,7 +36,7 @@ status: checked
 
 **15** Depois pegaram Jonas e o jogaram no mar. E o mar parou de se agitar.
 
-**16** Então aqueles homens ficaram com muito respeito pelo SENHOR. Ofereceram um sacrifício a ele e fizeram promessas.
+**16** Então aqueles homens ficaram com muito medo do SENHOR. Ofereceram um sacrifício a ele e fizeram promessas.
 
 ## 2
 
@@ -58,7 +58,7 @@ status: checked
 
 **9** Quem adora ídolos que não valem nada abandona o amor fiel que Deus lhe daria.^[Outra tradução possível: "abandona o seu próprio amor fiel".]
 
-**10** Mas eu, com gratidão, vou oferecer um sacrifício a ti. Vou cumprir a promessa que fiz. A salvação vem do SENHOR!"
+**10** Mas eu, com gratidão, vou oferecer um sacrifício a ti. Vou cumprir a promessa que fiz. A salvação pertence ao SENHOR!^[Outra tradução possível: "a salvação vem do SENHOR"; o hebraico é ambíguo.]"
 
 **11** Então o SENHOR falou com o peixe, e o peixe vomitou Jonas na terra seca.
 

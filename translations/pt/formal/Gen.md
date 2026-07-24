@@ -628,7 +628,7 @@ status: checked
 
 **1** O SENHOR disse a Abrão: "Sai da tua terra, da tua parentela e da casa de teu pai, e vai para a terra que eu te mostrarei.
 
-**2** Farei de ti uma grande nação e te abençoarei; engrandecerei o teu nome, e tu serás uma bênção.
+**2** Farei de ti uma grande nação e te abençoarei; engrandecerei o teu nome, e tu serás uma bênção.^[No hebraico, a forma verbal é um imperativo ("sê uma bênção"); alguns a leem como ordem, outros como resultado ("e assim serás uma bênção").]
 
 **3** Abençoarei os que te abençoarem e amaldiçoarei quem te amaldiçoar; e em ti serão abençoadas^[Ou: "por meio de ti se abençoarão".] todas as famílias da terra."
 
@@ -890,7 +890,7 @@ status: checked
 
 ## 18
 
-**1** O SENHOR apareceu a Abraão junto aos carvalhos de Manre, quando ele estava sentado à entrada da tenda, na hora mais quente do dia.
+**1** O SENHOR apareceu a Abraão junto aos carvalhos^[O termo hebraico pode significar "carvalhos" ou "terebintos"; ambos são possíveis.] de Manre, quando ele estava sentado à entrada da tenda, na hora mais quente do dia.
 
 **2** Abraão levantou os olhos e viu três homens de pé diante dele. Assim que os viu, correu da entrada da tenda ao encontro deles, curvou-se até o chão
 
@@ -992,7 +992,7 @@ status: checked
 
 **17** Assim que os levaram para fora, um deles disse: "Fuja, para salvar a sua vida! Não olhe para trás e não pare em lugar nenhum da planície. Fuja para o monte, para que você não pereça."
 
-**18** Ló, porém, lhes disse: "Não, meu senhor!
+**18** Ló, porém, lhes disse: "Não, meu senhor^[Ou: "meu Senhor". A vocalização hebraica traz Adonai, a mesma forma usada para se dirigir a Deus; aqui pode dirigir-se ao SENHOR ou aos dois visitantes como autoridades.]!
 
 **19** O seu servo encontrou favor aos seus olhos, e você foi muito bondoso comigo, salvando a minha vida. Mas eu não posso fugir para o monte; o desastre me alcançaria, e eu morreria.
 
