@@ -162,6 +162,11 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | προφητεύω | propheteuo | profetizar | profetizar | Verbo; manter "profetizar", não "falar como profeta" nem "falar sobre o futuro" (Mt 7.22; 11.13) |
 | σῴζω | sozo | salvar | salvar | No sentido de salvação, manter "salvar / será salvo"; não achatar para "ficar bem" (Lc 8.50). Quando é cura puramente física, pode flexionar ("ficar curado") |
 | ἐγείρω / ἀνίστημι | egeiro/anistemi | ressuscitar | ressuscitar | No sentido de ressurreição, manter "ressuscitar", não "voltar a viver" (Mt; Mc; Lc 9.7, 22) |
+| διάκονος | diakonos | diácono / servo | diácono / servo | O ofício da igreja ("diáconos", Fp 1.1; 1Tm 3.8-13) mantém "diácono"; no sentido genérico de quem serve/ministra, "servo". Distinto de doulos (escravo) |
+| φρονέω | phroneo | pensar / ter o mesmo modo de pensar | pensar / pensar do mesmo jeito | Leitmotiv de Filipenses (1.7; 2.2, 5; 3.15, 19; 4.2): a disposição da mente, não só opinião. Manter a mesma raiz "pensar" entre as ocorrências |
+| ἐριθεία | eritheia | ambição egoísta | ambição egoísta / querer aparecer | Espírito faccioso, de rivalidade interesseira (Fp 1.17; 2.3; Rm 2.8; Gl 5.20; Tg 3.14) |
+| τέλειος | teleios | maduro / perfeito | maduro / perfeito | Contexto decide: "maduro" quando fala de maturidade espiritual (Fp 3.15; 1Co 2.6), "perfeito/completo" quando fala de plenitude (Mt 5.48); nota quando ambíguo |
+| πολίτευμα / πολιτεύομαι | politeuma/politeuomai | cidadania / viver como cidadãos | cidadania / viver como bons cidadãos | Par ligado (Fp 1.27 o verbo; 3.20 o substantivo): a metáfora da cidadania (do céu); nota cruzando as duas ocorrências |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
