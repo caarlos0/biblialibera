@@ -26,6 +26,15 @@ altos, 27 médios, 23 baixos), todos consolidados; Zefanias, Tito e Filemom
 saíram limpos. Detalhes e correções por livro em
 `decisions/2026-07-24-audit-retroativo.md`.
 
+Correção de alinhamento em 2026-07-24: `pipeline/audit-align.js` passou a unir
+duas âncoras ao montar os candidatos de cada referência, a do osisID e uma
+**ordinal** (a posição do versículo no livro-fonte, aplicada à ordem sequencial
+da referência). Onde a referência apenas reparte o mesmo material em capítulos
+diferentes (Joel 3-4 = 2.28-3.21; Ml 3.19-24 = 4.1-6; Jn 2.1 = 1.17), a âncora
+ordinal acerta o versículo exato por mais que as fronteiras de capítulo tenham
+se deslocado. Sem ela, o audit de Joel 4 (deslocamento de 20 posições) e o de
+Ml 3.21-24 (6 posições) não teriam candidato correto e produziriam flags falsos.
+
 Correção retroativa de vocabulário em 2026-07-24: audit dedicado das duas
 dimensões novas de registro (recursos literários no formal; vocabulário bíblico
 essencial no simple). O formal saiu quase limpo; no simple, 90 correções em 9
@@ -51,6 +60,10 @@ jogo de palavras acrescentadas em Isaías (63.1; 22.5). Detalhes em
 | Obadias | verificado | verificado | Lote 9 (trial dos gates). 21 vv. validados. Cross-check 0 flags; audit 1 médio corrigido (1.11 chel: registros alinhados em "riquezas"). Em 2026-07-23 |
 | Naum | verificado | verificado | Lote 9 (trial dos gates). 47 vv. validados. Cross-check 4 (3.17 nota acrescentada; 2.9 e 3.13 glosas removidas no simple; 1.14 "madeira"→"esculpida"); audit 3 (1.14 "teu deus"→"teus deuses"; 2.9 também pelo cross; 3.11 naalamah já anotada, sem mudança). Em 2026-07-23 |
 | Habacuque | verificado | verificado | Lote 9 (trial dos gates). 56 vv. validados. Cross-check 4 (2.4 nota reescrita; 3.3/3.9/3.13 "Selá omitido no simple" = falsos positivos contra o glossário, sem mudança); audit 1 corrigido (3.11 crux yehalekhu com nota). Em 2026-07-23 |
+| Ageu | verificado | verificado | Lote (workflow, fluxo derivado, gate único audit, 4 livros). 38 vv. validados. Audit 0 flags. Fórmula recorrente "considerem bem" / "pensem bem" (1.5, 7; 2.15, 18 duas vezes) uniforme em cada registro; 1.13 malakh = mensageiro humano, nunca "Anjo do SENHOR". Glossário +5 termos (malakh humano, pechah, heikhal, chotam, shiddafon/yeraqon). Em 2026-07-24 |
+| Malaquias | verificado | verificado | Lote (workflow, fluxo derivado, gate único audit, 4 livros). 55 vv. validados, numeração hebraica (3.19-24 = 4.1-6 nas Bíblias em português). Audit 1 flag baixo corrigido: 2.16 simple realinhado à 3ª pessoa do TM ("porque ele odeia o divórcio", não "eu odeio"), que o formal já seguia; as referências suavizam para a 1ª pessoa, mas isso exige emendar o consonantal. Glossário +4 termos (malakh humano, minchah, bagad, maaser). Em 2026-07-24 |
+| Joel | verificado | verificado | Lote (workflow, fluxo derivado, gate único audit, 4 livros). 73 vv. validados, numeração hebraica (cap. 3 = 2.28-32; cap. 4 = cap. 3). Audit 3 flags (1 médio, 2 baixos): 2.4 simple alinhado ao formal em parashim ("soldados a cavalo", leitura "cavaleiros"); 2.17 mantido em "dominem" (Septuaginta e Vulgata), com nota nova nos dois registros para a alternativa "façam dela um provérbio", em que as referências divergem entre si. Glossário +6 termos (os quatro gafanhotos, asis, atsarah, shofar, nesekh, minchah). Em 2026-07-24 |
+| Ester | verificado | verificado | Lote (workflow, fluxo derivado, gate único audit em 2 escopos, 4 livros). 167 vv. validados. Audit 0 flags. Deus não é nomeado em nenhum dos registros (4.14 mantido indireto; a única ocorrência de "Deus" em cada arquivo está na nota que registra esse fato). Glossário +7 termos (birah, dat, achashdarpenim, saris, tabbaat, ets/madeiro, pur/Purim). Em 2026-07-24 |
 
 ## Novo Testamento
 

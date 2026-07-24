@@ -84,16 +84,33 @@ function anchorPos({ list, index }, id) {
   return best;
 }
 
-function candidateWindow(ref, id, window) {
+// Candidates come from TWO anchors, unioned:
+//  - the osisID anchor (right when the reference shares our numbering);
+//  - the ORDINAL anchor: our verse's position in the source book, applied to
+//    the reference's own sequential order. When the reference only repartitions
+//    the same material into different chapters (Hebrew vs English: Joel 3-4 =
+//    English 2.28-3.21; Mal 3.19-24 = English 4.1-6; Jonah 2.1 = English 1.17),
+//    verse totals match and the ordinal anchor lands exactly on the right verse,
+//    however far the chapter boundaries moved.
+// Where the totals differ (e.g. critical-text omissions in the NT) the ordinal
+// anchor drifts by a verse or two and the window absorbs it, while the osisID
+// anchor stays available. Neither anchor is trusted blindly: the agent still
+// reports which candidate it compared against.
+function candidateWindow(ref, id, window, srcPos) {
   const { list, index } = ref;
   if (!list.length) return { exact: null, candidates: [] };
-  const pos = anchorPos(ref, id);
-  const candidates = [];
-  if (pos !== -1) {
+  const anchors = [anchorPos(ref, id)];
+  if (srcPos !== -1 && srcPos < list.length) anchors.push(srcPos);
+  const wanted = new Set();
+  for (const pos of anchors) {
+    if (pos === -1) continue;
     for (let i = Math.max(0, pos - window); i <= Math.min(list.length - 1, pos + window); i++) {
-      candidates.push({ id: list[i].id, text: list[i].text });
+      wanted.add(i);
     }
   }
+  const candidates = [...wanted]
+    .sort((a, b) => a - b)
+    .map((i) => ({ id: list[i].id, text: list[i].text }));
   return { exact: index.has(id) ? list[index.get(id)].text : null, candidates };
 }
 
@@ -177,7 +194,8 @@ function main() {
   for (const id of formal.order) {
     if (!inScope(id)) continue;
     const refOut = {};
-    for (const r of refs) refOut[r.key] = candidateWindow(r.ref, id, window);
+    const srcPos = source.index.has(id) ? source.index.get(id) : -1;
+    for (const r of refs) refOut[r.key] = candidateWindow(r.ref, id, window, srcPos);
     const base = { id, source: sourceText(id), refs: refOut };
     if (both) {
       const f = formal.map.get(id);

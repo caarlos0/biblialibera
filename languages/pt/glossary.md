@@ -85,6 +85,26 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | אֱמֶת | emet | fidelidade / verdade | fidelidade / verdade | Muitas vezes em par com hesed ("amor fiel e verdadeiro"); não omitir o termo par (Gn 24.27, 49) |
 | חָנַן / רַחוּם | chanan/rachum | ter misericórdia / misericordioso | ter misericórdia / misericordioso | Na súplica "tem misericórdia de mim" (Sl 51.3; 86.3 etc.), manter "misericórdia", não "pena". Quando chanan é o favor gracioso de uma benção (Gn 43.29 "graça"; Sl 86.15 "cheio de graça"), usar "graça / gracioso" |
 | אָמַן (he'emin) | aman | crer | crer | A resposta de fé a Deus mantém "crer" (Gn 15.6; Jn 3.5); "acreditar" só quando puramente factual. Espelha πιστεύω |
+| מַלְאָךְ (referente humano) | malakh | mensageiro | mensageiro | Distinto de malakh YHWH (o Anjo do SENHOR, já listado). Quando o enviado é humano, "mensageiro", NUNCA "anjo": o profeta (Ag 1.13), o sacerdote (Ml 2.7), o precursor (Ml 3.1). Nota de distinção na 1ª ocorrência do livro |
+| פֶּחָה | pechah | governador | governador | Governador provincial do império persa (Ag 1.1, 14; 2.2, 21; Ne 5.14; Ed 5.3) |
+| הֵיכָל | heikhal | templo | templo | Distinto de bayit ("casa [do SENHOR]"), que fica "casa" nos dois registros; manter a distinção quando a fonte alterna (Ag 2.15, 18) |
+| חוֹתָם | chotam | anel de selar | anel que marca o que é seu | Selo pessoal de autoridade (Ag 2.23; Gn 38.18; Jr 22.24; Ct 8.6); nota na 1ª ocorrência do livro |
+| שִׁדָּפוֹן / יֵרָקוֹן | shiddafon/yeraqon | crestamento e ferrugem | vento que queima a plantação e praga que amarela as folhas | Par fixo de pragas de lavoura (Ag 2.17; Dt 28.22; Am 4.9; 1Rs 8.37) |
+| מִנְחָה | minchah | oferta de cereais | oferta de cereais | A oferta vegetal (Lv 2; Jl 1.9, 13; 2.14). Em Ml o termo cobre a oferta do culto em geral: ali, "oferta". Nota na 1ª ocorrência do livro |
+| נֶסֶךְ | nesekh | libação | oferta de bebida | Sempre em par com minchah (Jl 1.9, 13; 2.14; Êx 29.41); formal com nota na 1ª ocorrência |
+| בָּגַד | bagad | agir com traição | trair | Leitmotiv de Ml 2.10-16; também Jr 3.20; Sl 78.57. Manter a mesma raiz entre as ocorrências |
+| מַעֲשֵׂר | maaser | dízimo | dízimo | Ml 3.8, 10; Lv 27.30-32; Dt 14.22; Ne 10.38. bet ha-otsar = "casa do tesouro" / "depósito do templo" |
+| עֲצָרָה | atsarah | assembleia solene | reunião de todo o povo | Convocação cúltica de emergência ou de festa (Jl 1.14; 2.15; Lv 23.36; Dt 16.8; Am 5.21); distinta de qahal ("assembleia") e de edah ("comunidade") |
+| שׁוֹפָר | shofar | trombeta | trombeta | Nota "chifre de carneiro" na 1ª ocorrência do livro (Jl 2.1, 15; Sf 1.16; Is 18.3) |
+| עָסִיס | asis | vinho doce | vinho doce | O mosto recém-espremido (Jl 1.5; 4.18; Am 9.13; Is 49.26; Ct 8.2); distinto de tirosh = "vinho novo" |
+| גָּזָם / אַרְבֶּה / יֶלֶק / חָסִיל | gazam/arbeh/yeleq/chasil | gafanhoto cortador / migrador / devorador / destruidor | idem | Quatro termos distintos, sempre na ordem da fonte em cada versículo, que varia (Jl 1.4; 2.25; Na 3.15-17; Sl 78.46). Identificação incerta; nota na 1ª ocorrência do livro |
+| בִּירָה | birah | a cidadela | a fortaleza | A fortaleza real, sempre distinta da cidade de mesmo nome (Et, ~10x; Ne 1.1; Dn 8.2) |
+| דָּת | dat | lei / decreto | lei / decreto | Lei ou decreto do império persa; NUNCA a Lei de Israel (torah). Et, ~20x; Ed 8.36; Dn 6.9 |
+| אֲחַשְׁדַּרְפְּנִים | achashdarpenim | sátrapas | governadores das grandes regiões | Et 3.12; 8.9; 9.3; Ed 8.36; Dn 3.2; nota na 1ª ocorrência do livro |
+| סָרִיס | saris | eunuco | eunuco | Oficial da corte, nem sempre castrado; nota na 1ª ocorrência do livro (Et 1.10; Gn 37.36; 2Rs 25.19; Is 56.3) |
+| טַבַּעַת (do rei) | tabbaat | anel-selo | anel oficial | O anel que sela decretos e delega autoridade (Et 3.10, 12; 8.2, 8, 10; Gn 41.42); distinto de chotam (selo pessoal) |
+| עֵץ (instrumento de execução) | ets | madeiro | madeiro | Em Et (2.23; 5.14; 6.4; 7.9-10; 9.13-14, 25) e Dt 21.22; Js 8.29: a estaca de empalamento ou forca, não uma cruz. Nota explicativa na 1ª ocorrência e onde a imagem voltar |
+| פּוּר / פּוּרִים | pur/purim | Pur / Purim | Pur / Purim | Transliterado, com a glosa que a própria fonte dá ("isto é, a sorte", Et 3.7; 9.24-26) |
 
 ## Novo Testamento (grego)
 
