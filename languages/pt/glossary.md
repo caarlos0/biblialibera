@@ -307,6 +307,24 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | νεκρὰ ἔργα | nekra erga | obras mortas | obras mortas | Hb 6.1; 9.14: obras sem vida, sem valor diante de Deus; distinto de "obras que levam à morte" (mudaria o sentido: a obra em si é morta, não a sua consequência) |
 | κατάπαυσις / σαββατισμός | katapausis/sabbatismos | descanso / repouso sabático | descanso / repouso sabático | Hb 3.11, 18; 4.1-11: sempre distintos entre si |
 | παρρησία | parresia | confiança / plena confiança | confiança / coragem para chegar perto de Deus | Hb 3.6; 4.16; 10.19, 35 |
+| ἀρνίον | arnion | o Cordeiro | o Cordeiro | Diminutivo grego ("cordeirinho"), usado quase 30x em Apocalipse sempre para Cristo, nunca a outra palavra grega para "cordeiro" (amnos) usada no resto do NT; título fixo maiúsculo nos dois registros, nota da forma diminutiva só na 1ª ocorrência (Ap 5.6) |
+| θηρίον | therion | a besta | a besta | As duas bestas de Ap 13 (a do mar, 13.1; a da terra, 13.11, chamada "o falso profeta" a partir de 16.13); nunca "animal" ou "fera". Em 6.8, sentido genérico "animais selvagens", com nota que preserva o elo lexical com a besta do cap. 13 |
+| δράκων | drakon | o dragão | o dragão | Identificado como Satanás/o diabo apenas em Ap 12.9; não antecipar a fusão dos títulos antes desse ponto do texto |
+| ψευδοπροφήτης | pseudoprophetes | o falso profeta | o falso profeta | Nome dado à segunda besta a partir de Ap 16.13 |
+| σφραγίς / σφραγίζω | sphragis/sphragizo | selo / selar | selo / selar | Os sete selos do rolo (Ap 5-8) e o selamento dos 144 mil (Ap 7); mesma palavra portuguesa para os dois registros, nota só se genuinamente ambígua |
+| σάλπιγξ / σαλπίζω | salpinx/salpizo | trombeta / tocar a trombeta | trombeta / tocar a trombeta | As sete trombetas de Ap 8-9; termo grego do NT distinto do hebraico shofar (já listado no AT) |
+| φιάλη | phiale | taça | taça | As sete taças da fúria de Deus (Ap 15-16) |
+| χάραγμα | charagma | marca | marca | A marca da besta (Ap 13-14) |
+| παντοκράτωρ | pantokrator | Todo-Poderoso | Todo-Poderoso | Título divino, ~9x em Apocalipse |
+| τὸ Ἄλφα καὶ τὸ Ὦ | to alpha kai to o | o Alfa e o Ômega | o Alfa e o Ômega | Título divino (Ap 1.8; 21.6; 22.13), transliterado; nota explicando que são a primeira e a última letra do alfabeto grego só na 1ª ocorrência (1.8) |
+| ζῷον (Ap) | zoon | os seres viventes | os seres vivos | As quatro criaturas do trono (Ap 4-19, ~20x); nunca "animais" nem "feras", para não confundir com θηρίον (a besta, já listado); registros com renderizações distintas por decisão de registro (formal mantém a forma mais literária, simple usa a mais corrente) |
+| πρεσβύτεροι (Ap., os 24 anciãos) | presbyteroi | os anciãos | os anciãos | Exceção documentada à entrada geral πρεσβύτεροι (já listada, "líderes do povo" no simple): os 24 anciãos do trono celestial de Apocalipse (4-19) mantêm "anciãos" nos dois registros, por não se tratar de líderes de uma comunidade humana |
+| στέφανος / διάδημα | stephanos/diadema | coroa / diadema | coroa / coroa real | Duas coroas distintas em Apocalipse, nunca fundidas: stephanos é a coroa de folhas de quem vence (Ap 2.10; 3.11; 4.4, 10; 6.2; etc.), diadema é a coroa real de poder (12.3; 13.1; 19.12) |
+| θυμός / ὀργή | thymos/orge | furor / ira | furor / ira | Sempre distintos, principalmente onde aparecem lado a lado (Ap 14.10; 16.19) |
+| τὸ τρίτον | to triton | a terça parte | a terça parte | Fórmula fixa das pragas das trombetas (Ap 8-9, ~13x) |
+| Οὐαί | ouai | Ai | Ai | Interjeição de lamento; também substantivo a partir de Ap 9.12 ("o primeiro Ai") |
+| πορνεία (Babilônia, Ap) | porneia | prostituição | prostituição | Exceção documentada à entrada geral πορνεία/πόρνος (já listada, "imoralidade sexual"): na imagem apocalíptica de Babilônia como prostituta (Ap 14.8; 17-19) o sentido concreto é necessário; nas listas de vícios do mesmo livro (21.8; 22.15) mantém-se "imoralidade sexual" |
+| λίμνη τοῦ πυρός | limne tou pyros | o lago de fogo | o lago de fogo | Ap 19.20; 20.10, 14-15; 21.8 |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
