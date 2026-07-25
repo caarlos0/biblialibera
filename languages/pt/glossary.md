@@ -20,7 +20,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | קָדוֹשׁ | qadosh | santo | santo/separado para Deus | |
 | שְׁאוֹל | sheol | Sheol | mundo dos mortos | formal mantém com nota na 1ª ocorrência |
 | רוּחַ | ruach | espírito/Espírito | espírito/Espírito | Manter "espírito" nos dois registros; não achatar para "ânimo", "coragem" ou "coração". Nota quando "vento/sopro" for possível |
-| גֹּאֵל | goel | resgatador | aquele que resgata | Como título divino (Is 41.14; 43.14; 44.6, 24; 47.4; 49.7, 26; 54.5, 8; 59.20; 60.16; 63.16): "Resgatador" maiúsculo nos dois registros |
+| גֹּאֵל | goel | resgatador | aquele que resgata | Como título divino (Is 41.14; 43.14; 44.6, 24; 47.4; 49.7, 26; 54.5, 8; 59.20; 60.16; 63.16): "Resgatador" maiúsculo nos dois registros. Em Jó 19.25 o referente é disputado (Deus? um defensor celestial distinto? o próprio testemunho de Jó?): manter "o meu Resgatador" maiúsculo com nota expondo a disputa, sem resolver |
 | מָנָה | manah | designar | mandar | Providência divina; em Jonas, Deus "designa" peixe, planta, verme e vento |
 | חוּס | chus | ter pena | ter pena | Compaixão que poupa (Jonas 4.10-11) |
 | נִחַם | nacham | arrepender-se | mudar de ideia | Aplicado a Deus é "desistir do que anunciara"; quando é pesar por algo já feito (Gn 6.6), "arrepender-se" nos dois registros, com nota; nota quando necessário |
@@ -141,6 +141,16 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | סְגָנִים / חֹרִים | seganim/chorim | magistrados / nobres | autoridades / os importantes | Par de títulos de liderança em Esdras-Neemias, distintos de פֶּחָה pechah ("governador") e שָׂרִים sarim ("chefes") |
 | נְתִינִים | netinim | netineus | netineus | "Os dados/entregues": servidores subalternos do templo, de origem provavelmente estrangeira, subordinados aos levitas; transliterado com nota na 1ª ocorrência do livro; o registro simple pode preferir a paráfrase "servidores do templo" antes da 1ª ocorrência anotada, mas depois dela usa o mesmo termo do formal |
 | מַשָּׂא (cobrança) | mashsha | cobrança (de dívida/juros) | cobrança (de dívida) | Ne 5.7, 10; NÃO confundir com מַשָּׂא massa, "Oráculo" (já listado): raiz distinta, sentido de "erguer, exigir" uma dívida |
+| שַׁדַּי (sozinho) | Shaddai | o Todo-Poderoso | o Todo-Poderoso | Título divino isolado (sem אֵל El), dominante em Jó (~31x); nota de transliteração na 1ª ocorrência do livro. Distinto de אֵל שַׁדַּי el shaddai já usado em Gênesis |
+| אֱלוֹהַּ | Eloah | Deus | Deus | Forma poética de "Deus", preferida nos diálogos de Jó (~41x), distinta de אֱלֹהִים elohim e יהוה YHWH; sem diferença de tradução em português |
+| תָּם / תֻּמָּה | tam/tummah | íntegro / integridade | íntegro / integridade | Leitmotiv de Jó (1.1, 8; 2.3, 9; 8.20; 9.20-22); nunca "perfeito" nem "honesto"; antônimo de רָשָׁע rasha, "ímpio" |
+| צַלְמָוֶת | tsalmavet | sombra da morte | sombra da morte | Termo característico de Jó (10x: 3.5; 10.21-22; 12.22; 16.16; 24.17; 28.3; 34.22; 38.17), recorre em Sl e Jr; nota na 1ª ocorrência do livro com a alternativa "trevas profundas" |
+| חָנֵף | chanef | o corrupto | o corrupto | Quem está contaminado e vive alheio/longe de Deus; distinto de רָשָׁע rasha, "ímpio" (nota de distinção nas ocorrências, ex. Jó 8.13; 13.16) |
+| אֲבַדּוֹן | Abaddon | Abadom | o lugar da destruição | Nome do mundo dos mortos, paralelo de שְׁאוֹל Sheol (Jó 26.6; 28.22; 31.12); formal transliterado com nota na 1ª ocorrência, simple traduz o sentido ("lugar da destruição"), no mesmo padrão de Sheol |
+| שַׁחַת | shachat | a cova | a cova | "O túmulo/o abismo"; distinto de שְׁאוֹל Sheol já listado (Jó 17.14; 33 recorrente) |
+| בְּהֵמוֹת | behemot | Beemote | Beemote | Jó 40.15-24; transliterado, maiúsculo como nome próprio; nota na 1ª ocorrência sobre o debate entre hipopótamo e figura mitológica do caos |
+| לִוְיָתָן | livyatan | Leviatã | Leviatã | Jó 3.8 (1ª ocorrência do livro) e 40.25-41.26 (numeração hebraica 41.1-26); transliterado, maiúsculo; nota sobre crocodilo vs. monstro do caos e sobre a numeração divergente entre hebraico e traduções |
+| רְאֵם | reem | boi selvagem | boi selvagem | Jó 39.9-12; nunca "unicórnio" |
 
 ## Novo Testamento (grego)
 
