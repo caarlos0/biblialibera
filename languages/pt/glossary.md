@@ -299,5 +299,14 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | Ἄρειος Πάγος | Areios Pagos | Areópago | Areópago | O conselho e o monte de Atenas onde Paulo discursou (At 17.19, 22, 34) |
 | γερουσία / πρεσβυτέριον | gerousia/presbyterion | conselho dos anciãos | conselho dos anciãos | Nome coletivo de um corpo de anciãos, distinto do substantivo comum πρεσβύτεροι (já listado); usado em aposição ao Sinédrio (At 5.21 gerousia; 22.5 presbyterion) |
 
+| κρείττων / κρείσσων | kreitton | superior / melhor | melhor | Leitmotiv de Hebreus (1.4; 6.9; 7.7, 19, 22; 8.6; 9.23; 11.16, 35, 40; 12.24): "superior" na comparação de estatuto (Cristo/nova aliança superior), "melhor" quando é qualidade simples (6.9) |
+| τελειόω / τελειότης / τελείωσις | teleioo | levar à perfeição / perfeição / maturidade | levar à perfeição / perfeição / maturidade | Verbo técnico de Hebreus (2.10; 5.9; 7.11, 19, 28; 9.9; 10.1, 14; 11.40; 12.23; substantivos em 6.1; 12.2): qualificar plenamente para o propósito, não correção moral. Distinto do adjetivo já listado τέλειος ("maduro/perfeito") |
+| ὑπόστασις | hypostasis | garantia (Hb 11.1) / a expressão exata do seu ser (Hb 1.3) | garantia / a expressão exata de quem Deus é | Dois usos técnicos distintos, NUNCA a mesma palavra portuguesa: em 1.3 é ontológico (a natureza do Filho); em 11.1 é a crux clássica ("a fé é a hypostasis do que se espera"), leque de leituras (substância, realidade, fundamento, título de garantia) sempre em nota |
+| τὰ ἅγια / Ἅγια / Ἅγια ἁγίων | ta hagia/hagia/hagia hagion | o santuário / Lugar Santo / Santo dos Santos | o santuário / Lugar Santo / Santo dos Santos | Três termos distintos em Hebreus (8.2 etc.; 9.2; 9.3-4): NUNCA fundir "Santo dos Santos" com "Lugar Santíssimo" ou variantes; um só nome fixo para o recinto interior |
+| παιδεία / παιδεύω | paideia | disciplina / disciplinar | disciplina / disciplinar | Hb 12.5-11 (8x); nunca achatar para "castigo" nem "educação" |
+| νεκρὰ ἔργα | nekra erga | obras mortas | obras mortas | Hb 6.1; 9.14: obras sem vida, sem valor diante de Deus; distinto de "obras que levam à morte" (mudaria o sentido: a obra em si é morta, não a sua consequência) |
+| κατάπαυσις / σαββατισμός | katapausis/sabbatismos | descanso / repouso sabático | descanso / repouso sabático | Hb 3.11, 18; 4.1-11: sempre distintos entre si |
+| παρρησία | parresia | confiança / plena confiança | confiança / coragem para chegar perto de Deus | Hb 3.6; 4.16; 10.19, 35 |
+
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
