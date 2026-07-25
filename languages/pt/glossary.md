@@ -257,6 +257,20 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | σκόλοψ | skolops | espinho | espinho | 2Co 12.7; pode ser "espinho" ou "estaca", e a natureza do problema é desconhecida. Traduzir sem especular, com nota |
 | οἱ ὑπερλίαν ἀπόστολοι | hyperlian apostoloi | os superapóstolos | os superapóstolos | Irônico (2Co 11.5; 12.11), com nota; distinto de ψευδαπόστολοι = "falsos apóstolos" (11.13) |
 | Βελιάρ | Beliar | Beliar | Beliar | Transliterado, com nota (2Co 6.15) |
+| σημεῖον | semeion | sinal | sinal | Palavra própria de João para os milagres de Jesus (2.11; 4.54; 6.14, 26; 9.16; 11.47; 12.37; 20.30); nunca "milagre", é um rótulo teológico deliberado (o milagre aponta para além de si mesmo) |
+| μονογενής | monogenes | unigênito | unigênito | João 1.14, 18; 3.16, 18. Em 1.18 o Nestle 1904 traz a leitura mais difícil "μονογενὴς Θεός" ("Deus unigênito"), não "o Filho unigênito" da maioria dos manuscritos; traduzir a leitura da fonte com nota da variante, sem harmonizar com 3.16/3.18 |
+| παράκλητος | parakletos | Consolador (João, o Espírito) / Advogado (1Jo 2.1, Cristo) | Consolador / Advogado | Mesma palavra grega, dois referentes: em João 14.16, 26; 15.26; 16.7 designa o Espírito ("Consolador"); em 1 João 2.1 designa Cristo diante do Pai ("Advogado"). Nota cruzando os dois só na 1ª ocorrência de cada livro (João 14.16; 1Jo 2.1) |
+| οἱ Ἰουδαῖοι | hoi Ioudaioi | os judeus | os judeus | Recorre ~70x em João, com frequência designando especificamente as autoridades religiosas hostis a Jesus, não o povo judeu em geral. Manter literal "os judeus" nos dois registros (não substituir por "as autoridades" no texto); nota explicativa única na 1ª ocorrência do livro (João 1.19) |
+| ἀμὴν ἀμήν | amen amen | Em verdade, em verdade, eu digo a você(s) | Em verdade, em verdade, eu digo a você(s) | O "amém" duplo é exclusivo de João (25x; os sinóticos usam um só amém). Idêntico nos dois registros; nota da repetição só na 1ª ocorrência do livro (1.51) |
+| παροιμία | paroimia | figura / falar por figuras | comparação | Termo joanino para os ditos figurados de Jesus (10.6; 16.25, 29); João nunca usa παραβολή. Nota de distinção na 1ª ocorrência do livro |
+| λῃστής / κλέπτης | lestes/kleptes | assaltante / ladrão | assaltante / ladrão | Par distinto, não fundir (João 10.1, 8; Marcos 15.27) |
+| ὑπηρέτης (guarda) | hyperetes | guarda | guarda | Sentido de guarda armado a serviço do templo ou de uma autoridade (João 7.32, 45-46; 18.3, 12, 18, 22; 19.6), distinto da entrada já listada "servidor/ajudante" (1Co 4.1) |
+| ἄρχοντες | archontes | as autoridades | os chefes do povo | As lideranças judaicas, distinto de οἱ Ἰουδαῖοι, já listado (João 3.1; 7.26, 48; 12.42) |
+| χιλίαρχος | chiliarchos | comandante | comandante | Oficial romano à frente de cerca de mil soldados (João 18.12; Atos) |
+| σπεῖρα | speira | tropa | tropa | Unidade militar romana, cerca de 600 soldados (João 18.3, 12; Atos) |
+| πραιτώριον | praitorion | Pretório | Pretório | A residência oficial do governador romano; nota na 1ª ocorrência do livro (João 18.28, 33; 19.9; Mateus 27.27; Atos) |
+| ἀποσυνάγωγος | aposynagogos | expulso da sinagoga | expulso da sinagoga | João 9.22; 12.42; 16.2, com nota |
+| ὁ ἄρχων τοῦ κόσμου τούτου | ho archon tou kosmou toutou | o príncipe deste mundo | quem manda neste mundo | Título joanino de Satanás (João 12.31; 14.30; 16.11), nota "grego archon" |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
