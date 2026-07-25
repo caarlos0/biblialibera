@@ -125,6 +125,22 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | זָנָה / זְנוּנִים / זְנוּת | zanah/zenunim/zenut | prostituir-se / prostituição | ser infiel / infidelidade (como quem se vende) | Metáfora da infidelidade da aliança (Os 1-9 passim); distinto de נָאַף na'af ("adulterar/adultério") |
 | בַּעַל / הַבְּעָלִים | baal/habbe'alim | Baal / os baalins | Baal / os baalins | Nome do deus cananeu, também palavra comum para "senhor/marido/dono"; o duplo sentido é proposital em Os 2.16-17, sempre anotado onde ocorre |
 | אַרְמוֹן | armon | palácio | palácio | Distinto de בִּירָה birah ("cidadela"); recorrente nos oráculos contra as nações (Am 1-2) |
+| בַּת־צִיּוֹן / בַּת־עַמִּי | bat-tsiyon/bat-ammi | a filha de Sião / a filha do meu povo | a filha de Sião / o meu povo querido | Sião/Jerusalém e o povo personificados como uma jovem; par recorrente em Lamentações e nos profetas (já usado na citação de Zc 9.9 em Mt 21.5) |
+| אֵיכָה | eikhah | Como...! | Como...! | Abertura fixa do lamento fúnebre (Lm 1.1; 2.1; 4.1-2; cf. 2Sm 1.19-27) |
+| הֶבֶל | hevel | sopro | sopro | Palavra-chave de Eclesiastes (~38x, sempre a mesma tradução); alinhado ao uso já em Salmos (39.6, 12; 62.10; 144.4). Nota longa na 1ª ocorrência (Ec 1.2) explicando a escolha |
+| קֹהֶלֶת | qohelet | Qoélet | Qoélet | Transliterado, nunca "o Pregador"; título de ofício (forma feminina, raiz qahal, "reunir/discursar para uma assembleia"), nota em Ec 1.1 |
+| תַּחַת הַשֶּׁמֶשׁ | tachat hashamesh | debaixo do sol | debaixo do sol | Refrão fixo de Eclesiastes (~29x); distinto de תַּחַת הַשָּׁמַיִם ("debaixo do céu", Ec 1.13; 2.3; 3.1) |
+| רְעוּת רוּחַ | reut ruach | correr atrás do vento | correr atrás do vento | Refrão fixo de Eclesiastes (~9x); mesma fórmula para a variante רַעְיוֹן רוּחַ |
+| כְּסִיל | kesil | insensato | tolo | Termo de sabedoria, recorrente em Eclesiastes e (mais adiante) Provérbios; distinto de סָכָל/סִכְלוּת ("tolo"/"insensatez") e הוֹלֵלוֹת ("loucura"), mantidos como termos separados |
+| שׁוֹשַׁנָּה | shoshannah | lírio | lírio | Identificação botânica incerta; recorre em Cânticos e nos títulos de salmos ("conforme Os lírios") |
+| הַתִּרְשָׁתָא | hattirshata | o tirshata | o tirshata | Título persa do governador judeu, distinto de פֶּחָה pechah ("governador", já listado); nota na 1ª ocorrência de cada livro (Ed 2.63; Ne 7.65, 70; 8.9; 10.2) |
+| עֲבַר נַהֲרָה | avar naharah | Além do Rio | Além do Rio | Nome oficial da satrapia persa a oeste do Eufrates (Judá incluído); maiúsculo, nota na 1ª ocorrência do livro |
+| אָסְפַּרְנָא | osparna | prontamente | sem demora | Advérbio aramaico de origem persa, comum nas cartas oficiais de Esdras |
+| דַּרְכְּמוֹן / אֲדַרְכֹּן | darkemon/adarkon | darico | darico | Moeda de ouro persa, ≈ 8,4 g; nota de valor na 1ª ocorrência do livro |
+| מָנֶה | maneh | mina | mina | Medida de peso hebraica, ≈ 570 g de prata (50 siclos); distinta da mina grega μνᾶ do NT (já listada) |
+| סְגָנִים / חֹרִים | seganim/chorim | magistrados / nobres | autoridades / os importantes | Par de títulos de liderança em Esdras-Neemias, distintos de פֶּחָה pechah ("governador") e שָׂרִים sarim ("chefes") |
+| נְתִינִים | netinim | netineus | netineus | "Os dados/entregues": servidores subalternos do templo, de origem provavelmente estrangeira, subordinados aos levitas; transliterado com nota na 1ª ocorrência do livro; o registro simple pode preferir a paráfrase "servidores do templo" antes da 1ª ocorrência anotada, mas depois dela usa o mesmo termo do formal |
+| מַשָּׂא (cobrança) | mashsha | cobrança (de dívida/juros) | cobrança (de dívida) | Ne 5.7, 10; NÃO confundir com מַשָּׂא massa, "Oráculo" (já listado): raiz distinta, sentido de "erguer, exigir" uma dívida |
 
 ## Novo Testamento (grego)
 
