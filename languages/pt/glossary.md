@@ -119,6 +119,12 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | מַעַל | ma'al | infidelidade | infidelidade | Traição contra o SENHOR por violar o que lhe é devido; leitmotiv de Js 22 (6x), recorre em Ed 9-10; 1Cr |
 | רְפָאִים (povo) | refaim | refains | refains | Povo de grande estatura (Js 12.4; 13.12; 17.15), distinto do sentido já listado "as sombras" (os mortos no Sheol); nota de distinção obrigatória |
 | הַשְּׁפֵלָה / הָעֲרָבָה / יָם הַמֶּלַח / הַיָּם הַגָּדוֹל | hashefelah/ha'aravah/yam hamelach/hayam hagadol | a Sefelá / a Arabá / mar Salgado / mar Grande | a Sefelá / a Arabá / mar Salgado / mar Grande | Nomes geográficos fixos que recorrem em toda a geografia do AT; nota na 1ª ocorrência do livro para mar Salgado ("mar Morto") e mar Grande ("Mediterrâneo") |
+| פֶּשַׁע | pesha | transgressão | crime | Alinhado ao uso já em Salmos (5.11; 32.1; 51.5; 65.4); distinto de חֵטְא (pecado) |
+| כֹּהֵן גָּדוֹל | kohen gadol | sumo sacerdote | sumo sacerdote | Mesma forma nos dois registros (termo corrente, não precisa paráfrase); distinto do grego ἀρχιερεῖς do NT (já listado, com split "sumo sacerdote"/"Grande Sacerdote") |
+| הַשָּׂטָן | ha-satan | o Acusador | o Acusador | Com artigo definido: função forense (o promotor/adversário numa cena de tribunal), não ainda nome próprio; "Satanás" como transliteração em nota (Zc 3.1-2); não identificar com o dragão de Apocalipse a menos que o texto o faça |
+| זָנָה / זְנוּנִים / זְנוּת | zanah/zenunim/zenut | prostituir-se / prostituição | ser infiel / infidelidade (como quem se vende) | Metáfora da infidelidade da aliança (Os 1-9 passim); distinto de נָאַף na'af ("adulterar/adultério") |
+| בַּעַל / הַבְּעָלִים | baal/habbe'alim | Baal / os baalins | Baal / os baalins | Nome do deus cananeu, também palavra comum para "senhor/marido/dono"; o duplo sentido é proposital em Os 2.16-17, sempre anotado onde ocorre |
+| אַרְמוֹן | armon | palácio | palácio | Distinto de בִּירָה birah ("cidadela"); recorrente nos oráculos contra as nações (Am 1-2) |
 
 ## Novo Testamento (grego)
 
