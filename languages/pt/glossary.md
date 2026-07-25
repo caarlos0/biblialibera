@@ -285,6 +285,19 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | πραιτώριον | praitorion | Pretório | Pretório | A residência oficial do governador romano; nota na 1ª ocorrência do livro (João 18.28, 33; 19.9; Mateus 27.27; Atos) |
 | ἀποσυνάγωγος | aposynagogos | expulso da sinagoga | expulso da sinagoga | João 9.22; 12.42; 16.2, com nota |
 | ὁ ἄρχων τοῦ κόσμου τούτου | ho archon tou kosmou toutou | o príncipe deste mundo | quem manda neste mundo | Título joanino de Satanás (João 12.31; 14.30; 16.11), nota "grego archon" |
+| ἀρχηγός | archegos | Autor | Guia | Título cristológico (At 3.15; 5.31): "o Autor da vida" / "quem nos guia e nos dá a vida"; nota do leque de sentidos (guia, iniciador, príncipe) nas duas ocorrências |
+| παῖς (θεοῦ) | pais | Servo | Servo | Título cristológico que evoca o Servo de Isaías (At 3.13, 26; 4.27, 30); maiúsculo nos dois registros, nota na 1ª ocorrência (3.13) |
+| ἡ ὁδός | he hodos | o Caminho | o Caminho | Autodesignação do movimento cristão primitivo antes do nome "cristãos" existir (At 9.2; 19.9, 23; 22.4; 24.14, 22); maiúsculo, nota só na 1ª ocorrência (9.2) |
+| Χριστιανοί | Christianoi | cristãos | cristãos | Primeira atestação do termo no NT, cunhado em Antioquia (At 11.26; 26.28); nota só em 11.26 |
+| Ἑλληνισταί / Ἕλληνες | hellenistai/hellenes | helenistas / gregos | helenistas / gregos | Duas palavras gregas parecidas, mas distintas: hellenistai são judeus de fala grega (At 6.1; 9.29), hellenes são gentios de fato (At 11.20, o primeiro alcance aos não judeus em Antioquia). Nunca confundir; nota em 6.1 (distinção helenistas/hebreus) e em 11.20 (palavra diferente, marca narrativa) |
+| ἑκατοντάρχης / ἑκατόνταρχος | hekatontarches | centurião | centurião | Oficial romano à frente de cerca de cem soldados; já usado nos Evangelhos, recorre muito em Atos (10; 21-24; 27) |
+| αἵρεσις | hairesis | seita / partido | seita / grupo | A mesma palavra é usada de forma pejorativa pelos acusadores de Paulo e de forma neutra por ele mesmo (At 5.17; 15.5; 24.5, 14; 26.5; 28.22); contexto decide o tom |
+| βῆμα | bema | tribunal | tribunal | O estrado do magistrado romano onde se julgava (At 18.12, 16-17; 25.6, 10, 17), nota na 1ª ocorrência do livro |
+| ἀνθύπατος | anthypatos | procônsul | governador romano (da província) | Título oficial romano (At 13.7, 8, 12; 18.12; 19.38) |
+| στρατηγοί (magistrados civis) / πολιτάρχαι | strategoi/politarchai | magistrados | autoridades da cidade | Autoridades civis de uma colônia ou cidade romana (At 16.20, 22, 35-38; 17.6, 8), distintas da entrada já listada "oficiais da guarda do templo" (Lc 22.4) e de chiliarchos (comandante militar) |
+| φοβούμενος / σεβόμενος τὸν Θεόν | phoboumenos/sebomenos ton theon | temente a Deus | quem adorava o Deus de Israel | Termo quase técnico para gentios que seguiam o judaísmo sem a circuncisão completa (At 10.2, 22, 35; 13.16, 26, 43, 50; 16.14; 17.4, 17; 18.7), distinto de prosélito (convertido pleno) |
+| Ἄρειος Πάγος | Areios Pagos | Areópago | Areópago | O conselho e o monte de Atenas onde Paulo discursou (At 17.19, 22, 34) |
+| γερουσία / πρεσβυτέριον | gerousia/presbyterion | conselho dos anciãos | conselho dos anciãos | Nome coletivo de um corpo de anciãos, distinto do substantivo comum πρεσβύτεροι (já listado); usado em aposição ao Sinédrio (At 5.21 gerousia; 22.5 presbyterion) |
 
 Este glossário é semente: cresce durante o piloto e a tradução. Toda adição deve
 indicar o lema original, os dois registros e a justificativa em Observações.
