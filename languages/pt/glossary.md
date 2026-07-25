@@ -105,6 +105,20 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | טַבַּעַת (do rei) | tabbaat | anel-selo | anel oficial | O anel que sela decretos e delega autoridade (Et 3.10, 12; 8.2, 8, 10; Gn 41.42); distinto de chotam (selo pessoal) |
 | עֵץ (instrumento de execução) | ets | madeiro | madeiro | Em Et (2.23; 5.14; 6.4; 7.9-10; 9.13-14, 25) e Dt 21.22; Js 8.29: a estaca de empalamento ou forca, não uma cruz. Nota explicativa na 1ª ocorrência e onde a imagem voltar |
 | פּוּר / פּוּרִים | pur/purim | Pur / Purim | Pur / Purim | Transliterado, com a glosa que a própria fonte dá ("isto é, a sorte", Et 3.7; 9.24-26) |
+| חֵרֶם | cherem | anátema | totalmente dedicado à destruição | O banimento de guerra santa: pessoas e bens sob cherem devem ser destruídos, nada pode virar despojo (Js 2.10; 6.17-21; 7.1-13; 8.26; 10.1, 28-40; 11.11-21). Nunca suavizar o conceito; nota explicando-o pode se repetir onde o livro a introduzir de novo |
+| חֲזַק וֶאֱמָץ | chazaq ve'ematz | Seja forte e corajoso | Seja forte e corajoso | Fórmula fixa de encorajamento (Js 1.6-9, 18; 10.25); manter idêntica em cada registro, flexionando só pessoa/número conforme quem fala e para quem |
+| לְפִי־חֶרֶב | lefi-cherev | ao fio da espada | à espada / matar à espada | Idioma de matança militar, recorrente em toda a narrativa histórica; o simple já parafraseia como "à espada"/"matar à espada" desde Gênesis e Êxodo (nunca o calque "ao fio da espada") |
+| נַחֲלָה | nachalah | herança | herança | Termo central dos livros de partilha de terra (Js 13-21 e adiante); distinto de achuzzah ("propriedade") quando a fonte os separa |
+| אֲחֻזָּה | achuzzah | propriedade | propriedade | Distinto de nachalah ("herança"); usar apenas onde o hebraico o exigir |
+| גּוֹרָל | goral | sorte | sorte | O sorteio sagrado que decide a partilha da terra (Js 14-21; recorre em Lv 16; 1Cr 24-26) |
+| מִשְׁפָּחָה / מִשְׁפָּחוֹת | mishpachah | clã / clãs | clã / clãs | Fórmula recorrente "segundo os seus clãs" nas listas de partilha (Js 13-21); manter idêntica nos dois registros em todas as ocorrências |
+| עִיר מִקְלָט | ir miqlat | cidade de refúgio | cidade de refúgio | Termo técnico legal (Js 20; Nm 35; Dt 19) |
+| גֹּאֵל הַדָּם | goel haddam | o vingador do sangue | o vingador do sangue | Distinto do título divino גֹּאֵל já listado ("Resgatador"); o parente que executa a justiça de sangue (Js 20.3, 5, 9; Nm 35) |
+| רוֹצֵחַ | rotseach | o homicida | o homicida | Cobre tanto a morte intencional quanto a acidental; o contexto (não o termo) distingue (Js 20-21; Nm 35) |
+| מִגְרָשׁ | migrash | pastagens | campos ao redor | O terreno aberto ao redor de uma cidade levítica, reservado para pasto (Js 21; recorre em Nm 35; 1Cr 6) |
+| מַעַל | ma'al | infidelidade | infidelidade | Traição contra o SENHOR por violar o que lhe é devido; leitmotiv de Js 22 (6x), recorre em Ed 9-10; 1Cr |
+| רְפָאִים (povo) | refaim | refains | refains | Povo de grande estatura (Js 12.4; 13.12; 17.15), distinto do sentido já listado "as sombras" (os mortos no Sheol); nota de distinção obrigatória |
+| הַשְּׁפֵלָה / הָעֲרָבָה / יָם הַמֶּלַח / הַיָּם הַגָּדוֹל | hashefelah/ha'aravah/yam hamelach/hayam hagadol | a Sefelá / a Arabá / mar Salgado / mar Grande | a Sefelá / a Arabá / mar Salgado / mar Grande | Nomes geográficos fixos que recorrem em toda a geografia do AT; nota na 1ª ocorrência do livro para mar Salgado ("mar Morto") e mar Grande ("Mediterrâneo") |
 
 ## Novo Testamento (grego)
 
