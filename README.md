@@ -188,8 +188,11 @@ contribution is human review. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Status
 
-In progress. 28 books translated in both registers and passed the automated
-audit; human review pending. The live per-book status is in
+In progress. 55 of 66 books translated in both registers and passed the
+automated audit (70% by verse count); human review pending. The New
+Testament is complete; 11 Old Testament books remain (Judges, 1-2 Samuel,
+1-2 Kings, 1-2 Chronicles, Proverbs, Jeremiah, Ezekiel, Daniel). The live
+per-book status is in
 [languages/pt/review-status.md](languages/pt/review-status.md), and the
 planned order for the remaining books in
 [languages/pt/roadmap.md](languages/pt/roadmap.md).

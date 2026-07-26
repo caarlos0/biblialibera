@@ -6,53 +6,19 @@ dificuldade real de tradução (ambiguidade sintática, densidade poética,
 argumentação teológica, imagem apocalíptica, mudança de idioma-fonte dentro
 do próprio livro).
 
-Gerado em 2026-07-22, com base no estado do `review-status.md` naquele
-momento. Ao concluir um lote, é o `review-status.md` que vira a fonte da
-verdade sobre o que já foi traduzido; este roadmap não é atualizado
-automaticamente e pode ficar desatualizado, sirva apenas como guia de ordem.
+Atualizado em 2026-07-26. O Novo Testamento e o Pentateuco estão completos;
+faltam 11 livros do Antigo Testamento (55/66 livros traduzidos, 70% por
+versículo). Como sempre, ao concluir um lote é o `review-status.md` que vira
+a fonte da verdade sobre o que já foi traduzido; este roadmap não é
+atualizado automaticamente e pode ficar desatualizado, sirva apenas como
+guia de ordem.
 
-## Nível 1 — Cartas curtas, gênero já provado (12 livros, ~938 vv.)
+## Nível 1 — Narrativa histórica contínua (7 livros, ~5 425 vv.)
 
-Mesmo perfil de Tito/Judas/Filemom, que já saíram com quase zero flags.
-
-| Livro | Vers. |
-|---|---|
-| 2 João | 13 |
-| 3 João | 15 |
-| 2 Tessalonicenses | 47 |
-| 2 Pedro | 61 |
-| 2 Timóteo | 83 |
-| 1 Tessalonicenses | 89 |
-| Colossenses | 95 |
-| Filipenses | 104 |
-| 1 João | 105 |
-| 1 Pedro | 105 |
-| Tiago | 108 |
-| 1 Timóteo | 113 |
-
-## Nível 2 — Narrativa direta e profetas menores curtos (10 livros, ~2 202 vv.)
-
-Prosa linear ou oráculo curto, baixa ambiguidade sintática.
-
-| Livro | Vers. |
-|---|---|
-| Obadias | 21 |
-| Ageu | 38 |
-| Naum | 47 |
-| Malaquias | 55 |
-| Habacuque | 56 |
-| Joel | 73 |
-| Rute | 85 |
-| Ester | 167 |
-| Josué | 658 |
-| Atos | 1002 |
-
-## Nível 3 — Narrativa longa e cartas doutrinárias médias (16 livros, ~9 093 vv.)
-
-Maior volume, mas ainda prosa/argumentação regular. Reis/Crônicas/Samuel têm
-trechos paralelos entre si que pedem atenção a consistência terminológica;
-Mateus/Lucas têm forte sobreposição com Marcos (já traduzido) e pedem
-checagem cruzada contra o glossário já fixado.
+Juízes-Samuel-Reis é uma história contínua (mesmo universo de Josué, já
+traduzido); Crônicas reconta boa parte dos mesmos eventos, então se
+beneficia de nomes e terminologia já fixados em Samuel/Reis. Prosa regular,
+sem a densidade poética dos níveis seguintes.
 
 | Livro | Vers. |
 |---|---|
@@ -63,68 +29,42 @@ checagem cruzada contra o glossário já fixado.
 | 1 Reis | 817 |
 | 2 Crônicas | 822 |
 | 1 Crônicas | 943 |
-| Esdras | 280 |
-| Neemias | 405 |
-| Amós | 146 |
-| Miqueias | 105 |
-| Zacarias | 211 |
-| Gálatas | 149 |
-| Efésios | 155 |
-| Mateus | 1068 |
-| Lucas | 1149 |
 
-## Nível 4 — Lei ritual, sapiencial/poesia densa, epístolas paulinas mais argumentativas (14 livros, ~8 232 vv.)
+## Nível 2 — Sapiencial (1 livro, 915 vv.)
 
-Levítico/Números/Deuteronômio têm vocabulário técnico ritual repetitivo
-(grande, mas mecânico); Provérbios/Eclesiastes/Cântico dos Cânticos/
-Lamentações/Oséias são poesia com paralelismo denso e imagem ambígua (mesma
-classe de risco que Salmos e Isaías, que já geraram os únicos flags altos do
-projeto); Romanos/1-2 Coríntios/Hebreus são argumentação teológica cerrada;
-João mistura narrativa simples com discursos teológicos densos (prólogo,
-"eu sou").
+Provérbios: poesia de paralelismo denso, mas gênero já testado em Jó/
+Eclesiastes/Cântico dos Cânticos, todos já traduzidos; muitos termos de
+sabedoria (kesil, evil, chinnam etc.) já fixados no glossário.
 
 | Livro | Vers. |
 |---|---|
-| Êxodo | 1213 |
-| Levítico | 859 |
-| Números | 1289 |
-| Deuteronômio | 959 |
 | Provérbios | 915 |
-| Eclesiastes | 222 |
-| Cântico dos Cânticos | 117 |
-| Lamentações | 154 |
-| Oséias | 197 |
-| Romanos | 432 |
-| 1 Coríntios | 437 |
-| 2 Coríntios | 256 |
-| Hebreus | 303 |
-| João | 879 |
 
-## Nível 5 — Os mais difíceis (5 livros, ~4 469 vv.)
+## Nível 3 — Os mais difíceis (3 livros, ~2 994 vv.)
 
 | Livro | Vers. | Por quê |
 |---|---|---|
-| Jó | 1070 | hebraico arcaico, alta taxa de hapax legomena, texto notoriamente difícil mesmo para tradutores humanos |
 | Jeremias | 1364 | maior livro profético, estrutura não-cronológica, divergências conhecidas TM x LXX |
 | Ezequiel | 1273 | visões/imagens extremas, alta densidade simbólica |
 | Daniel | 357 | contém trechos em aramaico (2.4b-7.28), não só hebraico |
-| Apocalipse | 405 | apocalíptico, denso em alusão ao AT, imagem disputada |
 
-## Pendência antes de agendar Daniel e Esdras
+## Nota sobre Daniel e aramaico
 
-Os dois têm blocos em aramaico bíblico (Daniel 2.4b-7.28; Esdras 4.8-6.18 e
-7.12-26), não hebraico. O prompt canônico
-(`pipeline/prompts/translate-book.md`) e o pipeline atual só declaram
-`sources/<wlc|n4>`, sem tratamento específico de aramaico. Antes de rodar
-esses dois livros é preciso decidir se o Opus traduz o aramaico diretamente
-do WLC (o texto aramaico está no mesmo arquivo, só a língua muda) com um
-prompt ajustado, ou se isso fica registrado como limitação conhecida por ora.
+Esdras também tem blocos em aramaico bíblico (4.8-6.18 e 7.12-26) e já foi
+traduzido (lote de 2026-07-25): o tradutor (Opus) verteu o aramaico
+diretamente do WLC (o texto aramaico está no mesmo arquivo, só a língua
+muda), com uma nota única no versículo de transição marcando a troca de
+idioma (`decisions/Ezra.md`, nota em 4.8 e 7.12). Nenhum ajuste de pipeline
+foi necessário. O mesmo tratamento se aplica a Daniel: nenhuma pendência
+real, só repetir o padrão já validado em Esdras.
 
 ## Ordem sugerida de lotes
 
-Seguindo os níveis acima e o padrão de lotes já usado (3-4 livros curtos por
-lote, livros grandes em chunks de capítulo): Nível 1 em 3-4 lotes pequenos
-primeiro (baixo risco, calibra confiança), depois Nível 2, e a partir do
-Nível 3 já misturar 1 livro grande com 1-2 pequenos por lote para equilibrar
-tokens Opus. Jó, Jeremias, Ezequiel, Daniel e Apocalipse ficam por último,
-depois de mais dados de flags/consistência acumulados nos níveis anteriores.
+Juízes primeiro (lote pequeno, fecha a transição direta de Josué). Depois
+Samuel e Reis, cada um em 1-2 blocos por livro (todos > 600 vv., cabem no
+padrão de chunking em capítulos já usado em Jó/Levítico/Números/
+Deuteronômio). Crônicas por último dentro do Nível 1, já com o vocabulário
+de nomes/genealogias fresco de Samuel/Reis. Provérbios como lote isolado
+(sapiencial, não se mistura bem com a narrativa histórica). Jeremias,
+Ezequiel e Daniel por último, na ordem que preferir entre si — nenhum
+depende do outro.
