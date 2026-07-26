@@ -172,6 +172,16 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | פָּרָה אֲדֻמָּה | parah adumah | vaca vermelha | vaca vermelha | Nm 19, ritual de purificação da impureza por contato com cadáver |
 | מֵי נִדָּה | mei niddah | água da purificação | água que tira a impureza | Nm 19, 31; distinto de נִדָּה niddah = "impureza menstrual" já listado |
 | חֻקַּת מִשְׁפָּט | chuqqat mishpat | estatuto de direito | lei de direito | Nm 27.11; 35.29; distinto de חֻקַּת עוֹלָם chuqqat olam ("estatuto perpétuo") |
+| חֻקִּים וּמִשְׁפָּטִים | chuqqim u-mishpatim | estatutos e ordenanças | leis e ordens | Par fixo recorrente em Deuteronômio (dezenas de vezes) e Lv 26.46; manter a mesma dupla em toda ocorrência, sem variar para "decretos"/"normas" |
+| הַמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה | hamaqom asher yivchar YHWH | o lugar que o SENHOR, teu Deus, escolher | o lugar que o SENHOR escolher | Fórmula de centralização do culto, dezenas de vezes em Dt 12, 14-18, 23, 26, 31; manter a mesma redação em toda ocorrência, em cada registro |
+| טֹטָפֹת / מְזוּזֹת | totafot/mezuzot | frontal entre os olhos / batentes da porta | frontal entre os olhos / batentes da porta | Dt 6.8-9; 11.18-20: traduzir literalmente o gesto descrito pelo hebraico; NÃO importar os termos técnicos posteriores "filactérios"/"tefilin"/"mezuzá" da prática judaica pós-bíblica no texto corrido (pode mencionar o desenvolvimento posterior em nota) |
+| צוּר (título divino) | tsur | a Rocha | a Rocha | Título divino maiúsculo (Dt 32.4, 15, 18, 30, 31, 37); distinto do uso comum de "rocha" como acidente geográfico |
+| יְשֻׁרוּן | Yeshurun | Jesurum | Jesurum | Nome poético de Israel ligado à ideia de "o reto", usado com ironia (Dt 32.15; 33.5, 26); grafia já fixada em Is 44.2 |
+| שְׁמִטָּה | shemittah | remissão (das dívidas) | perdão das dívidas | Dt 15.1-9; também o ano sabático da terra (Dt 15; Lv 25) |
+| אֶבְיוֹן | evyon | necessitado | necessitado | Distinto de עָנִי ani ("pobre", Dt 15.4-11) |
+| בְּלִיַּעַל | beliyaal | homens perversos | pensamento perverso | Dt 13.14; 15.9; "filhos de Belial" nos livros históricos |
+| יִבּוּם / יָבָם | yibbum/yavam | cumprir o dever de cunhado | cumprir o dever de cunhado | Dt 25.5-10; casamento com a viúva do irmão falecido sem filhos; "levirato" só em nota, nunca no texto corrido |
+| גִּלּוּלִים | gillulim | ídolos | ídolos | Termo depreciativo para ídolos, ligado a uma raiz que evoca imundície/esterco; nota na 1ª ocorrência do livro |
 
 ## Novo Testamento (grego)
 
