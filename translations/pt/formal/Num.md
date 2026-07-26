@@ -2362,7 +2362,7 @@ status: checked
 
 **32** Nós atravessaremos armados diante do SENHOR para a terra de Canaã, e a propriedade da nossa herança ficará conosco deste lado do Jordão."
 
-**33** Assim Moisés deu aos filhos de Gade, aos filhos de Rúben e à meia tribo de Manassés, filho de José, o reino de Siom, rei dos amorreus, e o reino de Ogue, rei de Basã: a terra com as suas cidades e os territórios em volta delas.^[O hebraico é sobrecarregado: "a terra, com as suas cidades nos seus limites, as cidades da terra ao redor".]
+**33** Assim Moisés deu aos filhos de Gade, aos filhos de Rúben e à meia tribo de Manassés, filho de José, o reino de Seom, rei dos amorreus, e o reino de Ogue, rei de Basã: a terra com as suas cidades e os territórios em volta delas.^[O hebraico é sobrecarregado: "a terra, com as suas cidades nos seus limites, as cidades da terra ao redor".]
 
 **34** Os filhos de Gade reconstruíram^[O verbo hebraico é simplesmente "construir"; como essas cidades já existiam (v. 3), o sentido é reconstruí-las ou fortificá-las.] Dibom, Atarote, Aroer,
 

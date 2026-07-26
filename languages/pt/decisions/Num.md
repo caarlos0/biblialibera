@@ -14,6 +14,10 @@ montagem + auditoria em 2 escopos (caps. 1-18, caps. 19-36).
 | Erro aritmético no formal (28.5; 29.3) | "cerca de dois litros e duzentos mililitros" | A nota dizia "dois litros e meio" para um décimo de efa (22 L), mas 22÷10 = 2,2 L, não 2,5 L; o próprio registro simple já usava o valor correto. Corrigido para bater com a conversão estabelecida em Êxodo/Levítico |
 | Citação direta não fechada (28.2-29.39, formal) | Fechada ao final de 29.39 | O discurso divino que abre em 28.2 ("Ordena aos filhos de Israel...") nunca fechava as aspas no formal, ficando aberto até o capítulo 30 (que já é narrativa, não fala direta). O registro simple já tinha resolvido isso corretamente; a mesma escolha foi replicada no formal |
 
+## Correção pós-commit
+
+- **32.33 "Siom" → "Seom"** (ambos os registros): drift interno ao próprio livro, não pego pela varredura de consistência do workflow (o bloco ch30-33 usou "Siom" uma vez, contra as 7-8 ocorrências de "Seom" nos blocos ch20-24 e ch25-29). Encontrado ao preparar o lote de Deuteronômio, que recapitula o mesmo episódio em Dt 1-3 e precisa da grafia consistente. Corrigido para "Seom".
+
 ## Achados fora do escopo deste lote (reportados, não corrigidos)
 
 - **27.5**: era um bug de normalização do WLC (não um erro de tradução), corrigido na mesma sessão — ver `decisions/2026-07-25-wlc-large-letter-bug.md`. O tradutor já tinha traduzido corretamente ("o caso delas", mishpatan) mesmo com a fonte truncada; a nota de dano foi removida depois que a fonte foi corrigida.
