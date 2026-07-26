@@ -73,10 +73,11 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | שְׁלָמִים | shelamim | ofertas de comunhão | ofertas de paz | Com zevach: "sacrifícios de comunhão"; nota na 1ª ocorrência do livro (Êx 20.24) |
 | יַם־סוּף | yam suf | mar Vermelho | mar Vermelho | Nota "Hebraico: mar de Juncos" na 1ª ocorrência do livro (Êx 10.19) |
 | חָזַק / כָּבֵד / קָשָׁה | chazaq/kaved/qashah | endurecer / obstinar(-se) / tornar inflexível | ficar duro / teimoso | Endurecimento do coração de Faraó (Êx 4-14): manter o verbo e o sujeito exatos do hebraico; nota-esquema em Êx 7.3 |
-| עֵדָה | edah | comunidade | comunidade/povo | Distinto de qahal = "assembleia" (Êx 16.3); frequente Êx-Nm |
+| עֵדָה | edah | comunidade | comunidade/povo | Distinto de קָהָל qahal = "assembleia" (Êx 16.3); frequente Êx-Nm |
+| קָהָל | qahal | assembleia | assembleia | Distinto de עֵדָה edah = "comunidade" (Nm 16 usa as duas palavras deliberadamente lado a lado, nota de distinção) |
 | סְגֻלָּה | segullah | tesouro pessoal | tesouro especial | Êx 19.5; Dt 7.6; 14.2; 26.18; Sl 135.4; Ml 3.17 |
 | תְּרוּמָה | terumah | contribuição | contribuição | Ofertas para o santuário (Êx 25.2; 30.13-15; 35-36) |
-| תְּנוּפָה | tenufah | oferta movida | (parafrasear: apresentar/balançar diante do SENHOR) | Nota na 1ª ocorrência do livro (Êx 29.24) |
+| תְּנוּפָה | tenufah | oferta movida | oferta movida | Nota na 1ª ocorrência do livro (Êx 29.24); a prática já consolidada em Lv/Nm mantém o termo fixo nos dois registros em vez de parafrasear |
 | תְּכֵלֶת / אַרְגָּמָן / תוֹלַעַת שָׁנִי | tekhelet/argaman/tolaat shani | fio azul, púrpura e carmesim | fio azul, roxo e vermelho | Ordem sempre a da fonte (Êx 25-39) |
 | יָרֵא / יִרְאָה | yare/yirah | temer / temor | temer / temor | O temor reverente de Deus. Manter "temor/temer"; não achatar para "respeito" ou "medo" quando o objeto é Deus/o SENHOR (Êx 20.20; Jn 1.16; Sl). "Medo" fica para o susto comum |
 | קִדֵּשׁ | qadash (verbo) | consagrar / santificar | consagrar / tornar santo | Verbo, distinto do adjetivo qadosh (santo). Manter a ideia de sagrado / separar para Deus; não "preparar para adorar" (Êx 19.10-23; Sf 1.7) |
@@ -164,6 +165,13 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | שַׁבַּת שַׁבָּתוֹן | shabbat shabbaton | descanso sabático completo | descanso sabático completo | Lv 16.31; 23.3, 32; 25.4; Êx 31.15 |
 | חֻקַּת עוֹלָם | chuqqat olam | estatuto perpétuo | lei para sempre | Fórmula recorrente em Lv (chs. 3, 6, 7, 10, 16, 17, 23, 24); manter idêntica em toda ocorrência, sem variar para "decreto perpétuo" |
 | אִשֶּׁה | ishsheh | oferta queimada | oferta queimada | Lv 1-7; recorrente com olah, minchah, shelamim |
+| מַחְתָּה | machtah | incensário | vasilha de queimar incenso | Lv 10.1; 16.12; Nm 16-17 |
+| בֵּית אָב / בֵּית אָבוֹת | bet av/bet avot | casa paterna | família | Unidade de parentesco nos censos e listas tribais (Nm 1-2, 4, 7, 26, 34, 36) |
+| נָזִיר | nazir | nazireu | pessoa consagrada por voto | Nm 6; voto de separação (não cortar o cabelo, não tocar cadáver, não beber vinho); nota na 1ª ocorrência |
+| חֲצֹצְרוֹת | chatsotserot | trombetas de prata | trombetas de prata | Nm 10; distinto do shofar ("trombeta", chifre de carneiro) |
+| פָּרָה אֲדֻמָּה | parah adumah | vaca vermelha | vaca vermelha | Nm 19, ritual de purificação da impureza por contato com cadáver |
+| מֵי נִדָּה | mei niddah | água da purificação | água que tira a impureza | Nm 19, 31; distinto de נִדָּה niddah = "impureza menstrual" já listado |
+| חֻקַּת מִשְׁפָּט | chuqqat mishpat | estatuto de direito | lei de direito | Nm 27.11; 35.29; distinto de חֻקַּת עוֹלָם chuqqat olam ("estatuto perpétuo") |
 
 ## Novo Testamento (grego)
 
