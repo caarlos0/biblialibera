@@ -4,6 +4,19 @@ All notable changes to the `biblialibera` npm package are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/), and the
 project adheres to [Semantic Versioning](https://semver.org/).
 
+## 0.3.0
+
+### Added
+
+- Portuguese (`pt`) grows by 27 books: the rest of the Pentateuch (Leviticus,
+  Numbers, Deuteronomy), Joshua, Ezra, Nehemiah, Esther, Job, Ecclesiastes,
+  Song of Songs, Lamentations, Hosea, Joel, Amos, Micah, Haggai, Zechariah,
+  Malachi, John, Acts, Romans, 1-2 Corinthians, Galatians, Ephesians,
+  Hebrews, Revelation. 55 books bundled now (up from 28), 21,822 verses per
+  register. The New Testament is complete; 11 Old Testament books remain
+  (Judges, 1-2 Samuel, 1-2 Kings, 1-2 Chronicles, Proverbs, Jeremiah,
+  Ezekiel, Daniel).
+
 ## 0.2.0
 
 ### Added

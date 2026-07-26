@@ -1,6 +1,6 @@
 {
   "name": "biblialibera",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Structured Bible text (formal and simple registers) from the Biblia Libera open translation, one entrypoint per language (biblialibera/pt), plus the original-language source texts (biblialibera/original).",
   "keywords": [
     "bible",
