@@ -6,7 +6,7 @@ status: checked
 
 ## 1
 
-**1** Moisés, servo do SENHOR^[No hebraico, o nome de Deus é YHWH. A tradição das traduções da Bíblia usa SENHOR em letras maiúsculas para representar esse nome.], tinha morrido. Depois disso, o SENHOR falou com Josué, filho de Num, o auxiliar de Moisés. Ele disse:
+**1** Moisés, servo do SENHOR^[No hebraico, o nome de Deus é YHWH. A tradição das traduções da Bíblia usa SENHOR em letras maiúsculas para representar esse nome.], tinha morrido. Depois disso, o SENHOR falou com Josué, filho de Nun, o auxiliar de Moisés. Ele disse:
 
 **2** "Moisés, meu servo, morreu. Agora, levanta-te e atravessa este rio Jordão, tu e todo este povo. Vão para a terra que eu estou dando a eles, aos filhos de Israel.
 
@@ -44,7 +44,7 @@ status: checked
 
 ## 2
 
-**1** Josué, filho de Num, mandou dois homens em segredo, saindo de Sitim, para espiar a terra. Ele disse a eles: "Vão, observem a terra e a cidade de Jericó." Eles foram e entraram na casa de uma prostituta chamada Raabe, e ali passaram a noite.^[No hebraico, o verbo "shakhav" pode ser um jeito educado de falar de relação sexual, mas aqui o contexto mostra que eles só foram passar a noite ali.]
+**1** Josué, filho de Nun, mandou dois homens em segredo, saindo de Sitim, para espiar a terra. Ele disse a eles: "Vão, observem a terra e a cidade de Jericó." Eles foram e entraram na casa de uma prostituta chamada Raabe, e ali passaram a noite.^[No hebraico, o verbo "shakhav" pode ser um jeito educado de falar de relação sexual, mas aqui o contexto mostra que eles só foram passar a noite ali.]
 
 **2** Alguém avisou o rei de Jericó: "Esta noite chegaram aqui homens dos filhos de Israel, para espiar a terra."
 
@@ -88,7 +88,7 @@ status: checked
 
 **22** Eles foram, chegaram à região das montanhas e ficaram lá três dias, até que os perseguidores voltaram. Os perseguidores procuraram por eles por todo o caminho, mas não os encontraram.
 
-**23** Então os dois homens voltaram, desceram da montanha, atravessaram *o rio* e chegaram até Josué, filho de Num. Eles contaram a ele tudo o que tinha acontecido com eles.
+**23** Então os dois homens voltaram, desceram da montanha, atravessaram *o rio* e chegaram até Josué, filho de Nun. Eles contaram a ele tudo o que tinha acontecido com eles.
 
 **24** E disseram a Josué: "Com certeza o SENHOR entregou toda a terra nas nossas mãos; todos os moradores da terra estão desanimados *de medo* diante de nós."
 
@@ -222,7 +222,7 @@ status: checked
 
 **5** E quando os sacerdotes derem um toque longo no chifre de carneiro, assim que vocês ouvirem o som da trombeta, todo o povo vai dar um grande grito de guerra. Aí a muralha da cidade vai cair no lugar onde está, e o povo vai subir, cada um seguindo direto para a frente."
 
-**6** Josué, filho de Num, chamou os sacerdotes e disse a eles: "Peguem a arca da aliança, e que sete sacerdotes levem sete trombetas de chifre de carneiro na frente da arca do SENHOR."
+**6** Josué, filho de Nun, chamou os sacerdotes e disse a eles: "Peguem a arca da aliança, e que sete sacerdotes levem sete trombetas de chifre de carneiro na frente da arca do SENHOR."
 
 **7** E disse ao povo: "Avancem e rodeiem a cidade; e os homens armados passem na frente da arca do SENHOR."
 
@@ -704,7 +704,7 @@ status: checked
 
 ## 14
 
-**1** Estas são as heranças que os filhos de Israel receberam na terra de Canaã. Quem repartiu essa terra foram Eleazar, o sacerdote, Josué, filho de Num, e os chefes das famílias das tribos dos filhos de Israel,
+**1** Estas são as heranças que os filhos de Israel receberam na terra de Canaã. Quem repartiu essa terra foram Eleazar, o sacerdote, Josué, filho de Nun, e os chefes das famílias das tribos dos filhos de Israel,
 
 **2** por sorteio^[Em hebraico, goral. Era uma espécie de sorteio feito diante do SENHOR para decidir qual terra cada tribo receberia.], como herança, do jeito que o SENHOR tinha ordenado por meio de Moisés, para as nove tribos e a meia tribo.
 
@@ -892,7 +892,7 @@ status: checked
 
 **3** Zelofeade, filho de Hefer, filho de Gileade, filho de Maquir, filho de Manassés, não teve filhos homens, só filhas. Estes são os nomes das suas filhas: Macla, Noa, Hogla, Milca e Tirza.
 
-**4** Elas se apresentaram diante de Eleazar, o sacerdote, diante de Josué, filho de Num, e diante dos chefes, e disseram: "O SENHOR ordenou a Moisés que nos desse herança entre os nossos irmãos." Então, conforme a ordem do SENHOR, Josué deu a elas herança entre os irmãos do pai delas.
+**4** Elas se apresentaram diante de Eleazar, o sacerdote, diante de Josué, filho de Nun, e diante dos chefes, e disseram: "O SENHOR ordenou a Moisés que nos desse herança entre os nossos irmãos." Então, conforme a ordem do SENHOR, Josué deu a elas herança entre os irmãos do pai delas.
 
 **5** Couberam a Manassés dez partes, além da terra de Gileade e de Basã, que ficam do outro lado do Jordão,
 
@@ -1078,11 +1078,11 @@ status: checked
 
 **48** Essa foi a herança da tribo dos filhos de Dã, segundo os seus clãs: essas cidades com as suas aldeias.
 
-**49** Quando os filhos de Israel terminaram de repartir a terra, dividindo-a conforme as suas fronteiras, eles deram a Josué, filho de Num, uma herança no meio deles.
+**49** Quando os filhos de Israel terminaram de repartir a terra, dividindo-a conforme as suas fronteiras, eles deram a Josué, filho de Nun, uma herança no meio deles.
 
 **50** Por ordem do SENHOR, deram a ele a cidade que ele pediu, Timnate-Sera, na região montanhosa de Efraim. Josué reconstruiu a cidade e passou a morar nela.
 
-**51** Estas são as heranças que Eleazar, o sacerdote, Josué, filho de Num, e os chefes de família das tribos de Israel repartiram por sorteio em Siló, diante do SENHOR, na entrada da tenda do encontro. Assim eles terminaram de dividir a terra.
+**51** Estas são as heranças que Eleazar, o sacerdote, Josué, filho de Nun, e os chefes de família das tribos de Israel repartiram por sorteio em Siló, diante do SENHOR, na entrada da tenda do encontro. Assim eles terminaram de dividir a terra.
 
 ## 20
 
@@ -1106,7 +1106,7 @@ status: checked
 
 ## 21
 
-**1** Os chefes de família dos levitas foram falar com Eleazar, o sacerdote, com Josué, filho de Num, e com os chefes de família das tribos de Israel.
+**1** Os chefes de família dos levitas foram falar com Eleazar, o sacerdote, com Josué, filho de Nun, e com os chefes de família das tribos de Israel.
 
 **2** Eles falaram com eles em Siló, na terra de Canaã: "O SENHOR ordenou por meio de Moisés que nos dessem cidades para morar, com os campos ao redor delas^[Em hebraico, migrash: a área aberta ao redor da cidade, usada para o gado.] para os nossos animais."
 
@@ -1358,7 +1358,7 @@ status: checked
 
 **28** Depois Josué despediu o povo, cada um para a sua herança.
 
-**29** Depois disso, Josué, filho de Num, servo do SENHOR, morreu com cento e dez anos de idade.
+**29** Depois disso, Josué, filho de Nun, servo do SENHOR, morreu com cento e dez anos de idade.
 
 **30** Ele foi sepultado na sua própria herança, em Timnate-Sera, na região montanhosa de Efraim, ao norte do monte Gaás.
 

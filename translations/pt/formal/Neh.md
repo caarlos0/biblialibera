@@ -444,7 +444,7 @@ status: checked
 
 **16** O povo saiu, trouxe os ramos e fez cabanas para si, cada um sobre o seu terraço, nos seus pátios, nos pátios da casa de Deus, na praça da porta das Águas e na praça da porta de Efraim.
 
-**17** Toda a assembleia dos que haviam voltado do cativeiro fez cabanas e morou nelas. Desde os dias de Jesua, filho de Num,^[Josué, o sucessor de Moisés; aqui o hebraico traz a forma abreviada do nome, Jesua.] os filhos de Israel não tinham feito assim até aquele dia. E houve uma alegria muito grande.
+**17** Toda a assembleia dos que haviam voltado do cativeiro fez cabanas e morou nelas. Desde os dias de Jesua, filho de Nun,^[Josué, o sucessor de Moisés; aqui o hebraico traz a forma abreviada do nome, Jesua.] os filhos de Israel não tinham feito assim até aquele dia. E houve uma alegria muito grande.
 
 **18** E leram no livro da lei de Deus dia após dia, desde o primeiro dia até o último. Celebraram a festa durante sete dias e, no oitavo dia, houve uma assembleia solene, conforme a norma.
 

@@ -920,7 +920,7 @@ status: checked
 
 **27** Um jovem correu e avisou a Moisés: "Eldade e Medade estão profetizando no acampamento."
 
-**28** Josué, filho de Num, servidor de Moisés desde a juventude,^[Hebraico: mibbechurav, "desde a sua juventude" ou "dentre os seus jovens escolhidos".] tomou a palavra e disse: "Meu senhor Moisés, proíba-os!"
+**28** Josué, filho de Nun, servidor de Moisés desde a juventude,^[Hebraico: mibbechurav, "desde a sua juventude" ou "dentre os seus jovens escolhidos".] tomou a palavra e disse: "Meu senhor Moisés, proíba-os!"
 
 **29** Mas Moisés lhe respondeu: "Você está com ciúmes por mim? Quem dera todo o povo do SENHOR fosse profeta, e o SENHOR pusesse sobre eles o seu espírito!"
 
@@ -986,7 +986,7 @@ status: checked
 
 **7** da tribo de Issacar, Igal, filho de José;
 
-**8** da tribo de Efraim, Oseias, filho de Num;
+**8** da tribo de Efraim, Oseias, filho de Nun;
 
 **9** da tribo de Benjamim, Palti, filho de Rafu;
 
@@ -1002,7 +1002,7 @@ status: checked
 
 **15** da tribo de Gade, Geuel, filho de Maqui.
 
-**16** Estes são os nomes dos homens que Moisés enviou para explorar a terra. E Moisés deu a Oseias, filho de Num, o nome de Josué.^[Oseias significa "salvação"; Josué, em hebraico Yehoshua, significa "o SENHOR salva".]
+**16** Estes são os nomes dos homens que Moisés enviou para explorar a terra. E Moisés deu a Oseias, filho de Nun, o nome de Josué.^[Oseias significa "salvação"; Josué, em hebraico Yehoshua, significa "o SENHOR salva".]
 
 **17** Moisés os enviou para explorar a terra de Canaã e lhes disse: "Subam por aqui, pelo Neguebe, e depois subam à região montanhosa.
 
@@ -1050,7 +1050,7 @@ status: checked
 
 **5** Moisés e Arão se prostraram com o rosto em terra diante de toda a assembleia da comunidade dos filhos de Israel.
 
-**6** Josué, filho de Num, e Calebe, filho de Jefoné, que estavam entre os que exploraram a terra, rasgaram as suas roupas
+**6** Josué, filho de Nun, e Calebe, filho de Jefoné, que estavam entre os que exploraram a terra, rasgaram as suas roupas
 
 **7** e disseram a toda a comunidade dos filhos de Israel: "A terra pela qual passamos para explorá-la é uma terra muito, muito boa.
 
@@ -1098,7 +1098,7 @@ status: checked
 
 **29** Neste deserto cairão os cadáveres de vocês: todos os que foram recenseados, segundo o número de vocês, de vinte anos para cima, todos os que murmuraram contra mim.
 
-**30** Nenhum de vocês entrará na terra em que jurei, de mão levantada,^[Hebraico: "levantei a minha mão", gesto que acompanhava o juramento.] fazê-los habitar, exceto Calebe, filho de Jefoné, e Josué, filho de Num.
+**30** Nenhum de vocês entrará na terra em que jurei, de mão levantada,^[Hebraico: "levantei a minha mão", gesto que acompanhava o juramento.] fazê-los habitar, exceto Calebe, filho de Jefoné, e Josué, filho de Nun.
 
 **31** Mas as suas crianças, das quais vocês disseram que se tornariam presa *do inimigo*, eu as farei entrar, e elas conhecerão a terra que vocês rejeitaram.
 
@@ -1114,7 +1114,7 @@ status: checked
 
 **37** esses homens, que espalharam o relato maldoso sobre a terra, morreram de uma praga diante do SENHOR.
 
-**38** Mas Josué, filho de Num, e Calebe, filho de Jefoné, permaneceram vivos dentre aqueles homens que tinham ido explorar a terra.
+**38** Mas Josué, filho de Nun, e Calebe, filho de Jefoné, permaneceram vivos dentre aqueles homens que tinham ido explorar a terra.
 
 **39** Moisés falou essas palavras a todos os filhos de Israel, e o povo ficou em grande luto.
 
@@ -1956,7 +1956,7 @@ status: checked
 
 **64** Entre esses não havia nenhum dos que foram contados por Moisés e por Arão, o sacerdote, quando contaram os filhos de Israel no deserto do Sinai,
 
-**65** porque o SENHOR dissera a respeito deles: "Certamente morrerão no deserto." E não restou nenhum deles, exceto Calebe, filho de Jefoné, e Josué, filho de Num.
+**65** porque o SENHOR dissera a respeito deles: "Certamente morrerão no deserto." E não restou nenhum deles, exceto Calebe, filho de Jefoné, e Josué, filho de Nun.
 
 ## 27
 
@@ -1994,7 +1994,7 @@ status: checked
 
 **17** que saia à frente deles e volte à frente deles, que os faça sair e os faça entrar, para que a comunidade do SENHOR não seja como ovelhas que não têm pastor."
 
-**18** O SENHOR disse a Moisés: "Toma Josué, filho de Num, homem em quem há espírito, e impõe-lhe a tua mão.
+**18** O SENHOR disse a Moisés: "Toma Josué, filho de Nun, homem em quem há espírito, e impõe-lhe a tua mão.
 
 **19** Apresenta-o diante de Eleazar, o sacerdote, e diante de toda a comunidade, e o encarregarás *da missão* à vista deles.
 
@@ -2320,7 +2320,7 @@ status: checked
 
 **11** 'Os homens que subiram do Egito, de vinte anos para cima, não verão a terra que jurei dar a Abraão, a Isaque e a Jacó, porque não me seguiram plenamente^[Literalmente: "não se encheram atrás de mim": expressão hebraica para a lealdade completa.],
 
-**12** exceto Calebe, filho de Jefoné, o quenezeu, e Josué, filho de Num, porque estes seguiram plenamente o SENHOR.'
+**12** exceto Calebe, filho de Jefoné, o quenezeu, e Josué, filho de Nun, porque estes seguiram plenamente o SENHOR.'
 
 **13** A ira do SENHOR se acendeu contra Israel, e ele os fez andar errantes pelo deserto durante quarenta anos, até acabar toda a geração que tinha feito o mal aos olhos do SENHOR.
 
@@ -2352,7 +2352,7 @@ status: checked
 
 **27** e os teus servos, todos os que estiverem armados para o exército, atravessarão diante do SENHOR para a guerra, como o meu senhor está dizendo."
 
-**28** Então Moisés deu ordens a respeito deles a Eleazar, o sacerdote, a Josué, filho de Num, e aos chefes de família das tribos dos filhos de Israel.
+**28** Então Moisés deu ordens a respeito deles a Eleazar, o sacerdote, a Josué, filho de Nun, e aos chefes de família das tribos dos filhos de Israel.
 
 **29** Moisés lhes disse: "Se os filhos de Gade e os filhos de Rúben atravessarem o Jordão com vocês, todos armados para a guerra diante do SENHOR, e a terra for subjugada diante de vocês, então lhes darão a terra de Gileade em propriedade.
 
@@ -2530,7 +2530,7 @@ status: checked
 
 **16** O SENHOR falou a Moisés:
 
-**17** "Estes são os nomes dos homens que repartirão a terra entre vocês por herança: Eleazar, o sacerdote, e Josué, filho de Num.
+**17** "Estes são os nomes dos homens que repartirão a terra entre vocês por herança: Eleazar, o sacerdote, e Josué, filho de Nun.
 
 **18** Vocês tomarão também um líder de cada tribo, para repartir a terra por herança.
 

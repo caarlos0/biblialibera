@@ -1972,7 +1972,7 @@ status: checked
 
 **10** Todo o povo via a coluna de nuvem parada à entrada da tenda; então todo o povo se levantava, e cada um se prostrava à entrada da sua própria tenda.
 
-**11** O SENHOR falava com Moisés face a face, como um homem fala com o seu amigo. Depois Moisés voltava ao acampamento, mas o seu auxiliar, o jovem Josué, filho de Num, não se afastava do interior da tenda.
+**11** O SENHOR falava com Moisés face a face, como um homem fala com o seu amigo. Depois Moisés voltava ao acampamento, mas o seu auxiliar, o jovem Josué, filho de Nun, não se afastava do interior da tenda.
 
 **12** Moisés disse ao SENHOR: "Vê, tu me dizes: 'Farás este povo subir', mas não me fizeste saber quem enviarás comigo. E tu disseste: 'Eu te conheço pelo nome, e encontraste favor aos meus olhos.'
 
