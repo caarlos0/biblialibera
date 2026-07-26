@@ -1968,7 +1968,7 @@ status: checked
 
 **4** Por que o nome do nosso pai vai desaparecer do seu clã, só porque ele não teve filho homem? Dê a nós também uma parte de terra^[No hebraico, essa palavra ("achuzzah") é diferente da palavra usada para "herança" ("nachalah"); o v. 7 usa as duas juntas.] entre os irmãos do nosso pai."
 
-**5** Moisés levou o caso delas^[Nesse ponto, a cópia do texto hebraico usada aqui está incompleta; só sobrou o final de uma palavra. A leitura mais aceita é "o caso delas".] diante do SENHOR.
+**5** Moisés levou o caso delas diante do SENHOR.
 
 **6** E o SENHOR disse a Moisés:
 

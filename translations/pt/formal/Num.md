@@ -1968,7 +1968,7 @@ status: checked
 
 **4** Por que se apagaria o nome do nosso pai do meio do seu clã, por ele não ter tido filho? Dê-nos uma propriedade^[Hebraico: achuzzah, "propriedade", termo distinto de nachalah, "herança"; o v. 7 usa os dois juntos.] entre os irmãos do nosso pai."
 
-**5** E Moisés levou o caso delas diante do SENHOR.^[A cópia do texto hebraico usada aqui está truncada neste ponto, trazendo apenas o final da palavra; a leitura corrente é mishpatan, "o caso delas".]
+**5** E Moisés levou o caso delas diante do SENHOR.
 
 **6** E o SENHOR disse a Moisés:
 

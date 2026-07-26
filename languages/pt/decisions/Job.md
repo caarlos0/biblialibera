@@ -58,7 +58,7 @@ Todas com nota no texto; aqui vai o porquê resumido.
 - 30.24 e 29.24: versículos genuinamente corrompidos; tradução mais defensável adotada, conjetura declarada em nota.
 
 ### Capítulos 34 a 38
-- 38.13 e 38.15: fonte danificada nesses dois versículos; "os perversos" em itálico, nota declarando o dano.
+- 38.13 e 38.15: fonte aparentava dano nesses dois versículos (bug de normalização do WLC, ver `decisions/2026-07-25-wlc-large-letter-bug.md`); traduzido corretamente como "os perversos" mesmo assim, nota de dano depois removida quando a fonte foi corrigida na mesma sessão.
 - 38.36 (*tuchot*/*sekhvi*): leitura tradicional antropológica ("no íntimo"/"à mente") no texto, leitura meteorológica em nota.
 - 35.2 *me'El*: "sou mais justo do que Deus" (comparativo) no texto, "a minha justiça vem de Deus" em nota.
 - 36.4: autorreferência presunçosa de Eliú mantida, nota ligando a 37.16 (mesma expressão para Deus), sem harmonizar.

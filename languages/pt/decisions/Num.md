@@ -16,7 +16,7 @@ montagem + auditoria em 2 escopos (caps. 1-18, caps. 19-36).
 
 ## Achados fora do escopo deste lote (reportados, não corrigidos)
 
-- **27.5**: a fonte `sources/wlc/Num.txt` está truncada neste versículo (`אֶת־ן` em vez de `אֶת־מִשְׁפָּטָן`, "o caso delas"). O tradutor já traduziu pelo sentido corrente e anotou o dano da cópia; vale conferir a integridade do arquivo-fonte no repositório.
+- **27.5**: era um bug de normalização do WLC (não um erro de tradução), corrigido na mesma sessão — ver `decisions/2026-07-25-wlc-large-letter-bug.md`. O tradutor já tinha traduzido corretamente ("o caso delas", mishpatan) mesmo com a fonte truncada; a nota de dano foi removida depois que a fonte foi corrigida.
 - **"Josué, filho de Num"**: o hebraico בִּן־נוּן translitera "Nun" (נוּן: nun-vav-nun), não "Num". A grafia "Num" já está consolidada em Êxodo, Números, Josué e Neemias, nos dois registros (25+ ocorrências), provavelmente desde a primeira tradução (Êxodo) e repetida por consistência daí em diante. Corrigir exigiria tocar quatro livros já com `status: verificado`; reportado ao usuário para decisão, não corrigido neste lote.
 - **Seom vs. Siom** (Nm 21 e ss.): o tradutor notou que Josué já usa as duas grafias para o mesmo rei amorreu (Js 13.10, 21, 27 = "Siom"; Js 2.10; 9.10; 12.2, 5 = "Seom"), uma inconsistência pré-existente em Josué. Usei "Seom" em Números por ser a forma majoritária em Josué; a correção da minoria ("Siom" → "Seom") em Josué fica para um lote futuro.
 

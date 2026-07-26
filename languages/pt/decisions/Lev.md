@@ -32,7 +32,7 @@ Todas com nota no texto; aqui vai o porquê resumido.
 - 13.3 e todo o cap. 13: os piéis *timme/tihar* traduzidos como declarativos ("declarará impuro/puro"): o sacerdote constata, não causa, a condição.
 - 13.47-59: a mesma expressão *nega tsaraat* rendida "mofo" em tecido/couro, com nota explícita em 13.47 apontando a identidade lexical com "doença de pele" dos vv. 1-46.
 - 10.3 *biqrovai eqqadesh*: "Naqueles que se aproximam de mim eu me mostrarei santo", com nota da leitura alternativa ("por meio dos que estão perto de mim serei tratado como santo"); a escolha decide a teologia da morte de Nadabe e Abiú.
-- 11.42: a fonte WLC deste repositório traz o texto danificado (`עַל־וֹ`, sem גָּח); traduzido "sobre o ventre" (*gachon*) com nota do dano e do vav grande da tradição escribal.
+- 11.42: a fonte trazia o texto truncado (`עַל־וֹ`, sem גָּח) por um bug de normalização do WLC (corrigido na mesma sessão, ver `decisions/2026-07-25-wlc-large-letter-bug.md`); traduzido corretamente "sobre o ventre" (*gachon*) mesmo assim, nota do dano removida depois da correção da fonte, nota do vav grande da tradição escribal mantida.
 - 10.9: Deus falando a Arão (destinatário singular) = "tu" integral por toda a instrução, conforme o guia de estilo.
 
 ### Capítulos 14 a 18 (purificação, Dia da Expiação, leis sexuais)

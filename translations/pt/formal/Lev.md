@@ -612,7 +612,7 @@ status: checked
 
 **41** Todo animal que fervilha sobre a terra é repugnante; não será comido.
 
-**42** Tudo o que anda sobre o ventre,^[A palavra hebraica é gachon, "ventre"; ela chegou danificada à fonte usada. Na tradição escribal, o vav dessa palavra é escrito em tamanho maior, por ser tida como a letra central da Torá.] tudo o que anda sobre quatro patas e tudo o que tem muitos pés, entre os animais que fervilham sobre a terra, vocês não comerão, porque são repugnantes.
+**42** Tudo o que anda sobre o ventre,^[A palavra hebraica é gachon, "ventre". Na tradição escribal, o vav dessa palavra é escrito em tamanho maior, por ser tida como a letra central da Torá.] tudo o que anda sobre quatro patas e tudo o que tem muitos pés, entre os animais que fervilham sobre a terra, vocês não comerão, porque são repugnantes.
 
 **43** Não tornem repugnantes a si mesmos com nenhum animal que fervilha; não se contaminem com eles, para não ficarem impuros por causa deles.
 

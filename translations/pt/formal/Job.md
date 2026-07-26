@@ -1952,11 +1952,11 @@ status: checked
 
 **12** Alguma vez, na tua vida, deste ordem à manhã ou indicaste à aurora o seu lugar,
 
-**13** para que ela agarrasse as extremidades da terra e dela sacudisse *os perversos*?^[Neste ponto o texto hebraico da fonte usada está danificado; a leitura corrente do Texto Massorético traz 'os perversos', adotada aqui e também no v. 15.]
+**13** para que ela agarrasse as extremidades da terra e dela sacudisse os perversos?
 
 **14** *A terra* se transforma como o barro sob o selo, e tudo nela se destaca como as dobras de uma veste.
 
-**15** *Aos perversos* é negada a sua luz, e o braço já levantado se quebra.
+**15** Aos perversos é negada a sua luz, e o braço já levantado se quebra.
 
 **16** Chegaste até as nascentes do mar ou caminhaste pelas profundezas do abismo?
 

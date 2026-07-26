@@ -612,7 +612,7 @@ status: checked
 
 **41** Todo animal que se move em grupo sobre a terra é repugnante; não será comido.
 
-**42** Tudo o que anda de barriga no chão,^[A palavra hebraica é gachon, "barriga". Ela chegou danificada até o texto que usamos: na tradição dos escribas, a letra vav dessa palavra é escrita maior, por ser considerada a letra do meio de toda a Torá.] tudo que anda sobre quatro patas e tudo que tem muitas pernas, entre os animais que se movem em grupo sobre a terra, vocês não vão comer, porque são repugnantes.
+**42** Tudo o que anda de barriga no chão,^[A palavra hebraica é gachon, "barriga". Na tradição dos escribas, a letra vav dessa palavra é escrita maior, por ser considerada a letra do meio de toda a Torá.] tudo que anda sobre quatro patas e tudo que tem muitas pernas, entre os animais que se movem em grupo sobre a terra, vocês não vão comer, porque são repugnantes.
 
 **43** Não se tornem repugnantes com nenhum animal que se move em grupo; não se sujem com eles, para não ficarem impuros por causa deles.
 

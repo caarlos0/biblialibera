@@ -19,6 +19,10 @@ function extractVerseText(verseXml) {
   // Unwrap qere readings from their variant notes, then drop any other note content.
   xml = xml.replace(/<note type="variant"><catchWord>[^<]*<\/catchWord><rdg type="x-qere">(.*?)<\/rdg><\/note>/g, '$1');
   xml = xml.replace(/<note[^>]*>.*?<\/note>/g, '');
+  // Unwrap letter-level Masoretic annotations (large/small/suspended letters) nested
+  // inside <w> elements; otherwise the enclosing <w> fails to match below and the
+  // whole word is silently dropped (e.g. the large nun in Num 27:5's mishpatan).
+  xml = xml.replace(/<seg type="x-(?:large|small|suspended)">([^<]*)<\/seg>/g, '$1');
 
   const tokens = [];
   const re = /<w [^>]*>([^<]*)<\/w>|<seg type="([^"]+)">([^<]*)<\/seg>/g;
