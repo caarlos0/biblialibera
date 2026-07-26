@@ -20,7 +20,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | קָדוֹשׁ | qadosh | santo | santo/separado para Deus | |
 | שְׁאוֹל | sheol | Sheol | mundo dos mortos | formal mantém com nota na 1ª ocorrência |
 | רוּחַ | ruach | espírito/Espírito | espírito/Espírito | Manter "espírito" nos dois registros; não achatar para "ânimo", "coragem" ou "coração". Nota quando "vento/sopro" for possível |
-| גֹּאֵל | goel | resgatador | aquele que resgata | Como título divino (Is 41.14; 43.14; 44.6, 24; 47.4; 49.7, 26; 54.5, 8; 59.20; 60.16; 63.16): "Resgatador" maiúsculo nos dois registros. Em Jó 19.25 o referente é disputado (Deus? um defensor celestial distinto? o próprio testemunho de Jó?): manter "o meu Resgatador" maiúsculo com nota expondo a disputa, sem resolver |
+| גֹּאֵל | goel | resgatador | aquele que resgata | Como título divino (Is 41.14; 43.14; 44.6, 24; 47.4; 49.7, 26; 54.5, 8; 59.20; 60.16; 63.16): "Resgatador" maiúsculo nos dois registros. Em Jó 19.25 o referente é disputado (Deus? um defensor celestial distinto? o próprio testemunho de Jó?): manter "o meu Resgatador" maiúsculo com nota expondo a disputa, sem resolver. Em Lv 25.25-26, 48-49, sentido de parentesco: o parente que resgata terra ou pessoa vendida por dívida; minúsculo, nota de distinção do título divino e do גֹּאֵל הַדָּם (vingador do sangue) na 1ª ocorrência do livro |
 | מָנָה | manah | designar | mandar | Providência divina; em Jonas, Deus "designa" peixe, planta, verme e vento |
 | חוּס | chus | ter pena | ter pena | Compaixão que poupa (Jonas 4.10-11) |
 | נִחַם | nacham | arrepender-se | mudar de ideia | Aplicado a Deus é "desistir do que anunciara"; quando é pesar por algo já feito (Gn 6.6), "arrepender-se" nos dois registros, com nota; nota quando necessário |
@@ -151,6 +151,19 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | בְּהֵמוֹת | behemot | Beemote | Beemote | Jó 40.15-24; transliterado, maiúsculo como nome próprio; nota na 1ª ocorrência sobre o debate entre hipopótamo e figura mitológica do caos |
 | לִוְיָתָן | livyatan | Leviatã | Leviatã | Jó 3.8 (1ª ocorrência do livro) e 40.25-41.26 (numeração hebraica 41.1-26); transliterado, maiúsculo; nota sobre crocodilo vs. monstro do caos e sobre a numeração divergente entre hebraico e traduções |
 | רְאֵם | reem | boi selvagem | boi selvagem | Jó 39.9-12; nunca "unicórnio" |
+| חַטָּאת | chatat | oferta pelo pecado | oferta pelo pecado | Lv 4-6 e recorrente no livro; mesma forma nos dois registros |
+| אָשָׁם | asham | oferta pela culpa | oferta pela culpa | Distinto de chatat (Lv 5-7); nota na 1ª ocorrência expondo a sobreposição com chatat em Lv 5.6-19 |
+| קָרְבָּן | qorban | oferta | oferta | Termo genérico que abre Lv 1-7, guarda-chuva sobre os tipos específicos (olah, minchah, shelamim, chatat, asham); nota na 1ª ocorrência do livro |
+| זֶבַח (sozinho) | zevach | sacrifício | sacrifício | Distinto de זֶבַח שְׁלָמִים zevach shelamim, já listado como "sacrifícios de comunhão"/"ofertas de paz" |
+| כִּפֶּר | kapar (verbo) | fazer expiação | fazer expiação | Mesma forma nos dois registros; יוֹם הַכִּפֻּרִים yom hakippurim (Lv 16; 23) = "Dia da Expiação" |
+| טָמֵא / טָהוֹר | tamei/tahor | impuro / puro | impuro / puro | Sentido ritual, não moral; nota na 1ª ocorrência do livro (Lv 11) |
+| נִדָּה | niddah | impureza menstrual | período menstrual | Lv 12, 15, 18, 20; também Ez, onde o sentido é figurado (nota quando aplicável) |
+| צָרַעַת | tsaraat | doença de pele | doença de pele | Categoria ritual mais ampla que a lepra/hanseníase moderna (Lv 13); a MESMA palavra também cobre mofo em tecido/couro/casa (Lv 13.47-59; 14.34-57), traduzido "mofo" nesses casos com nota ligando à mesma palavra hebraica. Nunca "lepra" sem nota |
+| עֲזָאזֵל | Azazel | Azazel | Azazel | Lv 16; transliterado, nota sobre o sentido incerto (nome de lugar, demônio do deserto, ou o bode em si) |
+| יוֹבֵל | yovel | jubileu | jubileu | Lv 25; 27.17-24; nota etimológica na 1ª ocorrência |
+| שַׁבַּת שַׁבָּתוֹן | shabbat shabbaton | descanso sabático completo | descanso sabático completo | Lv 16.31; 23.3, 32; 25.4; Êx 31.15 |
+| חֻקַּת עוֹלָם | chuqqat olam | estatuto perpétuo | lei para sempre | Fórmula recorrente em Lv (chs. 3, 6, 7, 10, 16, 17, 23, 24); manter idêntica em toda ocorrência, sem variar para "decreto perpétuo" |
+| אִשֶּׁה | ishsheh | oferta queimada | oferta queimada | Lv 1-7; recorrente com olah, minchah, shelamim |
 
 ## Novo Testamento (grego)
 
