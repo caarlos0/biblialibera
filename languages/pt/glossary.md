@@ -235,6 +235,24 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | שָׁלִישׁ | shalish | oficial | oficial | Oficial de alta patente, de origem ligada ao terceiro homem do carro de guerra (2Sm 23.8; 2Rs 7.2); nota na 1ª ocorrência do livro |
 | גֹּרֶן | goren | eira | eira | Terreiro batido onde se debulha o cereal (2Sm 6.6; 24.16-24); nota na 1ª ocorrência do livro |
 | מַגֵּפָה | magefah | praga | praga | Castigo enviado por Deus que atinge o povo (2Sm 24.21, 25) |
+| בָּמוֹת | bamot | os altos | os locais de culto nos montes | Santuários locais fora do templo de Jerusalém, em geral em elevações; espinha dorsal da avaliação dos reis em 1-2 Reis; nota na 1ª ocorrência do livro |
+| אֲשֵׁרָה | asherah | o poste sagrado | o poste sagrado | Poste de culto ligado à deusa Aserá; nota na 1ª ocorrência do livro. Quando o hebraico designa a própria deusa, "Aserá" |
+| בְּנֵי הַנְּבִיאִים | bnei hanevi'im | os filhos dos profetas | o grupo dos profetas | Comunidade de profetas em torno de Elias e Eliseu (2Rs 2; 4; 6; 9), não filhos literais; nota na 1ª ocorrência do livro |
+| אוֹב / יִדְּעֹנִי | ov / yidde'oni | os que evocam os mortos / os adivinhos | os que chamam os mortos / os adivinhos | Lv 19.31; 20.6, 27; Dt 18.11; 2Rs 21.6; 23.24; nota de que a distinção exata entre os dois termos é incerta |
+| צְבָא הַשָּׁמַיִם | tseva hashamayim | o exército do céu | o exército do céu | Os astros como objeto de culto (2Rs 17.16; 21.3-5; 23.4-5); distinto de YHWH tsevaot |
+| עַם הָאָרֶץ | am ha'arets | o povo da terra | o povo da terra | Nos livros dos Reis, o corpo de cidadãos livres de Judá que age politicamente (2Rs 11.14-20; 21.24; 23.30) |
+| שָׁלִישׁ | shalish | oficial | oficial de alta patente | Literalmente "o terceiro (do carro)"; o oficial em cuja mão o rei se apoia (2Rs 7.2, 17, 19; 9.25; 15.25) |
+| גְּבִירָה | gevirah | a rainha-mãe | a rainha-mãe | Cargo de corte, a mãe do rei reinante (1Rs 15.13; 2Rs 10.13; Jr 13.18) |
+| רָצִים | ratsim | os corredores | os guardas que corriam | Guarda de escolta do rei (1Rs 14.27-28; 2Rs 10.25; 11.4-19) |
+| רַב־טַבָּחִים | rav-tabbachim | comandante da guarda | comandante da guarda | Literalmente "chefe dos carniceiros"; título babilônico (2Rs 25.8-20; Jr 39; Gn 37.36) |
+| גְּדוּד | gedud | bando | bando (de saqueadores) | Grupo armado de assalto, não exército regular (2Rs 5.2; 6.23; 13.20-21; 24.2) |
+| מְצֹרָע | metsora | com doença de pele | com uma doença de pele | Particípio de tsaraat aplicado a pessoa (2Rs 5; 7.3, 8; 15.5); nunca "leproso" sem nota |
+| בֵּית הַבָּמוֹת | bet habamot | casa dos altos | templo dos locais de culto nos montes | Santuário construído, distinto do bamah a céu aberto (2Rs 17.29, 32) |
+| מוֹשִׁיעַ | moshia | libertador | aquele que liberta | Quem salva o povo de um opressor (2Rs 13.5; Jz 3.9, 15); a raiz é a de "salvar" |
+| עֹנֶשׁ | onesh | multa | multa | Indenização imposta ao vencido (2Rs 23.33) |
+| מְכֹנוֹת | mekhonot | os suportes | os carrinhos de apoio | Bases móveis sobre rodas que sustentavam as bacias do templo (1Rs 7.27-37; 2Rs 25.13, 16) |
+| כֹּתֶרֶת | koteret | capitel | a peça de cima da coluna | Remate das colunas do templo (1Rs 7.16-20; 2Rs 25.17) |
+| סֵפֶר דִּבְרֵי הַיָּמִים | sefer divrei hayamim | o Livro dos Anais dos Reis de Israel/Judá | o Livro dos Anais dos Reis de Israel/Judá | Registros oficiais da corte, não o livro bíblico de Crônicas; nota na 1ª ocorrência do livro. O formal mantém a pergunta retórica do hebraico, o simple a converte em afirmação com nota |
 
 ## Novo Testamento (grego)
 
