@@ -147,3 +147,23 @@ estão resolvidas na tabela de consolidação acima. Nenhuma sinalização produ
 importação de emenda ou de leitura da Septuaginta: onde a tradução diverge das
 três referências de auditoria (BSB, Riveduta 1927, TB 1917) por seguir o MT
 duro, a divergência é correta por política e está anotada no texto.
+
+## Revisão pós-lote: tratamento pronominal e glossário (2026-08-03)
+
+Revisão independente desta PR: auditoria de sentido por amostragem nos dois
+registros contra a fonte e as referências públicas (BSB, Riveduta 1927, TB 1917),
+mais varredura mecânica comparando os dois registros versículo a versículo.
+Nenhum erro de sentido de severidade alta. Todas as correções abaixo são no
+registro simple; o formal estava correto em todos os pontos.
+
+- **Tratamento pronominal (2 versículos).** Deus falando a
+  destinatário singular, ou alguém falando com Deus, com "você" ou 3ª pessoa
+  contra a regra do "tu" integral do guia de estilo: 31.10; 33.10.
+- **Imperativos (24 ocorrências).** Imperativo de "você" ("Diga", "Vá",
+  "Profetize", "Ouça") passado à 2ª pessoa do singular dentro da mesma fala
+  divina a destinatário singular: 11.16; 11.17; 12.23; 12.28; 20.5; 20.30; 21.2; 21.3; 21.7; 21.14; 21.19; 21.33; 22.6; 22.24; 28.2; 28.22; 29.3; 30.2; 31.2; 33.2; 33.11; 33.12; 35.3.
+- **33.12.** tsaddiq devolvido a "justo", conforme o glossário e o uso do capítulo 18.
+- **33.13.** tsaddiq devolvido a "justo", conforme o glossário e o uso do capítulo 18.
+- **33.18.** tsaddiq devolvido a "justo", conforme o glossário e o uso do capítulo 18.
+
+Observação: 31.10 é o caso mais grave do livro nesta revisão: o simple narrava em 3ª pessoa ("ele cresceu tanto") onde o hebraico e a própria nota do versículo trazem a 2ª pessoa.

@@ -438,9 +438,9 @@ status: checked
 
 **15** "Filho do homem, os teus irmãos, os teus irmãos, os homens do teu próprio resgate,^[No hebraico, *anshei ge'ullatekha*, 'os homens do teu resgate': os parentes a quem cabia o dever de resgatar a terra e a pessoa da família em dificuldade. São os companheiros de exílio do profeta.] e toda a casa de Israel, são aqueles a quem os habitantes de Jerusalém disseram: 'Fiquem longe do SENHOR; a nós é que esta terra foi dada em posse.'^[O hebraico também permite a leitura 'eles se afastaram do SENHOR', como afirmação sobre os exilados, e não como ordem dirigida a eles.]
 
-**16** Por isso, diga: Assim diz o Senhor DEUS: Eu os mandei para longe, para o meio das nações. Eu os espalhei pelas terras. Mas mesmo assim eu tenho sido um lugar santo para eles, ainda que de forma pequena, nas terras para onde foram.^[No hebraico, *miqdash me'at*, expressão que pode ter mais de um sentido: 'um santuário pequeno', 'um santuário em pequena medida' ou 'por pouco tempo'. O contraste é com o templo de Jerusalém, de onde a glória acaba de sair.]
+**16** Por isso, diz: Assim diz o Senhor DEUS: Eu os mandei para longe, para o meio das nações. Eu os espalhei pelas terras. Mas mesmo assim eu tenho sido um lugar santo para eles, ainda que de forma pequena, nas terras para onde foram.^[No hebraico, *miqdash me'at*, expressão que pode ter mais de um sentido: 'um santuário pequeno', 'um santuário em pequena medida' ou 'por pouco tempo'. O contraste é com o templo de Jerusalém, de onde a glória acaba de sair.]
 
-**17** Por isso, diga: Assim diz o Senhor DEUS: Eu vou reunir vocês dentre os povos e ajuntá-los das terras para onde foram dispersos. Vou dar a vocês a terra de Israel.
+**17** Por isso, diz: Assim diz o Senhor DEUS: Eu vou reunir vocês dentre os povos e ajuntá-los das terras para onde foram dispersos. Vou dar a vocês a terra de Israel.
 
 **18** Eles vão chegar lá e tirar de lá todas as coisas nojentas e todas as práticas que o SENHOR odeia.
 
@@ -504,7 +504,7 @@ status: checked
 
 **22** "Filho do homem, que ditado^[No hebraico, *mashal*, que pode ser 'provérbio' ou 'ditado popular'. Aqui é uma frase repetida pelo povo para negar que as visões do profeta vão se cumprir.] é esse que vocês repetem na terra de Israel: 'Os dias passam, e toda visão some'?
 
-**23** Por isso, diga a eles: Assim diz o Senhor DEUS: Vou acabar com esse ditado, e não vão repeti-lo mais em Israel. Diga a eles, ao contrário: Os dias estão chegando, *e com eles o cumprimento de* toda visão.^[No hebraico, *devar kol chazon*, 'a palavra de toda visão': o que cada visão anunciou, agora prestes a acontecer.]
+**23** Por isso, diz a eles: Assim diz o Senhor DEUS: Vou acabar com esse ditado, e não vão repeti-lo mais em Israel. Diz a eles, ao contrário: Os dias estão chegando, *e com eles o cumprimento de* toda visão.^[No hebraico, *devar kol chazon*, 'a palavra de toda visão': o que cada visão anunciou, agora prestes a acontecer.]
 
 **24** Não vai haver mais nenhuma visão falsa nem adivinhação enganosa no meio da casa de Israel.
 
@@ -514,7 +514,7 @@ status: checked
 
 **27** "Filho do homem, eis que a casa de Israel diz: 'A visão que ele vê é para muito mais tarde, e ele profetiza para um tempo distante.'
 
-**28** Por isso, diga a eles: Assim diz o Senhor DEUS: Nenhuma das minhas palavras vai ser adiada mais. A palavra que eu falar vai se cumprir, diz o Senhor DEUS."
+**28** Por isso, diz a eles: Assim diz o Senhor DEUS: Nenhuma das minhas palavras vai ser adiada mais. A palavra que eu falar vai se cumprir, diz o Senhor DEUS."
 
 ## 13
 
@@ -914,7 +914,7 @@ status: checked
 
 **4** Tu vais julgá-los? Vais julgá-los, filho do homem? Mostra a eles as práticas que o SENHOR odeia, as práticas dos seus antepassados.
 
-**5** Diga a eles: Assim diz o Senhor DEUS: No dia em que escolhi Israel, levantei a minha mão^[Levantar a mão era o gesto do juramento. A expressão quer dizer "juro".] para os descendentes da família de Jacó. Me apresentei a eles na terra do Egito e levantei a minha mão para eles, dizendo: Eu sou o SENHOR, o Deus de vocês.
+**5** Diz a eles: Assim diz o Senhor DEUS: No dia em que escolhi Israel, levantei a minha mão^[Levantar a mão era o gesto do juramento. A expressão quer dizer "juro".] para os descendentes da família de Jacó. Me apresentei a eles na terra do Egito e levantei a minha mão para eles, dizendo: Eu sou o SENHOR, o Deus de vocês.
 
 **6** Naquele dia eu levantei a minha mão para eles, jurando que os tiraria da terra do Egito para uma terra que eu já tinha escolhido para eles, uma terra onde corre leite e mel, a mais bela de todas as terras.
 
@@ -964,7 +964,7 @@ status: checked
 
 **29** E eu perguntei a eles: Que lugar de adoração no alto dos montes^[No hebraico, bamah, o lugar de culto instalado num ponto elevado.] é esse aonde vocês vão? E até hoje esse lugar tem o nome de Bamá.^[Jogo de palavras que não tem como ser reproduzido na tradução: o nome bamah é dividido no próprio texto em ba, "ir", e mah, "o quê", como se o lugar perguntasse: "o que é isso aonde vocês vão?".]
 
-**30** Por isso, diga à casa de Israel: Assim diz o Senhor DEUS: Vocês se sujam do mesmo jeito que os seus antepassados e se prostituem seguindo as coisas nojentas deles?
+**30** Por isso, diz à casa de Israel: Assim diz o Senhor DEUS: Vocês se sujam do mesmo jeito que os seus antepassados e se prostituem seguindo as coisas nojentas deles?
 
 **31** Quando apresentam as suas ofertas, quando fazem os seus filhos passar pelo fogo, vocês se sujam com todos os seus ídolos até hoje. E eu me deixaria consultar por vocês, casa de Israel? Tão certo como eu vivo, diz o Senhor DEUS, não vou me deixar consultar por vocês.
 
@@ -998,9 +998,9 @@ status: checked
 
 **1** A palavra do SENHOR veio a mim. Ele disse:
 
-**2** "Filho do homem, vira o teu rosto para o sul, fale contra o meio-dia e profetize contra a floresta do campo do Neguebe.^[O hebraico usa três palavras diferentes para o sul neste único versículo: teimanah, darom e negev. Essa repetição é proposital. O verbo traduzido por "fale" é hattef, "destilar palavras", usado para o discurso profético.]
+**2** "Filho do homem, vira o teu rosto para o sul, fala contra o meio-dia e profetize contra a floresta do campo do Neguebe.^[O hebraico usa três palavras diferentes para o sul neste único versículo: teimanah, darom e negev. Essa repetição é proposital. O verbo traduzido por "fale" é hattef, "destilar palavras", usado para o discurso profético.]
 
-**3** Diz à floresta do Neguebe: Ouça a palavra do SENHOR! Assim diz o Senhor DEUS: Vou acender fogo em ti. Ele vai queimar em ti toda árvore verde e toda árvore seca. A chama forte não vai se apagar. Todos os rostos, do sul ao norte, vão ser queimados nela.
+**3** Diz à floresta do Neguebe: Ouve a palavra do SENHOR! Assim diz o Senhor DEUS: Vou acender fogo em ti. Ele vai queimar em ti toda árvore verde e toda árvore seca. A chama forte não vai se apagar. Todos os rostos, do sul ao norte, vão ser queimados nela.
 
 **4** E todo mundo vai ver que eu, o SENHOR, acendi esse fogo. Ele não vai se apagar."
 
@@ -1008,7 +1008,7 @@ status: checked
 
 **6** A palavra do SENHOR veio a mim. Ele disse:
 
-**7** "Filho do homem, vira o teu rosto para Jerusalém, fale contra os lugares santos^[No hebraico, miqdashim, no plural. Provavelmente os espaços sagrados do templo.] e profetize contra a terra de Israel.
+**7** "Filho do homem, vira o teu rosto para Jerusalém, fala contra os lugares santos^[No hebraico, miqdashim, no plural. Provavelmente os espaços sagrados do templo.] e profetize contra a terra de Israel.
 
 **8** Diz à terra de Israel: Assim diz o SENHOR: Estou contra ti. Vou tirar a minha espada da bainha e vou eliminar de ti tanto o justo quanto o mau.
 
@@ -1022,7 +1022,7 @@ status: checked
 
 **13** A palavra do SENHOR veio a mim. Ele disse:
 
-**14** "Filho do homem, profetize e diga: Assim diz o Senhor. Anuncia: Espada, espada! Foi afiada e também polida.
+**14** "Filho do homem, profetiza e diz: Assim diz o Senhor. Anuncia: Espada, espada! Foi afiada e também polida.
 
 **15** Foi afiada para matar gente, foi polida para brilhar como um relâmpago. Vamos nos alegrar então? O cetro do meu filho não respeita nenhuma madeira.^[Este versículo e os três seguintes formam a passagem mais danificada de todo o livro. O hebraico é sintaticamente quase impossível e não tem tradução segura. O texto foi traduzido aqui seguindo o consonantal massorético como ele está, sem corrigir o texto. A frase final também pode ser lida: "ou nos alegraremos? O cetro do meu filho não respeita nenhuma vara".]
 
@@ -1032,7 +1032,7 @@ status: checked
 
 **18** Pois a prova está feita. E o que será se até o cetro que tudo despreza deixar de existir? diz o Senhor DEUS."
 
-**19** "E tu, filho do homem, profetize e bate palma contra palma. Que a espada golpeie duas vezes, e três! É a espada dos que morrem, a espada da grande matança, que os cerca por todos os lados.^[O hebraico é difícil. "A espada do grande morto" pode indicar a matança em massa ou o próprio rei ferido. O verbo no final, raro, também pode ser lido "que penetra até eles".]
+**19** "E tu, filho do homem, profetiza e bate palma contra palma. Que a espada golpeie duas vezes, e três! É a espada dos que morrem, a espada da grande matança, que os cerca por todos os lados.^[O hebraico é difícil. "A espada do grande morto" pode indicar a matança em massa ou o próprio rei ferido. O verbo no final, raro, também pode ser lido "que penetra até eles".]
 
 **20** Para que o coração derreta e caiam muitos, coloquei em todas as portas deles o brilho da espada^[No hebraico, ivchat, palavra que só aparece aqui. Entende-se "o brilho" ou "o golpe" da espada.]. Ela foi feita para brilhar, está desembainhada para matar.^[A forma traduzida por "desembainhada" também pode ser lida "polida" ou "envolvida".]
 
@@ -1060,7 +1060,7 @@ status: checked
 
 **32** Ruína! Ruína! Ruína! É assim que vou fazer. Ela não vai mais existir, até que venha aquele a quem pertence o direito. A ele eu vou dar.^[O hebraico "ad bo asher lo hammishpat" permite pelo menos três leituras: "até que venha aquele a quem pertence o direito", o herdeiro legítimo do trono, leitura que lembra Gn 49.10; "até que venha aquele a quem cabe executar a sentença"; e "até que venha aquele para quem o juízo está destinado". O texto não decide entre essas leituras.]
 
-**33** E tu, filho do homem, profetize e diga: Assim diz o Senhor DEUS sobre os filhos de Amom e sobre o escárnio deles. Diz: Espada, espada desembainhada para matar, polida para devorar, para brilhar!^[No hebraico, lehakhil, "para conter". Muitos leem lehavil, "para devorar". Outros entendem "para brilhar ao máximo".]
+**33** E tu, filho do homem, profetiza e diz: Assim diz o Senhor DEUS sobre os filhos de Amom e sobre o escárnio deles. Diz: Espada, espada desembainhada para matar, polida para devorar, para brilhar!^[No hebraico, lehakhil, "para conter". Muitos leem lehavil, "para devorar". Outros entendem "para brilhar ao máximo".]
 
 **34** Enquanto tinham para ti visões falsas e presságios mentirosos, *a espada* vai ser posta sobre o pescoço dos ímpios feridos de morte, cujo dia chegou, na hora do castigo final.
 
@@ -1082,7 +1082,7 @@ status: checked
 
 **5** As que estão perto e as que estão longe de ti vão rir de ti, cidade de nome manchado^[Outra tradução possível: "cidade de fama impura".] e cheia de confusão.
 
-**6** Veja: os príncipes de Israel, cada um usando o poder que tinha^[Literalmente "cada um segundo o seu braço".], estiveram em ti matando gente.
+**6** Vê: os príncipes de Israel, cada um usando o poder que tinha^[Literalmente "cada um segundo o seu braço".], estiveram em ti matando gente.
 
 **7** Em ti desprezaram o pai e a mãe. No teu meio oprimiram o estrangeiro que morava ali. Em ti maltrataram o órfão e a viúva.
 
@@ -1118,7 +1118,7 @@ status: checked
 
 **23** A palavra do SENHOR veio a mim. Ele disse:
 
-**24** "Filho do homem, diga a ela: Tu és uma terra que não foi purificada, que não recebeu chuva no dia da ira.^[O hebraico é difícil e permite outra leitura: "terra não purificada, não regada no dia da ira". Algumas traduções antigas leem "terra sobre a qual não caiu chuva".]
+**24** "Filho do homem, diz a ela: Tu és uma terra que não foi purificada, que não recebeu chuva no dia da ira.^[O hebraico é difícil e permite outra leitura: "terra não purificada, não regada no dia da ira". Algumas traduções antigas leem "terra sobre a qual não caiu chuva".]
 
 **25** No seu meio há uma conspiração dos seus profetas^[É o que diz o texto hebraico: "conspiração dos seus profetas". Algumas traduções antigas leem "os seus príncipes", palavra bem parecida em hebraico.], como leão que ruge despedaçando a presa. Eles devoraram gente, tomaram riquezas e objetos preciosos e multiplicaram as viúvas no seu meio.
 
@@ -1448,7 +1448,7 @@ status: checked
 
 **1** A palavra do SENHOR^[No hebraico, YHWH, o nome próprio de Deus, representado aqui por SENHOR em letras maiúsculas.] veio a mim. Ele disse:
 
-**2** "Filho do homem, diga ao soberano^[No hebraico, nagid, "chefe, governante". É uma palavra diferente de melekh, "rei", que aparece no versículo 12.] de Tiro: Assim diz o Senhor DEUS^[No hebraico, Adonai YHWH, "o Senhor YHWH". É a forma que Ezequiel usa com mais frequência para se referir a Deus.]: O teu coração ficou orgulhoso. Tu disseste: 'Eu sou um deus; estou sentado onde os deuses ficam, no coração dos mares.' Mas tu és homem, não deus, embora agas como se teu coração fosse coração de deus.
+**2** "Filho do homem, diz ao soberano^[No hebraico, nagid, "chefe, governante". É uma palavra diferente de melekh, "rei", que aparece no versículo 12.] de Tiro: Assim diz o Senhor DEUS^[No hebraico, Adonai YHWH, "o Senhor YHWH". É a forma que Ezequiel usa com mais frequência para se referir a Deus.]: O teu coração ficou orgulhoso. Tu disseste: 'Eu sou um deus; estou sentado onde os deuses ficam, no coração dos mares.' Mas tu és homem, não deus, embora agas como se teu coração fosse coração de deus.
 
 **3** Tu és mais sábio que Daniel^[O hebraico grafa Dan'el. Muitos o identificam com o sábio Daniel do exílio; outros acreditam que é Danel, um sábio antigo conhecido fora da Bíblia como modelo de justiça.]; para ti nenhum segredo é escondido.
 
@@ -1488,7 +1488,7 @@ status: checked
 
 **21** "Filho do homem, volta o teu rosto para Sidom e profetize contra ela.
 
-**22** Diga: Assim diz o Senhor DEUS: Estou contra ti, Sidom, e serei glorificado no teu meio. E eles vão saber que eu sou o SENHOR, quando eu executar os meus julgamentos nela e me mostrar santo nela.
+**22** Diz: Assim diz o Senhor DEUS: Estou contra ti, Sidom, e serei glorificado no teu meio. E eles vão saber que eu sou o SENHOR, quando eu executar os meus julgamentos nela e me mostrar santo nela.
 
 **23** Vou mandar contra ela a peste e o sangue nas suas ruas. Os mortos vão cair no meio dela, pela espada que vai atacar de todos os lados. E eles vão saber que eu sou o SENHOR.
 
@@ -1504,7 +1504,7 @@ status: checked
 
 **2** "Filho do homem, volta o teu rosto para o faraó, rei do Egito, e profetize contra ele e contra todo o Egito.
 
-**3** Fale e diga: Assim diz o Senhor DEUS: Estou contra ti, faraó, rei do Egito, grande monstro^[No hebraico, tannin, o monstro aquático dos antigos relatos sobre o caos do início dos tempos; na paisagem do Nilo, o crocodilo.] deitado no meio dos teus canais, que diz: 'O meu Nilo é meu; eu mesmo me fiz.'^[No hebraico, ye'or, o Nilo, e no plural os braços e canais que saem dele.]
+**3** Fala e diz: Assim diz o Senhor DEUS: Estou contra ti, faraó, rei do Egito, grande monstro^[No hebraico, tannin, o monstro aquático dos antigos relatos sobre o caos do início dos tempos; na paisagem do Nilo, o crocodilo.] deitado no meio dos teus canais, que diz: 'O meu Nilo é meu; eu mesmo me fiz.'^[No hebraico, ye'or, o Nilo, e no plural os braços e canais que saem dele.]
 
 **4** Vou pôr anzóis nos teus queixos e fazer os peixes dos teus canais grudarem nas tuas escamas. Vou te puxar para fora dos teus canais junto com todos os peixes que estiverem grudados em ti.
 
@@ -1546,7 +1546,7 @@ status: checked
 
 **1** A palavra do SENHOR veio a mim. Ele disse:
 
-**2** "Filho do homem, profetize e diga: Assim diz o Senhor DEUS: Lamentem! Ai daquele dia!
+**2** "Filho do homem, profetiza e diz: Assim diz o Senhor DEUS: Lamentem! Ai daquele dia!
 
 **3** O dia está chegando. Está chegando o Dia do SENHOR, dia de nuvens, o tempo das nações.
 
@@ -1600,7 +1600,7 @@ status: checked
 
 **1** No décimo primeiro ano, no terceiro *mês*, no primeiro dia do mês, a palavra do SENHOR veio a mim. Ele disse:
 
-**2** "Filho do homem, diga ao faraó, rei do Egito, e ao seu povo: Com quem tu te comparas na tua grandeza?
+**2** "Filho do homem, diz ao faraó, rei do Egito, e ao seu povo: Com quem tu te comparas na tua grandeza?
 
 **3** Pensa na Assíria: era como um cedro no Líbano, com ramos bonitos, dando muita sombra, muito alto; o seu topo alcançava as nuvens.^[No hebraico, Assur, ou seja, a Assíria. Isso parece estranho num oráculo dirigido ao Egito. Com as mesmas letras, alguns leem te'ashshur, uma espécie de cipreste: "Era um cipreste, um cedro no Líbano". Traduzimos o texto hebraico como ele está. A palavra hebraica avotim, no fim do versículo, pode significar "a ramaria densa" ou "as nuvens"; a imagem é a de um topo que alcança as alturas.]
 
@@ -1616,7 +1616,7 @@ status: checked
 
 **9** Eu o fiz belo com a abundância dos seus ramos, e todas as árvores do Éden, que estavam no jardim de Deus, tiveram inveja dele.
 
-**10** Por isso, assim diz o Senhor DEUS: Porque ele cresceu tanto, ergueu o topo até as nuvens e o seu coração ficou orgulhoso por causa da sua altura,^[O hebraico passa da segunda para a terceira pessoa no meio do versículo; essa mudança é do próprio texto.]
+**10** Por isso, assim diz o Senhor DEUS: Porque tu cresceste tanto, e ele ergueu o topo até as nuvens e o seu coração ficou orgulhoso por causa da sua altura,^[O hebraico passa da segunda para a terceira pessoa no meio do versículo; essa mudança é do próprio texto.]
 
 **11** eu o entreguei nas mãos do mais poderoso das nações^[No hebraico, eil, "o poderoso", palavra que também pode designar o carneiro ou a árvore robusta; aqui, o rei da Babilônia.], que o tratou conforme a sua maldade. Eu mesmo o expulsei.
 
@@ -1704,7 +1704,7 @@ status: checked
 
 **1** A palavra do SENHOR veio a mim. Ele disse:
 
-**2** "Filho do homem, fala aos filhos do teu povo. Diga a eles: Quando eu trouxer a espada sobre uma terra, o povo daquela terra escolhe um homem de dentro deles e o coloca como vigia.^[No hebraico, tsofeh: o vigia postado no alto da muralha ou numa torre para avistar o inimigo de longe. Esse mesmo encargo já foi dado ao profeta em 3.16-21, quase com as mesmas palavras; o próprio texto repete de propósito. "De dentro deles" pode também ser traduzido "de suas fronteiras".]
+**2** "Filho do homem, fala aos filhos do teu povo. Diz a eles: Quando eu trouxer a espada sobre uma terra, o povo daquela terra escolhe um homem de dentro deles e o coloca como vigia.^[No hebraico, tsofeh: o vigia postado no alto da muralha ou numa torre para avistar o inimigo de longe. Esse mesmo encargo já foi dado ao profeta em 3.16-21, quase com as mesmas palavras; o próprio texto repete de propósito. "De dentro deles" pode também ser traduzido "de suas fronteiras".]
 
 **3** Quando o vigia vir a espada vindo sobre a terra, toca a trombeta^[No hebraico, shofar: o chifre de carneiro usado como instrumento de sinal e de alarme.] e avisa o povo.
 
@@ -1720,13 +1720,13 @@ status: checked
 
 **9** Mas se tu avisares o mau a respeito do seu caminho, para que mude, e ele não mudar, ele vai morrer por causa da própria maldade. E tu terás salvado a tua vida.
 
-**10** E tu, filho do homem, diga à casa de Israel: Vocês falam assim: 'As nossas transgressões e os nossos pecados pesam sobre nós, e por causa deles estamos definhando. Como podemos viver?'
+**10** E tu, filho do homem, diz à casa de Israel: Vocês falam assim: 'As nossas transgressões e os nossos pecados pesam sobre nós, e por causa deles estamos definhando. Como podemos viver?'
 
-**11** Diga a eles: *Pela minha vida juro,* diz o Senhor DEUS,^[No hebraico, Adonai YHWH. YHWH é o nome próprio de Deus, aqui junto com o título "Senhor". Essa combinação é a forma mais comum em Ezequiel.] eu não quero a morte do mau. Quero que o mau mude de caminho e viva. Mudem, mudem dos seus caminhos maus! Por que razão vocês iriam morrer, casa de Israel?
+**11** Diz a eles: *Pela minha vida juro,* diz o Senhor DEUS,^[No hebraico, Adonai YHWH. YHWH é o nome próprio de Deus, aqui junto com o título "Senhor". Essa combinação é a forma mais comum em Ezequiel.] eu não quero a morte do mau. Quero que o mau mude de caminho e viva. Mudem, mudem dos seus caminhos maus! Por que razão vocês iriam morrer, casa de Israel?
 
-**12** E tu, filho do homem, diga aos filhos do teu povo: A bondade do bom não vai salvá-lo no dia em que ele pecar. E a maldade do mau não vai derrubá-lo no dia em que ele abandonar a maldade. O bom não pode viver pela sua bondade no dia em que pecar.
+**12** E tu, filho do homem, diz aos filhos do teu povo: A bondade do justo não vai salvá-lo no dia em que ele pecar. E a maldade do mau não vai derrubá-lo no dia em que ele abandonar a maldade. O justo não pode viver pela sua bondade no dia em que pecar.
 
-**13** Quando eu disser ao bom: 'Tu vais viver com certeza', e ele confiar na sua bondade e praticar injustiça, nenhuma das suas boas ações vai ser lembrada. Ele vai morrer por causa da injustiça que praticou.
+**13** Quando eu disser ao justo: 'Tu vais viver com certeza', e ele confiar na sua bondade e praticar injustiça, nenhuma das suas boas ações vai ser lembrada. Ele vai morrer por causa da injustiça que praticou.
 
 **14** E quando eu disser ao mau: 'Tu vais morrer com certeza', e ele se converter do pecado e praticar o que é certo e justo,
 
@@ -1736,7 +1736,7 @@ status: checked
 
 **17** Mas os filhos do teu povo dizem: 'O caminho do Senhor não é justo.' É o caminho deles que não é justo.^[Outra tradução possível: "não é correto". O hebraico usa um verbo que significa pesar ou medir: o povo acusa o jeito de Deus agir de não ser justo na balança.]
 
-**18** Quando o bom se desviar da sua bondade e praticar injustiça, vai morrer por causa disso.
+**18** Quando o justo se desviar da sua bondade e praticar injustiça, vai morrer por causa disso.
 
 **19** E quando o mau abandonar a maldade e praticar o que é certo e justo, vai viver por causa disso.
 
@@ -1838,7 +1838,7 @@ status: checked
 
 **2** "Filho do homem, volta o teu rosto contra o monte Seir e profetiza contra ele.
 
-**3** Diga a ele: Assim diz o Senhor DEUS: Estou contra ti, monte Seir. Vou estender a minha mão contra ti e vou fazer de ti desolação e ruína.
+**3** Diz a ele: Assim diz o Senhor DEUS: Estou contra ti, monte Seir. Vou estender a minha mão contra ti e vou fazer de ti desolação e ruína.
 
 **4** Vou transformar as tuas cidades em ruínas, e tu ficarás desolado. E tu vais saber que eu sou o SENHOR.
 
