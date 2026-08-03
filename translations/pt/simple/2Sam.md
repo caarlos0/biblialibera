@@ -300,7 +300,7 @@ e pereceram as armas de guerra!"
 
 **23** Davi consultou o SENHOR. O SENHOR respondeu: "Não suba de frente. Dê a volta por trás deles e chegue por defronte das amoreiras.^[No hebraico, bekhaim, árvore ou arbusto não identificado com certeza. Talvez a amoreira, talvez o bálsamo.]
 
-**24** Quando você ouvir o som de passos nas copas das amoreiras, aja rápido.^[No hebraico, techerats, "seja decidido", "aja com rapidez".] É o sinal de que o SENHOR saiu na sua frente para ferir o acampamento dos filisteus."
+**24** Quando tu ouvires o som de passos nas copas das amoreiras, age rápido.^[No hebraico, techerats, "seja decidido", "aja com rapidez".] É o sinal de que o SENHOR saiu na tua frente para ferir o acampamento dos filisteus."
 
 **25** Davi fez como o SENHOR ordenou. Ele feriu os filisteus desde Geba até a entrada de Gezer.^[Assim diz o hebraico: Geba. As versões antigas trazem "Gibeão" (veja também 1Cr 14.16).]
 
@@ -346,7 +346,7 @@ e pereceram as armas de guerra!"
 
 **20** Davi voltou para abençoar a sua família. Mical, filha de Saul, saiu ao seu encontro e disse: "Como o rei de Israel se honrou hoje! Ficou se mostrando diante das servas dos seus servos, como faz um homem sem vergonha!"^[No hebraico, "um dos vazios", isto é, um homem sem valor ou sem juízo. A frase toda é irônica.]
 
-**21** Davi respondeu a Mical: "Foi diante do SENHOR, que me escolheu no lugar do seu pai e de toda a família dele para me fazer príncipe^[No hebraico, nagid: o líder escolhido por Deus, título diferente de "rei".] sobre o povo do SENHOR, sobre Israel. Foi diante do SENHOR que eu dancei.
+**21** Davi respondeu a Mical: "Foi diante do SENHOR, que me escolheu no lugar do seu pai e de toda a família dele para me fazer chefe^[No hebraico, nagid: o líder escolhido por Deus, título diferente de "rei".] sobre o povo do SENHOR, sobre Israel. Foi diante do SENHOR que eu dancei.
 
 **22** Vou me humilhar ainda mais do que isso e serei rebaixado aos meus próprios olhos. Mas as servas de quem você falou vão me dar honra."
 
@@ -362,7 +362,7 @@ e pereceram as armas de guerra!"
 
 **4** Mas naquela mesma noite a palavra do SENHOR veio a Natã:
 
-**5** "Vá e diga ao meu servo Davi: Assim diz o SENHOR: Serás tu que me construirás uma casa para eu morar?^[Pergunta que espera resposta negativa. O paralelo de 1Crônicas 17.4 traz uma afirmação direta: "não serás tu que me construirá uma casa".]
+**5** "Vai e diz ao meu servo Davi: Assim diz o SENHOR: Serás tu que me construirás uma casa para eu morar?^[Pergunta que espera resposta negativa. O paralelo de 1Crônicas 17.4 traz uma afirmação direta: "não serás tu que me construirá uma casa".]
 
 **6** Porque eu nunca morei numa casa desde o dia em que tirei os filhos de Israel do Egito até hoje. Eu andava de um lado para outro numa tenda, num tabernáculo.^[No hebraico, mishkan, a "morada", o santuário portátil descrito em Êxodo 25-40, diferente da "tenda do encontro".]
 
@@ -588,7 +588,7 @@ e pereceram as armas de guerra!"
 
 **6** E ainda tem que pagar quatro vezes o valor da cordeira, por ter feito isso sem nenhuma pena."^[A lei mandava devolver quatro ovelhas por uma roubada (Êx 21.37). As versões gregas antigas trazem aqui "sete vezes".]
 
-**7** Então Natã disse a Davi: "Esse homem é você! Assim diz o SENHOR, o Deus de Israel: 'Eu te ungi rei sobre Israel e te livrei da mão de Saul.
+**7** Então Natã disse a Davi: "Esse homem és tu! Assim diz o SENHOR, o Deus de Israel: 'Eu te ungi rei sobre Israel e te livrei da mão de Saul.
 
 **8** Dei-te a casa do teu senhor e as mulheres do teu senhor no teu colo, e te dei a casa de Israel e de Judá; e, se isso fosse pouco, eu te daria muito mais ainda.
 
@@ -1434,7 +1434,7 @@ e pereceram as armas de guerra!"
 
 **11** Quando Davi acordou de manhã, o SENHOR falou com Gade, o profeta e vidente de Davi:
 
-**12** "Vá dizer a Davi: Assim diz o SENHOR: Três coisas eu ponho diante de ti. Escolhe uma delas, e eu a farei contra ti."
+**12** "Vai dizer a Davi: Assim diz o SENHOR: Três coisas eu ponho diante de ti. Escolhe uma delas, e eu a farei contra ti."
 
 **13** Gade foi a Davi, comunicou-lhe *a mensagem* e perguntou: "Virão sobre você sete anos^[O texto hebraico diz "sete anos"; as versões antigas e o paralelo de 1 Crônicas 21.12 trazem "três anos", formando uma sequência com os três meses e os três dias que seguem. O texto hebraico é mantido como está.] de fome na sua terra? Ou você vai fugir três meses diante dos seus inimigos, enquanto eles o perseguem? Ou haverá três dias de peste na sua terra? Pense nisso e me diga o que devo responder a quem me enviou."
 

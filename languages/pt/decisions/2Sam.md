@@ -163,3 +163,19 @@ ocorrência de cada bloco (siclo ~11,5 g; côvado ~45 cm; talento ~34 kg). O
 simple converte no texto e mantém a nota: 12.30 (~34 kg), 14.26 (~2,3 kg),
 18.11-12 ("moedas de prata", com o peso na nota), 21.16 (~3,5 kg), 24.24
 (~575 g).
+
+## Revisão pós-lote: tratamento pronominal e glossário (2026-08-03)
+
+Revisão independente desta PR: auditoria de sentido por amostragem nos dois
+registros contra a fonte e as referências públicas (BSB, Riveduta 1927, TB 1917),
+mais varredura mecânica comparando os dois registros versículo a versículo.
+Nenhum erro de sentido de severidade alta. Todas as correções abaixo são no
+registro simple; o formal estava correto em todos os pontos.
+
+- **Tratamento pronominal (2 versículos).** Deus falando a
+  destinatário singular, ou alguém falando com Deus, com "você" ou 3ª pessoa
+  contra a regra do "tu" integral do guia de estilo: 5.24; 12.7.
+- **Imperativos (2 ocorrências).** Imperativo de "você" ("Diga", "Vá",
+  "Profetize", "Ouça") passado à 2ª pessoa do singular dentro da mesma fala
+  divina a destinatário singular: 7.5; 24.12.
+- **6.21.** nagid no simple passou a "chefe", conforme a coluna simple do glossário e o uso já adotado em 7.8.
