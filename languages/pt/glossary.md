@@ -182,6 +182,12 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | בְּלִיַּעַל | beliyaal | homens perversos | pensamento perverso | Dt 13.14; 15.9; "filhos de Belial" nos livros históricos |
 | יִבּוּם / יָבָם | yibbum/yavam | cumprir o dever de cunhado | cumprir o dever de cunhado | Dt 25.5-10; casamento com a viúva do irmão falecido sem filhos; "levirato" só em nota, nunca no texto corrido |
 | גִּלּוּלִים | gillulim | ídolos | ídolos | Termo depreciativo para ídolos, ligado a uma raiz que evoca imundície/esterco; nota na 1ª ocorrência do livro |
+| בָּמָה | bamah | lugar alto | lugar alto | Santuário em elevação (1Sm 9.12-25; 10.5, 13); plural "lugares altos"; nota na 1ª ocorrência do livro |
+| אֵפוֹד | efod | éfode | éfode | Transliterado nos dois registros, com nota na 1ª ocorrência do livro ("veste sacerdotal, usada também para consultar a Deus"; 1Sm 2.18; 14.3; 23.9; 30.7) |
+| רֹאֶה | roeh | vidente | vidente | Termo antigo para o profeta; preservar a glosa do próprio narrador em 1Sm 9.9, com nota |
+| סַרְנֵי פְלִשְׁתִּים | sarne pelishtim | os chefes dos filisteus | os chefes dos filisteus | Título próprio dos cinco governantes das cidades filisteias (1Sm 5.8, 11; 6.4, 16; 29.2-7); nota de transliteração na 1ª ocorrência do livro |
+| חַי־יהוה | chai YHWH | Tão certo como vive o SENHOR | Juro pelo SENHOR, que vive | Fórmula de juramento (1Sm 14.39, 45; 19.6; 20.3; 25.26, 34; 26.10, 16; 29.6); variante חֵי נַפְשְׁךָ chei nafshekha = formal "pela sua vida" / simple "juro pela sua vida" |
+| כֹּה יַעֲשֶׂה ... וְכֹה יֹסִיף | koh yaaseh ... vekhoh yosif | Assim faça Deus ... e outro tanto acrescente | Que Deus castigue com toda a dureza ... | Fórmula de juramento com maldição (1Sm 3.17; 14.44; 20.13; 25.22). A pessoa segue o hebraico e muda de caso para caso: a maldição pode cair sobre quem jura (14.44), sobre o destinatário (3.17, Eli sobre Samuel) ou sobre terceiros (25.22, "aos inimigos de Davi", abrandamento dos copistas anotado em nota). Nunca uniformizar para a 1ª pessoa |
 
 ## Novo Testamento (grego)
 
