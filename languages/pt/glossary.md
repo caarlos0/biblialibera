@@ -209,6 +209,19 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | שָׁבֻעִים | shavuim | semanas | semanas | Literalmente "setes" (Dn 9.24-27); nota registrando a leitura tradicional como semanas de anos, sem resolvê-la no texto |
 | עִדָּן (aramaico) | iddan | tempo | tempo | Período determinado, de extensão não indicada (Dn 4.13-29; 7.25; cf. 12.7); NUNCA traduzir por "ano", ainda que a leitura tradicional o entenda assim; nota na 1ª ocorrência |
 | אָשְׁפִים / גָּזְרִין / מְכַשְּׁפִים / כַּשְׂדִּים | ashafim/gazrin/mekhashefim/kasdim | encantadores / adivinhos / feiticeiros / caldeus | encantadores / adivinhos / feiticeiros / caldeus | Classes de especialistas da corte babilônica (Dn 1-5), com חַרְטֻמִּים chartummim ("magos", já listado): quatro palavras distintas, nunca fundidas nem trocadas entre si; as listas variam de versículo para versículo conforme a fonte. "Caldeus" designa ora o povo, ora a classe profissional; nota de distinção em Dn 2.2 |
+| מַחְלְקוֹת | machleqot | turmas | turmas | Os revezamentos de sacerdotes, levitas, cantores, porteiros e do exército (1Cr 23-27; 2Cr); usar "divisões" só quando o hebraico reparte as classes por clã (1Cr 23.6), nunca alternando os dois no mesmo sentido |
+| שֹׁעֲרִים | shoarim | porteiros | porteiros | Levitas encarregados das portas do santuário (1Cr 9; 15-16; 26); não confundir com os oficiais שֹׁטְרִים shoterim |
+| שֹׁטְרִים | shoterim | oficiais | oficiais | Funcionários de registro e ordem, frequentemente em par com os juízes ("os oficiais e os juízes", 1Cr 23.4; 26.29) |
+| נָגִיד | nagid | príncipe | príncipe | O chefe designado por Deus (1Cr 5.2; 17.7; 28.4; 29.22); "chefe" quando o termo designa um posto administrativo do templo ou da corte (1Cr 9.11; 26.24; 27.4, 16), sempre com nota na 1ª ocorrência do livro |
+| גִּבּוֹרֵי חַיִל | gibborei chayil | homens valentes | guerreiros valentes | Manter a mesma dupla em listas militares (1Cr 5; 7; 11-12; 26-27); "valentes" sozinho quando o hebraico traz só גִּבֹּרִים |
+| בֵּית אָבוֹת | bet avot | casas paternas | casas paternas | Unidade familiar ampliada das listas genealógicas e levíticas; manter nos dois registros, é vocabulário estrutural das listas |
+| הִתְיַחֵשׂ | hityaches | registrar-se por genealogias | entrar na lista das famílias | Verbo característico de Crônicas, Esdras e Neemias |
+| כִּכָּר | kikkar | talento | talento | Peso, cerca de 34 kg; nota com a equivalência na 1ª ocorrência do livro |
+| שֶׁקֶל | sheqel | siclo | siclo | Peso, cerca de 11,5 g; nota com a equivalência na 1ª ocorrência do livro |
+| אֲדַרְכֹּנִים | adarkonim | daricos | daricos | Moeda persa (1Cr 29.7; Ed 8.27); anacronismo do próprio hebraico, sempre com nota |
+| תַּבְנִית | tavnit | modelo | modelo/planta | O projeto do santuário mostrado a Moisés e a Davi (Êx 25.9, 40; 1Cr 28.11-19) |
+| בָּמָה | bamah | o alto | o lugar alto de adoração | Santuário em elevação; nota na 1ª ocorrência do livro |
+| חֹזֶה / רֹאֶה | chozeh/roeh | vidente | vidente | Duas palavras hebraicas distintas, ambas ao lado de נָבִיא navi "profeta" (1Cr 29.29); nota onde as três aparecem juntas |
 
 ## Novo Testamento (grego)
 
