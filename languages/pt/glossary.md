@@ -279,6 +279,30 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | אוֹב וְיִדְּעֹנִי | ov we-yiddeoni | médiuns e videntes de espíritos | médiuns e videntes de espíritos | 2Cr 33.6 |
 | הָרָצִים | haratsim | os guardas | os guardas | Literalmente "os corredores" (2Cr 12.10-11); em 30.6, 10 são "os correios" que levam as cartas do rei |
 | כִּכָּר / שֶׁקֶל / אַמָּה / כֹּר / בַּת | kikkar/sheqel/ammah/kor/bat | talento / siclo / côvado / coro / bato | quilos / gramas / metros / litros | Formal mantém a unidade hebraica com nota de conversão; simple converte no texto e traz a unidade em nota. 1 talento = 34 kg; 1 siclo = 11,5 g; 1 côvado = 45 cm; 1 coro = 220 L; 1 bato = 22 L |
+| חָכְמָה / חָכָם | chokmah/chakham | sabedoria / sábio | sabedoria / sábio | Núcleo do vocabulário sapiencial (Pv, Jó, Ec); a mesma base nos dois registros em todas as ocorrências |
+| בִּינָה / נָבוֹן | binah/navon | entendimento / sensato | entendimento / sensato | Distinto de תְּבוּנָה tevunah; nunca trocar as duas bases entre si |
+| תְּבוּנָה | tevunah | discernimento | juízo | Distinto de בִּינָה binah ("entendimento"); os dois aparecem no mesmo versículo (Pv 19.8) |
+| דַּעַת | da'at | conhecimento | conhecimento | Nunca "ciência" nem "sabedoria"; distinto de chokmah |
+| מוּסָר | musar | disciplina | disciplina | A formação que corrige, incluindo repreensão e punição; nunca só "autocontrole" |
+| תּוֹכַחַת | tokhachat | repreensão | correção | Distinto de גְּעָרָה ge'arah ("repreensão" nos dois registros, Pv 13.1, 8), que é outra palavra hebraica |
+| עָרְמָה / עָרוּם | 'ormah/'arum | sagacidade / sagaz | esperteza / esperto | Em Provérbios o sentido é positivo (a prudência prática); em Gn 3.1, negativo ("astuto"), com nota |
+| מְזִמָּה | mezimmah | prudência / más intenções | bom senso / planos ruins | Palavra de dois gumes: positiva quando é a capacidade de planejar (Pv 1.4; 8.12), negativa quando é a trama (Pv 12.2; 14.17) |
+| שֵׂכֶל / הִשְׂכִּיל | sekhel/hiskil | bom senso / agir com bom senso | bom senso / agir com bom senso | Inteligência prática que produz êxito |
+| כְּסִילוּת | kesilut | insensatez | tolice | Substantivo de כְּסִיל kesil (já listado); distinto de אִוֶּלֶת ivvelet |
+| אֱוִיל / אִוֶּלֶת | 'evil/'ivvelet | louco / loucura | louco / falta de juízo | Obstinação moral de quem rejeita a correção, nunca doença mental; nota na 1ª ocorrência do livro distinguindo os quatro tipos de tolo: peti, kesil, evil, letz |
+| לֵץ | letz | zombador | zombador | O pior dos quatro tipos de tolo: despreza a correção e ridiculariza quem corrige |
+| פֶּתִי / פְּתָאיִם | peti/petayim | ingênuo / ingênuos | ingênuo / ingênuos | O jovem sem formação, ainda educável; nunca "simples" nem "louco" |
+| רָשָׁע | rasha | ímpio | mau | Quem vive contra Deus e contra o direito; antônimo fixo de צַדִּיק tsaddiq. Nota na 1ª ocorrência do livro |
+| תּוֹעֵבָה | to'evah | abominação | o SENHOR detesta | O simple pode reformular como predicado ("é coisa que o SENHOR detesta"); onde o genitivo atribui a aversão a um sujeito humano (Pv 29.27), o sujeito é esse mesmo, nunca o SENHOR |
+| מָשָׁל | mashal | provérbio | provérbio | O dito breve e comparativo; título do livro (mishlei, Pv 1.1) |
+| אִשָּׁה זָרָה / נָכְרִיָּה | ishah zarah/nokhriyah | a mulher alheia / a estranha | a mulher casada com outro / a mulher de fora | Par recorrente em Pv 2; 5; 6; 7; 22.14; 23.27; a "estrangeira" é quem está fora do vínculo, não necessariamente de outro povo |
+| נָבָל | naval | vil | sem-vergonha | Palavra distinta de kesil, evil e sakhal; a insensatez moral que despreza a decência (Pv 17.7, 21; 30.22, 32); em 17.7, 21 traduzida "tolo" ao lado de kesil, com nota |
+| עָצֵל | 'atzel | preguiçoso | preguiçoso | Personagem recorrente de Provérbios (6.6-11; 13.4; 19.24; 20.4; 24.30-34; 26.13-16) |
+| תּוּשִׁיָּה | tushiyyah | sabedoria eficaz | sabedoria que dá certo | A sabedoria que produz resultado (Pv 2.7; 3.21; 8.14; 18.1; Jó 5.12; 6.13) |
+| תַּחְבֻּלוֹת | tachbulot | a arte de se conduzir | saber se conduzir | Imagem náutica (as cordas do timoneiro): a habilidade de dirigir a própria vida ou uma guerra (Pv 1.5; 11.14; 12.5; 20.18; 24.6) |
+| חָרוּץ | charuts | diligente | trabalhador | Antônimo fixo de עָצֵל atzel e de רְמִיָּה remiyyah ("frouxidão", "mão frouxa") |
+| אֶרֶךְ אַפַּיִם | erekh appayim | quem demora a irar-se | quem demora a ficar com raiva | Literalmente "longo de narinas"; aplicado a Deus (Êx 34.6) e ao sábio (Pv 14.29; 15.18; 16.32) |
+| אֵשֶׁת חַיִל | eshet chayil | mulher de valor | mulher de valor | Pv 12.4; 31.10, 29; Rt 3.11; nunca "mulher virtuosa" (o hebraico é o vocabulário da força e da competência, não da moral sexual) |
 
 ## Novo Testamento (grego)
 
