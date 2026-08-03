@@ -10,13 +10,13 @@ status: checked
 
 **2** Acazias caiu pela treliça do seu quarto de cima, em Samaria, e ficou doente. Ele mandou mensageiros^[No hebraico, a mesma palavra designa o enviado humano e o enviado celestial. No v. 3, ela é traduzida "Anjo".] e disse a eles: "Vão consultar Baal-Zebube, deus de Ecrom, para saber se vou me recuperar desta doença."^[Baal-Zebube significa "senhor das moscas". Provavelmente é uma mudança proposital do nome do deus de Ecrom, Baal-Zebul, que significa "Baal, o príncipe".]
 
-**3** Mas o Anjo do SENHOR^[No hebraico, YHWH é o nome pessoal de Deus. Segundo a tradição das traduções bíblicas, é representado por SENHOR em letras maiúsculas.] falou a Elias, o tisbita: "Levanta-te e vai ao encontro dos mensageiros do rei de Samaria. Diga a eles: Não há Deus em Israel, para que vocês vão consultar Baal-Zebube, deus de Ecrom?
+**3** Mas o Anjo do SENHOR^[No hebraico, YHWH é o nome pessoal de Deus. Segundo a tradição das traduções bíblicas, é representado por SENHOR em letras maiúsculas.] falou a Elias, o tisbita: "Levanta-te e vai ao encontro dos mensageiros do rei de Samaria. Diz a eles: Não há Deus em Israel, para que vocês vão consultar Baal-Zebube, deus de Ecrom?
 
-**4** Por isso, o SENHOR diz assim: Você não vai descer da cama em que está. Você vai morrer mesmo."^[No hebraico, "morrendo morrerás": uma forma de enfatizar que a morte é certa.] E Elias partiu.
+**4** Por isso, o SENHOR diz assim: Tu não vais descer da cama em que estás. Tu vais morrer mesmo."^[No hebraico, "morrendo morrerás": uma forma de enfatizar que a morte é certa.] E Elias partiu.
 
 **5** Os mensageiros voltaram ao rei. Ele perguntou: "Por que vocês voltaram?"
 
-**6** Eles responderam: "Um homem veio ao nosso encontro e nos disse: 'Voltem ao rei que os mandou e digam a ele: O SENHOR diz assim: Não há Deus em Israel, para que você mande consultar Baal-Zebube, deus de Ecrom? Por isso, você não vai descer da cama em que está. Você vai morrer mesmo.'"
+**6** Eles responderam: "Um homem veio ao nosso encontro e nos disse: 'Voltem ao rei que os mandou e digam a ele: O SENHOR diz assim: Não há Deus em Israel, para que tu mandes consultar Baal-Zebube, deus de Ecrom? Por isso, tu não vais descer da cama em que estás. Tu vais morrer mesmo.'"
 
 **7** O rei perguntou: "Como era o homem que veio ao encontro de vocês e disse essas coisas?"^[No hebraico, "mishpat": o modo, a aparência do homem.]
 
@@ -36,7 +36,7 @@ status: checked
 
 **15** O Anjo do SENHOR disse a Elias: "Desce com ele. Não tenhas medo." Elias se levantou e foi com ele até o rei.
 
-**16** Elias disse ao rei: "O SENHOR diz assim: Você mandou mensageiros consultar Baal-Zebube, deus de Ecrom, como se não houvesse Deus em Israel para consultar. Por isso, você não vai descer da cama em que está. Você vai morrer mesmo."
+**16** Elias disse ao rei: "O SENHOR diz assim: Tu mandaste mensageiros consultar Baal-Zebube, deus de Ecrom, como se não houvesse Deus em Israel para consultar. Por isso, tu não vais descer da cama em que estás. Tu vais morrer mesmo."
 
 **17** E ele morreu, como o SENHOR tinha dito por Elias. Como não tinha filho, Jorão se tornou rei no lugar dele, no ano dois de Jeorão,^[No hebraico, os dois nomes são variações do mesmo. Aqui se distingue o rei de Judá (Jeorão) do rei de Israel (Jorão).] filho de Josafá, rei de Judá.
 
@@ -602,7 +602,7 @@ status: checked
 
 **29** Mas Jeú não abandonou os pecados de Jeroboão, filho de Nebate, com que Jeroboão levou o povo de Israel a pecar: os bezerros de ouro que estavam em Betel e em Dã.
 
-**30** O SENHOR disse a Jeú: "Porque você agiu bem, fazendo o que é certo aos meus olhos, e fez com a casa de Acabe tudo o que estava no meu coração, os seus filhos até a quarta geração vão se sentar no trono de Israel."
+**30** O SENHOR disse a Jeú: "Porque tu agiste bem, fazendo o que é certo aos meus olhos, e fizeste com a casa de Acabe tudo o que estava no meu coração, os teus filhos até a quarta geração vão se sentar no trono de Israel."
 
 **31** Mas Jeú não teve o cuidado de obedecer à lei do SENHOR, o Deus de Israel, de todo o coração. Ele não abandonou os pecados de Jeroboão, com que Jeroboão levou o povo de Israel a pecar.
 
@@ -840,7 +840,7 @@ status: checked
 
 **11** O resto da história de Zacarias está escrito no Livro dos Anais dos Reis de Israel.
 
-**12** Esta foi a palavra do SENHOR que ele tinha dito a Jeú: "Os seus filhos até a quarta geração se sentarão no trono de Israel."^[No hebraico, "filhos de quartos se assentarão para ti no trono de Israel".] E assim aconteceu.
+**12** Esta foi a palavra do SENHOR que ele tinha dito a Jeú: "Os teus filhos até a quarta geração se sentarão no trono de Israel."^[No hebraico, "filhos de quartos se assentarão para ti no trono de Israel".] E assim aconteceu.
 
 **13** Salum, filho de Jabes, se tornou rei no ano trinta e nove de Uzias,^[Uzias é o mesmo rei chamado Azarias nos versículos anteriores. O hebraico usa os dois nomes para a mesma pessoa; aqui se mantém o nome que a fonte usa em cada versículo.] rei de Judá. Ele reinou um mês completo^[No hebraico, "uma lua de dias": um mês inteiro.] em Samaria.
 
@@ -1182,7 +1182,7 @@ status: checked
 
 **4** Isaías ainda não tinha saído do pátio central^[A forma tradicional de ler o texto traz "pátio central"; o texto escrito traz "a cidade do meio".] quando a palavra do SENHOR chegou a ele:
 
-**5** "Volta e diga a Ezequias, o líder^[No hebraico, nagid: título do rei como o escolhido de Deus.] do meu povo: Assim diz o SENHOR, o Deus de Davi, teu pai: Ouvi a tua oração e vi as tuas lágrimas. Vou te curar; no terceiro dia você vai subir ao templo do SENHOR.
+**5** "Volta e diz a Ezequias, o líder^[No hebraico, nagid: título do rei como o escolhido de Deus.] do meu povo: Assim diz o SENHOR, o Deus de Davi, teu pai: Ouvi a tua oração e vi as tuas lágrimas. Vou te curar; no terceiro dia tu vais subir ao templo do SENHOR.
 
 **6** Vou acrescentar quinze anos à tua vida. Vou livrar a ti e a esta cidade das mãos do rei da Assíria. Vou defender esta cidade por causa de mim mesmo e por causa de Davi, meu servo."
 
@@ -1310,7 +1310,7 @@ status: checked
 
 **19** Como o teu coração se enterneceu e te humilhaste diante do SENHOR ao ouvires o que falei sobre este lugar e sobre os seus habitantes, que se tornariam desolação e maldição,^[No hebraico, shammah, o assombro de quem vê uma ruína; "maldição" é um nome que vira praga contra outros.] e como rasgaste as tuas roupas e choraste diante de mim, eu também ouvi, declara o SENHOR.
 
-**20** Por isso, vou te reunir aos teus antepassados. Você será enterrado no teu túmulo em paz. Os teus olhos não verão toda a desgraça que vou trazer sobre este lugar."^[Josias morreu em batalha (23.29). "Em paz" pode querer dizer que ele não veria a destruição de Jerusalém, ou que seria enterrado no seu próprio túmulo, sem que fizessem mal ao seu corpo.] Então eles foram levar a resposta ao rei.
+**20** Por isso, vou te reunir aos teus antepassados. Tu vais ser enterrado no teu túmulo em paz. Os teus olhos não verão toda a desgraça que vou trazer sobre este lugar."^[Josias morreu em batalha (23.29). "Em paz" pode querer dizer que ele não veria a destruição de Jerusalém, ou que seria enterrado no seu próprio túmulo, sem que fizessem mal ao seu corpo.] Então eles foram levar a resposta ao rei.
 
 ## 23
 

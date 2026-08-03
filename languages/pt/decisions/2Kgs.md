@@ -154,3 +154,16 @@ Todas com nota no texto; aqui vai o porquê resumido.
 - 23.12 vayyarots traduzido "correu dali", com "e os esmagou" em nota.
 - 24.8 os 18 anos de Joaquim traduzidos como estão: o hebraico deste versículo não é ambíguo. A divergência com 2 Crônicas 36.9 é questão de harmonização, fora do escopo.
 - 25.27-30 mantida a forma tradicional Evil-Merodaque, com o nome acádico Awil-Marduk em nota.
+
+## Revisão pós-lote: tratamento pronominal e glossário (2026-08-03)
+
+Revisão independente desta PR: auditoria de sentido por amostragem nos dois
+registros contra a fonte e as referências públicas (BSB, Riveduta 1927, TB 1917),
+mais varredura mecânica comparando os dois registros versículo a versículo.
+Nenhum erro de sentido de severidade alta. Todas as correções abaixo são no
+registro simple; o formal estava correto em todos os pontos.
+
+- **Tratamento pronominal (8 versículos).** Deus falando a
+  destinatário singular, ou alguém falando com Deus, com "você" ou 3ª pessoa
+  contra a regra do "tu" integral do guia de estilo, em vários casos misturando
+  "você" e "tu" no mesmo versículo: 1.3; 1.4; 1.6; 1.16; 10.30; 15.12; 20.5; 22.20.
