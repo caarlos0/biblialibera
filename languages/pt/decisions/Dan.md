@@ -104,3 +104,15 @@ Todas com nota no texto; aqui vai o porquê resumido.
 - 12.2 `rabbim min`: "muitos dentre os que dormem" (uma parte) ou "a multidão dos que dormem" (todos); ambas em nota, sem escolha silenciosa.
 - 12.4 O verbo do "percorrer" admite o movimento de povos, a busca aflita por respostas ou o folhear do livro; anotado.
 - 12.12-13 A relação entre os números (1.290, 1.335, as 2.300 tardes e manhãs de 8.14 e o "tempo, tempos e metade de um tempo") é registrada em nota como não resolvida pelo próprio livro.
+
+## Revisão pós-lote: tratamento pronominal e glossário (2026-08-03)
+
+Revisão independente desta PR: auditoria de sentido por amostragem nos dois
+registros contra a fonte e as referências públicas (BSB, Riveduta 1927, TB 1917),
+mais varredura mecânica comparando os dois registros versículo a versículo.
+Nenhum erro de sentido de severidade alta. Todas as correções abaixo são no
+registro simple; o formal estava correto em todos os pontos.
+
+- **Tratamento pronominal (1 versículo).** Deus falando a
+  destinatário singular, ou alguém falando com Deus, com "você" ou 3ª pessoa
+  contra a regra do "tu" integral do guia de estilo: 4.32.

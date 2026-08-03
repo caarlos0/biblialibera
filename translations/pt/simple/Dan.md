@@ -280,7 +280,7 @@ status: checked
 
 **31** Ao fim daqueles dias, eu, Nabucodonosor, levantei os olhos ao céu e a minha razão voltou. Louvei o Altíssimo e glorifiquei aquele que vive para sempre: o domínio dele é eterno, e o reino dele dura de geração em geração.^[Essa mesma fórmula aparece em 3.33 e em 6.27, com pequenas variações no aramaico: lá a ordem dos dois termos é invertida.]
 
-**32** Todos que vivem na terra são como nada diante dele. Ele faz o que quer com os exércitos do céu e com os que vivem na terra. Ninguém pode segurar a mão dele. Ninguém pode dizer a ele: "Por que você fez isso?"
+**32** Todos que vivem na terra são como nada diante dele. Ele faz o que quer com os exércitos do céu e com os que vivem na terra. Ninguém pode segurar a mão dele. Ninguém pode dizer a ele: "Por que tu fizeste isso?"
 
 **33** Naquele mesmo momento a minha razão voltou. A minha majestade e o meu esplendor voltaram também, para a glória do meu reino. Os meus conselheiros e os meus nobres me procuraram. Fui restabelecido no meu reino e recebi ainda mais grandeza do que antes.
 
