@@ -122,3 +122,15 @@ Todas com nota no texto; aqui vai o porquê resumido.
 - 29.4 *satan* = "adversário", com o hebraico em nota; 29.8 a ambiguidade deliberada da fala de Davi preservada.
 - 29.6 Aquis, filisteu, jurando pelo nome do Deus de Israel: registrado em nota, não normalizado.
 - 30.1 Negev explicado como região e como "sul"; 30.6 e 30.5 idiomatismos anotados.
+
+## Revisão pós-lote: tratamento pronominal e glossário (2026-08-03)
+
+Revisão independente desta PR: auditoria de sentido por amostragem nos dois
+registros contra a fonte e as referências públicas (BSB, Riveduta 1927, TB 1917),
+mais varredura mecânica comparando os dois registros versículo a versículo.
+Nenhum erro de sentido de severidade alta. Todas as correções abaixo são no
+registro simple; o formal estava correto em todos os pontos.
+
+- **Tratamento pronominal (2 versículos).** Deus falando a
+  destinatário singular, ou alguém falando com Deus, com "você" ou 3ª pessoa
+  contra a regra do "tu" integral do guia de estilo: 24.5; 30.8.

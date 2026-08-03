@@ -1314,7 +1314,7 @@ status: checked
 
 **4** Ele chegou aos currais de ovelhas que ficavam perto do caminho. Ali havia uma caverna, e Saul entrou nela para fazer as suas necessidades.^[Em hebraico: "para cobrir os seus pés", um jeito de dizer que foi se aliviar.] Davi e os seus homens estavam sentados no fundo da caverna.
 
-**5** Os homens de Davi disseram a ele: "Este é o dia de que o SENHOR lhe falou: 'Veja, eu entrego o seu inimigo nas suas mãos, e você pode fazer com ele o que quiser.'" Davi se levantou e, sem ser visto, cortou a aba do manto de Saul.^[Em hebraico, *kanaf*: a orla ou aba da veste. Era um gesto com peso: a orla representava a pessoa e a autoridade de quem usava o manto.]
+**5** Os homens de Davi disseram a ele: "Este é o dia de que o SENHOR lhe falou: 'Olha, eu entrego o teu inimigo nas tuas mãos, e tu podes fazer com ele o que quiseres.'" Davi se levantou e, sem ser visto, cortou a aba do manto de Saul.^[Em hebraico, *kanaf*: a orla ou aba da veste. Era um gesto com peso: a orla representava a pessoa e a autoridade de quem usava o manto.]
 
 **6** Depois disso, a consciência de Davi o perturbou^[No original: "o coração de Davi o feriu".] por ter cortado a aba *do manto* de Saul.
 
@@ -1612,7 +1612,7 @@ status: checked
 
 **7** Davi disse a Abiatar, o sacerdote, filho de Aimeleque: "Traga o éfode."^[Éfode: veste sacerdotal, usada também para consultar a Deus.] E Abiatar trouxe o éfode a Davi.
 
-**8** Davi consultou o SENHOR: "Devo perseguir esse bando? Vou alcançá-los?" O SENHOR respondeu: "Persegue, porque você vai alcançá-los e vai resgatar todos."
+**8** Davi consultou o SENHOR: "Devo perseguir esse bando? Vou alcançá-los?" O SENHOR respondeu: "Persegue, porque tu vais alcançá-los e vais resgatar todos."
 
 **9** Davi partiu com os seiscentos homens que estavam com ele e chegaram ao ribeiro de Besor, onde alguns ficaram para trás.^[O hebraico é curto: "e os restantes pararam". O versículo 10 explica quem eram.]
 
