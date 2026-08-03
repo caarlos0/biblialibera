@@ -590,9 +590,9 @@ status: checked
 
 **17** Davi, meu pai, tinha vontade de construir uma casa ao nome do SENHOR, o Deus de Israel.
 
-**18** Mas o SENHOR disse a Davi, meu pai: 'Você teve vontade de construir uma casa ao meu nome. Isso foi bom da sua parte.
+**18** Mas o SENHOR disse a Davi, meu pai: 'Tu tiveste vontade de construir uma casa ao meu nome. Isso foi bom da tua parte.
 
-**19** Mas não será você quem vai construir a casa. Será o seu filho, que vai sair do seu próprio corpo. Ele vai construir a casa ao meu nome.'^[No hebraico: "que vai sair dos seus lombos".]
+**19** Mas não serás tu quem vai construir a casa. Será o teu filho, que vai sair do teu próprio corpo. Ele vai construir a casa ao meu nome.'^[No hebraico: "que vai sair dos teus lombos".]
 
 **20** O SENHOR cumpriu a palavra que tinha dito. Eu me levantei no lugar de Davi, meu pai. Sentei-me no trono de Israel, como o SENHOR prometeu. E construí a casa ao nome do SENHOR, o Deus de Israel.
 
@@ -628,7 +628,7 @@ status: checked
 
 **36** então escuta tu nos céus e perdoa o pecado dos teus servos e do teu povo, Israel. Ensina-lhes o caminho certo em que devem andar. Manda chuva sobre a tua terra, que deste ao teu povo.
 
-**37** Quando houver fome na terra, quando houver doença, seca, ferrugem, gafanhoto ou praga, quando o inimigo sitiar o povo nas suas cidades,^[No hebraico: "nas terras das suas portas", isto é, dentro das cidades muradas.] seja qual for a dificuldade, seja qual for a doença,
+**37** Quando houver fome na terra, quando houver doença, vento que queima a plantação, praga que amarela as folhas, gafanhoto migrador ou gafanhoto destruidor, quando o inimigo sitiar o povo nas suas cidades,^[No hebraico: "nas terras das suas portas", isto é, dentro das cidades muradas.] seja qual for a dificuldade, seja qual for a doença,
 
 **38** toda oração, todo pedido que qualquer pessoa ou todo o teu povo, Israel, fizer, cada um sentindo o sofrimento do seu próprio coração^[No hebraico: "a praga do seu coração", usando a mesma palavra do versículo anterior para as calamidades públicas.] e estendendo as mãos voltado para esta casa,
 
@@ -1004,7 +1004,7 @@ status: checked
 
 **20** Enquanto estavam sentados à mesa, veio a palavra do SENHOR ao profeta que o tinha feito voltar.
 
-**21** Ele gritou ao homem de Deus que viera de Judá: "Assim diz o SENHOR: Porque você se rebelou contra a ordem do SENHOR^[No hebraico, "contra a boca do SENHOR": contra o que ele mandou.] e não obedeceu ao mandamento que o SENHOR, teu Deus, te deu,
+**21** Ele gritou ao homem de Deus que viera de Judá: "Assim diz o SENHOR: Porque tu te rebelaste contra a ordem do SENHOR^[No hebraico, "contra a boca do SENHOR": contra o que ele mandou.] e não obedeceste ao mandamento que o SENHOR, teu Deus, te deu,
 
 **22** e voltaste, e comeste pão e bebeste água no lugar sobre o qual ele te disse 'não comas pão nem bebas água', o teu corpo não vai ser enterrado no túmulo dos teus pais."
 
@@ -1042,11 +1042,11 @@ status: checked
 
 **4** A mulher de Jeroboão fez assim. Levantou-se, foi a Siló e chegou à casa de Aías. Aías não conseguia enxergar, porque os seus olhos tinham endurecido por causa da velhice.^[No hebraico, "os seus olhos se puseram rígidos por causa da sua velhice".]
 
-**5** Mas o SENHOR tinha dito a Aías: "A mulher de Jeroboão vai vir consultar você sobre o filho dela, porque ele está doente. Fale com ela assim e assim.^[No hebraico, "assim e assim falarás com ela": o narrador resume a mensagem, que vem nos versículos seguintes.] Quando ela chegar, vai estar fingindo ser outra pessoa."
+**5** Mas o SENHOR tinha dito a Aías: "A mulher de Jeroboão vai vir te consultar sobre o filho dela, porque ele está doente. Fala com ela assim e assim.^[No hebraico, "assim e assim falarás com ela": o narrador resume a mensagem, que vem nos versículos seguintes.] Quando ela chegar, vai estar fingindo ser outra pessoa."
 
 **6** Quando Aías ouviu o som dos passos dela na porta, disse: "Entre, mulher de Jeroboão. Por que está fingindo ser outra? Fui enviado a você com uma mensagem difícil.
 
-**7** Vá, diga a Jeroboão: 'Assim diz o SENHOR, o Deus de Israel: Eu te tirei do meio do povo e te fiz líder^[No hebraico, nagid, "o designado": título do rei como chefe escolhido por Deus.] do meu povo, Israel.
+**7** Vai, diz a Jeroboão: 'Assim diz o SENHOR, o Deus de Israel: Eu te tirei do meio do povo e te fiz líder^[No hebraico, nagid, "o designado": título do rei como chefe escolhido por Deus.] do meu povo, Israel.
 
 **8** Rasguei o reino da casa de Davi e o dei a ti. Mas tu não foste como o meu servo Davi, que obedeceu aos meus mandamentos e me seguiu de todo o coração, fazendo só o que era certo aos meus olhos.
 
@@ -1244,7 +1244,7 @@ status: checked
 
 **3** "Sai daqui, vai para o oriente e se esconde no ribeiro de Querite, que fica do lado leste do Jordão.^[Literalmente: "que está diante do Jordão". O lugar exato não é conhecido.]
 
-**4** Você vai beber do ribeiro. Eu já ordenei aos corvos que te sustentem lá."^[No hebraico, orevim, "corvos". As mesmas consoantes admitem outras vocalizações, e alguns leem "árabes" ou "mercadores". A tradução segue o texto vocalizado.]
+**4** Tu vais beber do ribeiro. Eu já ordenei aos corvos que te sustentem lá."^[No hebraico, orevim, "corvos". As mesmas consoantes admitem outras vocalizações, e alguns leem "árabes" ou "mercadores". A tradução segue o texto vocalizado.]
 
 **5** Elias foi e fez como o SENHOR tinha dito. Ele foi e ficou no ribeiro de Querite, no lado leste do Jordão.
 
@@ -1556,7 +1556,7 @@ status: checked
 
 **21** Eis que trarei sobre ti o mal.^[A partir daqui quem fala é o SENHOR, na primeira pessoa, dirigindo-se a Acabe. Por isso o tratamento muda do "você" de Elias para o "tu" do oráculo divino.] Vou varrer os que vêm depois de ti. Vou eliminar de Acabe todo homem,^[No hebraico, "todo o que urina na parede": uma expressão popular e forte para designar todos os varões de uma família.] preso ou solto,^[Par fixo cujo sentido é discutido: "escravo ou livre", "protegido ou desamparado", ou simplesmente "todos, sem exceção".] em Israel.
 
-**22** Farei a tua casa como a casa de Jeroboão, filho de Nebate, e como a casa de Baasa, filho de Aías, porque você me provocou à ira e levou Israel a pecar."
+**22** Farei a tua casa como a casa de Jeroboão, filho de Nebate, e como a casa de Baasa, filho de Aías, porque tu me provocaste à ira e levaste Israel a pecar."
 
 **23** Também sobre Jezabel o SENHOR falou: "Os cães vão comer Jezabel junto à muralha de Jezreel."^[O hebraico traz chel, "o muro exterior". Parte dos manuscritos traz cheleq, "a parcela de terra", que é a forma citada em 2 Reis 9.36.]
 
@@ -1570,7 +1570,7 @@ status: checked
 
 **28** Então o SENHOR disse a Elias, o tisbita:
 
-**29** "Você está vendo como Acabe se humilhou diante de mim? Porque se humilhou, não trarei o mal durante a vida dele. Vou trazer o mal sobre a casa dele durante a vida do filho dele."
+**29** "Tu estás vendo como Acabe se humilhou diante de mim? Porque se humilhou, não trarei o mal durante a vida dele. Vou trazer o mal sobre a casa dele durante a vida do filho dele."
 
 ## 22
 
