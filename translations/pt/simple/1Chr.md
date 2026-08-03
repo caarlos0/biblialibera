@@ -1104,9 +1104,9 @@ status: checked
 
 **13** Os filisteus voltaram a fazer ataques pelo vale.
 
-**14** Davi perguntou a Deus de novo, e Deus lhe respondeu: "Não suba atrás deles; afaste-se deles e venha sobre eles pela frente das amoreiras.^[No hebraico, bekhaim, árvore de identificação incerta; tradicionalmente "amoreiras", talvez o álamo ou um arbusto de bálsamo.]
+**14** Davi perguntou a Deus de novo, e Deus lhe respondeu: "Não subas atrás deles; afasta-te deles e vem sobre eles pela frente das amoreiras.^[No hebraico, bekhaim, árvore de identificação incerta; tradicionalmente "amoreiras", talvez o álamo ou um arbusto de bálsamo.]
 
-**15** Quando ouvir o som de passos^[Literalmente "o som da marcha": a imagem é a de um exército que avança nas copas das árvores, porque o próprio Deus sai à frente.] nas copas das amoreiras, saia para a batalha, porque Deus terá saído à frente de você para ferir o exército dos filisteus."
+**15** Quando ouvires o som de passos^[Literalmente "o som da marcha": a imagem é a de um exército que avança nas copas das árvores, porque o próprio Deus sai à frente.] nas copas das amoreiras, sai para a batalha, porque Deus terá saído à frente de ti para ferir o exército dos filisteus."
 
 **16** Davi fez como Deus ordenou, e feriram o exército dos filisteus desde Gibeom^[Em 2Sm 5.25 o ponto de partida é Geba; a diferença está no próprio texto hebraico.] até Gezer.
 
@@ -1208,7 +1208,7 @@ status: checked
 
 **17** que confirmou a Jacó como uma lei, a Israel como aliança para sempre,
 
-**18** dizendo: "Vou dar a você a terra de Canaã, a porção da herança de vocês."
+**18** dizendo: "Vou te dar a terra de Canaã, a porção da herança de vocês."
 
 **19** Quando vocês eram poucos em número, um pequeno grupo de estrangeiros naquela terra,^[Aqui o hebraico está na segunda pessoa, "quando vocês eram"; em Sl 105.12, na terceira, "quando eram".]
 
@@ -1276,17 +1276,17 @@ status: checked
 
 **7** Agora, portanto, diz ao meu servo Davi: 'Assim diz o SENHOR dos Exércitos: Eu te tirei da pastagem, de trás das ovelhas, para seres príncipe^[No hebraico, nagid, o príncipe ou chefe designado por Deus.] sobre o meu povo Israel.
 
-**8** Estive com você por onde quer que andou, eliminei todos os seus inimigos diante de você e vou fazer o seu nome famoso como o nome dos grandes que há na terra.
+**8** Estive contigo por onde quer que andaste, eliminei todos os teus inimigos diante de ti e vou fazer o teu nome famoso como o nome dos grandes que há na terra.
 
 **9** Vou dar um lugar ao meu povo Israel e o plantarei, para que more onde está e não seja mais perturbado; os filhos da injustiça não voltarão a consumi-lo como antes,
 
-**10** desde os dias em que coloquei juízes sobre o meu povo Israel. Vou subjugar todos os seus inimigos. E eu lhe declaro: o SENHOR vai construir para você uma casa.^[Aqui a palavra "casa" muda de sentido: não o templo, mas a descendência real de Davi.]
+**10** desde os dias em que coloquei juízes sobre o meu povo Israel. Vou subjugar todos os teus inimigos. E eu te declaro: o SENHOR vai construir para ti uma casa.^[Aqui a palavra "casa" muda de sentido: não o templo, mas a descendência real de Davi.]
 
-**11** Quando os seus dias se completarem e você for *reunir-se* aos seus pais, vou levantar depois de você a sua descendência, um dos seus filhos, e firmar o reino dele.
+**11** Quando os teus dias se completarem e tu fores *reunir-te* aos teus pais, vou levantar depois de ti a tua descendência, um dos teus filhos, e firmar o reino dele.
 
 **12** Ele me construirá uma casa, e eu firmarei o trono dele para sempre.
 
-**13** Eu serei pai para ele, e ele será filho para mim; não vou retirar dele o meu amor fiel, como o retirei daquele que reinou antes de você.^[Saul, o rei que veio antes de Davi.]
+**13** Eu serei pai para ele, e ele será filho para mim; não vou retirar dele o meu amor fiel, como o retirei daquele que reinou antes de ti.^[Saul, o rei que veio antes de Davi.]
 
 **14** Eu o estabelecerei na minha casa e no meu reino para sempre, e o trono dele será firme para sempre.'"
 
@@ -1430,11 +1430,11 @@ status: checked
 
 **9** O SENHOR falou a Gade, o vidente de Davi.^[Hebraico chozeh, "o que vê". O hebraico também usa ro'eh, traduzido aqui por "vidente" (9.22), e navi, "profeta".]
 
-**10** "Vai e fala a Davi: Assim diz o SENHOR: Tenho três opções para apresentar a você.^[Literalmente "três eu estendo sobre ti": o verbo é o de estender a mão ou uma corda de medir. Deus apresenta três possibilidades.] Escolha uma delas, e eu a farei."
+**10** "Vai e fala a Davi: Assim diz o SENHOR: Tenho três opções para te apresentar.^[Literalmente "três eu estendo sobre ti": o verbo é o de estender a mão ou uma corda de medir. Deus apresenta três possibilidades.] Escolhe uma delas, e eu a farei."
 
 **11** Gade foi até Davi e disse: "Assim diz o SENHOR: 'Escolha uma destas opções:
 
-**12** três anos de fome; ou três meses de derrota diante dos seus inimigos, perseguido pela espada deles; ou três dias com a espada do SENHOR, ou seja, peste na terra, com o Anjo^[Hebraico malakh, a mesma palavra traduzida "mensageiro" quando o enviado é humano (19.2, 16). Aqui o enviado é do céu.] do SENHOR destruindo em todo o território de Israel.'^[Em 2Sm 24.13 a primeira opção são sete anos de fome.] Agora veja o que devo responder a quem me enviou."
+**12** três anos de fome; ou três meses de derrota diante dos teus inimigos, perseguido pela espada deles; ou três dias com a espada do SENHOR, ou seja, peste na terra, com o Anjo^[Hebraico malakh, a mesma palavra traduzida "mensageiro" quando o enviado é humano (19.2, 16). Aqui o enviado é do céu.] do SENHOR destruindo em todo o território de Israel.'^[Em 2Sm 24.13 a primeira opção são sete anos de fome.] Agora veja o que devo responder a quem me enviou."
 
 **13** Davi disse a Gade: "Estou em grande angústia. Prefiro cair nas mãos do SENHOR, porque ele tem grande misericórdia. Não quero cair nas mãos de homens."
 
@@ -1488,9 +1488,9 @@ status: checked
 
 **7** Davi disse a Salomão: "Meu filho, eu quis construir uma casa ao nome do SENHOR, meu Deus.
 
-**8** Mas o SENHOR me disse: 'Você derramou muito sangue e fez muitas guerras. Por isso não vai construir uma casa ao meu nome, porque derramou muito sangue na terra diante de mim.
+**8** Mas o SENHOR me disse: 'Tu derramaste muito sangue e fizeste muitas guerras. Por isso não vais construir uma casa ao meu nome, porque derramaste muito sangue na terra diante de mim.
 
-**9** Mas vai nascer um filho seu. Ele será um homem de descanso, e eu lhe darei descanso de todos os seus inimigos ao redor. O nome dele será Salomão, e nos dias dele eu darei paz e tranquilidade a Israel.^[O nome Salomão, em hebraico Shelomoh, soa como shalom, que significa "paz". No começo do versículo o hebraico usa outra palavra, menuchah, que quer dizer "descanso".]
+**9** Mas vai nascer um filho teu. Ele será um homem de descanso, e eu lhe darei descanso de todos os seus inimigos ao redor. O nome dele será Salomão, e nos dias dele eu darei paz e tranquilidade a Israel.^[O nome Salomão, em hebraico Shelomoh, soa como shalom, que significa "paz". No começo do versículo o hebraico usa outra palavra, menuchah, que quer dizer "descanso".]
 
 **10** Ele vai construir uma casa ao meu nome. Ele será filho para mim, e eu serei pai para ele. Vou estabelecer o trono do reino dele sobre Israel para sempre.'
 
@@ -1848,7 +1848,7 @@ status: checked
 
 **2** O rei Davi se pôs de pé e disse: "Escutem-me, meus irmãos e meu povo. Eu queria construir uma casa de repouso para a arca da aliança do SENHOR e para o estrado dos pés do nosso Deus.^[A arca é chamada estrado dos pés de Deus, que se entende entronizado sobre os querubins.] Eu fiz os preparativos para a construção.
 
-**3** Mas Deus me disse: 'Você não vai construir uma casa ao meu nome, porque você é homem de guerras e derramou sangue.'
+**3** Mas Deus me disse: 'Tu não vais construir uma casa ao meu nome, porque tu és homem de guerras e derramaste sangue.'
 
 **4** O SENHOR, o Deus de Israel, escolheu-me de toda a família de meu pai para ser rei sobre Israel para sempre. Ele escolheu Judá como príncipe,^[Hebraico nagid, o chefe designado por Deus; ver 5.2 e 17.7.] e na tribo de Judá escolheu a família de meu pai; e entre os filhos de meu pai se agradou de mim para me fazer rei sobre todo o Israel.
 

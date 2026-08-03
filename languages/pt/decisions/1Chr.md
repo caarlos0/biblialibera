@@ -146,3 +146,18 @@ Todas com nota no texto; aqui vai o porquê resumido.
   segundo verbo de ver disponível; segue a política já fixada em 9.22.
 - 29.1 e 29.19 birah = "edifício", e não "cidadela" do glossário, que serve a
   Ester e Neemias, não ao templo.
+
+## Revisão pós-lote: tratamento pronominal e glossário (2026-08-03)
+
+Revisão independente desta PR: auditoria de sentido por amostragem nos dois
+registros contra a fonte e as referências públicas (BSB, Riveduta 1927, TB 1917),
+mais varredura mecânica comparando os dois registros versículo a versículo.
+Nenhum erro de sentido de severidade alta. Todas as correções abaixo são no
+registro simple; o formal estava correto em todos os pontos.
+
+- **Tratamento pronominal (12 versículos).** Deus falando a
+  destinatário singular, ou alguém falando com Deus, com "você" ou 3ª pessoa
+  contra a regra do "tu" integral do guia de estilo, em vários casos misturando
+  "você" e "tu" no mesmo versículo: 14.14; 14.15; 16.18; 17.8; 17.10; 17.11; 17.13; 21.10; 21.12; 22.8; 22.9; 28.3.
+
+Observação: em 17.11 o itálico da palavra suprida mudou de *reunir-se* para *reunir-te*.
