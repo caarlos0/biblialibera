@@ -303,6 +303,31 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | חָרוּץ | charuts | diligente | trabalhador | Antônimo fixo de עָצֵל atzel e de רְמִיָּה remiyyah ("frouxidão", "mão frouxa") |
 | אֶרֶךְ אַפַּיִם | erekh appayim | quem demora a irar-se | quem demora a ficar com raiva | Literalmente "longo de narinas"; aplicado a Deus (Êx 34.6) e ao sábio (Pv 14.29; 15.18; 16.32) |
 | אֵשֶׁת חַיִל | eshet chayil | mulher de valor | mulher de valor | Pv 12.4; 31.10, 29; Rt 3.11; nunca "mulher virtuosa" (o hebraico é o vocabulário da força e da competência, não da moral sexual) |
+| נָגִיד | nagid | príncipe | o líder | O líder designado por Deus para estar à frente do povo (1Rs 1.35; 14.7; 16.2); nota na 1ª ocorrência do livro |
+| מַס / מַס עֹבֵד | mas / mas oved | trabalho forçado | trabalho obrigatório | O serviço obrigatório imposto pela coroa (1Rs 4.6; 5.27-28; 9.15, 21; 12.18); סֵבֶל sevel, a carga carregada, usa a mesma dupla de redações |
+| נִצָּבִים | nitsavim | supervisores | encarregados | Os governadores distritais de Salomão (1Rs 4.5, 7, 27; 5.30; 9.23); distinto de שָׂרִים sarim ("chefes") |
+| רֵעֶה הַמֶּלֶךְ | re'eh hammelekh | amigo do rei | amigo do rei | Cargo da corte, o conselheiro pessoal do rei, não uma relação de amizade (1Rs 4.5; 2Sm 15.37); nota na 1ª ocorrência |
+| קַרְנוֹת הַמִּזְבֵּחַ | qarnot hammizbeach | as pontas do altar | as pontas do altar | As saliências em forma de chifre nos quatro cantos do altar; agarrar-se a elas era pedir asilo (1Rs 1.50-51; 2.28) |
+| דְּבִיר | devir | santuário interior | a sala mais interna | O Santo dos Santos do templo (1Rs 6-8, dezenas de vezes); nunca "oráculo" |
+| הֵיכָל | heikhal | a sala principal | a sala principal | A grande sala do templo, entre o pórtico e o santuário interior; a mesma palavra, noutros contextos, designa o templo inteiro (1Rs 6.3, 5, 17, 33) |
+| אוּלָם | ulam | o pórtico | a entrada coberta | O vestíbulo na frente da casa do SENHOR (1Rs 6.3; 7.6-8, 12, 19, 21) |
+| מְסִגְּרוֹת / שְׁלַבִּים | misgerot / shelabbim | painéis / travessas | painéis / travessas | Peças da armação dos suportes de bronze (1Rs 7.28-36); termos técnicos raros, de sentido disputado; nota na 1ª ocorrência |
+| לֶחֶם הַפָּנִים | lechem happanim | os pães da Presença | os pães da Presença | Literalmente "o pão da face": os pães dispostos permanentemente diante do SENHOR (1Rs 7.48; Êx 25.30) |
+| עֲרָפֶל | arafel | o espesso escuro | o espesso escuro | A escuridão densa da nuvem de tempestade, sinal da presença de Deus (1Rs 8.12; Êx 20.21; Dt 4.11) |
+| שֶׁמֶן כָּתִית | shemen katit | azeite batido | azeite batido | Azeite tirado de azeitonas socadas no pilão, de qualidade superior ao prensado (1Rs 5.25; Êx 27.20) |
+| דֹּבְרוֹת | dovrot | jangadas | jangadas | Balsas de troncos amarrados, rebocadas pela costa (1Rs 5.23); palavra rara |
+| אַלְמֻגִּים | almuggim | madeira de almugue | madeira de almugue | Madeira de identificação incerta, importada de Ofir (1Rs 10.11-12); transliterado, com nota |
+| צִנָּה / מָגֵן | tsinnah / magen | escudo grande / escudo pequeno | escudo grande / escudo pequeno | O hebraico distingue os dois tamanhos (1Rs 10.16-17); manter a distinção, nunca achatar para "escudo" |
+| אֳנִיּוֹת תַּרְשִׁישׁ | oniyot Tarshish | frota de Társis | frota de Társis | Designa os grandes navios de longo curso, não necessariamente o destino (1Rs 10.22; 22.49) |
+| נִיר | nir | lâmpada | lâmpada | Imagem da linhagem davídica que não se apaga (1Rs 11.36; 15.4; 2Rs 8.19); "domínio" é leitura alternativa, em nota |
+| סִבָּה | sibbah | reviravolta | reviravolta | "Volta, guinada": a mudança de rumo dos acontecimentos, atribuída ao SENHOR (1Rs 12.15) |
+| קָדֵשׁ / קְדֵשִׁים | qadesh / qedeshim | prostituição cultual | prostituição cultual | Literalmente "os consagrados": ligados ao culto de fertilidade, em geral entendidos como prostitutos cultuais, com o sentido exato em disputa (1Rs 14.24; 15.12; 22.47) |
+| מִפְלֶצֶת | mifletset | objeto horrendo | objeto horrendo | Palavra rara (1Rs 15.13 e o paralelo em Crônicas); a raiz evoca tremor e horror |
+| הֲבָלִים | havlei | ídolos vazios | ídolos vazios | Literalmente "os sopros": termo depreciativo para ídolos (1Rs 16.13, 26; Dt 32.21); distinto de גִּלּוּלִים gillulim |
+| עֹכֵר | okher | o perturbador | o perturbador | "O que traz desgraça", ligado ao castigo de Acã em Josué 7.25 (1Rs 18.17-18) |
+| אַדֶּרֶת | adderet | o manto | o manto | O manto de pelos que era o sinal do profeta (1Rs 19.13, 19; 2Rs 2.8, 13-14); nota na 1ª ocorrência |
+| רֹתֶם | rotem | pé de giesta | pé de giesta | Arbusto do deserto, a giesta ou retama, cuja sombra é o único abrigo daquela paisagem (1Rs 19.4-5) |
+| בֵּית הַשֵּׁן | beit hashen | a casa de marfim | a casa de marfim | Palácio revestido ou decorado com marfim (1Rs 22.39; Am 3.15) |
 
 ## Novo Testamento (grego)
 
