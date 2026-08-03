@@ -24,7 +24,7 @@ status: checked
 
 **9** Depois os filhos de Judá desceram para lutar contra os cananeus que viviam na região montanhosa, no Neguebe e na Sefelá.
 
-**10** Judá marcharam contra os cananeus que viviam em Hebrom (antes, Hebrom se chamava Quiriate-Arba) e venceram Sesai, Aimã e Talmai.
+**10** Judá marchou contra os cananeus que viviam em Hebrom (antes, Hebrom se chamava Quiriate-Arba) e venceu Sesai, Aimã e Talmai.
 
 **11** Dali marcharam contra os habitantes de Debir (antes, Debir se chamava Quiriate-Sefer^[Em hebraico, "cidade do livro" ou "cidade do escriba".]).
 
@@ -204,7 +204,7 @@ status: checked
 
 **6** Ela mandou chamar Baraque, filho de Abinoão, de Quedes de Naftali, e disse a ele: "O SENHOR, o Deus de Israel, ordenou isto: 'Vai ao monte Tabor e leva contigo dez mil homens das tribos de Naftali e de Zebulom.
 
-**7** Eu vou atrair Sísera, comandante do exército de Jabim, com os seus carros e sua tropa, até o ribeiro Quisom, e o entregarei nas suas mãos.'"
+**7** Eu vou atrair Sísera, comandante do exército de Jabim, com os seus carros e sua tropa, até o ribeiro Quisom, e o entregarei nas tuas mãos.'"
 
 **8** Baraque respondeu: "Se você for comigo, eu vou. Se não for comigo, não vou."
 
@@ -328,7 +328,7 @@ status: checked
 
 **11** O Anjo do SENHOR veio e se sentou debaixo do carvalho^[Ou: "terebinto".] que há em Ofra, que pertencia a Joás, o abiezrita. Gideão, filho de Joás, estava malhando trigo no lagar^[O trigo era normalmente malhado ao ar livre, numa eira. Gideão o fazia dentro do lagar de uvas para se esconder dos midiânitas.] para escondê-lo de Midiã.
 
-**12** O Anjo do SENHOR lhe apareceu e disse: "O SENHOR está com você, guerreiro valente."^[Em hebraico: gibbor hechayil, expressão que pode significar tanto um homem corajoso em batalha quanto um homem de posses e prestígio.]
+**12** O Anjo do SENHOR lhe apareceu e disse: "O SENHOR está contigo, guerreiro valente."^[Em hebraico: gibbor hechayil, expressão que pode significar tanto um homem corajoso em batalha quanto um homem de posses e prestígio.]
 
 **13** Gideão respondeu: "Com licença, meu senhor:^[Em hebraico: bi adoni, uma forma respeitosa de falar com alguém acima de você. Aqui Gideão ainda acha que fala com um viajante. Em 6.15 ele usa adonai, a forma reservada para Deus.] se o SENHOR está conosco, por que tudo isso aconteceu conosco? Onde estão os milagres que nossos pais nos contaram, dizendo: 'O SENHOR nos tirou do Egito'? Agora o SENHOR nos abandonou e nos entregou nas mãos de Midiã."
 
@@ -340,7 +340,7 @@ status: checked
 
 **17** Ele respondeu: "Se me aceitas, me dá um sinal de que és tu mesmo que falas comigo.
 
-**18** Não saia daqui antes de eu voltar. Vou trazer minha oferta^[Hebraico: minchah, palavra que pode significar tanto um presente para alguém importante quanto a oferta de cereais do culto.] e pôr diante de ti." O Anjo disse: "Vou ficar aqui até você voltar."
+**18** Não saias daqui antes de eu voltar. Vou trazer minha oferta^[Hebraico: minchah, palavra que pode significar tanto um presente para alguém importante quanto a oferta de cereais do culto.] e pôr diante de ti." O Anjo disse: "Vou ficar aqui até tu voltares."
 
 **19** Gideão entrou, preparou um cabrito e pães sem fermento com cerca de 22 litros de farinha.^[No original, um efa de farinha. O efa era uma medida de volume para cereais, igual a cerca de 22 litros.] Pôs a carne num cesto e o caldo numa panela. Levou tudo até o Anjo, debaixo do carvalho, e ofereceu.
 
@@ -350,7 +350,7 @@ status: checked
 
 **22** Gideão percebeu que era o Anjo do SENHOR. Ele disse: "Ai de mim, Senhor DEUS! Vi o Anjo do SENHOR cara a cara!"
 
-**23** O SENHOR lhe disse: "Paz com você. Não tenha medo: você não vai morrer."
+**23** O SENHOR lhe disse: "Paz contigo. Não tenhas medo: tu não vais morrer."
 
 **24** Gideão construiu ali um altar ao SENHOR e o chamou "O SENHOR é paz".^[Em hebraico: YHWH-Shalom. O nome registra o que Deus disse a Gideão naquele lugar: "paz com você".] Esse altar ainda está em Ofra dos abiezritas até hoje.
 
@@ -390,11 +390,11 @@ status: checked
 
 **1** Jerubaal, que é Gideão, se levantou cedo com todo o povo. Acamparam perto de En-Harode.^[O nome significa "fonte do tremor"; logo o texto vai falar dos que tremem de medo (v. 3).] O acampamento de Midiã ficava ao norte deles, no vale, perto da colina de Moré.
 
-**2** O SENHOR disse a Gideão: "Você tem gente demais para eu entregar Midiã nas mãos deles. Se eu fizer isso, Israel vai se vangloriar dizendo: 'A minha própria força me libertou.'
+**2** O SENHOR disse a Gideão: "Tu tens gente demais para eu entregar Midiã nas mãos deles. Se eu fizer isso, Israel vai se vangloriar dizendo: 'A minha própria força me libertou.'
 
 **3** Agora, diga bem alto ao povo: 'Quem estiver com medo, volte e vá embora do monte Gileade.'"^[O hebraico é difícil aqui. O lugar não bate bem com a cena, já que Gileade fica do outro lado do Jordão. O verbo traduzido por "ir embora" aparece só aqui. Alguns propõem ler "monte Gilboa"; outros entendem "vá embora cedo do monte Gileade".] Vinte e dois mil homens foram embora. Ficaram dez mil.
 
-**4** O SENHOR disse a Gideão: "Ainda são muitos. Leva-os até a água, e eu vou separar^[Em hebraico, o verbo é "refinar", como o metal é purificado no fogo para separar o puro da escória.] os que vão com você dos que não vão."
+**4** O SENHOR disse a Gideão: "Ainda são muitos. Leva-os até a água, e eu vou separar^[Em hebraico, o verbo é "refinar", como o metal é purificado no fogo para separar o puro da escória.] os que vão contigo dos que não vão."
 
 **5** Gideão levou o povo até a água. O SENHOR disse a ele: "Todo aquele que lamber a água com a língua, como um cachorro, põe de lado. E também todo aquele que se ajoelhar para beber."^[A frase em hebraico é difícil: a última parte não tem verbo próprio e não diz o que acontece com os que se ajoelham. O v. 6 mostra que os escolhidos são os que lambem levando a mão à boca, e o restante é dispensado.]
 
@@ -406,9 +406,9 @@ status: checked
 
 **9** Naquela noite o SENHOR lhe disse: "Levanta, desce e ataca o acampamento, porque eu o entreguei na tua mão.
 
-**10** Se você tiver medo de descer, vá com Pura, o seu servo,
+**10** Se tiveres medo de descer, vai com Pura, o teu servo,
 
-**11** e escute o que eles falam. Depois disso você terá coragem para descer e atacar o acampamento." Ele desceu com Pura até a beira das sentinelas armadas^[Hebraico: chamushim, de sentido incerto, ligado à palavra "cinco"; talvez "em formação de combate".] do acampamento.
+**11** e escuta o que eles falam. Depois disso tu terás coragem para descer e atacar o acampamento." Ele desceu com Pura até a beira das sentinelas armadas^[Hebraico: chamushim, de sentido incerto, ligado à palavra "cinco"; talvez "em formação de combate".] do acampamento.
 
 **12** Midiã, Amaleque e todos os povos do Oriente estavam espalhados pelo vale, numerosos como gafanhotos. Os camelos eram incontáveis, como a areia da praia.
 
@@ -810,7 +810,7 @@ status: checked
 
 **15** Manoá disse ao Anjo do SENHOR: "Fique aqui um pouco e deixe-nos preparar um cabrito para você."
 
-**16** O Anjo do SENHOR respondeu a Manoá: "Mesmo que você me prenda aqui, não vou comer da sua comida. Mas, se quiser oferecer um holocausto, oferece ao SENHOR." Manoá não sabia que era o Anjo do SENHOR.
+**16** O Anjo do SENHOR respondeu a Manoá: "Mesmo que tu me prendas aqui, não vou comer da tua comida. Mas, se quiseres oferecer um holocausto, oferece ao SENHOR." Manoá não sabia que era o Anjo do SENHOR.
 
 **17** Manoá perguntou ao Anjo do SENHOR: "Qual é o seu nome? Assim poderemos honrá-lo quando a sua palavra se cumprir."
 

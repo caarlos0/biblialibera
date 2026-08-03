@@ -145,3 +145,17 @@ sistema métrico (16.5, 17.2, 17.3: 1.100 siclos = cerca de 12,6 kg; 17.4: 200
 siclos = cerca de 2,3 kg; 17.10: 10 siclos = cerca de 115 g; 3.16 gômede =
 cerca de 45 cm; 8.26: 1.700 siclos = cerca de 19 kg; 9.4: 70 siclos = cerca de
 800 g).
+
+## Revisão pós-lote: tratamento pronominal e glossário (2026-08-03)
+
+Revisão independente desta PR: auditoria de sentido por amostragem nos dois
+registros contra a fonte e as referências públicas (BSB, Riveduta 1927, TB 1917),
+mais varredura mecânica comparando os dois registros versículo a versículo.
+Nenhum erro de sentido de severidade alta. Todas as correções abaixo são no
+registro simple; o formal estava correto em todos os pontos.
+
+- **Tratamento pronominal (9 versículos).** Deus falando a
+  destinatário singular, ou alguém falando com Deus, com "você" ou 3ª pessoa
+  contra a regra do "tu" integral do guia de estilo, em vários casos misturando
+  "você" e "tu" no mesmo versículo: 4.7; 6.12; 6.18; 6.23; 7.2; 7.4; 7.10; 7.11; 13.16.
+- **1.10.** concordância verbal com sujeito singular ("Judá marchou ... e venceu").
