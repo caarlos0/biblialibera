@@ -18,19 +18,19 @@ status: checked
 
 **6** Então eu disse: "Ah, Senhor DEUS! Eu não sei falar. Sou muito jovem."^[No hebraico, *naar*, palavra que pode indicar desde uma criança até um rapaz ainda sem posição própria. Aponta para a inexperiência, não para uma idade exata.]
 
-**7** Mas o SENHOR me respondeu: "Não digas que és jovem demais. Você irá a todos que eu te enviar e falará tudo o que eu ordenar.
+**7** Mas o SENHOR me respondeu: "Não digas que és jovem demais. Tu irás a todos que eu te enviar e falarás tudo o que eu ordenar.
 
 **8** Não tenhas medo deles, porque eu estarei contigo para te livrar, diz o SENHOR."
 
 **9** Então o SENHOR estendeu a mão, tocou a minha boca e me disse: "Estou colocando as minhas palavras na tua boca.
 
-**10** Veja: hoje eu te dou autoridade sobre as nações e sobre os reinos. Você irá arrancar e derrubar, destruir e arrasar, e também edificar e plantar."^[No hebraico, os quatro verbos de destruição formam pares sonoros, e o par final devolve a imagem da construção e do plantio: o mesmo profeta desfaz e reconstrói.]
+**10** Vê: hoje eu te dou autoridade sobre as nações e sobre os reinos. Tu vais arrancar e derrubar, destruir e arrasar, e também edificar e plantar."^[No hebraico, os quatro verbos de destruição formam pares sonoros, e o par final devolve a imagem da construção e do plantio: o mesmo profeta desfaz e reconstrói.]
 
-**11** O SENHOR me falou: "O que você está vendo, Jeremias?" Eu respondi: "Estou vendo um ramo de amendoeira."
+**11** O SENHOR me falou: "O que tu estás vendo, Jeremias?" Eu respondi: "Estou vendo um ramo de amendoeira."
 
-**12** E o SENHOR me disse: "Você viu bem. Eu fico de olho na minha palavra para cumpri-la."^[No hebraico há um jogo de palavras que não existe em português: *shaqed*, "amendoeira", a primeira árvore a acordar no fim do inverno, soa igual a *shoqed*, "aquele que fica de olho". O sinal quer dizer que o SENHOR está acordado e vai cumprir o que disse.]
+**12** E o SENHOR me disse: "Tu viste bem. Eu fico de olho na minha palavra para cumpri-la."^[No hebraico há um jogo de palavras que não existe em português: *shaqed*, "amendoeira", a primeira árvore a acordar no fim do inverno, soa igual a *shoqed*, "aquele que fica de olho". O sinal quer dizer que o SENHOR está acordado e vai cumprir o que disse.]
 
-**13** O SENHOR me falou de novo: "O que você está vendo?" Eu respondi: "Estou vendo uma panela fervendo,^[No hebraico: *sir nafuach*, "panela soprada", isto é, posta sobre um fogo atiçado.] inclinada para o lado do norte."^[No hebraico, literalmente: "e a sua face, de diante do norte". A expressão é difícil: ou a panela está voltada para o norte, ou está prestes a derramar o conteúdo sobre o sul. O versículo seguinte mostra que o perigo vem do norte.]
+**13** O SENHOR me falou de novo: "O que tu estás vendo?" Eu respondi: "Estou vendo uma panela fervendo,^[No hebraico: *sir nafuach*, "panela soprada", isto é, posta sobre um fogo atiçado.] inclinada para o lado do norte."^[No hebraico, literalmente: "e a sua face, de diante do norte". A expressão é difícil: ou a panela está voltada para o norte, ou está prestes a derramar o conteúdo sobre o sul. O versículo seguinte mostra que o perigo vem do norte.]
 
 **14** E o SENHOR me disse: "Do norte virá o perigo sobre todos os que moram nesta terra.
 
@@ -76,17 +76,17 @@ status: checked
 
 **15** Contra ele leões rugiram e levantaram a voz. Deixaram a sua terra em ruínas. As suas cidades foram incendiadas^[Ou: "ficaram desertas"; o verbo hebraico aceita as duas leituras.] e ninguém mais vive nelas.
 
-**16** Até os filhos de Mênfis^[No hebraico: Nofe, a antiga capital do Egito, conhecida como Mênfis.] e de Tafnes raspam o alto da sua cabeça.^[O verbo hebraico é o de "apascentar": literalmente "pastam o alto da sua cabeça", deixando-a pelada como um campo comido pelo rebanho. Outros leem um verbo parecido, "quebrar", e traduzem "quebram o crânio".]
+**16** Até os filhos de Mênfis^[No hebraico: Nofe, a antiga capital do Egito, conhecida como Mênfis.] e de Tafnes raspam o alto da tua cabeça.^[O verbo hebraico é o de "apascentar": literalmente "pastam o alto da sua cabeça", deixando-a pelada como um campo comido pelo rebanho. Outros leem um verbo parecido, "quebrar", e traduzem "quebram o crânio".]
 
 **17** Não foi tu mesma que trouxeste isso sobre ti, ao abandonares o SENHOR, teu Deus, no tempo em que ele te guiava pelo caminho?
 
 **18** E agora, para que te serve ir ao Egito, bebendo as suas águas? Para que te serve ir à Assíria, bebendo as águas do Eufrates?^[O Sior é um braço do Nilo, na fronteira do Egito. "O Rio", sem outro nome, é o Eufrates. Os dois caminhos são as duas alianças políticas que Judá buscava.]
 
-**19** A sua própria maldade vai castigá-la, e o abandono de Deus^[No hebraico: *meshuvah*, "apostasia", o ato de virar as costas para Deus. Simples: "o abandono de Deus".] vai condená-la. Reconheça que é mau e amargo abandonar o SENHOR, seu Deus, e não ter respeito por mim, diz o Senhor DEUS dos Exércitos.^[No hebraico: YHWH Tsevaot; os exércitos são as hostes celestiais.]
+**19** A tua própria maldade vai te castigar, e o abandono de Deus^[No hebraico: *meshuvah*, "apostasia", o ato de virar as costas para Deus. Simples: "o abandono de Deus".] vai te condenar. Reconhece que é mau e amargo abandonar o SENHOR, teu Deus, e não ter respeito por mim, diz o Senhor DEUS dos Exércitos.^[No hebraico: YHWH Tsevaot; os exércitos são as hostes celestiais.]
 
 **20** Faz muito tempo que quebrei o teu jugo e rompi as tuas amarras, mas tu disseste: "Não vou servir."^[No hebraico, os verbos podem estar na primeira pessoa (Deus quebrou o jugo como libertação) ou na segunda (você mesma quebrou o jugo, sacudindo o domínio do SENHOR). As versões antigas preferem a segunda leitura. A última palavra também pode ser traduzida como "não vou pecar".] Em toda colina alta e debaixo de toda árvore verde tu te deitaste, sendo infiel.
 
-**21** Eu te plantei como a melhor videira,^[No hebraico: *soreq*, a uva escura mais apreciada.] toda ela de boa semente. Como você se transformou em videira estranha e degenerada?
+**21** Eu te plantei como a melhor videira,^[No hebraico: *soreq*, a uva escura mais apreciada.] toda ela de boa semente. Como tu te transformaste em videira estranha e degenerada?
 
 **22** Mesmo que te laves com soda e uses muito sabão, a tua culpa continua marcada diante de mim, diz o Senhor DEUS.
 
@@ -118,7 +118,7 @@ status: checked
 
 **36** Por que te apressas tanto em mudar de aliado? Tu também vais ser envergonhada pelo Egito, assim como foste envergonhada pela Assíria.
 
-**37** Você vai sair dali de mãos na cabeça, porque o SENHOR rejeitou os que você confia, e eles não vão ajudá-la.
+**37** Tu vais sair dali de mãos na cabeça, porque o SENHOR rejeitou aqueles em quem tu confias, e eles não vão te ajudar.
 
 ## 3
 
@@ -130,7 +130,7 @@ status: checked
 
 **4** Agora tu me chamas: "Meu pai, tu és o amigo da minha juventude"?
 
-**5** "Ele vai guardar rancor para sempre? Vai ficar com raiva até o fim?" Isso é o que você diz, mas você faz o mal e consegue o que quer.
+**5** "Ele vai guardar rancor para sempre? Vai ficar com raiva até o fim?" Isso é o que tu dizes, mas tu fazes o mal e consegues o que queres.
 
 **6** O SENHOR me disse nos dias do rei Josias: "Viste o que fez Israel, que me abandonou?^[No hebraico: *meshuvah Yisrael*, literalmente "Israel-apostasia": o nome do reino do norte é substituído pelo próprio vício. A palavra *meshuvah* vem da raiz *shuv*, "voltar", e designa o voltar-se para longe de Deus.] Ela subia a todo monte alto e ia debaixo de toda árvore verde e ali se prostituía.
 
@@ -158,7 +158,7 @@ status: checked
 
 **18** Naqueles dias, Judá vai andar junto com Israel, e os dois virão juntos da terra do norte para a terra que dei aos antepassados de vocês.
 
-**19** Eu tinha dito: 'Como eu gostaria de te colocar entre os filhos e de te dar uma terra boa, a herança mais bela entre os povos!''^[No hebraico: *nachalat tsevi tsivot goyim*, expressão difícil, literalmente "herança de esplendor dos exércitos das nações"; pode significar "a herança mais bela entre os povos" ou "a joia que os povos cobiçam".] E disse: 'Você me chamará "meu pai" e não vai me abandonar.'
+**19** Eu tinha dito: 'Como eu gostaria de te colocar entre os filhos e de te dar uma terra boa, a herança mais bela entre os povos!''^[No hebraico: *nachalat tsevi tsivot goyim*, expressão difícil, literalmente "herança de esplendor dos exércitos das nações"; pode significar "a herança mais bela entre os povos" ou "a joia que os povos cobiçam".] E disse: 'Tu me chamarás "meu pai" e não vais me abandonar.'
 
 **20** Mas, como uma mulher trai o companheiro, assim vocês me traíram, povo de Israel, diz o SENHOR."
 
@@ -186,7 +186,7 @@ status: checked
 
 **6** Levantem um sinal em direção a Sião! Fujam logo, não fiquem parados! Porque do norte estou trazendo uma grande calamidade.
 
-**7** O leão subiu do matagal dele. O destruidor dos povos saiu. Ele deixou a sua terra e veio fazer desta terra uma desolação. As suas cidades vão ficar em ruínas, sem ninguém.
+**7** O leão subiu do matagal dele. O destruidor dos povos saiu. Ele deixou a sua terra e veio fazer desta terra uma desolação. As tuas cidades vão ficar em ruínas, sem ninguém.
 
 **8** Por isso, vistam roupa de luto,^[No hebraico: *saq*, o pano de saco, roupa de luto e penitência.] lamentem-se e gritem, porque o ardor da ira do SENHOR não se afastou de nós.
 
@@ -250,7 +250,7 @@ status: checked
 
 **6** Por isso o leão da floresta vai atacá-los, o lobo das estepes vai destruí-los, o leopardo vai ficar à espreita perto das suas cidades.^[O verbo hebraico é o mesmo de 1.12, "velar, ficar de olho": ali o SENHOR fica de olho na sua palavra, aqui o leopardo fica de olho perto das cidades.] Todo aquele que sair de lá será despedaçado, porque os crimes deles se multiplicaram e o abandono de Deus deles se tornou grande demais.
 
-**7** Por que eu perdoaria vocês? Os filhos de vocês me abandonaram e juraram por quem não é Deus. Eu os fartei, e eles cometeram adultério e se juntaram em bando na casa da prostituta.^[O verbo hebraico pode significar "juntar-se em bando" ou "fazer cortes no próprio corpo", gesto de culto pagão; a forma é a mesma.]
+**7** Por que eu te perdoaria? Os teus filhos me abandonaram e juraram por quem não é Deus. Eu os fartei, e eles cometeram adultério e se juntaram em bando na casa da prostituta.^[O verbo hebraico pode significar "juntar-se em bando" ou "fazer cortes no próprio corpo", gesto de culto pagão; a forma é a mesma.]
 
 **8** São como cavalos bem alimentados e no cio: cada um relincha para a mulher do vizinho.^[As duas palavras hebraicas são incertas: "bem alimentados" e "que vagueiam de manhã" ou "excitados"; o sentido geral é o do animal no cio.]
 
@@ -712,7 +712,7 @@ status: checked
 
 **21** O que dirás quando ele puser sobre ti como chefes aqueles mesmos que ensinaste a serem teus amigos?^[Versículo difícil: Judá cortejou as potências estrangeiras como aliadas e agora as receberá como senhoras. A palavra hebraica *alufim* significa tanto "chefes" quanto "companheiros íntimos".] As dores não te tomarão como as de uma mulher que dá à luz?
 
-**22** Se você disser no coração: "Por que me aconteceram estas coisas?", *saiba*: foi pela grandeza da tua culpa que as tuas vestes foram levantadas e o teu corpo, violado.^[Imagem do desnudamento forçado: expressão que fala veladamente da violência sofrida pela cidade conquistada.]
+**22** Se tu disseres no coração: "Por que me aconteceram estas coisas?", *sabe*: foi pela grandeza da tua culpa que as tuas vestes foram levantadas e o teu corpo, violado.^[Imagem do desnudamento forçado: expressão que fala veladamente da violência sofrida pela cidade conquistada.]
 
 **23** Pode o etíope^[No hebraico, *kushi*, o homem de Cuxe, a Núbia, ao sul do Egito.] mudar a sua pele, ou o leopardo as suas manchas? Do mesmo modo vocês também poderiam fazer o bem, vocês que estão acostumados a fazer o mal.
 
@@ -722,7 +722,7 @@ status: checked
 
 **26** Também eu vou levantar as tuas vestes sobre o teu rosto, e a tua vergonha ficará exposta.
 
-**27** Os teus adultérios, os teus relinchos,^[Imagem que vem do capítulo 5: o cavalo no cio que relincha para a fêmea do outro.] a vergonha da tua prostituição nas colinas e no campo. Eu vi as tuas coisas nojentas. Ai de ti, Jerusalém! Até quando você ainda ficará sem se purificar?
+**27** Os teus adultérios, os teus relinchos,^[Imagem que vem do capítulo 5: o cavalo no cio que relincha para a fêmea do outro.] a vergonha da tua prostituição nas colinas e no campo. Eu vi as tuas coisas nojentas. Ai de ti, Jerusalém! Até quando tu ainda vais ficar sem te purificar?
 
 
 ## 14
@@ -778,11 +778,11 @@ status: checked
 
 **2** E quando te perguntarem: 'Para onde iremos?', diz a eles: Assim diz o SENHOR: 'Quem é para a peste, para a peste; quem é para a guerra, para a guerra; quem é para a fome, para a fome; quem é para o cativeiro, para o cativeiro.'^[No hebraico, a primeira palavra desta lista é "morte" (*mavet*); nessas séries ela designa a peste, a doença que mata em massa, como já entendiam as versões antigas.]
 
-**3** Vou mandar quatro tipos *de destruição* sobre eles, diz o SENHOR:^[No hebraico: "quatro famílias, quatro clãs". Os agentes do castigo são apresentados como linhagens convocadas para a tarefa.] a guerra para matar, os cachorros para arrastar, as aves do céu e os animais da terra para devorar e destruir.
+**3** Vou mandar quatro tipos *de destruição* sobre eles, diz o SENHOR:^[No hebraico: "quatro famílias, quatro clãs". Os agentes do castigo são apresentados como linhagens convocadas para a tarefa.] a espada para matar, os cachorros para arrastar, as aves do céu e os animais da terra para devorar e destruir.
 
 **4** E farei deles um horror para todos os reinos da terra, por causa de Manassés, filho de Ezequias, rei de Judá, pelo que ele fez em Jerusalém.
 
-**5** Quem vai ter pena de ti, Jerusalém? Quem vai chorar por ti? Quem vai sair do caminho para perguntar como você está?
+**5** Quem vai ter pena de ti, Jerusalém? Quem vai chorar por ti? Quem vai sair do caminho para perguntar como tu estás?
 
 **6** Tu me abandonaste, diz o SENHOR, e foste andando para trás. Por isso eu estendi a mão contra ti e te destruí: cansei de mudar de ideia.^[No hebraico, *nacham*. Quando se refere a Deus, o verbo não supõe erro nem culpa: significa desistir do que fora anunciado, voltar atrás de uma sentença já pronunciada.]
 
@@ -870,7 +870,7 @@ status: checked
 
 **3** Ó meu monte no campo,^[No hebraico, *harari ba-sadeh*, expressão obscura, entendida em geral como vocativo dirigido a Jerusalém ou ao monte do templo.] as tuas riquezas e todos os teus tesouros vou entregar ao saque. Os teus lugares altos^[Os "lugares altos" eram santuários erguidos em elevações fora do templo de Jerusalém.] também, por causa do pecado *cometido* em todo o teu território.
 
-**4** Por tua própria culpa, você vai perder a herança que eu te dei.^[No hebraico, difícil: literalmente "e soltarás, e em ti, da tua herança que te dei". A ideia é que Judá deixará a terra escapar das mãos. Alguns manuscritos leem "e a tua mão se soltará da herança".] Vou fazer você servir aos seus inimigos numa terra que não conheces, porque vocês acenderam um fogo na minha ira, e ele vai queimar para sempre.
+**4** Por tua própria culpa, tu vais perder a herança que eu te dei.^[No hebraico, difícil: literalmente "e soltarás, e em ti, da tua herança que te dei". A ideia é que Judá deixará a terra escapar das mãos. Alguns manuscritos leem "e a tua mão se soltará da herança".] Vou te fazer servir aos teus inimigos numa terra que não conheces, porque vocês acenderam um fogo na minha ira, e ele vai queimar para sempre.
 
 **5** Assim diz o SENHOR: "Maldito o homem que confia em outro ser humano, que faz da força humana o seu apoio e cujo coração se afasta do SENHOR.
 
@@ -1071,7 +1071,7 @@ status: checked
 
 **1** Assim diz o SENHOR: "Vai à casa do rei de Judá e fala ali esta palavra.
 
-**2** Dirás: 'Ouça a palavra do SENHOR, ó rei de Judá, que te sentas no trono de Davi, tu, os teus ministros e o teu povo, os que entram por estas portas.
+**2** Dirás: 'Ouve a palavra do SENHOR, ó rei de Judá, que te sentas no trono de Davi, tu, os teus ministros e o teu povo, os que entram por estas portas.
 
 **3** Assim diz o SENHOR: Pratiquem o que é certo e justo. Livrem quem foi roubado das mãos de quem o oprime. Não maltrate nem violente o estrangeiro, o órfão e a viúva. Não derramem sangue inocente aqui.
 
@@ -1217,7 +1217,7 @@ status: checked
 
 **2** Um cesto tinha figos muito bons, como os figos temporãos.^[Os figos temporãos, os primeiros da estação, eram os mais apreciados.] O outro cesto tinha figos muito ruins, tão ruins que não dava para comer.
 
-**3** O SENHOR me disse: "O que você vê, Jeremias?" Respondi: "Figos. Os bons são muito bons, e os ruins são muito ruins, tão ruins que não dá para comer."
+**3** O SENHOR me disse: "O que tu vês, Jeremias?" Respondi: "Figos. Os bons são muito bons, e os ruins são muito ruins, tão ruins que não dá para comer."
 
 **4** O SENHOR me falou:
 
@@ -1263,7 +1263,7 @@ status: checked
 
 **14** Muitas nações e grandes reis vão escravizá-los também. Vou retribuir a eles conforme o que fizeram, conforme o resultado das suas ações."
 
-**15** O SENHOR, o Deus de Israel, me disse: "Tome desta minha mão este cálice com o vinho do furor. Dê a beber dele a todas as nações para onde eu te envio.
+**15** O SENHOR, o Deus de Israel, me disse: "Toma desta minha mão este cálice com o vinho do furor. Dá a beber dele a todas as nações para onde eu te envio.
 
 **16** Elas vão beber, vão cambalear e vão enlouquecer. Isso vai acontecer por causa da guerra que envio entre elas."
 
@@ -1319,7 +1319,7 @@ status: checked
 
 **3** Talvez eles escutem. Talvez cada um volte do seu mau caminho. Aí eu mudaria de ideia^[No hebraico: *nacham*. Aplicado a Deus, significa desistir do que ele havia anunciado. O verbo volta nos versículos 13 e 19.] sobre o mal que pretendo fazer a eles por causa das suas ações ruins.
 
-**4** Diga a eles: 'Assim diz o SENHOR: Se vocês não me escutarem, se não andarem na minha lei que coloquei diante de vocês,
+**4** Diz a eles: 'Assim diz o SENHOR: Se vocês não me escutarem, se não andarem na minha lei que coloquei diante de vocês,
 
 **5** e se não prestarem atenção nas palavras dos meus servos, os profetas, que enviei a vocês sem parar, desde cedo,^[No hebraico: "levantando-me cedo", expressão de insistência: enviar sem parar, desde a primeira hora.] e que vocês nunca escutaram,
 
@@ -1349,7 +1349,7 @@ status: checked
 
 **18** "Miqueias, o morastita, profetizou nos dias de Ezequias, rei de Judá. Ele disse a todo o povo de Judá: 'Assim diz o SENHOR dos Exércitos: Sião vai ser arada como um campo, Jerusalém vai virar um monte de entulho, e o monte da casa^[O monte do templo em Jerusalém.] vai virar alturas cobertas de mato.'^[No hebraico: *bamot*, a mesma palavra dos lugares altos, os santuários em elevações. Aqui, morros tomados pelo mato. A citação é de Miqueias 3.12.]
 
-**19** Ezequias, rei de Judá, e todo o Judá o mataram por isso? Não! Ele teve respeito pelo SENHOR e pediu o favor do SENHOR. Então o SENHOR mudou de ideia sobre o mal que tinha anunciado contra eles. E nós estamos prestes a trazer um grande mal sobre nós mesmos!"
+**19** Ezequias, rei de Judá, e todo o Judá o mataram por isso? Não! Ele temeu o SENHOR e pediu o favor do SENHOR. Então o SENHOR mudou de ideia sobre o mal que tinha anunciado contra eles. E nós estamos prestes a trazer um grande mal sobre nós mesmos!"
 
 **20** Houve também outro homem que profetizava em nome do SENHOR: Urias, filho de Semaias, de Quiriate-Jearim. Ele profetizou contra esta cidade e contra esta terra as mesmas coisas que Jeremias.
 
@@ -1365,7 +1365,7 @@ status: checked
 
 **1** No começo do reinado de Jeoiaquim,^[O hebraico diz "Jeoiaquim", mas o capítulo inteiro se passa no reinado de Zedequias (versículos 3 e 12). Vários manuscritos hebraicos leem "Zedequias", e a versão grega antiga não traz o versículo. A tradução segue a fonte.] filho de Josias, rei de Judá, esta mensagem veio a Jeremias da parte do SENHOR:
 
-**2** O SENHOR me disse: "Faça correias e travessas de jugo^[No hebraico: *moserot umotot*, as tiras de couro e as barras de madeira que formam o jugo posto sobre a nuca dos animais de tiro.] e coloque-as no seu pescoço.
+**2** O SENHOR me disse: "Faz correias e travessas de jugo^[No hebraico: *moserot umotot*, as tiras de couro e as barras de madeira que formam o jugo posto sobre a nuca dos animais de tiro.] e coloca-as no teu pescoço.
 
 **3** Mande *recado* ao rei de Edom, ao rei de Moabe, ao rei de Amom, ao rei de Tiro e ao rei de Sidom. Faça isso pela mão dos mensageiros que vieram a Jerusalém, ao rei Zedequias de Judá.
 
@@ -1439,7 +1439,7 @@ status: checked
 
 **15** O profeta Jeremias disse ao profeta Ananias: "Escute, Ananias: o SENHOR não enviou você. Você fez este povo confiar numa mentira.
 
-**16** Por isso, assim diz o SENHOR: 'Vou te tirar de sobre a face da terra.'^[Jogo de palavras no hebraico: é o mesmo verbo "enviar" do versículo anterior. O SENHOR não enviou Ananias como profeta, mas vai enviá-lo para fora do mundo dos vivos.] Você vai morrer ainda este ano. Você pregou rebeldia contra o SENHOR."
+**16** Por isso, assim diz o SENHOR: 'Vou te tirar de sobre a face da terra.'^[Jogo de palavras no hebraico: é o mesmo verbo "enviar" do versículo anterior. O SENHOR não enviou Ananias como profeta, mas vai enviá-lo para fora do mundo dos vivos.] Tu vais morrer ainda este ano. Tu pregaste rebeldia contra o SENHOR."
 
 **17** E o profeta Ananias morreu naquele mesmo ano, no sétimo mês.
 
@@ -1531,7 +1531,7 @@ status: checked
 
 **10** E tu, meu servo Jacó, não tenhas medo, diz o SENHOR; não te assustes, ó Israel, porque vou te salvar de longe, e à tua descendência, da terra onde estão cativos. Jacó vai voltar e vai viver tranquilo e sossegado; ninguém o assustará.
 
-**11** Porque eu estou contigo, diz o SENHOR, para te salvar. Vou destruir todas as nações onde te espalhei, mas a ti não vou destruir: vou te corrigir com medida certa,^[No hebraico: *lammishpat*, "conforme o direito", com medida justa, não até a destruição.] mas não vou deixar que você fique sem punição."
+**11** Porque eu estou contigo, diz o SENHOR, para te salvar. Vou destruir todas as nações onde te espalhei, mas a ti não vou destruir: vou te corrigir com medida certa,^[No hebraico: *lammishpat*, "conforme o direito", com medida justa, não até a destruição.] mas não vou deixar que tu fiques sem punição."
 
 **12** Porque assim diz o SENHOR: "A tua ferida não tem cura; o teu ferimento é grave.
 
@@ -1539,7 +1539,7 @@ status: checked
 
 **14** Todos os que te amavam te esqueceram; não perguntam por ti. Porque te feri como um inimigo fere, com o castigo de quem não tem piedade, por causa da grandeza do teu pecado, porque os teus crimes se multiplicaram.
 
-**15** Por que você grita por causa da sua ferida? A tua dor não tem cura. Por causa da grandeza do teu pecado, porque os teus crimes se multiplicaram, foi que te fiz essas coisas.
+**15** Por que tu gritas por causa da tua ferida? A tua dor não tem cura. Por causa da grandeza do teu pecado, porque os teus crimes se multiplicaram, foi que te fiz essas coisas.
 
 **16** Por isso, todos os que te devoram serão devorados; todos os teus inimigos irão para o cativeiro; os que te saqueiam serão saqueados, e todos os que te despojam eu vou entregar ao despojo.
 
@@ -1779,7 +1779,7 @@ status: checked
 
 **23** A palavra do SENHOR veio a Jeremias:
 
-**24** "Você não viu o que este povo anda dizendo: 'Os dois clãs que o SENHOR havia escolhido, ele os rejeitou'?^[Os dois clãs são os dois reinos, Israel e Judá; o povo conclui, do desastre, que a escolha divina foi desfeita.] Assim eles desprezam o meu povo, como se ele já não fosse uma nação para eles.
+**24** "Tu não viste o que este povo anda dizendo: 'Os dois clãs que o SENHOR havia escolhido, ele os rejeitou'?^[Os dois clãs são os dois reinos, Israel e Judá; o povo conclui, do desastre, que a escolha divina foi desfeita.] Assim eles desprezam o meu povo, como se ele já não fosse uma nação para eles.
 
 **25** Assim diz o SENHOR: Se não existe o meu acordo com o dia e com a noite, se não fui eu que fixei as leis dos céus e da terra,
 
@@ -2335,7 +2335,7 @@ status: checked
 
 **18** Tão certo como eu vivo, diz o Rei, cujo nome é SENHOR dos Exércitos: assim como o Tabor se destaca entre os montes e como o Carmelo se destaca junto ao mar, assim o inimigo virá.^[Os dois montes são inconfundíveis na paisagem. O inimigo virá com a mesma grandeza imponente.]
 
-**19** Prepare a tua bagagem para o exílio, ó moradora, filha do Egito! Mênfis vai virar um lugar deserto. Ela será destruída e ficará sem ninguém.
+**19** Prepara a tua bagagem para o exílio, ó moradora, filha do Egito! Mênfis vai virar um lugar deserto. Ela será destruída e ficará sem ninguém.
 
 **20** O Egito é uma novilha bonita. Mas do norte vem, vem um moscardo.^[No hebraico, qerets, palavra que só aparece aqui. Pelo aramaico, entende-se a mosca que ataca o gado e o faz disparar, o que combina com a imagem da novilha. Outros ligam a palavra à raiz de "cortar" e leem "a destruição vem do norte". O verbo vem repetido no hebraico: "vem, vem".]
 
@@ -2353,7 +2353,7 @@ status: checked
 
 **27** Mas tu, meu servo Jacó, não tenhas medo. Não te apavores, ó Israel! Vou te salvar de longe, e também à tua descendência, da terra onde foram levados cativos. Jacó vai voltar e viverá em paz e sossego. Não haverá ninguém para assustá-lo.^[Os versículos 27 e 28 repetem, quase palavra por palavra, 30.10-11. No meio dos oráculos contra as nações, a mesma promessa de consolo volta para Israel.]
 
-**28** Tu, meu servo Jacó, não tenhas medo, diz o SENHOR, porque eu estou contigo. Vou destruir completamente todas as nações para onde te expulsei. Mas não vou destruir você completamente. Vou te corrigir com justiça,^[No hebraico: lammishpat, "conforme o direito", com medida justa, e não até a destruição.] mas não vou deixar você sem castigo."
+**28** Tu, meu servo Jacó, não tenhas medo, diz o SENHOR, porque eu estou contigo. Vou destruir completamente todas as nações para onde te expulsei. Mas não vou te destruir completamente. Vou te corrigir com justiça,^[No hebraico: lammishpat, "conforme o direito", com medida justa, e não até a destruição.] mas não vou te deixar sem castigo."
 
 ## 47
 
@@ -2497,9 +2497,9 @@ status: checked
 
 **14** Ouvi uma mensagem do SENHOR. Um mensageiro foi enviado às nações: "Reúnam-se! Venham atacá-la! Preparem-se para a guerra!"
 
-**15** "Porque vou fazer de ti um povo pequeno entre as nações. Você será desprezado por todos.
+**15** "Porque vou fazer de ti um povo pequeno entre as nações. Tu serás desprezado por todos.
 
-**16** O terror que você causava te enganou. A soberba do teu coração também te enganou.^[No hebraico, tiflatstekha, palavra que só aparece aqui. Significa 'o horror que causas' ou, para outros, 'a tua fanfarronice'.] Tu habitas nas fendas da rocha e no alto das colinas. Mesmo que ponhas o teu ninho tão alto quanto o da águia, eu vou te fazer descer dali, diz o SENHOR.
+**16** O terror que tu causavas te enganou. A soberba do teu coração também te enganou.^[No hebraico, tiflatstekha, palavra que só aparece aqui. Significa 'o horror que causas' ou, para outros, 'a tua fanfarronice'.] Tu habitas nas fendas da rocha e no alto das colinas. Mesmo que ponhas o teu ninho tão alto quanto o da águia, eu vou te fazer descer dali, diz o SENHOR.
 
 **17** Edom vai virar um lugar deserto. Todo que passar por ali ficará espantado e vai assobiar diante de todas as suas feridas.
 
@@ -2691,7 +2691,7 @@ status: checked
 
 **24** Vou pagar à Babilônia e a todos os que moram na Caldeia todo o mal que fizeram em Sião. Vocês vão ver, diz o SENHOR.
 
-**25** Estou contra ti, ó monte destruidor, diz o SENHOR, tu que destróis toda a terra. Vou estender a minha mão contra ti. Vou fazer você rolar pelo barranco e te tornar um monte queimado.^[A Babilônia ficava numa planície; o 'monte' é a sua grandeza imperial, e talvez a grande torre escalonada. A imagem é a de um vulcão apagado, uma montanha reduzida a cinzas.]
+**25** Estou contra ti, ó monte destruidor, diz o SENHOR, tu que destróis toda a terra. Vou estender a minha mão contra ti. Vou te fazer rolar pelo barranco e te tornar um monte queimado.^[A Babilônia ficava numa planície; o 'monte' é a sua grandeza imperial, e talvez a grande torre escalonada. A imagem é a de um vulcão apagado, uma montanha reduzida a cinzas.]
 
 **26** Não vão tirar de ti pedra para esquina nem pedra para alicerce, porque vais virar uma ruína para sempre, diz o SENHOR.
 

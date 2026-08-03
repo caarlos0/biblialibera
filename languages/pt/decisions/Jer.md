@@ -183,3 +183,23 @@ da sua fonte); o alinhamento de vocabulário fica para o merge.
 Sem paralelo: Jr 52.28-30 (só em Jeremias) e 2Rs 25.22-26 (material de
 Gedalias, que em Jeremias está nos caps. 40-41). Lamentações, já traduzido,
 serviu de referência de vocabulário para a queda de Jerusalém.
+
+## Revisão pós-lote: tratamento pronominal e glossário (2026-08-03)
+
+Revisão independente desta PR: auditoria de sentido por amostragem nos dois
+registros contra a fonte e as referências públicas (BSB, Riveduta 1927, TB 1917),
+mais varredura mecânica comparando os dois registros versículo a versículo.
+Nenhum erro de sentido de severidade alta. Todas as correções abaixo são no
+registro simple; o formal estava correto em todos os pontos.
+
+- **Tratamento pronominal (28 versículos).** Deus falando a
+  destinatário singular, ou alguém falando com Deus, com "você" ou 3ª pessoa
+  contra a regra do "tu" integral do guia de estilo, em vários casos misturando
+  "você" e "tu" no mesmo versículo: 1.7; 1.10; 1.11; 1.12; 1.13; 2.16; 2.19; 2.21; 2.37; 3.5; 3.19; 4.7; 5.7; 13.22; 13.27; 15.5; 17.4; 24.3; 26.4; 27.2; 28.16; 30.11; 30.15; 33.24; 46.28; 49.15; 49.16; 51.25.
+- **Imperativos (4 ocorrências).** Imperativo de "você" ("Diga", "Vá",
+  "Profetize", "Ouça") passado à 2ª pessoa do singular dentro da mesma fala
+  divina a destinatário singular: 22.2; 25.15; 46.19.
+- **15.3.** cherev devolvido a "espada", em lugar de "guerra".
+- **26.19.** yare devolvido a "temeu o SENHOR"; o glossário proíbe achatar para "respeito" quando o objeto é Deus.
+
+Observação: em 13.22 o itálico da palavra suprida mudou de *saiba* para *sabe*.
