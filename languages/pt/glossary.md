@@ -324,6 +324,23 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | אַדֶּרֶת | adderet | o manto | o manto | O manto de pelos que era o sinal do profeta (1Rs 19.13, 19; 2Rs 2.8, 13-14); nota na 1ª ocorrência |
 | רֹתֶם | rotem | pé de giesta | pé de giesta | Arbusto do deserto, a giesta ou retama, cuja sombra é o único abrigo daquela paisagem (1Rs 19.4-5) |
 | בֵּית הַשֵּׁן | beit hashen | a casa de marfim | a casa de marfim | Palácio revestido ou decorado com marfim (1Rs 22.39; Am 3.15) |
+| נְאֻם־יְהוָה | ne'um-YHWH | diz o SENHOR | diz o SENHOR | Fórmula do oráculo, cerca de 170x em Jeremias; sempre igual nos dois registros, nunca "declara" nem "oráculo do SENHOR" |
+| כֹּה אָמַר יְהוָה | ko amar YHWH | assim diz o SENHOR | assim diz o SENHOR | Fórmula de abertura do mensageiro; forma fixa nos dois registros |
+| הַשְׁכֵּם וְדַבֵּר | hashkem vedabber | levantar-me de madrugada e falar | falar a vocês de manhã cedo, sem parar | Idiomatismo de insistência, recorrente em Jeremias (7.13; 25.3; 35.14); nota na 1ª ocorrência do livro |
+| חֶרֶב רָעָב וְדֶבֶר | cherev, ra'av, dever | espada, fome e peste | guerra, fome e doença | Tríade recorrente; ordem dos termos preservada mesmo quando a fonte a inverte apenas por estilo |
+| בָּמוֹת | bamot | altos | altares nos montes | Santuários locais; nota na 1ª ocorrência do livro |
+| מְלֶכֶת הַשָּׁמַיִם | meleket hashamayim | a rainha dos céus | a rainha dos céus | Divindade cultuada em Judá (7.18; 44.17-25); nota sobre a leitura alternativa "o exército dos céus" |
+| מְשׁוּבָה | meshuvah | apostasia | abandono (de Deus) | Jogo com shuv ("voltar"); no simple, verbalizar ("abandonar a Deus") em vez de substantivar |
+| שִׁקּוּצִים | shiqqutsim | coisas detestáveis | coisas nojentas | Cultos e imagens pagãs; distinto de gillulim |
+| גְּבִירָה | gevirah | rainha-mãe | rainha-mãe | Título oficial da mãe do rei em Judá (13.18; 29.2), com posição própria na corte |
+| שׁוּב שְׁבוּת | shuv shevut | restaurar a sorte | trazer de volta os que foram levados | Fórmula da restauração (30.3; 33.7 e paralelos) |
+| כַּשְׂדִּים | Kasdim | caldeus | caldeus | Nunca "babilônios" no texto corrido; a equivalência vai em nota |
+| מָגוֹר מִסָּבִיב | Magor-Missaviv | Terror-por-Todos-os-Lados | Terror-por-Todos-os-Lados | Nome simbólico (20.3); traduzido, com o hebraico em nota |
+| לַעֲנָה / מֵי־רֹאשׁ | laanah / mei-rosh | losna / água envenenada | planta amarga / água envenenada | Par fixo do castigo (9.14; 23.15) |
+| סוֹד יְהוָה | sod YHWH | o conselho do SENHOR | a reunião onde o SENHOR decide | Assembleia celeste (23.18,22); critério do profeta verdadeiro |
+| רַב־טַבָּחִים | rav-tabbachim | o comandante da guarda | o chefe dos soldados do rei | Título babilônico recorrente nos caps. 39-52 |
+| חֲצַר הַמַּטָּרָה | chatsar hammattarah | o pátio da guarda | o pátio da guarda | Local de detenção de Jeremias, recorrente nos caps. 32-38 |
+| נְוֵה אֵיתָן | neveh eitan | pasto sempre verde | pasto sempre verde | 49.19; 50.44 (oráculos gêmeos); direção do movimento, não alvo de hostilidade |
 
 ## Novo Testamento (grego)
 
