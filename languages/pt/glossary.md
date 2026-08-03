@@ -251,6 +251,38 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | מְכֹנוֹת | mekhonot | os suportes | os carrinhos de apoio | Bases móveis sobre rodas que sustentavam as bacias do templo (1Rs 7.27-37; 2Rs 25.13, 16) |
 | כֹּתֶרֶת | koteret | capitel | a peça de cima da coluna | Remate das colunas do templo (1Rs 7.16-20; 2Rs 25.17) |
 | סֵפֶר דִּבְרֵי הַיָּמִים | sefer divrei hayamim | o Livro dos Anais dos Reis de Israel/Judá | o Livro dos Anais dos Reis de Israel/Judá | Registros oficiais da corte, não o livro bíblico de Crônicas; nota na 1ª ocorrência do livro. O formal mantém a pergunta retórica do hebraico, o simple a converte em afirmação com nota |
+| בָּמוֹת | bamot | os altos | os lugares altos de culto | Santuários locais em elevações, fora do templo; nota na 1ª ocorrência do livro (2Cr 1.3) |
+| אֲשֵׁרִים | asherim | os postes sagrados de Aserá | os postes sagrados da deusa Aserá | Nota na 1ª ocorrência do livro; distinto de matsevah |
+| מַעַל | maal | infidelidade | infidelidade | Traição contra o SENHOR por violar o que lhe é devido; leitmotiv de Crônicas (2Cr 26.16-18; 28.19; 29.6; 36.14). Nunca achatar para "pecado" ou "traição" |
+| דָּרַשׁ (o SENHOR) | darash | buscar | buscar | Verbo-tema de Crônicas (2Cr 7.14; 15.2; 20.3; 34.3). Nunca "consultar" nem "procurar ajuda" quando o objeto é o SENHOR/Deus |
+| נִכְנַע | nikhna | humilhar-se | se humilhar | Verbo-tema de Crônicas (2Cr 7.14; 12.6-12; 33.12; 34.27) |
+| לֵבָב שָׁלֵם | levav shalem | coração íntegro | coração inteiramente dedicado a Deus | 2Cr 15.17; 16.9; 19.9; 25.2 |
+| הֵיכָל / בַּיִת | heikhal/bayit | o templo / a casa | o templo / a casa | Distintos: nunca trocar um pelo outro (2Cr 3-4) |
+| אוּלָם | ulam | o pórtico | a entrada coberta | Vestíbulo do templo (2Cr 3.4) |
+| דְּבִיר | devir | o santuário interior | a sala mais de dentro | Sala mais sagrada do templo, o Lugar Santíssimo; nota na 1ª ocorrência do livro |
+| כְּרוּבִים | kerubim | querubins | querubins | Seres celestiais alados; nota na 1ª ocorrência do livro |
+| מְכֹנוֹת | mekonot | os suportes | as bases | Suportes das bacias (2Cr 4.14); as rodas são detalhe de 1Rs 7, não de Crônicas |
+| מַחְלְקוֹת | machlekot | as turmas | os grupos de serviço | Turmas em que sacerdotes e levitas se revezavam; nota na 1ª ocorrência do livro |
+| מִשְׁמָרוֹת | mishmarot | os postos de serviço | os turnos de trabalho | 2Cr 8.14; 31.16 |
+| שֹׁעֲרִים | shoarim | os porteiros | os porteiros | Levitas encarregados das portas do templo |
+| מְשֹׁרְרִים | meshorerim | os cantores | os cantores | Levitas cantores (Asafe, Hemã, Jedutum) |
+| חֹזֶה | chozeh | o vidente | o vidente | Distinto de נָבִיא navi ("o profeta"); nota na 1ª ocorrência do livro |
+| מִדְרָשׁ | midrash | o comentário | o estudo escrito | 2Cr 13.22; 24.27; escrito de exposição sobre outro texto; nota obrigatória |
+| נָגִיד | nagid | o líder | o líder | Distinto de מֶלֶךְ melekh ("o rei") |
+| חוּרָם | Churam | Hurão | Hurão | Grafia de Crônicas para o rei de Tiro e o artífice; 1 e 2 Reis trazem "Hirão". Nota na 1ª ocorrência do livro |
+| בְּרִית מֶלַח | berit melach | aliança de sal | aliança de sal | 2Cr 13.5; acordo permanente e inviolável; nota obrigatória |
+| עָרֵי הַמִּסְכְּנוֹת | are ha-miskenot | cidades-armazéns | cidades de depósito | 2Cr 8.4, 6; 16.4; 17.12 |
+| אֳנִיּוֹת תַּרְשִׁישׁ | oniyot Tarshish | navios de Társis | navios de Társis | 2Cr 9.21; 20.36; navios de longo curso, não necessariamente rumo a Társis; nota na 1ª ocorrência |
+| שְׂעִירִים | seirim | bodes | bodes | 2Cr 11.15; pode designar demônios em forma de bode; nota obrigatória |
+| גְּבִירָה | gevirah | rainha-mãe | rainha-mãe | 2Cr 15.16; cargo na corte, não apenas a mãe do rei |
+| שְׂרֵפָה (funerária) | serefah | fogueira *em honra do morto* | fogueira *em honra do morto* | 2Cr 16.14; 21.19; queima de especiarias, NUNCA cremação do corpo |
+| בְּנֵי הַתַּעֲרֻבוֹת | bene ha-taaruvot | reféns | reféns | 2Cr 25.24 |
+| חַמָּנִים | chammanim | altares de incenso | altares de incenso | 2Cr 14.4; 34.4, 7; objetos de culto de identificação discutida; nota na 1ª ocorrência |
+| סֶמֶל | semel | ídolo | imagem de culto | 2Cr 33.7, 15 |
+| מַזְכִּיר | mazkir | o cronista | o cronista | Cargo da corte (2Cr 34.8); literalmente "o que faz lembrar" |
+| אוֹב וְיִדְּעֹנִי | ov we-yiddeoni | médiuns e videntes de espíritos | médiuns e videntes de espíritos | 2Cr 33.6 |
+| הָרָצִים | haratsim | os guardas | os guardas | Literalmente "os corredores" (2Cr 12.10-11); em 30.6, 10 são "os correios" que levam as cartas do rei |
+| כִּכָּר / שֶׁקֶל / אַמָּה / כֹּר / בַּת | kikkar/sheqel/ammah/kor/bat | talento / siclo / côvado / coro / bato | quilos / gramas / metros / litros | Formal mantém a unidade hebraica com nota de conversão; simple converte no texto e traz a unidade em nota. 1 talento = 34 kg; 1 siclo = 11,5 g; 1 côvado = 45 cm; 1 coro = 220 L; 1 bato = 22 L |
 
 ## Novo Testamento (grego)
 
