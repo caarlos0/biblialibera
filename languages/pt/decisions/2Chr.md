@@ -107,3 +107,19 @@ Todas com nota no texto; aqui vai o porquê resumido.
 - 35.13 `וַיְבַשְּׁלוּ ... בָּאֵשׁ` = "assaram no fogo", com nota da tensão entre Êx 12.8-9 e Dt 16.7, sem harmonizar em silêncio.
 - 36.10 "irmão" mantido como o hebraico traz, com 2Rs 24.17 ("tio") em nota.
 - 36.23 o livro termina truncado em `וְיָעַל` ("e que suba"). A frase **não** foi completada a partir de Esdras 1.3; a truncagem e as duas diferenças reais frente a Esdras (`בְּפִי יִרְמְיָהוּ`; `יְהוָה אֱלֹהָיו עִמּוֹ`) ficam em nota.
+
+## Revisão pós-lote: tratamento pronominal e glossário (2026-08-03)
+
+Revisão independente desta PR: auditoria de sentido por amostragem nos dois
+registros contra a fonte e as referências públicas (BSB, Riveduta 1927, TB 1917),
+mais varredura mecânica comparando os dois registros versículo a versículo.
+Nenhum erro de sentido de severidade alta. Todas as correções abaixo são no
+registro simple; o formal estava correto em todos os pontos.
+
+- **Tratamento pronominal (3 versículos).** Deus falando a
+  destinatário singular, ou alguém falando com Deus, com "você" ou 3ª pessoa
+  contra a regra do "tu" integral do guia de estilo, em vários casos misturando
+  "você" e "tu" no mesmo versículo: 34.26; 34.27; 34.28.
+- **Imperativos (1 ocorrência).** Imperativo de "você" ("Diga", "Vá",
+  "Profetize", "Ouça") passado à 2ª pessoa do singular dentro da mesma fala
+  divina a destinatário singular: 20.11.

@@ -850,7 +850,7 @@ status: checked
 
 **10** E agora, os amonitas, os moabitas e os do monte Seir: tu não deixaste Israel passar pelas terras deles quando vinha do Egito. Eles se desviaram e não os destruíram.
 
-**11** Veja como eles nos pagam: vêm para nos expulsar da tua terra, que tu nos deste.^[O hebraico repete a mesma raiz três vezes ("expulsaste", no versículo 7, "possessão" e "fazer possuir"), num jogo de palavras que a tradução só reproduz em parte.]
+**11** Vê como eles nos pagam: vêm para nos expulsar da tua terra, que tu nos deste.^[O hebraico repete a mesma raiz três vezes ("expulsaste", no versículo 7, "possessão" e "fazer possuir"), num jogo de palavras que a tradução só reproduz em parte.]
 
 **12** Ó nosso Deus, não vais os punir? Não temos forças diante dessa grande multidão que vem contra nós. Não sabemos o que fazer. Só sabemos que os nossos olhos estão em ti."
 
@@ -1600,11 +1600,11 @@ status: checked
 
 **25** Porque me abandonaram e queimaram incenso a outros deuses, provocando a minha raiva com tudo o que fizeram. A minha raiva vai cair sobre este lugar e não vai parar.
 
-**26** E ao rei de Judá, que os enviou para buscar o SENHOR, digam: Assim diz o SENHOR, o Deus de Israel, sobre as palavras que você ouviu:
+**26** E ao rei de Judá, que os enviou para buscar o SENHOR, digam: Assim diz o SENHOR, o Deus de Israel, sobre as palavras que tu ouviste:
 
-**27** Você sentiu o peso do que ouviu e se humilhou diante de Deus quando ouviu as suas palavras contra este lugar e contra os seus moradores. Você se humilhou diante de mim, rasgou as suas roupas e chorou diante de mim. Por isso eu te ouvi, diz o SENHOR.
+**27** Tu sentiste o peso do que ouviste e te humilhaste diante de Deus quando ouviste as suas palavras contra este lugar e contra os seus moradores. Tu te humilhaste diante de mim, rasgaste as tuas roupas e choraste diante de mim. Por isso eu te ouvi, diz o SENHOR.
 
-**28** Eu vou te reunir com os teus pais e você vai ser enterrado em paz. Os teus olhos não vão ver todo o mal que vou trazer sobre este lugar e sobre os seus moradores." E levaram a resposta ao rei.^[Josias veio a morrer em batalha (35.23-24). "Em paz" significa que ele morreu antes da catástrofe anunciada, não que morreu tranquilamente.]
+**28** Eu vou te reunir com os teus pais e tu vais ser enterrado em paz. Os teus olhos não vão ver todo o mal que vou trazer sobre este lugar e sobre os seus moradores." E levaram a resposta ao rei.^[Josias veio a morrer em batalha (35.23-24). "Em paz" significa que ele morreu antes da catástrofe anunciada, não que morreu tranquilamente.]
 
 **29** Então o rei mandou reunir todos os anciãos de Judá e de Jerusalém.
 
