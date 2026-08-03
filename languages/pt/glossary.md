@@ -183,11 +183,21 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | יִבּוּם / יָבָם | yibbum/yavam | cumprir o dever de cunhado | cumprir o dever de cunhado | Dt 25.5-10; casamento com a viúva do irmão falecido sem filhos; "levirato" só em nota, nunca no texto corrido |
 | גִּלּוּלִים | gillulim | ídolos | ídolos | Termo depreciativo para ídolos, ligado a uma raiz que evoca imundície/esterco; nota na 1ª ocorrência do livro |
 | בָּמָה | bamah | lugar alto | lugar alto | Santuário em elevação (1Sm 9.12-25; 10.5, 13); plural "lugares altos"; nota na 1ª ocorrência do livro |
-| אֵפוֹד | efod | éfode | éfode | Transliterado nos dois registros, com nota na 1ª ocorrência do livro ("veste sacerdotal, usada também para consultar a Deus"; 1Sm 2.18; 14.3; 23.9; 30.7) |
+| אֵפוֹד | efod | éfode | éfode | Transliterado nos dois registros, com nota na 1ª ocorrência do livro ("veste sacerdotal, usada também para consultar a Deus"; Jz 8.27; 17.5; 1Sm 2.18; 14.3; 23.9; 30.7); em Jz 8.27 e 17.5 é objeto de culto ilegítimo |
 | רֹאֶה | roeh | vidente | vidente | Termo antigo para o profeta; preservar a glosa do próprio narrador em 1Sm 9.9, com nota |
 | סַרְנֵי פְלִשְׁתִּים | sarne pelishtim | os chefes dos filisteus | os chefes dos filisteus | Título próprio dos cinco governantes das cidades filisteias (1Sm 5.8, 11; 6.4, 16; 29.2-7); nota de transliteração na 1ª ocorrência do livro |
 | חַי־יהוה | chai YHWH | Tão certo como vive o SENHOR | Juro pelo SENHOR, que vive | Fórmula de juramento (1Sm 14.39, 45; 19.6; 20.3; 25.26, 34; 26.10, 16; 29.6); variante חֵי נַפְשְׁךָ chei nafshekha = formal "pela sua vida" / simple "juro pela sua vida" |
 | כֹּה יַעֲשֶׂה ... וְכֹה יֹסִיף | koh yaaseh ... vekhoh yosif | Assim faça Deus ... e outro tanto acrescente | Que Deus castigue com toda a dureza ... | Fórmula de juramento com maldição (1Sm 3.17; 14.44; 20.13; 25.22). A pessoa segue o hebraico e muda de caso para caso: a maldição pode cair sobre quem jura (14.44), sobre o destinatário (3.17, Eli sobre Samuel) ou sobre terceiros (25.22, "aos inimigos de Davi", abrandamento dos copistas anotado em nota). Nunca uniformizar para a 1ª pessoa |
+| שָׁפַט / שֹׁפֵט (Juízes) | shafat/shofet | julgar / juiz | governar / juiz | Em Juízes o verbo é "governar e libertar", não presidir tribunal; nota na 1ª ocorrência do livro (Jz 3.10). O substantivo "juiz" fica nos dois registros |
+| הָרַע בְּעֵינֵי יהוה | hara be'eyney YHWH | fizeram o que era mau aos olhos do SENHOR | fizeram o que o SENHOR considera mau | Refrão de Juízes (2.11; 3.7, 12; 4.1; 6.1; 10.6; 13.1); redação idêntica em todas as ocorrências dentro de cada registro |
+| נָתַן בְּיַד / מָכַר בְּיַד | natan/makar beyad | entregou nas mãos de / vendeu nas mãos de | entregou nas mãos de / vendeu nas mãos de | Dois verbos distintos do refrão de Juízes (2.14; 3.8; 4.2; 6.1; 10.7; 13.1); nunca fundir num só |
+| שָׁקַט (a terra) | shaqat | E a terra teve paz durante N anos | E a terra ficou em paz durante N anos | Fórmula de encerramento de Juízes (3.11, 30; 5.31; 8.28) |
+| צָלַח עַל / הָיָה עַל / לָבַשׁ (o Espírito) | tsalach/hayah/lavash | veio poderosamente sobre / veio sobre / revestiu-se de | veio com força sobre / veio sobre / veio com força sobre, com nota da imagem da veste | Três verbos distintos em Juízes: tsalach (14.6, 19; 15.14), hayah al (3.10; 11.29), lavash (6.34, "vestiu-se de Gideão"); manter a diferença de intensidade |
+| אֵין מֶלֶךְ בְּיִשְׂרָאֵל | eyn melekh beYisrael | Naqueles dias não havia rei em Israel; cada um fazia o que lhe parecia certo | Naqueles dias não havia rei em Israel. Cada um fazia o que achava certo | Refrão final de Juízes (17.6; 21.25, forma longa; 18.1; 19.1, só a primeira oração) |
+| אֲשֵׁרָה / אֲשֵׁרוֹת | asherah | Aserá / as aserás | Aserá / os postes sagrados | Deusa cananeia e o poste de madeira que a representava junto ao altar; nota na 1ª ocorrência do livro |
+| עַשְׁתָּרוֹת | ashtarot | as astarotes | as imagens de Astarte | Imagens da deusa cananeia Astarte; nota na 1ª ocorrência do livro |
+| פֶּסֶל / מַסֵּכָה | pesel/massekhah | imagem esculpida / imagem de metal fundido | imagem esculpida / imagem de metal fundido | Par fixo (Jz 17-18); nunca fundir num genérico "ídolo" |
+| אֶלֶף (contexto militar) | elef | mil | mil | Nota na 1ª ocorrência de cada livro: em contexto de guerra a palavra também pode designar um grupo ou clã, e os números são discutidos |
 
 ## Novo Testamento (grego)
 
