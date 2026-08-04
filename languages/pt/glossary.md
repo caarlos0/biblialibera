@@ -182,7 +182,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | בְּלִיַּעַל | beliyaal | homens perversos | pensamento perverso | Dt 13.14; 15.9; "filhos de Belial" nos livros históricos |
 | יִבּוּם / יָבָם | yibbum/yavam | cumprir o dever de cunhado | cumprir o dever de cunhado | Dt 25.5-10; casamento com a viúva do irmão falecido sem filhos; "levirato" só em nota, nunca no texto corrido |
 | גִּלּוּלִים | gillulim | ídolos | ídolos | Termo depreciativo para ídolos, ligado a uma raiz que evoca imundície/esterco; nota na 1ª ocorrência do livro |
-| בָּמָה | bamah | lugar alto | lugar alto | Santuário em elevação (1Sm 9.12-25; 10.5, 13); plural "lugares altos"; nota na 1ª ocorrência do livro |
+| בָּמָה | bamah | lugar alto | lugar alto | Santuário em elevação (1Sm 9.12-25; 10.5, 13); plural "lugares altos"; nota na 1ª ocorrência do livro. Em Crônicas a rendição publicada é "o alto" / "os altos" (formal) e "o lugar alto de adoração" (simple); unificação pendente de decisão |
 | אֵפוֹד | efod | éfode | éfode | Transliterado nos dois registros, com nota na 1ª ocorrência do livro ("veste sacerdotal, usada também para consultar a Deus"; Jz 8.27; 17.5; 1Sm 2.18; 14.3; 23.9; 30.7); em Jz 8.27 e 17.5 é objeto de culto ilegítimo |
 | רֹאֶה | roeh | vidente | vidente | Termo antigo para o profeta; preservar a glosa do próprio narrador em 1Sm 9.9, com nota |
 | סַרְנֵי פְלִשְׁתִּים | sarne pelishtim | os chefes dos filisteus | os chefes dos filisteus | Título próprio dos cinco governantes das cidades filisteias (1Sm 5.8, 11; 6.4, 16; 29.2-7); nota de transliteração na 1ª ocorrência do livro |
@@ -220,7 +220,6 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | שֶׁקֶל | sheqel | siclo | siclo | Peso, cerca de 11,5 g; nota com a equivalência na 1ª ocorrência do livro |
 | אֲדַרְכֹּנִים | adarkonim | daricos | daricos | Moeda persa (1Cr 29.7; Ed 8.27); anacronismo do próprio hebraico, sempre com nota |
 | תַּבְנִית | tavnit | modelo | modelo/planta | O projeto do santuário mostrado a Moisés e a Davi (Êx 25.9, 40; 1Cr 28.11-19) |
-| בָּמָה | bamah | o alto | o lugar alto de adoração | Santuário em elevação; nota na 1ª ocorrência do livro |
 | חֹזֶה / רֹאֶה | chozeh/roeh | vidente | vidente | Duas palavras hebraicas distintas, ambas ao lado de נָבִיא navi "profeta" (1Cr 29.29); nota onde as três aparecem juntas |
 
 ## Novo Testamento (grego)
