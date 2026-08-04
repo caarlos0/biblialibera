@@ -59,7 +59,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | כְּמָרִים | kemarim | sacerdotes idólatras | sacerdotes que serviam a ídolos | Sf 1.4; 2Rs 23.5; Os 10.5; nota na 1ª ocorrência do livro distinguindo de kohanim |
 | קְדוֹשׁ יִשְׂרָאֵל | qedosh Yisrael | o Santo de Israel | o Santo de Israel | Título característico de Isaías (~28x; tb. Sl 71.22; Jr 50.29) |
 | מַשָּׂא | massa | oráculo (contra) | mensagem (contra) | Títulos proféticos (Is 13-23; Na 1.1; Hc 1.1; Zc 9.1; Ml 1.1); nota "carga" na 1ª ocorrência do livro |
-| אֲדֹנָי יהוה | Adonai YHWH | Senhor DEUS | Senhor DEUS | DEUS em versalete; variante haAdon YHWH tsevaot = "o Soberano, o SENHOR dos Exércitos" (Is 1.24; 3.1; 10.16) |
+| אֲדֹנָי יהוה | Adonai YHWH | Senhor DEUS | Senhor DEUS | "Senhor" em capitalização normal e DEUS em versalete, para não repetir "SENHOR SENHOR"; nota na 1ª ocorrência do livro. Combinação dominante em Ezequiel (cerca de 210x). Variante haAdon YHWH tsevaot = "o Soberano, o SENHOR dos Exércitos" (Is 1.24; 3.1; 10.16) |
 | צֶמַח | tsemach | Renovo | Renovo | Termo messiânico técnico (Is 4.2; Jr 23.5; 33.15; Zc 3.8; 6.12), com nota |
 | רְפָאִים | refaim | as sombras | os mortos | Os mortos no Sheol (Is 14.9; 26.14,19; Sl 88.11); formal com nota na 1ª ocorrência do livro |
 | שֵׁכָר | shekhar | bebida forte | bebida forte | Is 5.11; 24.9; 28.7; Lv 10.9; nunca "cerveja" |
@@ -330,8 +330,8 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | חֶרֶב רָעָב וְדֶבֶר | cherev, ra'av, dever | espada, fome e peste | guerra, fome e doença | Tríade recorrente; ordem dos termos preservada mesmo quando a fonte a inverte apenas por estilo |
 | מְלֶכֶת הַשָּׁמַיִם | meleket hashamayim | a rainha dos céus | a rainha dos céus | Divindade cultuada em Judá (7.18; 44.17-25); nota sobre a leitura alternativa "o exército dos céus" |
 | מְשׁוּבָה | meshuvah | apostasia | abandono (de Deus) | Jogo com shuv ("voltar"); no simple, verbalizar ("abandonar a Deus") em vez de substantivar |
-| שִׁקּוּצִים | shiqqutsim | coisas detestáveis | coisas nojentas | Cultos e imagens pagãs; distinto de gillulim |
-| שׁוּב שְׁבוּת | shuv shevut | restaurar a sorte | trazer de volta os que foram levados | Fórmula da restauração (30.3; 33.7 e paralelos) |
+| שִׁקּוּצִים | shiqqutsim | coisas detestáveis | coisas nojentas | Cultos e imagens pagãs; sempre distinto de gillulim e de toevah, principalmente onde aparecem lado a lado (Ez 5.11; 7.20; 11.18, 21) |
+| שׁוּב שְׁבוּת | shuv shevut | restaurar a sorte | trazer de volta os que foram levados (Jeremias) / restaurar a sorte (Ezequiel) | Fórmula da restauração (Dt 30.3; Jr 30.3; 33.7; Ez 16.53; 29.14; 39.25); divergência de paráfrase no simple entre Jeremias e Ezequiel, unificação pendente |
 | כַּשְׂדִּים | Kasdim | caldeus | caldeus | Nunca "babilônios" no texto corrido; a equivalência vai em nota |
 | מָגוֹר מִסָּבִיב | Magor-Missaviv | Terror-por-Todos-os-Lados | Terror-por-Todos-os-Lados | Nome simbólico (20.3); traduzido, com o hebraico em nota |
 | לַעֲנָה / מֵי־רֹאשׁ | laanah / mei-rosh | losna / água envenenada | planta amarga / água envenenada | Par fixo do castigo (9.14; 23.15) |
@@ -339,9 +339,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | חֲצַר הַמַּטָּרָה | chatsar hammattarah | o pátio da guarda | o pátio da guarda | Local de detenção de Jeremias, recorrente nos caps. 32-38 |
 | נְוֵה אֵיתָן | neveh eitan | pasto sempre verde | pasto sempre verde | 49.19; 50.44 (oráculos gêmeos); direção do movimento, não alvo de hostilidade |
 | בֶּן־אָדָם | ben adam | filho do homem | filho do homem | O tratamento de Deus ao profeta em Ezequiel (mais de 90x): fórmula fixa e invariável nos dois registros; nota na 1ª ocorrência (Ez 2.1) esclarecendo que designa a condição humana e mortal do profeta, sem relação com o título do NT |
-| אֲדֹנָי יהוה | Adonai YHWH | Senhor DEUS | Senhor DEUS | Combinação dominante em Ezequiel (cerca de 210x), conforme o guia de estilo: "Senhor" em capitalização normal e DEUS em versalete, para não repetir "SENHOR SENHOR"; nota na 1ª ocorrência do livro |
 | תּוֹעֵבָה | toevah | abominação | práticas que o SENHOR odeia | Termo central de Ezequiel (cerca de 40x); nunca achatar para "coisa nojenta", que fica reservado a shiqqutsim. A rendição do simple é fixa e vale também dentro de fala divina em 1ª pessoa |
-| שִׁקּוּצִים | shiqqutsim | coisas detestáveis | coisas nojentas | Sempre distinto de toevah, principalmente onde os dois aparecem lado a lado (Ez 5.11; 7.20; 11.18, 21) |
 | זִמָּה | zimmah | lascívia | lascívia | O plano perverso, usado sobretudo para crimes sexuais (Ez 16.27, 43, 58; 22.9, 11; 23.21-49; 24.13); nota na 1ª ocorrência do livro. Não alternar com "devassidão" ou "infâmia" |
 | חִלֵּל | chillel | profanar | desrespeitar como coisa comum | Leitmotiv de Ezequiel aplicado ao nome de Deus, ao santuário e aos sábados; a paráfrase do simple preserva a ideia de tornar comum o que é santo |
 | בֵּית מְרִי | beit meri | casa rebelde | povo teimoso que se revolta | Fórmula recorrente de Ezequiel (2.5-8; 3.9, 26-27; 12.2-3, 9, 25; 17.12; 24.3; 44.6); fixa nos dois registros |
@@ -349,7 +347,6 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | צֹפֶה | tsofeh | sentinela | vigia | A imagem do profeta como vigia da cidade (Ez 3.17; 33.2-7); nota na 1ª ocorrência do livro |
 | חַשְׁמַל | chashmal | chashmal | chashmal | Ez 1.4, 27; 8.2. Palavra de sentido incerto (metal muito brilhante, o electro, ou o âmbar): transliterada nos dois registros, com nota na 1ª ocorrência, por não haver identificação segura |
 | דָּיֵק / סֹלְלָה / כָּרִים | dayeq/solelah/karim | torre de assédio / rampa / aríetes | torre de assédio / rampa / aríetes | Vocabulário de cerco (Ez 4.2; 17.17; 21.27; 26.8-9): três termos distintos, nunca fundidos nem trocados entre si |
-| שׁוּב שְׁבוּת | shuv shevut | restaurar a sorte | restaurar a sorte | Fórmula de restauração (Ez 16.53; 29.14; 39.25; também Dt 30.3; Jr 30.3): mesma redação nos dois registros |
 | עַם הָאָרֶץ | am ha-arets | o povo da terra | o povo da terra | Em Ezequiel designa a população livre com responsabilidade pública, não o campesinato (7.27; 12.19; 22.29; 45.16, 22; 46.3, 9); nota na 1ª ocorrência do livro |
 | הָמוֹן | hamon | multidão | gente | Palavra-chave dos oráculos contra o Egito (Ez 29-32, cerca de 20x), com jogo de sentidos entre a massa de gente, o tumulto e a riqueza; nota onde a leitura "riqueza" for possível |
 | אַמָּה (Ez 40-48) | ammah | côvado | côvado (convertido) | Exceção documentada para a visão do templo: Ezequiel mede com o côvado longo, o côvado comum acrescido de um palmo (cerca de 52,5 cm), declarado em 40.5. O formal mantém os valores hebraicos, o simple converte para o sistema métrico, com nota |
