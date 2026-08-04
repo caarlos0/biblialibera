@@ -235,14 +235,14 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | שָׁלִישׁ | shalish | oficial | oficial (Samuel) / oficial de alta patente (Reis) | Literalmente "o terceiro (do carro)"; o oficial em cuja mão o rei se apoia (2Sm 23.8; 2Rs 7.2, 17, 19; 9.25; 15.25); nota na 1ª ocorrência do livro |
 | גֹּרֶן | goren | eira | eira | Terreiro batido onde se debulha o cereal (2Sm 6.6; 24.16-24); nota na 1ª ocorrência do livro |
 | מַגֵּפָה | magefah | praga | praga | Castigo enviado por Deus que atinge o povo (2Sm 24.21, 25) |
-| בָּמוֹת | bamot | os altos | os locais de culto nos montes (Reis) / os lugares altos de culto (Crônicas) | Santuários locais fora do templo de Jerusalém, em geral em elevações; espinha dorsal da avaliação dos reis em 1-2 Reis; nota na 1ª ocorrência do livro (2Cr 1.3). Divergência de paráfrase no simple entre Reis e Crônicas, unificação pendente |
+| בָּמוֹת | bamot | os altos | os locais de culto nos montes (Reis) / os lugares altos de culto (Crônicas) / altares nos montes (Jeremias) | Santuários locais fora do templo de Jerusalém, em geral em elevações; espinha dorsal da avaliação dos reis em 1-2 Reis; nota na 1ª ocorrência do livro (2Cr 1.3; Jr 7.31). Divergência de paráfrase no simple entre Reis, Crônicas e Jeremias, unificação pendente |
 | בְּנֵי הַנְּבִיאִים | bnei hanevi'im | os filhos dos profetas | o grupo dos profetas | Comunidade de profetas em torno de Elias e Eliseu (2Rs 2; 4; 6; 9), não filhos literais; nota na 1ª ocorrência do livro |
 | אוֹב / יִדְּעֹנִי | ov / yidde'oni | os que evocam os mortos / os adivinhos | os que chamam os mortos / os adivinhos | Lv 19.31; 20.6, 27; Dt 18.11; 2Rs 21.6; 23.24; nota de que a distinção exata entre os dois termos é incerta |
 | צְבָא הַשָּׁמַיִם | tseva hashamayim | o exército do céu | o exército do céu | Os astros como objeto de culto (2Rs 17.16; 21.3-5; 23.4-5); distinto de YHWH tsevaot |
 | עַם הָאָרֶץ | am ha'arets | o povo da terra | o povo da terra | Nos livros dos Reis, o corpo de cidadãos livres de Judá que age politicamente (2Rs 11.14-20; 21.24; 23.30) |
-| גְּבִירָה | gevirah | a rainha-mãe | a rainha-mãe | Cargo de corte, a mãe do rei reinante (1Rs 15.13; 2Rs 10.13; 2Cr 15.16; Jr 13.18) |
+| גְּבִירָה | gevirah | a rainha-mãe | a rainha-mãe | Título oficial da mãe do rei reinante, com posição própria na corte (1Rs 15.13; 2Rs 10.13; 2Cr 15.16; Jr 13.18; 29.2) |
 | רָצִים | ratsim | os corredores | os guardas que corriam | Guarda de escolta do rei (1Rs 14.27-28; 2Rs 10.25; 11.4-19) |
-| רַב־טַבָּחִים | rav-tabbachim | comandante da guarda | comandante da guarda | Literalmente "chefe dos carniceiros"; título babilônico (2Rs 25.8-20; Jr 39; Gn 37.36) |
+| רַב־טַבָּחִים | rav-tabbachim | comandante da guarda | comandante da guarda (Reis) / o chefe dos soldados do rei (Jeremias) | Literalmente "chefe dos carniceiros"; título babilônico (Gn 37.36; 2Rs 25.8-20; Jr 39-52) |
 | גְּדוּד | gedud | bando | bando (de saqueadores) | Grupo armado de assalto, não exército regular (2Rs 5.2; 6.23; 13.20-21; 24.2) |
 | מְצֹרָע | metsora | com doença de pele | com uma doença de pele | Particípio de tsaraat aplicado a pessoa (2Rs 5; 7.3, 8; 15.5); nunca "leproso" sem nota |
 | בֵּית הַבָּמוֹת | bet habamot | casa dos altos | templo dos locais de culto nos montes | Santuário construído, distinto do bamah a céu aberto (2Rs 17.29, 32) |
@@ -328,17 +328,14 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | כֹּה אָמַר יְהוָה | ko amar YHWH | assim diz o SENHOR | assim diz o SENHOR | Fórmula de abertura do mensageiro; forma fixa nos dois registros |
 | הַשְׁכֵּם וְדַבֵּר | hashkem vedabber | levantar-me de madrugada e falar | falar a vocês de manhã cedo, sem parar | Idiomatismo de insistência, recorrente em Jeremias (7.13; 25.3; 35.14); nota na 1ª ocorrência do livro |
 | חֶרֶב רָעָב וְדֶבֶר | cherev, ra'av, dever | espada, fome e peste | guerra, fome e doença | Tríade recorrente; ordem dos termos preservada mesmo quando a fonte a inverte apenas por estilo |
-| בָּמוֹת | bamot | altos | altares nos montes | Santuários locais; nota na 1ª ocorrência do livro |
 | מְלֶכֶת הַשָּׁמַיִם | meleket hashamayim | a rainha dos céus | a rainha dos céus | Divindade cultuada em Judá (7.18; 44.17-25); nota sobre a leitura alternativa "o exército dos céus" |
 | מְשׁוּבָה | meshuvah | apostasia | abandono (de Deus) | Jogo com shuv ("voltar"); no simple, verbalizar ("abandonar a Deus") em vez de substantivar |
 | שִׁקּוּצִים | shiqqutsim | coisas detestáveis | coisas nojentas | Cultos e imagens pagãs; distinto de gillulim |
-| גְּבִירָה | gevirah | rainha-mãe | rainha-mãe | Título oficial da mãe do rei em Judá (13.18; 29.2), com posição própria na corte |
 | שׁוּב שְׁבוּת | shuv shevut | restaurar a sorte | trazer de volta os que foram levados | Fórmula da restauração (30.3; 33.7 e paralelos) |
 | כַּשְׂדִּים | Kasdim | caldeus | caldeus | Nunca "babilônios" no texto corrido; a equivalência vai em nota |
 | מָגוֹר מִסָּבִיב | Magor-Missaviv | Terror-por-Todos-os-Lados | Terror-por-Todos-os-Lados | Nome simbólico (20.3); traduzido, com o hebraico em nota |
 | לַעֲנָה / מֵי־רֹאשׁ | laanah / mei-rosh | losna / água envenenada | planta amarga / água envenenada | Par fixo do castigo (9.14; 23.15) |
 | סוֹד יְהוָה | sod YHWH | o conselho do SENHOR | a reunião onde o SENHOR decide | Assembleia celeste (23.18,22); critério do profeta verdadeiro |
-| רַב־טַבָּחִים | rav-tabbachim | o comandante da guarda | o chefe dos soldados do rei | Título babilônico recorrente nos caps. 39-52 |
 | חֲצַר הַמַּטָּרָה | chatsar hammattarah | o pátio da guarda | o pátio da guarda | Local de detenção de Jeremias, recorrente nos caps. 32-38 |
 | נְוֵה אֵיתָן | neveh eitan | pasto sempre verde | pasto sempre verde | 49.19; 50.44 (oráculos gêmeos); direção do movimento, não alvo de hostilidade |
 
