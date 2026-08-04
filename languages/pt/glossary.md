@@ -212,7 +212,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | מַחְלְקוֹת | machleqot | turmas | turmas | Os revezamentos de sacerdotes, levitas, cantores, porteiros e do exército (1Cr 23-27; 2Cr); usar "divisões" só quando o hebraico reparte as classes por clã (1Cr 23.6), nunca alternando os dois no mesmo sentido |
 | שֹׁעֲרִים | shoarim | porteiros | porteiros | Levitas encarregados das portas do santuário (1Cr 9; 15-16; 26; 2Cr 8.14; 23.4); não confundir com os oficiais שֹׁטְרִים shoterim |
 | שֹׁטְרִים | shoterim | oficiais | oficiais | Funcionários de registro e ordem, frequentemente em par com os juízes ("os oficiais e os juízes", 1Cr 23.4; 26.29) |
-| נָגִיד | nagid | príncipe / líder, conforme o livro | príncipe / chefe / líder, conforme o livro | O designado por Deus para governar, distinto de מֶלֶךְ melek ("rei"), sempre com nota na 1ª ocorrência do livro. As rendições publicadas divergem entre livros traduzidos em paralelo: "príncipe" no formal de Samuel e de Crônicas (1Sm 9.16; 2Sm 5.2; 6.21; 7.8; 1Cr 5.2; 17.7; 28.4; 29.22), "chefe" no simple de Samuel, "líder" em 2Cr 6.5 e 2Rs 20.5; unificação pendente de decisão editorial. "Chefe" também quando o termo designa posto administrativo do templo ou da corte (1Cr 9.11; 26.24; 27.4, 16), e "o líder" quando é o encarregado principal de uma repartição (2Cr 19.11) |
+| נָגִיד | nagid | príncipe / líder, conforme o livro | príncipe / chefe / líder, conforme o livro | O designado por Deus para governar, distinto de מֶלֶךְ melek ("rei"), sempre com nota na 1ª ocorrência do livro. As rendições publicadas divergem entre livros traduzidos em paralelo: "príncipe" no formal de Samuel e de Crônicas (1Sm 9.16; 2Sm 5.2; 6.21; 7.8; 1Cr 5.2; 17.7; 28.4; 29.22), "chefe" no simple de Samuel, "líder" em 1Rs 1.35; 14.7; 16.2 (simple), 2Cr 6.5 e 2Rs 20.5; unificação pendente de decisão editorial. "Chefe" também quando o termo designa posto administrativo do templo ou da corte (1Cr 9.11; 26.24; 27.4, 16), e "o líder" quando é o encarregado principal de uma repartição (2Cr 19.11) |
 | גִּבּוֹרֵי חַיִל | gibborei chayil | homens valentes | guerreiros valentes | Manter a mesma dupla em listas militares (1Cr 5; 7; 11-12; 26-27); "valentes" sozinho quando o hebraico traz só גִּבֹּרִים |
 | בֵּית אָבוֹת | bet avot | casas paternas | casas paternas | Unidade familiar ampliada das listas genealógicas e levíticas; manter nos dois registros, é vocabulário estrutural das listas |
 | הִתְיַחֵשׂ | hityaches | registrar-se por genealogias | entrar na lista das famílias | Verbo característico de Crônicas, Esdras e Neemias |
@@ -257,8 +257,8 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | נִכְנַע | nikhna | humilhar-se | se humilhar | Verbo-tema de Crônicas (2Cr 7.14; 12.6-12; 33.12; 34.27) |
 | לֵבָב שָׁלֵם | levav shalem | coração íntegro | coração inteiramente dedicado a Deus | 2Cr 15.17; 16.9; 19.9; 25.2 |
 | הֵיכָל / בַּיִת | heikhal/bayit | o templo / a casa | o templo / a casa | Distintos: nunca trocar um pelo outro (2Cr 3-4) |
-| אוּלָם | ulam | o pórtico | a entrada coberta | Vestíbulo do templo (2Cr 3.4) |
-| דְּבִיר | devir | o santuário interior | a sala mais de dentro | Sala mais sagrada do templo, o Lugar Santíssimo; nota na 1ª ocorrência do livro |
+| אוּלָם | ulam | o pórtico | a entrada coberta | Vestíbulo na frente da casa do SENHOR (1Rs 6.3; 7.6-8, 12, 19, 21; 2Cr 3.4) |
+| דְּבִיר | devir | o santuário interior | a sala mais interna | Sala mais sagrada do templo, o Lugar Santíssimo; nunca "oráculo"; nota na 1ª ocorrência do livro (1Rs 6-8; 2Cr 3-5). Em 2 Crônicas o simple publicado traz "a sala mais de dentro" |
 | כְּרוּבִים | kerubim | querubins | querubins | Seres celestiais alados; nota na 1ª ocorrência do livro |
 | מְכֹנוֹת | mekonot | os suportes | as bases | Suportes das bacias (2Cr 4.14); as rodas são detalhe de 1Rs 7, não de Crônicas |
 | מַחְלְקוֹת | machlekot | as turmas | os grupos de serviço | Turmas em que sacerdotes e levitas se revezavam; nota na 1ª ocorrência do livro |
@@ -269,7 +269,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | חוּרָם | Churam | Hurão | Hurão | Grafia de Crônicas para o rei de Tiro e o artífice; 1 e 2 Reis trazem "Hirão". Nota na 1ª ocorrência do livro |
 | בְּרִית מֶלַח | berit melach | aliança de sal | aliança de sal | 2Cr 13.5; acordo permanente e inviolável; nota obrigatória |
 | עָרֵי הַמִּסְכְּנוֹת | are ha-miskenot | cidades-armazéns | cidades de depósito | 2Cr 8.4, 6; 16.4; 17.12 |
-| אֳנִיּוֹת תַּרְשִׁישׁ | oniyot Tarshish | navios de Társis | navios de Társis | 2Cr 9.21; 20.36; navios de longo curso, não necessariamente rumo a Társis; nota na 1ª ocorrência |
+| אֳנִיּוֹת תַּרְשִׁישׁ | oniyot Tarshish | navios de Társis | navios de Társis | Navios de longo curso, não necessariamente rumo a Társis (1Rs 10.22; 22.49; 2Cr 9.21; 20.36); nota na 1ª ocorrência. Em 1 Reis o texto publicado traz "frota de Társis" |
 | שְׂעִירִים | seirim | bodes | bodes | 2Cr 11.15; pode designar demônios em forma de bode; nota obrigatória |
 | שְׂרֵפָה (funerária) | serefah | fogueira *em honra do morto* | fogueira *em honra do morto* | 2Cr 16.14; 21.19; queima de especiarias, NUNCA cremação do corpo |
 | בְּנֵי הַתַּעֲרֻבוֹת | bene ha-taaruvot | reféns | reféns | 2Cr 25.24 |
@@ -303,14 +303,11 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | חָרוּץ | charuts | diligente | trabalhador | Antônimo fixo de עָצֵל atzel e de רְמִיָּה remiyyah ("frouxidão", "mão frouxa") |
 | אֶרֶךְ אַפַּיִם | erekh appayim | quem demora a irar-se | quem demora a ficar com raiva | Literalmente "longo de narinas"; aplicado a Deus (Êx 34.6) e ao sábio (Pv 14.29; 15.18; 16.32) |
 | אֵשֶׁת חַיִל | eshet chayil | mulher de valor | mulher de valor | Pv 12.4; 31.10, 29; Rt 3.11; nunca "mulher virtuosa" (o hebraico é o vocabulário da força e da competência, não da moral sexual) |
-| נָגִיד | nagid | príncipe | o líder | O líder designado por Deus para estar à frente do povo (1Rs 1.35; 14.7; 16.2); nota na 1ª ocorrência do livro |
 | מַס / מַס עֹבֵד | mas / mas oved | trabalho forçado | trabalho obrigatório | O serviço obrigatório imposto pela coroa (1Rs 4.6; 5.27-28; 9.15, 21; 12.18); סֵבֶל sevel, a carga carregada, usa a mesma dupla de redações |
 | נִצָּבִים | nitsavim | supervisores | encarregados | Os governadores distritais de Salomão (1Rs 4.5, 7, 27; 5.30; 9.23); distinto de שָׂרִים sarim ("chefes") |
 | רֵעֶה הַמֶּלֶךְ | re'eh hammelekh | amigo do rei | amigo do rei | Cargo da corte, o conselheiro pessoal do rei, não uma relação de amizade (1Rs 4.5; 2Sm 15.37); nota na 1ª ocorrência |
 | קַרְנוֹת הַמִּזְבֵּחַ | qarnot hammizbeach | as pontas do altar | as pontas do altar | As saliências em forma de chifre nos quatro cantos do altar; agarrar-se a elas era pedir asilo (1Rs 1.50-51; 2.28) |
-| דְּבִיר | devir | santuário interior | a sala mais interna | O Santo dos Santos do templo (1Rs 6-8, dezenas de vezes); nunca "oráculo" |
-| הֵיכָל | heikhal | a sala principal | a sala principal | A grande sala do templo, entre o pórtico e o santuário interior; a mesma palavra, noutros contextos, designa o templo inteiro (1Rs 6.3, 5, 17, 33) |
-| אוּלָם | ulam | o pórtico | a entrada coberta | O vestíbulo na frente da casa do SENHOR (1Rs 6.3; 7.6-8, 12, 19, 21) |
+| הֵיכָל (sala do templo) | heikhal | a sala principal | a sala principal | A grande sala entre o pórtico e o santuário interior (1Rs 6.3, 5, 17, 33); a mesma palavra, noutros contextos, designa o templo inteiro, e ali segue a entrada geral acima |
 | מְסִגְּרוֹת / שְׁלַבִּים | misgerot / shelabbim | painéis / travessas | painéis / travessas | Peças da armação dos suportes de bronze (1Rs 7.28-36); termos técnicos raros, de sentido disputado; nota na 1ª ocorrência |
 | לֶחֶם הַפָּנִים | lechem happanim | os pães da Presença | os pães da Presença | Literalmente "o pão da face": os pães dispostos permanentemente diante do SENHOR (1Rs 7.48; Êx 25.30) |
 | עֲרָפֶל | arafel | o espesso escuro | o espesso escuro | A escuridão densa da nuvem de tempestade, sinal da presença de Deus (1Rs 8.12; Êx 20.21; Dt 4.11) |
@@ -318,7 +315,6 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | דֹּבְרוֹת | dovrot | jangadas | jangadas | Balsas de troncos amarrados, rebocadas pela costa (1Rs 5.23); palavra rara |
 | אַלְמֻגִּים | almuggim | madeira de almugue | madeira de almugue | Madeira de identificação incerta, importada de Ofir (1Rs 10.11-12); transliterado, com nota |
 | צִנָּה / מָגֵן | tsinnah / magen | escudo grande / escudo pequeno | escudo grande / escudo pequeno | O hebraico distingue os dois tamanhos (1Rs 10.16-17); manter a distinção, nunca achatar para "escudo" |
-| אֳנִיּוֹת תַּרְשִׁישׁ | oniyot Tarshish | frota de Társis | frota de Társis | Designa os grandes navios de longo curso, não necessariamente o destino (1Rs 10.22; 22.49) |
 | נִיר | nir | lâmpada | lâmpada | Imagem da linhagem davídica que não se apaga (1Rs 11.36; 15.4; 2Rs 8.19); "domínio" é leitura alternativa, em nota |
 | סִבָּה | sibbah | reviravolta | reviravolta | "Volta, guinada": a mudança de rumo dos acontecimentos, atribuída ao SENHOR (1Rs 12.15) |
 | קָדֵשׁ / קְדֵשִׁים | qadesh / qedeshim | prostituição cultual | prostituição cultual | Literalmente "os consagrados": ligados ao culto de fertilidade, em geral entendidos como prostitutos cultuais, com o sentido exato em disputa (1Rs 14.24; 15.12; 22.47) |
