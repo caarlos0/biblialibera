@@ -194,7 +194,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | שָׁקַט (a terra) | shaqat | E a terra teve paz durante N anos | E a terra ficou em paz durante N anos | Fórmula de encerramento de Juízes (3.11, 30; 5.31; 8.28) |
 | צָלַח עַל / הָיָה עַל / לָבַשׁ (o Espírito) | tsalach/hayah/lavash | veio poderosamente sobre / veio sobre / revestiu-se de | veio com força sobre / veio sobre / veio com força sobre, com nota da imagem da veste | Três verbos distintos em Juízes: tsalach (14.6, 19; 15.14), hayah al (3.10; 11.29), lavash (6.34, "vestiu-se de Gideão"); manter a diferença de intensidade |
 | אֵין מֶלֶךְ בְּיִשְׂרָאֵל | eyn melekh beYisrael | Naqueles dias não havia rei em Israel; cada um fazia o que lhe parecia certo | Naqueles dias não havia rei em Israel. Cada um fazia o que achava certo | Refrão final de Juízes (17.6; 21.25, forma longa; 18.1; 19.1, só a primeira oração) |
-| אֲשֵׁרָה / אֲשֵׁרוֹת | asherah | Aserá / as aserás | Aserá / os postes sagrados | Deusa cananeia e o poste de madeira que a representava junto ao altar; nota na 1ª ocorrência do livro |
+| אֲשֵׁרָה / אֲשֵׁרוֹת | asherah | Aserá (a deusa) / o poste sagrado (o objeto) | Aserá (a deusa) / o poste sagrado (o objeto) | Deusa cananeia e o poste de madeira que a representava junto ao altar; nota na 1ª ocorrência do livro. Divergência publicada: em Juízes o formal traz "as aserás" para os objetos e o simple "os postes sagrados", onde Reis traz "o poste sagrado" nos dois registros; unificação pendente |
 | עַשְׁתָּרוֹת | ashtarot | as astarotes | as imagens de Astarte | Imagens da deusa cananeia Astarte; nota na 1ª ocorrência do livro |
 | פֶּסֶל / מַסֵּכָה | pesel/massekhah | imagem esculpida / imagem de metal fundido | imagem esculpida / imagem de metal fundido | Par fixo (Jz 17-18); nunca fundir num genérico "ídolo" |
 | אֶלֶף (contexto militar) | elef | mil | mil | Nota na 1ª ocorrência de cada livro: em contexto de guerra a palavra também pode designar um grupo ou clã, e os números são discutidos |
@@ -232,16 +232,14 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | אֵלָה | elah | terebinto | terebinto | Árvore grande de folha caduca (2Sm 18.9-14); nunca "carvalho", que traduz אַלּוֹן allon |
 | גִּבּוֹרִים | gibborim | os valentes | os guerreiros | O corpo de elite de Davi (2Sm 10.7; 16.6; 23.8-39); "os Três" e "os Trinta" em maiúscula como nomes de corpos militares |
 | נְאֻם | ne'um | oráculo de | palavra de | Fórmula profética fixa (2Sm 23.1; Is, Jr, Ez, profetas menores) |
-| שָׁלִישׁ | shalish | oficial | oficial | Oficial de alta patente, de origem ligada ao terceiro homem do carro de guerra (2Sm 23.8; 2Rs 7.2); nota na 1ª ocorrência do livro |
+| שָׁלִישׁ | shalish | oficial | oficial (Samuel) / oficial de alta patente (Reis) | Literalmente "o terceiro (do carro)"; o oficial em cuja mão o rei se apoia (2Sm 23.8; 2Rs 7.2, 17, 19; 9.25; 15.25); nota na 1ª ocorrência do livro |
 | גֹּרֶן | goren | eira | eira | Terreiro batido onde se debulha o cereal (2Sm 6.6; 24.16-24); nota na 1ª ocorrência do livro |
 | מַגֵּפָה | magefah | praga | praga | Castigo enviado por Deus que atinge o povo (2Sm 24.21, 25) |
 | בָּמוֹת | bamot | os altos | os locais de culto nos montes | Santuários locais fora do templo de Jerusalém, em geral em elevações; espinha dorsal da avaliação dos reis em 1-2 Reis; nota na 1ª ocorrência do livro |
-| אֲשֵׁרָה | asherah | o poste sagrado | o poste sagrado | Poste de culto ligado à deusa Aserá; nota na 1ª ocorrência do livro. Quando o hebraico designa a própria deusa, "Aserá" |
 | בְּנֵי הַנְּבִיאִים | bnei hanevi'im | os filhos dos profetas | o grupo dos profetas | Comunidade de profetas em torno de Elias e Eliseu (2Rs 2; 4; 6; 9), não filhos literais; nota na 1ª ocorrência do livro |
 | אוֹב / יִדְּעֹנִי | ov / yidde'oni | os que evocam os mortos / os adivinhos | os que chamam os mortos / os adivinhos | Lv 19.31; 20.6, 27; Dt 18.11; 2Rs 21.6; 23.24; nota de que a distinção exata entre os dois termos é incerta |
 | צְבָא הַשָּׁמַיִם | tseva hashamayim | o exército do céu | o exército do céu | Os astros como objeto de culto (2Rs 17.16; 21.3-5; 23.4-5); distinto de YHWH tsevaot |
 | עַם הָאָרֶץ | am ha'arets | o povo da terra | o povo da terra | Nos livros dos Reis, o corpo de cidadãos livres de Judá que age politicamente (2Rs 11.14-20; 21.24; 23.30) |
-| שָׁלִישׁ | shalish | oficial | oficial de alta patente | Literalmente "o terceiro (do carro)"; o oficial em cuja mão o rei se apoia (2Rs 7.2, 17, 19; 9.25; 15.25) |
 | גְּבִירָה | gevirah | a rainha-mãe | a rainha-mãe | Cargo de corte, a mãe do rei reinante (1Rs 15.13; 2Rs 10.13; Jr 13.18) |
 | רָצִים | ratsim | os corredores | os guardas que corriam | Guarda de escolta do rei (1Rs 14.27-28; 2Rs 10.25; 11.4-19) |
 | רַב־טַבָּחִים | rav-tabbachim | comandante da guarda | comandante da guarda | Literalmente "chefe dos carniceiros"; título babilônico (2Rs 25.8-20; Jr 39; Gn 37.36) |
