@@ -210,9 +210,9 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | עִדָּן (aramaico) | iddan | tempo | tempo | Período determinado, de extensão não indicada (Dn 4.13-29; 7.25; cf. 12.7); NUNCA traduzir por "ano", ainda que a leitura tradicional o entenda assim; nota na 1ª ocorrência |
 | אָשְׁפִים / גָּזְרִין / מְכַשְּׁפִים / כַּשְׂדִּים | ashafim/gazrin/mekhashefim/kasdim | encantadores / adivinhos / feiticeiros / caldeus | encantadores / adivinhos / feiticeiros / caldeus | Classes de especialistas da corte babilônica (Dn 1-5), com חַרְטֻמִּים chartummim ("magos", já listado): quatro palavras distintas, nunca fundidas nem trocadas entre si; as listas variam de versículo para versículo conforme a fonte. "Caldeus" designa ora o povo, ora a classe profissional; nota de distinção em Dn 2.2 |
 | מַחְלְקוֹת | machleqot | turmas | turmas | Os revezamentos de sacerdotes, levitas, cantores, porteiros e do exército (1Cr 23-27; 2Cr); usar "divisões" só quando o hebraico reparte as classes por clã (1Cr 23.6), nunca alternando os dois no mesmo sentido |
-| שֹׁעֲרִים | shoarim | porteiros | porteiros | Levitas encarregados das portas do santuário (1Cr 9; 15-16; 26); não confundir com os oficiais שֹׁטְרִים shoterim |
+| שֹׁעֲרִים | shoarim | porteiros | porteiros | Levitas encarregados das portas do santuário (1Cr 9; 15-16; 26; 2Cr 8.14; 23.4); não confundir com os oficiais שֹׁטְרִים shoterim |
 | שֹׁטְרִים | shoterim | oficiais | oficiais | Funcionários de registro e ordem, frequentemente em par com os juízes ("os oficiais e os juízes", 1Cr 23.4; 26.29) |
-| נָגִיד | nagid | príncipe | príncipe (Crônicas) / chefe (Samuel) | O designado por Deus para governar (1Sm 9.16; 2Sm 5.2; 6.21; 7.8; 1Cr 5.2; 17.7; 28.4; 29.22), distinto de מֶלֶךְ melek ("rei"), sempre com nota na 1ª ocorrência do livro. Nos dois livros o formal traz "príncipe"; no simple, Samuel traz "chefe" e Crônicas traz "príncipe", divergência pendente de unificação. "Chefe" também quando o termo designa posto administrativo do templo ou da corte (1Cr 9.11; 26.24; 27.4, 16) |
+| נָגִיד | nagid | príncipe / líder, conforme o livro | príncipe / chefe / líder, conforme o livro | O designado por Deus para governar, distinto de מֶלֶךְ melek ("rei"), sempre com nota na 1ª ocorrência do livro. As rendições publicadas divergem entre livros traduzidos em paralelo: "príncipe" no formal de Samuel e de Crônicas (1Sm 9.16; 2Sm 5.2; 6.21; 7.8; 1Cr 5.2; 17.7; 28.4; 29.22), "chefe" no simple de Samuel, "líder" em 2Cr 6.5 e 2Rs 20.5; unificação pendente de decisão editorial. "Chefe" também quando o termo designa posto administrativo do templo ou da corte (1Cr 9.11; 26.24; 27.4, 16), e "o líder" quando é o encarregado principal de uma repartição (2Cr 19.11) |
 | גִּבּוֹרֵי חַיִל | gibborei chayil | homens valentes | guerreiros valentes | Manter a mesma dupla em listas militares (1Cr 5; 7; 11-12; 26-27); "valentes" sozinho quando o hebraico traz só גִּבֹּרִים |
 | בֵּית אָבוֹת | bet avot | casas paternas | casas paternas | Unidade familiar ampliada das listas genealógicas e levíticas; manter nos dois registros, é vocabulário estrutural das listas |
 | הִתְיַחֵשׂ | hityaches | registrar-se por genealogias | entrar na lista das famílias | Verbo característico de Crônicas, Esdras e Neemias |
@@ -235,12 +235,12 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | שָׁלִישׁ | shalish | oficial | oficial (Samuel) / oficial de alta patente (Reis) | Literalmente "o terceiro (do carro)"; o oficial em cuja mão o rei se apoia (2Sm 23.8; 2Rs 7.2, 17, 19; 9.25; 15.25); nota na 1ª ocorrência do livro |
 | גֹּרֶן | goren | eira | eira | Terreiro batido onde se debulha o cereal (2Sm 6.6; 24.16-24); nota na 1ª ocorrência do livro |
 | מַגֵּפָה | magefah | praga | praga | Castigo enviado por Deus que atinge o povo (2Sm 24.21, 25) |
-| בָּמוֹת | bamot | os altos | os locais de culto nos montes | Santuários locais fora do templo de Jerusalém, em geral em elevações; espinha dorsal da avaliação dos reis em 1-2 Reis; nota na 1ª ocorrência do livro |
+| בָּמוֹת | bamot | os altos | os locais de culto nos montes (Reis) / os lugares altos de culto (Crônicas) | Santuários locais fora do templo de Jerusalém, em geral em elevações; espinha dorsal da avaliação dos reis em 1-2 Reis; nota na 1ª ocorrência do livro (2Cr 1.3). Divergência de paráfrase no simple entre Reis e Crônicas, unificação pendente |
 | בְּנֵי הַנְּבִיאִים | bnei hanevi'im | os filhos dos profetas | o grupo dos profetas | Comunidade de profetas em torno de Elias e Eliseu (2Rs 2; 4; 6; 9), não filhos literais; nota na 1ª ocorrência do livro |
 | אוֹב / יִדְּעֹנִי | ov / yidde'oni | os que evocam os mortos / os adivinhos | os que chamam os mortos / os adivinhos | Lv 19.31; 20.6, 27; Dt 18.11; 2Rs 21.6; 23.24; nota de que a distinção exata entre os dois termos é incerta |
 | צְבָא הַשָּׁמַיִם | tseva hashamayim | o exército do céu | o exército do céu | Os astros como objeto de culto (2Rs 17.16; 21.3-5; 23.4-5); distinto de YHWH tsevaot |
 | עַם הָאָרֶץ | am ha'arets | o povo da terra | o povo da terra | Nos livros dos Reis, o corpo de cidadãos livres de Judá que age politicamente (2Rs 11.14-20; 21.24; 23.30) |
-| גְּבִירָה | gevirah | a rainha-mãe | a rainha-mãe | Cargo de corte, a mãe do rei reinante (1Rs 15.13; 2Rs 10.13; Jr 13.18) |
+| גְּבִירָה | gevirah | a rainha-mãe | a rainha-mãe | Cargo de corte, a mãe do rei reinante (1Rs 15.13; 2Rs 10.13; 2Cr 15.16; Jr 13.18) |
 | רָצִים | ratsim | os corredores | os guardas que corriam | Guarda de escolta do rei (1Rs 14.27-28; 2Rs 10.25; 11.4-19) |
 | רַב־טַבָּחִים | rav-tabbachim | comandante da guarda | comandante da guarda | Literalmente "chefe dos carniceiros"; título babilônico (2Rs 25.8-20; Jr 39; Gn 37.36) |
 | גְּדוּד | gedud | bando | bando (de saqueadores) | Grupo armado de assalto, não exército regular (2Rs 5.2; 6.23; 13.20-21; 24.2) |
@@ -251,6 +251,34 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | מְכֹנוֹת | mekhonot | os suportes | os carrinhos de apoio | Bases móveis sobre rodas que sustentavam as bacias do templo (1Rs 7.27-37; 2Rs 25.13, 16) |
 | כֹּתֶרֶת | koteret | capitel | a peça de cima da coluna | Remate das colunas do templo (1Rs 7.16-20; 2Rs 25.17) |
 | סֵפֶר דִּבְרֵי הַיָּמִים | sefer divrei hayamim | o Livro dos Anais dos Reis de Israel/Judá | o Livro dos Anais dos Reis de Israel/Judá | Registros oficiais da corte, não o livro bíblico de Crônicas; nota na 1ª ocorrência do livro. O formal mantém a pergunta retórica do hebraico, o simple a converte em afirmação com nota |
+| אֲשֵׁרִים | asherim | os postes sagrados de Aserá | os postes sagrados da deusa Aserá | Nota na 1ª ocorrência do livro; distinto de matsevah |
+| מַעַל | maal | infidelidade | infidelidade | Traição contra o SENHOR por violar o que lhe é devido; leitmotiv de Crônicas (2Cr 26.16-18; 28.19; 29.6; 36.14). Nunca achatar para "pecado" ou "traição" |
+| דָּרַשׁ (o SENHOR) | darash | buscar | buscar | Verbo-tema de Crônicas (2Cr 7.14; 15.2; 20.3; 34.3). Nunca "consultar" nem "procurar ajuda" quando o objeto é o SENHOR/Deus |
+| נִכְנַע | nikhna | humilhar-se | se humilhar | Verbo-tema de Crônicas (2Cr 7.14; 12.6-12; 33.12; 34.27) |
+| לֵבָב שָׁלֵם | levav shalem | coração íntegro | coração inteiramente dedicado a Deus | 2Cr 15.17; 16.9; 19.9; 25.2 |
+| הֵיכָל / בַּיִת | heikhal/bayit | o templo / a casa | o templo / a casa | Distintos: nunca trocar um pelo outro (2Cr 3-4) |
+| אוּלָם | ulam | o pórtico | a entrada coberta | Vestíbulo do templo (2Cr 3.4) |
+| דְּבִיר | devir | o santuário interior | a sala mais de dentro | Sala mais sagrada do templo, o Lugar Santíssimo; nota na 1ª ocorrência do livro |
+| כְּרוּבִים | kerubim | querubins | querubins | Seres celestiais alados; nota na 1ª ocorrência do livro |
+| מְכֹנוֹת | mekonot | os suportes | as bases | Suportes das bacias (2Cr 4.14); as rodas são detalhe de 1Rs 7, não de Crônicas |
+| מַחְלְקוֹת | machlekot | as turmas | os grupos de serviço | Turmas em que sacerdotes e levitas se revezavam; nota na 1ª ocorrência do livro |
+| מִשְׁמָרוֹת | mishmarot | os postos de serviço | os turnos de trabalho | 2Cr 8.14; 31.16 |
+| מְשֹׁרְרִים | meshorerim | os cantores | os cantores | Levitas cantores (Asafe, Hemã, Jedutum) |
+| חֹזֶה | chozeh | o vidente | o vidente | Distinto de נָבִיא navi ("o profeta"); nota na 1ª ocorrência do livro |
+| מִדְרָשׁ | midrash | o comentário | o estudo escrito | 2Cr 13.22; 24.27; escrito de exposição sobre outro texto; nota obrigatória |
+| חוּרָם | Churam | Hurão | Hurão | Grafia de Crônicas para o rei de Tiro e o artífice; 1 e 2 Reis trazem "Hirão". Nota na 1ª ocorrência do livro |
+| בְּרִית מֶלַח | berit melach | aliança de sal | aliança de sal | 2Cr 13.5; acordo permanente e inviolável; nota obrigatória |
+| עָרֵי הַמִּסְכְּנוֹת | are ha-miskenot | cidades-armazéns | cidades de depósito | 2Cr 8.4, 6; 16.4; 17.12 |
+| אֳנִיּוֹת תַּרְשִׁישׁ | oniyot Tarshish | navios de Társis | navios de Társis | 2Cr 9.21; 20.36; navios de longo curso, não necessariamente rumo a Társis; nota na 1ª ocorrência |
+| שְׂעִירִים | seirim | bodes | bodes | 2Cr 11.15; pode designar demônios em forma de bode; nota obrigatória |
+| שְׂרֵפָה (funerária) | serefah | fogueira *em honra do morto* | fogueira *em honra do morto* | 2Cr 16.14; 21.19; queima de especiarias, NUNCA cremação do corpo |
+| בְּנֵי הַתַּעֲרֻבוֹת | bene ha-taaruvot | reféns | reféns | 2Cr 25.24 |
+| חַמָּנִים | chammanim | altares de incenso | altares de incenso | 2Cr 14.4; 34.4, 7; objetos de culto de identificação discutida; nota na 1ª ocorrência |
+| סֶמֶל | semel | ídolo | imagem de culto | 2Cr 33.7, 15 |
+| מַזְכִּיר | mazkir | o cronista | o cronista | Cargo da corte (2Cr 34.8); literalmente "o que faz lembrar" |
+| אוֹב וְיִדְּעֹנִי | ov we-yiddeoni | médiuns e videntes de espíritos | médiuns e videntes de espíritos | 2Cr 33.6 |
+| הָרָצִים | haratsim | os guardas | os guardas | Literalmente "os corredores" (2Cr 12.10-11); em 30.6, 10 são "os correios" que levam as cartas do rei |
+| כִּכָּר / שֶׁקֶל / אַמָּה / כֹּר / בַּת | kikkar/sheqel/ammah/kor/bat | talento / siclo / côvado / coro / bato | quilos / gramas / metros / litros | Formal mantém a unidade hebraica com nota de conversão; simple converte no texto e traz a unidade em nota. 1 talento = 34 kg; 1 siclo = 11,5 g; 1 côvado = 45 cm; 1 coro = 220 L; 1 bato = 22 L |
 
 ## Novo Testamento (grego)
 
