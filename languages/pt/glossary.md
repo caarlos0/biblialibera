@@ -212,7 +212,7 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | מַחְלְקוֹת | machleqot | turmas | turmas | Os revezamentos de sacerdotes, levitas, cantores, porteiros e do exército (1Cr 23-27; 2Cr); usar "divisões" só quando o hebraico reparte as classes por clã (1Cr 23.6), nunca alternando os dois no mesmo sentido |
 | שֹׁעֲרִים | shoarim | porteiros | porteiros | Levitas encarregados das portas do santuário (1Cr 9; 15-16; 26); não confundir com os oficiais שֹׁטְרִים shoterim |
 | שֹׁטְרִים | shoterim | oficiais | oficiais | Funcionários de registro e ordem, frequentemente em par com os juízes ("os oficiais e os juízes", 1Cr 23.4; 26.29) |
-| נָגִיד | nagid | príncipe | príncipe | O chefe designado por Deus (1Cr 5.2; 17.7; 28.4; 29.22); "chefe" quando o termo designa um posto administrativo do templo ou da corte (1Cr 9.11; 26.24; 27.4, 16), sempre com nota na 1ª ocorrência do livro |
+| נָגִיד | nagid | príncipe | príncipe (Crônicas) / chefe (Samuel) | O designado por Deus para governar (1Sm 9.16; 2Sm 5.2; 6.21; 7.8; 1Cr 5.2; 17.7; 28.4; 29.22), distinto de מֶלֶךְ melek ("rei"), sempre com nota na 1ª ocorrência do livro. Nos dois livros o formal traz "príncipe"; no simple, Samuel traz "chefe" e Crônicas traz "príncipe", divergência pendente de unificação. "Chefe" também quando o termo designa posto administrativo do templo ou da corte (1Cr 9.11; 26.24; 27.4, 16) |
 | גִּבּוֹרֵי חַיִל | gibborei chayil | homens valentes | guerreiros valentes | Manter a mesma dupla em listas militares (1Cr 5; 7; 11-12; 26-27); "valentes" sozinho quando o hebraico traz só גִּבֹּרִים |
 | בֵּית אָבוֹת | bet avot | casas paternas | casas paternas | Unidade familiar ampliada das listas genealógicas e levíticas; manter nos dois registros, é vocabulário estrutural das listas |
 | הִתְיַחֵשׂ | hityaches | registrar-se por genealogias | entrar na lista das famílias | Verbo característico de Crônicas, Esdras e Neemias |
@@ -221,7 +221,6 @@ não listado deve ser adicionado aqui antes de a tradução prosseguir.
 | אֲדַרְכֹּנִים | adarkonim | daricos | daricos | Moeda persa (1Cr 29.7; Ed 8.27); anacronismo do próprio hebraico, sempre com nota |
 | תַּבְנִית | tavnit | modelo | modelo/planta | O projeto do santuário mostrado a Moisés e a Davi (Êx 25.9, 40; 1Cr 28.11-19) |
 | חֹזֶה / רֹאֶה | chozeh/roeh | vidente | vidente | Duas palavras hebraicas distintas, ambas ao lado de נָבִיא navi "profeta" (1Cr 29.29); nota onde as três aparecem juntas |
-| נָגִיד | nagid | príncipe | chefe | O designado por Deus para governar (1Sm 9.16; 2Sm 5.2; 6.21; 7.8); distinto de מֶלֶךְ melek ("rei"), com nota na 1ª ocorrência do livro |
 | מִנְחָה (tributo) | minchah | tributo | imposto | Exceção documentada ao sentido cultual ("oferta de cereal"): quando o pagador é um povo vencido (2Sm 8.2, 6), o sentido é tributo político; nota distinguindo os dois usos |
 | מַזְכִּיר / סוֹפֵר | mazkir/sofer | cronista / escriba | secretário de registros / secretário | Cargos fixos das listas de corte (2Sm 8.16-17; 20.24-25), recorrentes em Sm-Rs |
 | נְצִיבִים | netsivim | guarnições | postos militares | Destacamentos permanentes em território dominado (2Sm 8.6, 14) |
